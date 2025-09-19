@@ -1,0 +1,112 @@
+ <ActInqyUrlRsltRq> 
+	 <Header>
+		 <Type>Display</Type>
+		 <Content>Detailed Transaction Inquiry</Content>  
+	 </Header>  
+ <DETAILS_LOOP>  		
+	 <AUDIT> 
+		 <DATE_ARRAY>
+			 <Type>Combo</Type>
+			 <Style>BodyText</Style>
+   			 <ComboList>
+		        <Style>Combo</Style>
+		        <List>     
+				<DEMO>		
+		             <Type>Display</Type> 
+		             <Content>Activity Date And Time:</Content>                
+	       		 </DEMO>	
+				 <DEMO>	
+			         <Type>Display</Type>
+			         <Content>%ACTIVITY_TIME%</Content> 
+			     </DEMO>	
+        		</List>
+    		</ComboList>
+		 </DATE_ARRAY>
+		 
+		  <DESC_ARRAY>
+			 <Type>Combo</Type>
+			 <Style>BodyText</Style>
+   			 <ComboList>
+		        <Style>Combo</Style>
+		        <List>     
+				<DEMO>		
+		             <Type>Display</Type> 
+		             <Content>Activity Description:</Content>                
+	       		 </DEMO>	
+				 <DEMO>	
+			         <Type>Display</Type>
+			         <Content>%ACTIVITY_DESC%</Content> 
+			     </DEMO>	
+        		</List>
+    		</ComboList>
+		 </DESC_ARRAY>
+			
+		<DATA_ARRAY>
+			 <Type>Combo</Type>
+			 <Style>BodyText</Style>
+   			 <ComboList>
+		        <Style>Combo</Style>
+		        <List>     
+				<DEMO>		
+		             <Type>Display</Type> 
+		             <Content>Recorded Data:</Content>                
+	       		 </DEMO>	
+				 <DEMO>	
+			         <Type>Display</Type>
+			         <Content>%ACTIVITY_REC_DATA%</Content> 
+			     </DEMO>	
+        		</List>
+    		</ComboList>
+		 </DATA_ARRAY>
+			
+		<REFERENCE_ID_ARRAY>
+			 <Type>Combo</Type>
+			 <Style>BodyText</Style>
+   			 <ComboList>
+		        <Style>Combo</Style>
+		        <List>     
+				<DEMO>		
+		             <Type>Display</Type> 
+		             <Content>Reference ID:</Content>                
+	       		 </DEMO>	
+				 <DEMO>	
+			         <Type>Display</Type>
+			         <Content>%REF_ID%</Content> 
+			     </DEMO>	
+        		</List>
+    		</ComboList>
+		 </REFERENCE_ID_ARRAY> 
+			
+		 </AUDIT> 
+	</DETAILS_LOOP>  
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak> 
+	<Type>Combo</Type>
+	<ComboList>
+		<List> 
+			 <CancelRq> 
+			 <Type>Button</Type> 
+			 <DisplayType>Submit</DisplayType> 
+			 <BtnValue>Back</BtnValue> 
+			 <Style>CancelButton</Style> 
+			 </CancelRq> 
+		</List>
+		<List>
+			<Space>
+				<Type>Space</Type>
+				<Value>&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;</Value>
+			</Space>
+		</List>
+	
+		<List> 
+			 <HomeUrlRq> 
+				 <Type>Button</Type> 
+				 <DisplayType>Submit</DisplayType> 
+				 <BtnValue>Home</BtnValue> 
+				 <Style>CancelButton</Style> 
+			 </HomeUrlRq> 
+			 <SessKey>%SESSKEY%</SessKey> 
+		</List>
+	</ComboList> 
+ </ActInqyUrlRsltRq>  

@@ -1,0 +1,221 @@
+<DashboardAccountDetailsRq>
+	<JavaScriptFile>Expand.js</JavaScriptFile>
+	<LoadScript>
+		<OnLoad>close('%DIVINDEX1%','%DIVINDEX2%','divindex4','divindex5','divindex6','%DIVINDEX3%')
+		</OnLoad>
+	</LoadScript>
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<BACK>
+					<Type>Button</Type>
+					<BtnValue>%BACK%</BtnValue>
+					<Style>%btnBack%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</BACK>
+			</List>
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>DashBoard Transaction Menu</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnLogOut%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</LogOut>
+			</List>
+			<List>
+				<dashBoard>
+					<Type>Button</Type>
+					<BtnValue>%DASHBOARD%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnDashboard%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</dashBoard>
+			</List>
+		</ComboList>
+	</Combo1>
+
+	<SampleDivStart>
+		<Type>DIVStart</Type>
+		<Value>page_style</Value>
+		<Style>clsDiv</Style>
+	</SampleDivStart>
+	<UserName>
+		<Type>Display</Type>
+		<Content>%UserName%</Content>
+		<Style>tableCol1</Style>
+	</UserName>
+	<LineBreak1>
+		<Type>LineBreak</Type>
+	</LineBreak1>
+
+	<Combo2>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<Accountid>
+					<Type>Display</Type>
+					<Content>Account ID:</Content>
+					<Style>tableCol1</Style>
+				</Accountid>
+			</List>
+			<List>
+				<Accountid1>
+					<Type>Display</Type>
+					<Content>%accountId%</Content>
+					<Style>tableAmount</Style>
+				</Accountid1>
+			</List>
+		</ComboList>
+	</Combo2>
+	<Combo3>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<Accounts>
+					<Type>Display</Type>
+					<Content>Available Balance:</Content>
+					<Style>tableCol1</Style>
+				</Accounts>
+			</List>
+			<List>
+				<Accounts>
+					<Type>Display</Type>
+					<Content>%bal%</Content>
+					<Style>tableAmount</Style>
+				</Accounts>
+			</List>
+		</ComboList>
+	</Combo3>
+
+
+	<LineBreak1>
+		<Type>LineBreak</Type>
+	</LineBreak1>
+
+
+	%SelfTrnsferLink%
+	%ThirdPartyTransferLink%
+	%IMPS%
+
+	<TxfrButtonRq>
+		<Type>Hyperlink2Anchor</Type>
+		<Content>Transaction History</Content>
+		<AccessKey>1</AccessKey>
+		<OnClick>openClose('divindex4')</OnClick>
+		<Style>MainMenuStyle</Style>
+	</TxfrButtonRq>
+	<SampleDivStart>
+		<Type>DIVStart</Type>
+		<Value>divindex4</Value>
+		<Style>clsDiv</Style>
+	</SampleDivStart>
+	<MBMenuList>
+		<Name>
+			<Type>%HyperlinkDisplay%</Type>
+			<Content>%ministmt%</Content>
+			<URL>GetMiniTxnRq</URL>
+			<Style>TabStyle</Style>
+		</Name>
+	</MBMenuList>
+	<MBMenuList>
+		<Name>
+			<Type>HyperlinkDisplay</Type>
+			<Content>Detailed Statement</Content>
+			<URL>QueryRq</URL>
+			<Style>TabStyle</Style>
+		</Name>
+	</MBMenuList>
+	<SampleDivEnd>
+		<Type>DIVEnd</Type>
+	</SampleDivEnd>
+
+	<ChequeRq>
+		<Type>Hyperlink2Anchor</Type>
+		<Content>Cheque</Content>
+		<AccessKey>1</AccessKey>
+		<OnClick>openClose('divindex5')</OnClick>
+		<Style>MainMenuStyle</Style>
+	</ChequeRq>
+	<SampleDivStart>
+		<Type>DIVStart</Type>
+		<Value>divindex5</Value>
+		<Style>clsDiv</Style>
+	</SampleDivStart>
+	<MBMenuList>
+		<Name>
+			<Type>HyperlinkDisplay</Type>
+			<Content>New Cheque Book Request</Content>
+			<URL>CHK</URL>
+			<Style>TabStyle</Style>
+		</Name>
+	</MBMenuList>
+	<MBMenuList>
+		<Name>
+			<Type>%HyperlinkDisplay%</Type>
+			<Content>%Cheque Book Inquiry%</Content>
+			<URL>CheqBookInqRq</URL>
+			<Style>TabStyle</Style>
+		</Name>
+	</MBMenuList>
+	<SampleDivEnd>
+		<Type>DIVEnd</Type>
+	</SampleDivEnd>
+	<BillRq>
+		<Type>Hyperlink2Anchor</Type>
+		<Content>Bills</Content>
+		<AccessKey>1</AccessKey>
+		<OnClick>openClose('divindex6')</OnClick>
+		<Style>MainMenuStyle</Style>
+	</BillRq>
+	<SampleDivStart>
+		<Type>DIVStart</Type>
+		<Value>divindex6</Value>
+		<Style>clsDiv</Style>
+	</SampleDivStart>
+	<MBMenuList>
+		<Payment>
+			<Type>HyperlinkDisplay</Type>
+			<Content>Make a Payment</Content>
+			<URL>PaymentRq</URL>
+			<Style>TabStyle</Style>
+		</Payment>
+	</MBMenuList>
+	<MBMenuList>
+		<SchPayment>
+			<Type>HyperlinkDisplay</Type>
+			<Content>Make a Scheduled Payment</Content>
+			<URL>BillPaymentRq</URL>
+			<Style>TabStyle</Style>
+		</SchPayment>
+	</MBMenuList>
+	<MBMenuList>
+		<Presentment>
+			<Type>HyperlinkDisplay</Type>
+			<Content>Pending Bills</Content>
+			<URL>BillPresentmentRq</URL>
+			<Style>TabStyle</Style>
+		</Presentment>
+	</MBMenuList>
+	
+	<SampleDivEnd>
+		<Type>DIVEnd</Type>
+	</SampleDivEnd>
+	
+	<SessKey>%SESSKEY%</SessKey>
+</DashboardAccountDetailsRq>
+
+

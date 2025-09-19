@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>More</pageName>
+        <Header>More</Header>
+	<Record>	
+		<Question>What is More</Question>
+		<Answer>More</Answer>		
+	</Record>
+        <Footer>this is help page list the billers</Footer>
+</Help>

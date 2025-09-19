@@ -1,0 +1,67 @@
+<ATMSearch>
+
+	<message>
+		<Type>Display</Type>
+		<Content>Search %SEARCH_FOR% By Location</Content>
+		<Style>WFMB</Style>
+	</message>
+
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+
+	<SearchByRadioBtn>
+		<Type>RadioButton</Type>
+		<Title>Select</Title>
+		<DisplayStyle>OBO</DisplayStyle>
+		<Rqd>True</Rqd>
+		<Options>
+			<Option>
+				<Content>Search By Zip Code</Content>
+				<Value>ZipCode</Value>
+				<Checked>IsZip</Checked>
+			</Option>
+			<Option>
+				<Content>Search By State</Content>
+				<Value>State</Value>
+				<Checked>IsState</Checked>
+			</Option>
+		</Options>
+	</SearchByRadioBtn>
+
+	<ProceedBtn>
+		<Type>Button</Type>
+		<DisplayType>Image</DisplayType>
+		<ImgSrc>ProceedBtn.png</ImgSrc>
+		<DisplayStyle>IMG</DisplayStyle>
+		<Style>ImageBtn</Style>
+	</ProceedBtn>
+	
+	%USER_INPUT%
+
+	<CloseRq>
+		<Type>Button</Type>
+		<DisplayType>Button</DisplayType>
+		<Value>Exit</Value>
+		<BtnValue>Exit</BtnValue>
+		<OnClick>Menu</OnClick>
+	</CloseRq>
+
+	<BackBtn>
+		<Type>Button</Type>
+		<DisplayType>Button</DisplayType>
+		<Value>Back</Value>
+		<BtnValue>Back</BtnValue>
+		<OnClick>%SEARCH_FOR%LocatorMenu</OnClick>
+	</BackBtn>
+	
+	<HomeBtn>
+		<Type>Button</Type>
+		<DisplayType>Button</DisplayType>
+		<Value>Home</Value>
+		<BtnValue>Home</BtnValue>
+		<OnClick>Menu</OnClick>
+	</HomeBtn>
+
+	<SessKey>%SESSKEY%</SessKey>
+</ATMSearch>

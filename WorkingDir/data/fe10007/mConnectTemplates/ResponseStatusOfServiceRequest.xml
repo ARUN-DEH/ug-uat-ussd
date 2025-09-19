@@ -1,0 +1,74 @@
+<SubmitRs>
+  <Header>
+    <Type>Display</Type>
+    <Content>
+      Status as on  = %CURRENT_DATE%
+    </Content>
+  </Header>
+ <Header>
+    <Type>Display</Type>
+    <Content>
+      *************************************
+    </Content>
+  </Header>
+  <!-- DYNAMIC DISPLAY OF LIST OF STATUS OF SUBMITTED REQUEST START-->
+  <TEST><StatusHeader>
+    <Header>
+      <Type>Display</Type>
+      <Content>Reference Id =%REFERENCE_ID%</Content>
+    </Header>
+    <Header>
+      <Type>Display</Type>
+      <Content>Request Mode = %REQUEST_MODE%</Content>
+    </Header>
+    <Header>
+      <Type>Display</Type>
+      <Content>Request Date =%REQUEST_DATE%</Content>
+    </Header>
+    <Header>
+      <Type>Display</Type>
+      <Content>Enterer Name =%ENTERER_NAME%</Content>
+    </Header>
+    <Header>
+      <Type>Display</Type>
+      <Content>Request Status =%REQUEST_STATUS%</Content>
+    </Header> 
+    <Header>
+      <Type>Display</Type>
+      <Content>*************************************</Content>
+    </Header>
+  </StatusHeader></TEST>
+  <!-- DYNAMIC DISPLAY OF LIST OF STATUS OF SUBMITTED REQUEST END-->
+  <line5>
+		<Type>LineBreak</Type>
+	</line5>
+	<Combo1>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+			<HomeUrlRq>
+					<Type>Button</Type>
+					<DisplayType>Submit</DisplayType>
+					<BtnValue>Home</BtnValue>
+					<Style>CancelButton</Style>
+				</HomeUrlRq>
+				
+			</List>
+			<List>
+				<Space>
+					<Type>Space</Type>
+					<Value>&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;</Value>
+				</Space>
+			</List>
+			<List>
+				<CancelRq>
+    <Type>Button</Type>
+    <DisplayType>Submit</DisplayType>
+    <BtnValue>Back</BtnValue>
+    <Style>CancelButton</Style>
+  </CancelRq>
+				<SessKey>%SESSKEY%</SessKey>
+			</List>
+		</ComboList>
+	</Combo1>
+</SubmitRs>

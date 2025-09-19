@@ -1,0 +1,90 @@
+
+
+<Viewcontainer id="Panel_FrgtPwdReset" styleclass="clsFMBViewcontainer" pagetype="New" bgcolor="#FFFFFF" bordercolor="#000000" sepspacing="0" left="0" top="0">
+  <Panel id="master_panel" styleclass="clsFMBmasterpanelstyle" showscrollbar="both" sepspacing="0">
+    <Panel id="header_panel" styleclass="clsFMBHeaderPanel" showscrollbar="both">
+      <IncludeJSP style="sample" id="includejsp"></IncludeJSP>
+      </Panel>
+    <Panel id="module_header_panel" styleclass="clsFMBModuleHeaderPanel" showscrollbar="both">
+     <Panel id="module_panel" showscrollbar="both" styleclass="clsFMBModulecontentpnl">
+   <Label id="moduel_label" styleclass="clsFMBModuleLabel" textalignment="left" fontcolor="#000000">
+         Reset Password</Label>
+     </Panel>
+     <Panel id="help_panel" showscrollbar="both" styleclass="clsFMBHelpPanel">
+      <HELP styleclass="clsFMBHelpPanel" isforpassword="true" id="help"></HELP>
+      </Panel>
+      <PWD_STRENGTH_INDICATOR id="PWD_STRENGTH_INDICATOR" styleclass="abc"
+                                        PWD_FIELDS="${PWD_FIELDS}"
+                />
+
+        <PWD_STRENGTH_RULES_CUSTOM styleclass="abc" id="PWD_STRENGTH_RULES_CUSTOM"
+                                  WEAK_PWD_RULE="${WEAK_PWD_RULE}"
+                                  FAIR_PWD_RULE="${FAIR_PWD_RULE}"
+                                  STRONG_PWD_RULE="${STRONG_PWD_RULE}"
+                                  VSTRONG_PWD_RULE="${VSTRONG_PWD_RULE}"
+                                  MIN_LENGTH_OF_PASSWORD="${MIN_LENGTH_OF_PASSWORD}"
+                                />
+   </Panel>
+    <Panel id="body_panel" styleclass="clsFMBBodyPanel" showscrollbar="both">
+      <Panel id="checkboxpanel_passwd" styleclass="clsFMBCheckBoxPanel" showscrollbar="both">
+        <Input id="LginPwdChk" styleclass="clsFMBCheckbox" name="LginPwdChk" value="LginPwd" type="checkbox" height="45" width="300" fontsize="16"></Input>
+        <Label id="login_check" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+          Login Password</Label>
+      </Panel>
+      <Panel id="new_passwd_panel" styleclass="clsFMBRowStyle" showscrollbar="both" widget-id="PPassword_prathamesh_r">
+        <Panel id="panellabel1" styleclass="clsFMBElementStyle1" showscrollbar="both">
+          <Label id="newpass" styleclass="clsFMBLabel">
+            Enter New Password</Label>
+        </Panel>
+        <Panel id="panelinput1" styleclass="clsFMBElementStyle2" showscrollbar="both">
+          <Input id="LginNewPwd" styleclass="clsFMBPasswordTextbox" name="LginNewPwd" type="password"></Input>
+        </Panel>
+      </Panel>
+      
+       <Panel id="password_indicator" styleclass="clsFMBPasswrdStrngthStyle" showscrollbar="both" widget-id="PPassword_prathamesh_r" hidden="1">
+        <PwdCustomIndicatorLoginPwd value="1" styleclass="abc" name="PwdCustomIndicator_loginPwd" id="PwdCustomIndicator_loginPwd"></PwdCustomIndicatorLoginPwd>
+       </Panel>
+      <Panel id="reenter_new_passwd_panel" styleclass="clsFMBRowStyle" showscrollbar="both" widget-id="PPassword_prathamesh_r">
+        <Panel id="panellabel2" styleclass="clsFMBElementStyle1" showscrollbar="both">
+          <Label id="reenter_pass" styleclass="clsFMBLabel">
+            Re-Enter New Password</Label>
+        </Panel>
+        <Panel id="panelinput2" styleclass="clsFMBElementStyle2" showscrollbar="both">
+          <Input id="LginNewCnfPwd" styleclass="clsFMBPasswordTextbox" name="LginNewCnfPwd" type="password"></Input>
+        </Panel>
+      </Panel>
+      <Panel id="checkboxpanel_txnpasswd" styleclass="clsFMBCheckBoxPanel" showscrollbar="both">
+        <Input id="TxnPwdChk" styleclass="clsFMBCheckbox" name="TxnPwdChk" value="TxnPwd" type="checkbox" height="45" width="300" fontsize="16"></Input>
+        <Label id="label_txn_passwd" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+          Transaction Password</Label>
+      </Panel>
+      <Panel id="new_txnpasswd_panel" styleclass="clsFMBRowStyle" showscrollbar="both" widget-id="PPassword_prathamesh_r">
+        <Panel id="panellabel3" styleclass="clsFMBElementStyle1" showscrollbar="both">
+          <Label id="newtxnpass" styleclass="clsFMBLabel">
+            Enter New Password</Label>
+        </Panel>
+        <Panel id="panelinput3" styleclass="clsFMBElementStyle2" showscrollbar="both">
+          <Input id="TxnNewPwd" styleclass="clsFMBPasswordTextbox" name="TxnNewPwd" type="password"></Input>
+        </Panel>
+      </Panel>
+      <Panel id="password_indicator1" styleclass="clsFMBPasswrdStrngthStyle" showscrollbar="both" widget-id="PPassword_prathamesh_r" hidden="1">
+        <PwdCustomIndicatorTrxnLoginPwd value="1" styleclass="abc" name="PwdCustomIndicator_loginPwd1" id="PwdCustomIndicator_loginPwd1"></PwdCustomIndicatorTrxnLoginPwd>
+        </Panel>
+      <Panel id="reenter_new_txnpasswd_panel" styleclass="clsFMBRowStyle" showscrollbar="both" widget-id="PPassword_prathamesh_r">
+        <Panel id="panellabel4" styleclass="clsFMBElementStyle1" showscrollbar="both">
+          <Label id="reenter_txnpass" styleclass="clsFMBLabel">
+            Re-Enter New Password</Label>
+        </Panel>
+        <Panel id="panelinput4" styleclass="clsFMBElementStyle2" showscrollbar="both">
+          <Input id="TxnNewCnfPwd" styleclass="clsFMBPasswordTextbox" name="TxnNewCnfPwd" type="password"></Input>
+        </Panel>
+      </Panel>
+      <Panel id="button_panel" styleclass="clsFMBButtonPanel" showscrollbar="both" widget-id="FMBFormTwoButton_sivanagaraju_k">
+        <Button id="CancelFlow" styleclass="clsFMBButtonCancel" type="button" name="CancelFlow" anchor="Panel_LoginRq_UserPwd">
+          Cancel</Button>
+        <Button id="ContinueRq" styleclass="clsFMBContinueButton" type="submit" name="ContinueRq">
+Continue</Button>
+        </Panel>
+    </Panel>
+  </Panel>
+</Viewcontainer>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<USRRESG>
+    <Header>
+        <ERRORS>
+            <ERROR_CODE>0000</ERROR_CODE>
+            <ERROR_DESC>The xxxx, xxxx flavours updated successfully</ERROR_DESC>
+            <ERROR_TYPE>SU</ERROR_TYPE>
+        </ERRORS>
+    </Header>
+    <RESPONSE>
+    </RESPONSE>
+</USRRESG>

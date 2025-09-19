@@ -1,0 +1,182 @@
+<PANEL_PREVIEWEDITSINGLETRANSFER>
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_PreviewEditSingleTransfer.pnl_master.body_panel.pnl_Amount.pnllbl_AmountDue.lbl_AmountDue</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Payment.BillPayment.AmountLabel</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_PreviewEditSingleTransfer.pnl_master.module_header.pnl_modullabel.module_label</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Transfer.PreviewTransferDetailsLabel</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_PreviewEditSingleTransfer.pnl_master.body_panel.pbl_FromDetails.pnllbl_from.lbl_from</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Payment.BillPayment.FromLabel</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_PreviewEditSingleTransfer.pnl_master.body_panel.pnl_TxnDate.pnllbl_Txndate.lbl_Txndate</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Payment.BillPayment.DateLabel</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_PreviewEditSingleTransfer.pnl_master.body_panel.pnl_Amount.pnllbl_amountvalue.lbl_amountvalue</KEY>
+	<SCOPE>cache</SCOPE>
+	<VALUE>AMOUNT</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_PreviewEditSingleTransfer.pnl_master.body_panel.pnl_Remarks.pnllbl_remarks.lbl_remarks</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Payment.BillPayment.RemarkLabel</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>BUTTON|#document.Panel_PreviewEditSingleTransfer.pnl_master.body_panel.pnl_buttons.SubmitRq</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Payment.BillPayment.SubmitButton</VALUE>
+	<TYPE>Button</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_PreviewEditSingleTransfer.pnl_master.body_panel.pbl_FromDetails.pnllbl_fromvalue.lbl_fromvalue</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>ValueObject3|accountNumber</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK>ACCOUNTID</MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INCLUDEJSP|#document.Panel_PreviewEditSingleTransfer.pnl_master.header_panel.INC_HEADER</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Panel_Header.jsp</VALUE>
+	<TYPE>IncludeJSP</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_PreviewEditSingleTransfer.pnl_master.body_panel.pnl_To.pnllbl_ToValue.lbl_ToValue</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK>ACCOUNTID</MASK>
+	<CONDITION>Y</CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>AUTHORIZATION|#document.Panel_PreviewEditSingleTransfer.pnl_master.body_panel.module_auth_panel.auth</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>AUTHORIZATION</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>BUTTON|#document.Panel_PreviewEditSingleTransfer.pnl_master.body_panel.pnl_buttons.CancelRq</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Payment.BillPayment.CancelButton</VALUE>
+	<TYPE>Button</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_PreviewEditSingleTransfer.pnl_master.body_panel.pnl_TxnDate.pnllbl_Txndatevlue.lbl_TXN_DATEvalue</KEY>
+	<SCOPE>cache</SCOPE>
+	<VALUE>TXN_DATE</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_PreviewEditSingleTransfer.pnl_master.body_panel.pnl_Remarks.pnllbl_remarksvalue.lbl_remarksvalue</KEY>
+	<SCOPE>cache</SCOPE>
+	<VALUE>REMARKS</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_PreviewEditSingleTransfer.pnl_master.body_panel.pnl_To.pnllbl_To.lbl_To</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Payment.BillPayment.ToLabel</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+</PANEL_PREVIEWEDITSINGLETRANSFER>

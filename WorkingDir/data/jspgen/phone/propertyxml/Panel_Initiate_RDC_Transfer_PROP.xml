@@ -1,0 +1,220 @@
+<PANEL_INITIATE_RDC_TRANSFER>
+<PROPFILERECORD>
+	<KEY>BUTTON|#document.Panel_Initiate_RDC_Transfer.masterPanel.bodyPanel.btn_pnl.BtnCancel</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>rdc.button.cancel</VALUE>
+	<TYPE>Button</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION>Y</CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>FAVORITE|#document.Panel_Initiate_RDC_Transfer.masterPanel.titlePanel.favPanel.favorite</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>FAVORITE</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>BUTTON|#document.Panel_Initiate_RDC_Transfer.masterPanel.bodyPanel.cheq_btn_pnl.TransferRq2</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>rdc.label.backcheque</VALUE>
+	<TYPE>Button</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>BUTTON|#document.Panel_Initiate_RDC_Transfer.masterPanel.bodyPanel.cheq_btn_pnl.TransferRq1</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>rdc.label.frontcheque</VALUE>
+	<TYPE>Button</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Initiate_RDC_Transfer.masterPanel.bodyPanel.amount_cur_pnl.cur_amt_lbl_pnl.cur_lbl</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>rdc.label.currency</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LINE|#document.Panel_Initiate_RDC_Transfer.masterPanel.bodyPanel.line_panel.hor_line</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Line</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INCLUDEJSP|#document.Panel_Initiate_RDC_Transfer.masterPanel.headerPanel.customJSP</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Panel_Header.jsp</VALUE>
+	<TYPE>IncludeJSP</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>IMAGE|#document.Panel_Initiate_RDC_Transfer.masterPanel.bodyPanel.cheq_image_pnl.front_img_pnl.Front_Image</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Image</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>BUTTON|#document.Panel_Initiate_RDC_Transfer.masterPanel.bodyPanel.btn_pnl.BtnContinue</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>rdc.button.continue</VALUE>
+	<TYPE>Button</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INPUT|#document.Panel_Initiate_RDC_Transfer.masterPanel.bodyPanel.amount_cur_pnl.cur_amt_val_pnl.ENTRY_AMT</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Input</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>IMAGE|#document.Panel_Initiate_RDC_Transfer.masterPanel.bodyPanel.cheq_image_pnl.back_img_pnl.Back_Image</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Image</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Initiate_RDC_Transfer.masterPanel.titlePanel.moduleLabelPanel.module_label</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>rdc.label.depcheque</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>HELP|#document.Panel_Initiate_RDC_Transfer.masterPanel.titlePanel.helpPanel.help</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>HELP</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Initiate_RDC_Transfer.masterPanel.bodyPanel.acc_pnl.acc_lbl_pnl.acc_lbl</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>rdc.label.depositto</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>SELECT|#document.Panel_Initiate_RDC_Transfer.masterPanel.bodyPanel.amount_cur_pnl.cur_amt_val_pnl.TXN_CRN</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Select</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION>Y</CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+	<EDIT_VAL></EDIT_VAL>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Initiate_RDC_Transfer.masterPanel.bodyPanel.cheq_img_header_pnl.cheq_img_header_lbl</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>rdc.label.captureimage</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>SELECT|#document.Panel_Initiate_RDC_Transfer.masterPanel.bodyPanel.acc_pnl.acc_val_pnl.CREDIT_ACCOUNT</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Select</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION>Y</CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+	<EDIT_VAL></EDIT_VAL>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Initiate_RDC_Transfer.masterPanel.bodyPanel.amount_cur_pnl.cur_amt_lbl_pnl.amount_lbl</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>rdc.label.amount</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+</PANEL_INITIATE_RDC_TRANSFER>

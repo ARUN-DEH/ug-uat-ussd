@@ -1,0 +1,96 @@
+<HomePage>
+	<MCon_Ads name="ContextBasedAd_1" height="height" width="width"
+		scalefactor="90">
+	</MCon_Ads>
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Welcome to Finacle Mobile Banking</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+		</ComboList>
+	</Combo1>
+	
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<Language>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<Link>
+					<Type>Display</Type>
+					<Content>English</Content>
+					<Style>Language_Selected</Style>
+				</Link>
+			</List>
+			<List>
+				<Space>
+					<Type>Space</Type>
+					<Value>&amp;#160;</Value>
+				</Space>
+			</List>
+			<List>
+				<Link>
+					<Type>HyperlinkDisplay</Type>
+					<Content>Bahasa</Content>
+					<URL>HomePage.xml&amp;MBLocale=bh</URL>
+					<Style>Language</Style>
+				</Link>
+			</List>
+		</ComboList>
+	</Language>
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<message>
+		<Type>Display</Type>
+		<Content>About the Bank</Content>
+		<Style>AboutBank_Head</Style>
+		<Rqd>True</Rqd>
+	</message>
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<message>
+		<Type>Display</Type>
+		<Content>This Bank offers a wide range of banking products and financial
+			services to corporate and retail customers through a variety of
+			delivery channels and through its specialised subsidiaries in the
+			areas of investment banking, life and non-life insurance, venture
+			capital and asset management. </Content>
+		<Style>Bodytext</Style>
+		<Rqd>True</Rqd>
+	</message>
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<RetailUser>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Login</Content>
+		<URL>Thin_SignOnRetRq.xml</URL>
+		<Style>MainMenuStyle</Style>
+	</RetailUser>
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<CorpUser>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Register</Content>
+		<URL>Ota_SignOnRetRq.xml</URL>
+		<Style>MainMenuStyle</Style>
+	</CorpUser>
+	<!-- ContactUs Changes Start -->
+	<MBMenuList>
+	  <Type>HyperlinkDisplay</Type> 
+	  <Content>Contact Us</Content> 
+	  <URL>ContactUs&amp;__AUTHENTICATE__=__AUTHENTICATE__&amp;USER_TYPE=1&amp;AUTHENTICATION_REQUEST=True&amp;MBLocale=en</URL> 
+	  <Style>MainMenuStyle</Style> 
+	 </MBMenuList>
+	<!-- ContactUs Changes End -->
+</HomePage>

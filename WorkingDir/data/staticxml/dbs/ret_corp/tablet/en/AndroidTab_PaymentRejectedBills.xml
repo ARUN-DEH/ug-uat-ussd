@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>AndroidTab_PaymentRejectedBillsPage</pageName>
+        <Header>AndroidTab_PaymentRejectedBills</Header>
+	<Record>	
+		<Question>What is AndroidTab_PaymentRejectedBills</Question>
+		<Answer>AndroidTab_PaymentRejectedBills</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

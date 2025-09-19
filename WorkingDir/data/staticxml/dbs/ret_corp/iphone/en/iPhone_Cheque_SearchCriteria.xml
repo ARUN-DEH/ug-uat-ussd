@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>DashboardPagea</pageName>
+        <Header>Cheques Inquiry</Header>
+	<Record>	
+		<Question>What is iPhone_Cheque_SearchCriteria</Question>
+		<Answer>iPhone_Cheque_SearchCriteria</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

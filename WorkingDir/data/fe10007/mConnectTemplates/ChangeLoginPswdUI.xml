@@ -1,0 +1,74 @@
+<ChangeLoginPswdUI>
+	<Header>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<LastLogin>
+					<Type>Display</Type>
+					<Content>Please Change sign on password:</Content>
+				</LastLogin>
+			</List>
+		</ComboList>
+	</Header>	
+
+	<Type>LineBreak</Type>	
+	<OLD_SIGNON_PWD> 
+		<Type>Password</Type>
+	 	<Title>Enter Old Password :</Title> 
+		<Size>25</Size>
+		<TSize>10</TSize> 
+		<Value></Value> 
+		<Rqd>True</Rqd>
+	</OLD_SIGNON_PWD> 
+	<Type>LineBreak</Type>
+	<NEW_SIGNON_PWD> 
+		<Type>Password</Type>
+		<Title>Enter New Password :</Title> 
+		<Size>25</Size>
+		<TSize>10</TSize>
+		<Value></Value> 
+		<Rqd>True</Rqd>
+	</NEW_SIGNON_PWD> 
+	<Type>LineBreak</Type>
+	<RE_NEW_SIGNON_PWD> 
+		<Type>Password</Type>
+		<Title>Re-Enter New Password :</Title> 
+		<Size>25</Size>
+		<TSize>10</TSize>
+		<Value></Value> 
+		<Rqd>True</Rqd>
+	</RE_NEW_SIGNON_PWD>
+	<Type>LineBreak</Type>
+	
+	
+	<Combo1>
+		<Type>Combo</Type> 
+		<ComboList>
+			<List>
+				<Change_Pwd_Confrm> 
+					<Type>Button</Type> 
+					<DisplayType>Submit</DisplayType> 
+					<BtnValue>Submit</BtnValue>
+					<Style>SelectButton</Style>
+				</Change_Pwd_Confrm>
+			</List>
+			<List>
+				<Space>
+					<Type>Space</Type> 
+					<Value>&#160;&#160;&#160;&#160;&#160;&#160;</Value> 
+				</Space>
+			</List>
+			<List>
+				<BackRq> 
+					<Type>Button</Type> 
+					<DisplayType>Submit</DisplayType> 
+					<BtnValue>Back</BtnValue>
+					<Style>CancelButton</Style>
+					<ValidationEnabled>False</ValidationEnabled> 
+				</BackRq>			
+			</List>
+		</ComboList>
+	</Combo1>
+	
+	<SessKey>%SESSKEY%</SessKey>
+</ChangeLoginPswdUI>

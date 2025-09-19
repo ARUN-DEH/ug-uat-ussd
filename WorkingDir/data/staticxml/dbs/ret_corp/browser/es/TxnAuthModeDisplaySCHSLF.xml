@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>TxnAuthModeDisplaySelfScheduleFundTransfer</pageName>
+        <Header>Schedule Self Fund transfer adhoc</Header>
+	<Record>	
+		<Question>What is Schedule Self Fund Transfer_es</Question>
+		<Answer>Schedule Self Fund Transfer_es</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

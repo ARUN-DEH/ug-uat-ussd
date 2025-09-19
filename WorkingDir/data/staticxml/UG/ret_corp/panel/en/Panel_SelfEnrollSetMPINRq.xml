@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_SelfEnrollSetMPINRq</pageName>
+        <Header>Panel_SelfEnrollSetMPINRq</Header>
+	<Record>	
+		<Question>What is Panel_SelfEnrollSetMPINRq</Question>
+		<Answer>this is  Panel_SelfEnrollSetMPINRq page. </Answer>		
+	</Record>
+        <Footer>this is help page Panel_SelfEnrollSetMPINRq</Footer>
+</Help>

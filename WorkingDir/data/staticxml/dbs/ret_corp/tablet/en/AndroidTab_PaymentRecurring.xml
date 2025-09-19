@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>AndroidTab_PaymentRecurringPage</pageName>
+        <Header>AndroidTab_PaymentRecurring</Header>
+	<Record>	
+		<Question>What is AndroidTab_PaymentRecurring</Question>
+		<Answer>AndroidTab_PaymentRecurring</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

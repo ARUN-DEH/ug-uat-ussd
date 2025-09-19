@@ -1,0 +1,135 @@
+<FrgtPwdYesOtp>
+<MCon_Ads name="ContextBasedAd_1" height="25" width="100"></MCon_Ads>
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>			
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Forgot Password</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+		<List>
+							 <Help>
+      <Type>Button</Type>
+      <Value></Value>
+      <BtnValue></BtnValue>
+      <Style>btnhelp</Style>
+      <ScaleFactor>.2</ScaleFactor>
+      <ValidationEnabled>False</ValidationEnabled>
+      <DisplayType>Submit</DisplayType>
+    </Help>
+			</List>	
+		</ComboList>
+	</Combo1>
+
+	<l5>
+		<Type>LineBreak</Type>
+	</l5>
+
+<DispAcc border="0">
+
+		<Type>Table</Type>
+
+		<Disp_DATA>
+
+			<Column1>
+
+				<DispAcc_TYPE_DISPLAY>
+
+					<Style>TableBodyText</Style>
+
+					<Type>Display</Type>
+
+					<Content>User Id:</Content>
+
+				</DispAcc_TYPE_DISPLAY>
+
+			</Column1>
+
+			<Column2>
+
+				<Style>Bodytext</Style>
+
+				<CP>
+
+					<Type>Display</Type>
+
+					<Content>%UserID%</Content>
+
+					<Style>Bodytext</Style>
+
+				</CP>
+
+			</Column2>
+
+		</Disp_DATA>
+
+	</DispAcc>
+	
+
+	<l5>
+		<Type>LineBreak</Type>
+	</l5>
+
+	<SMSOTP>
+		<Type>Password</Type>
+		<Title>SMS OTP</Title>
+		<Rqd>True</Rqd>
+		<Style>Bodytext</Style>
+		<TSize>10</TSize>
+	</SMSOTP>
+
+	<Line20>
+		<Type>LineBreak</Type>
+	</Line20>
+
+<Type>Combo</Type>
+	<ComboList>
+		<List>
+			<ContinueRq>
+				<Type>Button</Type>
+				<DisplayType>Submit</DisplayType>
+				<Value>Continue</Value>
+				<Style>selectButton</Style>
+			</ContinueRq>
+		</List>
+		<List>
+			<CancelFlow>
+				<Type>Button</Type>
+				<DisplayType>Submit</DisplayType>
+				<Value>Cancel</Value>
+				<Style>selectButton</Style>
+				<ValidationEnabled>False</ValidationEnabled>
+			</CancelFlow>
+		</List>
+	</ComboList>
+	
+	<USER_TYPE>
+		<Type>HiddenDisplay</Type>
+		<Content>1</Content>
+	</USER_TYPE>
+	<!--<MBLocale>
+		<Type>HiddenDisplay</Type>
+		<Content>en</Content>
+	</MBLocale>
+	--><AUTHENTICATION_REQUEST>
+		<Type>HiddenDisplay</Type>
+		<Content>True</Content>
+	</AUTHENTICATION_REQUEST>
+	<!--
+		<DB_ACCOUNT_TYPE> <Type>HiddenDisplay</Type> <Content>OPR</Content>
+		</DB_ACCOUNT_TYPE>
+	-->
+<helpPage>
+			
+			<Type>HiddenDisplay</Type>
+			
+			<Content>FrgtPwdYesOtp</Content>
+			
+</helpPage>
+	<SessKey>%SESSKEY%</SessKey>
+
+</FrgtPwdYesOtp>

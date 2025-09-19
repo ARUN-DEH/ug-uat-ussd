@@ -1,0 +1,174 @@
+<TransactionUrlRq>
+	<Header>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<WelcomeNote>
+					<Type>Display</Type>
+					<Content>%CURRENT_PROFILE_LABEL%</Content>
+					<Style>userNameStyle</Style>
+				</WelcomeNote>
+			</List>
+
+			<List>
+				<Space1>
+					<Type>Space</Type>
+					<Value>&amp;#32;</Value>
+				</Space1>
+			</List>
+
+			<List>
+				<CurrentProfileDisp>%USER_ALIAS_NAME%</CurrentProfileDisp>
+			</List>
+		</ComboList>
+	</Header>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+
+
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<BtnValue>%BACK%</BtnValue>
+					<Value>%BACK%</Value>
+					<Style>%btnBack%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__BACK__>
+			</List>
+
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Transaction Menu</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<Value>%LOGOUT%</Value>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnLogOut%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</LogOut>
+			</List>
+			<List>
+				
+			   <Help>
+      <Type>Button</Type>
+      <Value>%HELP%</Value>
+      <BtnValue>%HELP%</BtnValue>
+      <Style>%btnhelp%</Style>
+      <ScaleFactor>.2</ScaleFactor>
+      <ValidationEnabled>False</ValidationEnabled>
+      <DisplayType>Submit</DisplayType>
+    </Help>
+</List>
+
+			<List>
+				<__HOME__>
+					<Type>Button</Type>
+					<BtnValue>%HOME%</BtnValue>
+					<Value>%HOME%</Value>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnHome%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__HOME__>
+			</List>
+
+		</ComboList>
+	</Combo1>
+
+	<line7>
+		<Type>LineBreak</Type>
+	</line7>
+	<MENU_ID id='RINPMT,CINPMT'>
+		<AdhocTransferRq>
+			<Type>HyperlinkDisplay</Type>
+			<Content>Adhoc Beneficiary Payment</Content>
+			<Style>MainMenuStyle</Style>
+			<URL>AdhocUrlRq&amp;menuId=ABNFPT</URL>
+		</AdhocTransferRq>
+	</MENU_ID>
+
+	<MENU_ID id='RINFT,CINFT'>
+		<TransferRq>
+			<Type>HyperlinkDisplay</Type>
+			<Content>Self Fund Transfer</Content>
+			<Style>MainMenuStyle</Style>
+			<URL>SelfTransferUrlRq&amp;menuId=SLFT</URL>
+		</TransferRq>
+	</MENU_ID>
+
+	<MENU_ID id='RINFT,CINFT'>
+		<CounterPartyRq>
+			<Type>HyperlinkDisplay</Type>
+			<Content>Third Party Transfer</Content>
+			<Style>MainMenuStyle</Style>
+			<URL>CounterPartyUrlRq&amp;menuId=TPFT</URL>
+		</CounterPartyRq>
+	</MENU_ID>
+
+	<MENU_ID id='RINFT,CINFT'>
+		<ScheduleSelfRq>
+			<Type>HyperlinkDisplay</Type>
+			<Content>Schedule Self Fund Transfer</Content>
+			<Style>MainMenuStyle</Style>
+			<URL>TransferUrlRq&amp;menuId=SSFT</URL>
+		</ScheduleSelfRq>
+	</MENU_ID>
+
+	<MENU_ID id='RINFT,CINFT'>
+		<ScheduleThirdRq>
+			<Type>HyperlinkDisplay</Type>
+			<Content>Schedule Third Party Transfer</Content>
+			<Style>MainMenuStyle</Style>
+			<URL>SelectCounterPartyUrlRq&amp;menuId=STFT</URL>
+		</ScheduleThirdRq>
+	</MENU_ID>
+	
+	<MENU_ID id='RINFT,CINFT'>
+		<ScheduleThirdRq>
+			<Type>HyperlinkDisplay</Type>
+			<Content>Credit Card Payment</Content>
+			<Style>MainMenuStyle</Style>
+			<URL>CreditCardPaymentInitiationURL&amp;menuId=CCPY</URL>
+		</ScheduleThirdRq>
+	</MENU_ID>
+	<MENU_ID id="RMANCP,CMANCP,RVSTXN,CVSTXN,RVRTXN,CVRTXN,RVCTXN,CVCTXN,RVITXN,CVITXN">
+	<ScheduleThirdRq>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Transaction Support</Content>
+		<Style>MainMenuStyle</Style>
+		<URL>TransactionSupUrlRq</URL>
+	</ScheduleThirdRq>
+	</MENU_ID>
+	
+	<MENU_ID id="RIMPS,VMMID,RMMID,TFMMID,TFIFSC,TFIMPS">
+	<MBMenuList>
+		<Type>HyperlinkDisplay</Type>
+		<Content>IMPS</Content>
+		<Style>MainMenuStyle</Style>
+		<URL>IMPSMenu</URL>
+	</MBMenuList>
+	</MENU_ID>
+
+	<SessKey>%SESSKEY%</SessKey>
+
+    <helpPage>
+      <Type>HiddenDisplay</Type>
+      <Content>TransactionMenu</Content>
+     </helpPage>
+</TransactionUrlRq>

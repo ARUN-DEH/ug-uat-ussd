@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+<title>Untitled</title>
+<!--Srikanth_Dyapa_Using google maps--><script type="text/javascript" src="http://maps.google.com/maps/api/js?v=3&amp;sensor=false"></script>
+<script type="text/javascript" src="dojo/dojo.js" data-dojo-config="'parseOnLoad':true,'async':true,'packages':[{'name':'gridx','location':'../gridx'},{'name':'clipart','location':'../../clipart'},{'name':'maqettaSamples','location':'../../../samples'},{'name':'maqettaTemplates','location':'../../../templates'},{'name':'maqetta','location':'../../maqetta'},{'name':'shapes','location':'../../shapes'},{'name':'widgets','location':'../../custom'}],'themeMap':[['Android','',['themes/android/android.css']],['BlackBerry','',['themes/blackberry/blackberry.css']],['iPad','',['themes/ipad/ipad.css']],['iPhone','',['themes/iphone/iphone.css']],['.*','',['themes/iphone/iphone.css']]],'mblThemeFiles':[],'mblLoadCompatPattern':''"></script>
+<script type="text/javascript">
+require([
+  "dijit/dijit",
+  "dojo/parser",
+  "maqetta/space",
+  "maqetta/AppStates",
+  "dojox/mobile",
+  "dojox/mobile/deviceTheme",
+  "dojox/mobile/compat",
+  "dojox/mobile/Viewcontainer",
+  "dojox/mobile/Panel"
+]);
+</script>
+<style>@import "themes/claro/claro.css";@import "app.css";
+</style>
+<script type="text/javascript" src="app.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no"></meta>
+</head>
+<body class="claro" data-maq-device="android_340x480" data-maq-flow-layout="true" data-maq-comptype="mobile" data-maq-ws="collapse" id="myapp" data-maq-appstates="{}">
+ <div data-dojo-type="dojox.mobile.Viewcontainer" id="EStatementCriteria" styleclass="clsFMBViewcontainer" pagetype="New" sepspacing="0" style="border-color: #000000; background-color: #FFFFFF; overflow: auto; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box; position: absolute; z-index: 900;">
+   <div data-dojo-type="dojox.mobile.Panel" id="masterPanel" styleclass="clsFMBmasterpanelstyle" layout="vertical" sepspacing="0" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box;" showscrollbar="both">
+     <div data-dojo-type="dojox.mobile.Panel" id="headerPanel" styleclass="clsFMBHeaderPanel" layout="none" sepspacing="0" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box; width: 100%; height: 15%;" showscrollbar="both">
+       <Custom dvwidget="html.custom" id="customJSP" datatypename="IncludeJSP" name-valuepair="styleclass=sample" style="outline-width: 1px; outline-style: dotted; outline-color: #808080; width: 322px; height: 34px; left: 9px; top: 10px;" widget-id="IncludeJSPWidget_prathamesh_r"></Custom>
+     </div>
+     <div data-dojo-type="dojox.mobile.Panel" id="titlePanel" styleclass="clsFMBModuleHeaderPanel" layout="none" sepspacing="0" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box;" showscrollbar="both">
+       <div data-dojo-type="dojox.mobile.Panel" id="moduleLabelPanel" styleclass="clsFMBModulecontentpnl" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both">
+         <Label dvwidget="html.label" id="module_label" styleclass="clsFMBModuleLabel" style="color:#000000; white-space:normal; word-wrap:break-word; text-align:left; overflow:hidden;">
+           EStatements</Label>
+       </div>
+        <div data-dojo-type="dojox.mobile.Panel" id="favPanel" styleclass="clsFMBFavPanel" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both">
+         <Custom dvwidget="html.custom" id="favorite" datatypename="FAVORITE" name-valuepair="styleclass=clsFMBFavPanel" style="outline-width:1px;outline-style: dotted;outline-color: #808080;height:0px; width:0px;"></Custom>
+         </div>
+       <div data-dojo-type="dojox.mobile.Panel" id="helpPanel" styleclass="clsFMBHelpPanel" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both">
+         <Custom dvwidget="html.custom" id="help" datatypename="HELP" name-valuepair="styleclass=clsFMBHelpPanel" style="outline-width: 1px; outline-style: dotted; outline-color: #808080; height: 103px; left: 28px; top: 27px; width: 343px;" widget-id="Help_divey_chandra"></Custom>
+       </div>
+      
+     </div>
+     <div data-dojo-type="dojox.mobile.Panel" id="bodyPanel" styleclass="clsFMBBodyPanel" layout="vertical" sepspacing="0" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box; left: 2px; top: 96px;" showscrollbar="both">
+<div data-dojo-type="dojox.mobile.Panel" id="stat_type_pnl" styleclass="clsFMBRowStyle" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both">
+         <div data-dojo-type="dojox.mobile.Panel" id="stat_type_lbl_pnl" styleclass="clsFMBElementStyle1" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both">
+           <Label dvwidget="html.label" id="stat_type_lbl" styleclass="clsFMBLabel" style="color:#000000; white-space:normal; word-wrap:break-word; text-align:left; overflow:hidden;">
+             Stmt Type</Label>
+         </div>
+         <div data-dojo-type="dojox.mobile.Panel" id="stat_type_val_pnl" styleclass="clsFMBElementStyle2" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both">
+      <Select dvwidget="html.select" id="STMT_TYPE" styleclass="clsFMBFromAcctDropDown" name="STMT_TYPE">
+         </Select>
+        </div>
+         </div>
+       <Label dvwidget="html.label" id="acctlbl" style="color:#000000; white-space:normal; word-wrap:break-word; text-align:left; overflow:hidden;" styleclass="abc">
+         Label</Label>
+       <div data-dojo-type="dojox.mobile.Panel" id="date_pnl" styleclass="clsFMBRowStyle" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both">
+         <div data-dojo-type="dojox.mobile.Panel" id="date_lbl_pnl" styleclass="clsFMBElementStyle1" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both">
+        <Label dvwidget="html.label" id="from_lbl" styleclass="clsFMBLabel" style="color:#000000; white-space:normal; word-wrap:break-word; text-align:left; overflow:hidden;">
+            From Date</Label>
+        </div>
+         <div data-dojo-type="dojox.mobile.Panel" id="date_val_pnl" styleclass="clsFMBElementStyle3" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both">
+         <div data-dojo-type="dojox.mobile.Panel" id="datepickerleft_panel" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both" styleclass="clsFMBHalfHorizontalPanel">
+      <Input dvwidget="html.date" id="txnSrcFromDate" styleclass="clsFMBDatePicker" name-valuepair="name=txnSrcFromDate" style="border-width:1px; box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" type="Date" value="Aug-23-2013"></Input>
+        </div>
+         <div data-dojo-type="dojox.mobile.Panel" id="datepickerright_panel" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both" styleclass="clsFMBHalfHorizontalPanel">
+          <Input dvwidget="html.date" id="txnSrcToDate" styleclass="clsFMBDatePicker" name-valuepair="name=txnSrcToDate" style="border-width:1px; box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" type="Date" value="Aug-23-2013"></Input>
+        </div>
+       </div>
+         </div>
+       <div data-dojo-type="dojox.mobile.Panel" id="btn_pnl" styleclass="clsFMBButtonPanel" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both">
+<div data-dojo-type="dojox.mobile.Panel" id="button_panel" styleclass="clsFMBBackEventPanel" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both" eventclick="onbackkeypressed">
+  <Label dvwidget="html.label" id="OkSingle" styleclass="clsFMBBackLabel" style="color:#000000; white-space:normal; word-wrap:break-word; text-align:left; overflow:hidden;">
+    Label</Label>
+</div>
+<Button dvwidget="html.button" id="eStatementSubmitRq" styleclass="clsFMBContinueButton" type="submit" name="eStatementSubmitRq" style="background-size:100% 100%; background-position: center;overflow:hidden;">
+           Go</Button>
+</div>
+       </div>
+     </div>
+ </div>
+</body>
+ </html>

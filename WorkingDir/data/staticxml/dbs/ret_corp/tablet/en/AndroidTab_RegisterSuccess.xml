@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>AndroidTab_RegisterSuccess</pageName>
+        <Header>AndroidTab_RegisterSuccess</Header>
+	<Record>	
+		<Question>What is AndroidTab_RegisterSuccess</Question>
+		<Answer>AndroidTab_RegisterSuccess</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

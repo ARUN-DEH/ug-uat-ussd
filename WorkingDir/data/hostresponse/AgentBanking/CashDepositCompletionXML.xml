@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Response>
+<text>The transaction completed successfully</text>
+<errCode />
+<scenarioCode>01</scenarioCode>
+<sessionDestroyFlag>True</sessionDestroyFlag>
+<serviceResponse>
+<CASHCR>
+<transactionId>12344566</transactionId>
+<retrievalRefNo>4575738209</retrievalRefNo>
+</CASHCR>
+</serviceResponse>
+</Response>

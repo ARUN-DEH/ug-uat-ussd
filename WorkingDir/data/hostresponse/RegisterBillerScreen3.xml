@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<XService>
+<response>
+	<header>
+		<ERRORS>
+		<ERROR>
+			<ERROR_CODE>0000</ERROR_CODE>
+			<ERROR_DESC>Registration Successful with the subscription id as 353</ERROR_DESC>
+			<ERROR_TYPE>SU</ERROR_TYPE>
+			</ERROR>
+		</ERRORS>
+	</header>
+	<RESPONSE>
+		<MESSAGE>Registration Successful with the subscription id as 353</MESSAGE>
+	</RESPONSE>
+</response>
+</XService>

@@ -1,0 +1,266 @@
+<TRANSACTIONDETAILS>
+<PROPFILERECORD>
+	<KEY>BUTTON|#document.TransactionDetails.master_panel.body_panel.btn_panel.Button</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>approvals.button.approve</VALUE>
+	<TYPE>Button</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.TransactionDetails.master_panel.body_panel.amount_panel.amountvalue_panel.amount_value</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>APPROVALTXNS[txnIndex]|amount</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>BUTTON|#document.TransactionDetails.master_panel.body_panel.btn_panel.ButtonConfirm</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>approvals.button.reject</VALUE>
+	<TYPE>Button</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.TransactionDetails.master_panel.body_panel.trandate_panel.trandate_val_panel.trandate_val</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>APPROVALTXNS[txnIndex]|txnDate</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.TransactionDetails.master_panel.body_panel.inacc_panel.inacc_val_panel.inacc_val</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>TXNDET|initorAccount</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK>ACCOUNTID</MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INCLUDEJSP|#document.TransactionDetails.master_panel.header_panel.header_jsp</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Panel_Header.jsp</VALUE>
+	<TYPE>IncludeJSP</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.TransactionDetails.master_panel.body_panel.mark_panel.mark_lbl_panel.mark_lbl</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>approvals.label.markforstop</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.TransactionDetails.master_panel.body_panel.cnickname_panel.cnickname_val_panel.cnickname_val</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>TXNDET|destDetail</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>HELP|#document.TransactionDetails.master_panel.Moduleheaderpanel.module_help_panel.help</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>HELP</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.TransactionDetails.master_panel.body_panel.amount_panel.amountlabel_panel.amount_label</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>approvals.label.amount</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.TransactionDetails.master_panel.body_panel.entries_panel.entries_val_panel.entries_val</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>APPROVALTXNS[txnIndex]|entries</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.TransactionDetails.master_panel.body_panel.entries_panel.entries_lbl_panel.entries_lbl</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>approvals.label.noofentries</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.TransactionDetails.master_panel.Moduleheaderpanel.module_panel.moduleheaderlabel</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>approvals.label.transaction</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.TransactionDetails.master_panel.body_panel.refid_panel.refid_lbl_panel.refid_lbl</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>approvals.label.refid</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.TransactionDetails.master_panel.body_panel.inacc_panel.inacc_lbl_panel.inacc_lbl</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>approvals.label.inaccount</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.TransactionDetails.master_panel.body_panel.entryid_panel.entryid_val_panel.entryid_val</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>TXNDET|entryId</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.TransactionDetails.master_panel.body_panel.destacc_lbl</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION>Y</CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.TransactionDetails.master_panel.body_panel.entryid_panel.entryid_lbl_panel.entryid_lbl</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>approvals.label.entryid</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.TransactionDetails.master_panel.body_panel.refid_panel.refid_val_panel.refid_val</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>APPROVALTXNS[txnIndex]|refId</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.TransactionDetails.master_panel.body_panel.mark_panel.mark_val_panel.mark_val</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>TXNDET|markedForStopStats</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.TransactionDetails.master_panel.body_panel.cnickname_panel.cnickname_lbl_panel.cnickname_lbl</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>approvals.label.counterpartynickname</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.TransactionDetails.master_panel.body_panel.trandate_panel.trandate_lbl_panel.trandate_lbl</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>approvals.label.txndate</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+</TRANSACTIONDETAILS>

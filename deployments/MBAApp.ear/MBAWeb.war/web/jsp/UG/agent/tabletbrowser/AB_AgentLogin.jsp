@@ -1,0 +1,109 @@
+<AB_AgentLogin_TB>
+<head><Type>HTML</Type>
+<Content>
+<![CDATA[
+<style>
+body {
+	background: #2A414F;
+}
+</style>
+]]>
+</Content>
+</head>
+	<SampleDivStart>
+		<Type>DIVStart</Type>
+		<Style>logindiv</Style>
+	</SampleDivStart>
+	<Combo1>
+		<LoginHeader>
+			<Type>Combo</Type>
+			<ComboList>
+				<List>
+					<Step1>
+						<Type>Image</Type>
+						<ImgSrc>Finacle_Logo.png</ImgSrc>
+						<Style>logoStyle</Style>
+					</Step1>
+					<Step3>
+						<Type>Image</Type>
+						<ImgSrc>pipe.png</ImgSrc>
+						<Style>pipeStyle</Style>
+					</Step3>
+					<Step4>
+						<Type>Display</Type>
+						<Content>Agent Banking</Content>
+						<Style>colorStyle</Style>
+					</Step4>
+				</List>
+			</ComboList>
+		</LoginHeader>
+			<LineBreak>
+			<Type>LineBreak</Type>
+		</LineBreak>
+		<%@ include file="AB_Error.jsp"%>
+		<SampleDivStart>
+		<Type>DIVStart</Type>
+		<Style>loginSec</Style>
+		</SampleDivStart>
+		
+		<Fields1>
+			<Type>Combo</Type>
+			<ComboList>
+				<List>
+					<AID>
+						<Type>Text</Type>
+						<PlaceHolder>Username</PlaceHolder>
+						<Value><mbaParams:value key="AID"/></Value>
+						<Size>10</Size>
+					</AID>
+				</List>
+			</ComboList>
+			<Style></Style>
+		</Fields1>
+		<Fields2>
+			<Type>Combo</Type>
+			<ComboList>
+				<List>
+					<PIN>
+						<Type>Password</Type>
+						<PlaceHolder>Pin</PlaceHolder>
+						<Size>5</Size>
+					</PIN>
+				</List>
+			</ComboList>
+		</Fields2>
+		<Line1>
+		<Type>DIVEnd</Type>
+		<Value>Line1</Value>
+		<Style></Style>
+		</Line1>
+		<__AUTHENTICATE__>
+			<Type>Button</Type>
+			<DisplayType>Submit</DisplayType>
+			<Value>Logon</Value>
+			<Style>loginButton</Style>
+		</__AUTHENTICATE__>
+		<USER_TYPE>
+			<Type>HiddenDisplay</Type>
+			<Content>5</Content>
+		</USER_TYPE>
+		<MBLocale>
+			<Type>HiddenDisplay</Type>
+			<Content>en</Content>
+		</MBLocale>
+		<AUTHENTICATION_REQUEST>
+			<Type>HiddenDisplay</Type>
+			<Content>True</Content>
+		</AUTHENTICATION_REQUEST>
+		<__AUTHENTICATE__>
+			<Type>HiddenDisplay</Type>
+			<Content>True</Content>
+		</__AUTHENTICATE__>
+		</Combo1>
+	<Line1>
+		<Type>DIVEnd</Type>
+		<Value>Line1</Value>
+		<Style></Style>
+	</Line1>
+	
+</AB_AgentLogin_TB>

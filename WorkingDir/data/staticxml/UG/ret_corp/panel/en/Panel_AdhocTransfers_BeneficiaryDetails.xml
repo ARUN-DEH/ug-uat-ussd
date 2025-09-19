@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_AdhocTransfers_BeneficiaryDetailsPage</pageName>
+        <Header>Panel_AdhocTransfers_BeneficiaryDetails</Header>
+	<Record>	
+		<Question>What is Panel_AdhocTransfers_BeneficiaryDetails</Question>
+		<Answer>Panel_AdhocTransfers_BeneficiaryDetails</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

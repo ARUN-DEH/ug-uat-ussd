@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>iPhone_RegBillerList</pageName>
+        <Header>Add Biller</Header>
+	<Record>	
+		<Question>What is the use_es</Question>
+		<Answer>This page gives you list of billers to register_es</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

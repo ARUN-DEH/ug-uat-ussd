@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<UIConfig>
+<!-- folderstructurepattern holds the folder structure that will be loaded. Current configuration is bankid/usertype/channelid
+This can be configured to be altered for any implementation  -->
+	<Params id = "folderstructurepattern">
+		<Param name = "defaultbase"	value = "/web/JSP" />
+		<Param name = "folder1"	value = "BANK_ID" />
+		<Param name = "folder2"	value = "USER_TYPE" />
+		<Param name = "folder3"	value = "DEVICE_TYPE|CHANNEL_ID" />	</Params>
+<!-- foldernamemap holds the folder name that will be referred to for each dynamic parameter  -->
+	<Params id = "foldernamemap">
+	<!-- BANK_ID configuration -->
+		<Param name = "DBS"	value = "dbs" />
+	<!-- USER_TYPE configuration -->
+		<Param name = "5"	value = "agent" />
+	<!-- DEVICE_TYPE configuration -->
+		<Param name = "NA"	value = "tabletbrowser" />
+		<Param name = "J2ME"	value = "common" />
+		<Param name = "Android"	value = "androidphone" />
+		<Param name = "androidtab"	value = "tablet" />
+		<Param name = "iostab"	value = "tablet" />
+		<Param name = "T"  value="tabletbrowser"/>
+	</Params>
+	<Params id = "configurations">
+		<Param name = "jspchannellist"	value = "Android|iPhone|NA|androidtab|iostab" />
+	</Params>
+</UIConfig>

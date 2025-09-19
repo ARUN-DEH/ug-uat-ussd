@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<XService>
+<response>
+	<header>
+		<ERRORS>
+		 <ERROR>
+			<ERROR_CODE>0000</ERROR_CODE>
+			<ERROR_DESC>Counterparty added successfully. Counterparty ID 126</ERROR_DESC>
+			<ERROR_TYPE>SU</ERROR_TYPE>
+			 </ERROR>
+		</ERRORS>
+	</header>
+	<RESPONSE>
+		<CounterPartyMaintenanceServiceSFG.BNF_NAME>NAME1</CounterPartyMaintenanceServiceSFG.BNF_NAME>
+		<CounterPartyMaintenanceServiceSFG.BNF_PARTY_TYPE>NN</CounterPartyMaintenanceServiceSFG.BNF_PARTY_TYPE>
+		<CounterPartyMaintenanceServiceSFG.BNF_NICK_NAME>NAMENICK1</CounterPartyMaintenanceServiceSFG.BNF_NICK_NAME>
+		<CounterPartyMaintenanceServiceSFG.BNF_ENTITY_TYPE>RC</CounterPartyMaintenanceServiceSFG.BNF_ENTITY_TYPE>
+		<CounterPartyMaintenanceServiceSFG.ACCESS_TYPE>G</CounterPartyMaintenanceServiceSFG.ACCESS_TYPE>
+		<CounterPartyMaintenanceServiceSFG.BNF_ACCT_NUMBER>ACCOUNT1</CounterPartyMaintenanceServiceSFG.BNF_ACCT_NUMBER>
+		<CounterPartyMaintenanceServiceSFG.BNF_HOMEBANK_BRANCH>102</CounterPartyMaintenanceServiceSFG.BNF_HOMEBANK_BRANCH>
+		<CounterPartyMaintenanceServiceSFG.BNF_BANK_SELECTED>HBK</CounterPartyMaintenanceServiceSFG.BNF_BANK_SELECTED>
+		<CounterPartyMaintenanceServiceSFG.BNF_ID>126</CounterPartyMaintenanceServiceSFG.BNF_ID>
+	</RESPONSE>
+	</response>
+</XService>

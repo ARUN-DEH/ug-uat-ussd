@@ -1,0 +1,191 @@
+<BilersDisplay>
+	<Header>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<WelcomeNote>
+					<Type>Display</Type>
+					<Content>%CURRENT_PROFILE_LABEL%</Content>
+					<Style>userNameStyle</Style>
+				</WelcomeNote>
+			</List>
+
+			<List>
+				<Space1>
+					<Type>Space</Type>
+					<Value>&amp;#32;</Value>
+				</Space1>
+			</List>
+
+			<List>
+				<CurrentProfileDisp>%USER_ALIAS_NAME%</CurrentProfileDisp>
+			</List>
+		</ComboList>
+	</Header>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<BtnValue>%BACK%</BtnValue>
+					<Value>%BACK%</Value>
+					<Style>%btnBack%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<ValidationEnabled>False</ValidationEnabled>
+					<DisplayType>Submit</DisplayType>
+				</__BACK__>
+			</List>
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>%Header_Disp%</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<Value>%LOGOUT%</Value>
+					<Style>%btnLogOut%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<ValidationEnabled>False</ValidationEnabled>
+					<DisplayType>Submit</DisplayType>
+				</LogOut>
+			</List>
+			<List>
+							
+			   <Help>
+      <Type>Button</Type>
+      <Value>%HELP%</Value>
+      <BtnValue>%HELP%</BtnValue>
+      <Style>%btnhelp%</Style>
+      <ScaleFactor>.2</ScaleFactor>
+      <ValidationEnabled>False</ValidationEnabled>
+      <DisplayType>Submit</DisplayType>
+    </Help>
+</List>
+			<List>
+				<__HOME__>
+					<Type>Button</Type>
+					<BtnValue>%HOME%</BtnValue>
+					<Value>%HOME%</Value>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnHome%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__HOME__>
+			</List>
+		</ComboList>
+	</Combo1>
+	<line7>
+		<Type>LineBreak</Type>
+	</line7>
+	<!-- recon : 1024SUP ; Ticket 685998 : Styling Issue Fixes -->
+
+
+
+	<Combo4>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+				<Text>
+					<Type>Display</Type>
+					<Content>From A/c No.</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+				</Text>
+			</List>
+			<List>
+				<INITOR_ID>
+					<Type>Options</Type>
+					<Rqd>false</Rqd>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+					<InputFieldStyle>dropdown_large</InputFieldStyle>
+		<Options>
+			<Option>
+				<Content>All</Content>
+				<Value>ALL</Value>
+			</Option>
+			
+			%ACCOUNT_LIST%
+		</Options>
+
+	</INITOR_ID>
+			</List>
+		</ComboList>
+	</Combo4>
+
+	<line7>
+		<Type>LineBreak</Type>
+	</line7>
+
+	<Combo4>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+				<Text>
+					<Type>Display</Type>
+					<Content>Billers' Nick Name</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+				</Text>
+			</List>
+			<List>
+				<BILLERS_DATA>
+					<Type>Options</Type>
+					<Rqd>True</Rqd>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+					<InputFieldStyle>dropdown_large</InputFieldStyle>
+		<Options>
+			<Option>
+				<Content>Select</Content>
+				<Value>-1</Value>
+			</Option>
+			%BILLERS_DATA%
+		</Options>
+	</BILLERS_DATA>
+			</List>
+		</ComboList>
+	</Combo4>
+	<line5>
+		<Type>LineBreak</Type>
+	</line5>
+
+
+	<MiniStmtRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>View Mini Statement</BtnValue>
+		<Value>View Mini Statement</Value>
+		<Style>selectButton</Style>
+	</MiniStmtRq>
+
+	<Line20>
+		<Type>LineBreak</Type>
+	</Line20>
+
+	<TxnHistRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>View Transaction History</BtnValue>
+		<Value>View Transaction History</Value>
+		<Style>selectButton</Style>
+	</TxnHistRq>
+
+	<SessKey>%SESSKEY%</SessKey>
+
+    <helpPage>
+      <Type>HiddenDisplay</Type>
+      <Content>BillersDisplay</Content>
+     </helpPage>
+</BilersDisplay>
+

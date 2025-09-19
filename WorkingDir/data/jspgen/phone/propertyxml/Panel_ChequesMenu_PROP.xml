@@ -1,0 +1,86 @@
+<PANEL_CHEQUESMENU>
+<PROPFILERECORD>
+	<KEY>BUTTON|#document.Panel_ChequesMenu.pnl_master.body_panel.pnl_btn0.StatusInquiryRq</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Cheques.ChequesInquiryLabel</VALUE>
+	<TYPE>Button</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>BUTTON|#document.Panel_ChequesMenu.pnl_master.body_panel.pnl_btn1.StopChequeRq</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Cheques.StopChequeLabel</VALUE>
+	<TYPE>Button</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>BUTTON|#document.Panel_ChequesMenu.pnl_master.body_panel.Panel_ViewChqRq.ViewChequeRq</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Cheques.ViewChequeImageLabel</VALUE>
+	<TYPE>Button</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_ChequesMenu.pnl_master.module_header.pnl_modulelabel.module_label</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Panel.Label.Cheques</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INCLUDEJSP|#document.Panel_ChequesMenu.pnl_master.header_panel.INC_HEADER</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Panel_Header.jsp</VALUE>
+	<TYPE>IncludeJSP</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>BUTTON|#document.Panel_ChequesMenu.pnl_master.body_panel.Panel_NewChqBookRq.NewChequeBookRq</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Cheques.NewChequeBookRequestLabel</VALUE>
+	<TYPE>Button</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>HELP|#document.Panel_ChequesMenu.pnl_master.module_header.pnl_help.INC_HELP</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Help</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+</PANEL_CHEQUESMENU>

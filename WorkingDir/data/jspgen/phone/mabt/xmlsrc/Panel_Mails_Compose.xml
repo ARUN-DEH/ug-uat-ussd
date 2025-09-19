@@ -1,0 +1,69 @@
+
+
+<Viewcontainer id="Panel_Mails_Compose" pagetype="New" styleclass="clsFMBViewcontainer" bgcolor="#FFFFFF" bordercolor="#000000" left="0" top="0">
+  <Panel id="master_panel" showscrollbar="both" styleclass="clsFMBmasterpanelstyle" width="446" height="730">
+   <Panel id="header_panel" showscrollbar="both" styleclass="clsFMBHeaderPanel" width="425" height="57">
+<IncludeJSP styleclass="sample" id="include_jsp"></IncludeJSP>
+</Panel>
+   <Panel id="Moduleheaderpanel" showscrollbar="both" styleclass="clsFMBModuleHeaderPanel" left="5" top="65" width="421" height="85">
+<Panel id="module_panel" showscrollbar="both" styleclass="clsFMBModulecontentpnl" height="20%" width="50%">
+  <Label id="moduleheaderlabel" styleclass="clsFMBModuleLabel" textalignment="left" fontcolor="#000000">
+    Label</Label>
+</Panel>
+<Panel id="module_fav_panel" showscrollbar="both" styleclass="clsFMBFavPanel" height="20%" width="50%">
+  <FAVORITE styleclass="clsFMBFavPanel" id="favorite"></FAVORITE>
+  </Panel>
+<Panel id="module_help_panel" showscrollbar="both" styleclass="clsFMBHelpPanel" height="20%" width="50%">
+<HELP styleclass="clsFMBHelpPanel" id="help"></HELP>
+</Panel>
+
+</Panel>
+   <Panel id="body_panel" showscrollbar="both" styleclass="clsFMBBodyPanel" width="446" height="623" left="5" top="167">
+    <Panel id="toaddress_panel" showscrollbar="both" styleclass="clsFMBRowStyle" width="431" height="56">
+ <Panel id="tolbl_panel" showscrollbar="both" styleclass="clsFMBElementStyle1" width="186" height="46">
+<Label id="toaddrees_lbl" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+        Label</Label>
+</Panel>
+ <Panel id="toaddressinput_panel" showscrollbar="both" styleclass="clsFMBElementStyle2" height="44" width="181" left="254" top="4">
+  <Select id="TO_ID" name="TO_ID" styleclass="clsFMBFromAcctDropDown" viewmode="picker" height="45" width="121" left="30" top="2"></Select>
+</Panel>
+</Panel>
+    <Panel id="date_panel" showscrollbar="both" styleclass="clsFMBRowStyle" width="320" height="148" left="21" top="203">
+  <Panel id="datelbl_panel" showscrollbar="both" styleclass="clsFMBElementStyle1" left="23" top="19" width="245" height="59">
+   <Label id="date_lbl" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+         Label</Label>
+     </Panel>
+      <Panel id="datevalue_panel" showscrollbar="both" styleclass="clsFMBElementStyle2" width="265" height="46" left="16" top="94">
+       <Label id="MAIL_DATE" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+         Label</Label>
+     </Panel>
+    </Panel>
+    <Panel id="subject_panel" showscrollbar="both" styleclass="clsFMBRowStyle" height="20%" left="21" top="377" width="330">
+      <Panel id="subjectlbl_panel" showscrollbar="both" styleclass="clsFMBElementStyle1" width="306" height="43">
+        <Label id="subject_lbl" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+          Label</Label>
+      </Panel>
+      <Panel id="subjectvalue_panel" showscrollbar="both" styleclass="clsFMBElementStyle2" width="281" height="26" left="19" top="52">
+       <Input id="SUBJECT" styleclass="clsFMBTextbox" type="text" name="SUBJECT" height="45" width="300" fontsize="16" border="1"></Input>
+     </Panel>
+    </Panel>
+    <Panel id="message_panel" styleclass="clsFMBRowStyle_compose" showscrollbar="both" height="20%" width="50%" left="21" top="55">
+      <Panel id="messagelbl_panel" styleclass="clsFMBElementStyle1_vertical" showscrollbar="both" height="20%" width="50%">
+      <Label id="message_lbl" styleclass="clsFMBLabelLeft" textalignment="left" fontcolor="#000000">
+        Label</Label>
+        <Label id="note_lbl" styleclass="clsFMBLabel_mandatory" textalignment="left" fontcolor="#000000">
+          Label</Label>
+      </Panel>
+      <Panel id="messagevalue_panel" styleclass="clsFMBElementStyle2_compose" showscrollbar="both" width="273" height="122" left="2" top="12">
+        <Input id="MAIL_BODY" styleclass="clsFMBTextArea" name="MAIL_BODY" type="textarea" height="45" width="300" left="2" top="61" fontsize="16" border="1" >Mail</Input>
+      </Panel>
+    </Panel>
+    <Panel id="button_panel" showscrollbar="both" styleclass="clsFMBButtonPanel" width="433" height="59" left="2" top="485">
+      <Button id="CANCEL_COMPOSE" type="button" name="CANCEL_COMPOSE" styleclass="clsFMBButtonCancel" height="45" width="300" left="68" top="2" anchor="Panel_Mails_Inbox">
+        Button</Button>
+      <Button id="SEND_MAIL" type="submit" name="SEND_MAIL" styleclass="clsFMBContinueButton" height="45" width="300" left="2" top="447">
+        Button</Button>
+      </Panel>
+  </Panel>
+ </Panel>
+</Viewcontainer>

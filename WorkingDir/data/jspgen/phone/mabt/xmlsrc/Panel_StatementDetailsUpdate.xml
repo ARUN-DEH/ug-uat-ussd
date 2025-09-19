@@ -1,0 +1,85 @@
+
+
+<Viewcontainer id="Panel_StatementDetails" styleclass="clsFMBViewContainer" pagetype="update" bgcolor="#FFFFFF" bordercolor="#000000" left="0" top="0">
+   <Panel id="master_panel" styleclass="clsFMBmasterpanelstyle" showscrollbar="both" width="347" height="1" left="2" top="724">
+<Panel id="header_panel" styleclass="clsFMBHeaderPanel" showscrollbar="both" width="460" height="71">
+       <IncludeJSP styleclass="sample" id="header_jsp">
+       Panel_header.jsp
+</IncludeJSP>
+       </Panel>
+     <Panel id="Moduleheaderpanel" styleclass="clsFMBModuleHeaderPanel" showscrollbar="both" width="451" height="65">
+       <Panel id="module_panel" styleclass="clsFMBModulecontentpnl" showscrollbar="both" height="20%" width="50%">
+         <Label id="moduleheaderlabel" styleclass="clsFMBModuleLabel" textalignment="left" fontcolor="#000000" left="2" top="2" width="141" height="26">
+           Transaction Details</Label>
+       </Panel>
+       <Panel id="module_help_panel" styleclass="clsFMBHelpPanel" showscrollbar="both" height="20%" width="50%">
+         <HELP styleclass="clsFMBHelpPanel" id="help"></HELP>
+         </Panel>
+       <Panel id="module_fav_panel" styleclass="clsFMBFavPanel" showscrollbar="both" height="20%" width="50%">
+         <FAVORITE styleclass="clsFMBFavPanel" id="favorite"></FAVORITE>
+         </Panel>
+     </Panel>
+     <Panel id="body_panel" styleclass="clsFMBBodyPanel" vscrollable="true" showscrollbar="both" width="457" height="698">
+       <Panel id="containerPanel" styleclass="clsFMBHorizontalPanel_NavMain" showscrollbar="both" height="20%" width="50%">
+         <Label id="leftNav" styleclass="sample" textalignment="left" fontcolor="#000000">
+           leftNav</Label>
+         <Panel id="mainContentPanel" styleclass="clsFMBPanel_Middle" showscrollbar="both" height="20%" width="50%">
+           <Panel id="date_panel" styleclass="clsFMBRowStyle" showscrollbar="both" left="2" top="77" width="451" height="84">
+             <Panel id="datelabel_panel" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+               <Label id="date_label" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+                 Date</Label>
+             </Panel>
+             <Panel id="datevalue_panel" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+               <Label id="date_value" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000" left="2" top="30" width="152" height="24">
+                 12-08-2014</Label>
+             </Panel>
+           </Panel>
+           <Panel id="valueDate_panel" styleclass="clsFMBRowStyle" showscrollbar="both" left="4" top="176" width="439" height="131">
+             <Panel id="valuedatelbl_panel" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+               <Label id="valuedate_label" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000" width="118" height="28">
+                 Value Date</Label>
+             </Panel>
+             <Panel id="valuedatevalue_panel" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+               <Label id="valuedate_value" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000" left="10" top="34" width="71" height="23">
+                 12-09-2014</Label>
+             </Panel>
+           </Panel>
+           <Panel id="desc_panel" styleclass="clsFMBRowStyle" showscrollbar="both" width="437" height="74" left="6" top="263">
+             <Panel id="desclabel_panel" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+               <Label id="desc_label" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000" left="6" top="15" width="105" height="26">
+                 Description</Label>
+             </Panel>
+             <Panel id="descvalue_panel" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+               <Label id="desc_value" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000" left="12" top="50" width="76">
+                 description</Label>
+             </Panel>
+           </Panel>
+           <Panel id="amount_panel" styleclass="clsFMBRowStyle" showscrollbar="both" width="433" height="70" left="9" top="362">
+             <Panel id="amountlabel_panel" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+               <Label id="amount_label" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000" width="136" height="24" left="5" top="10">
+                 Amount</Label>
+             </Panel>
+             <Panel id="amountvalue_panel" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+               <Label id="amount_value" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000" left="5" top="41">
+                 INR 2,00000.00</Label>
+             </Panel>
+           </Panel>
+           <Panel id="transtype_panel" styleclass="clsFMBRowStyle" showscrollbar="both" left="2" top="551" width="429" height="72">
+         <Panel id="transttypelbl_panel" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+               <Label id="transtype_label" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+                 Transaction Type</Label>
+             </Panel>
+             <Panel id="transtypeval_panel" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+               <Label id="Amttype_value" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000" left="7" top="27" width="71" height="26">
+                 Fund Transfer</Label>
+             </Panel>
+           </Panel>
+           <Label id="instrument" styleclass="sample" textalignment="left" fontcolor="#000000">
+             instrument</Label>
+         </Panel>
+         <Label id="rightNav" styleclass="sample" textalignment="left" fontcolor="#000000">
+           RightNav</Label>
+       </Panel>
+     </Panel>
+   </Panel>
+   </Viewcontainer>

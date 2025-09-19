@@ -1,0 +1,288 @@
+<REGISTERBILLERMAINURLRQ>
+	<Header>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<WelcomeNote>
+					<Type>Display</Type>
+					<Content>%CURRENT_PROFILE_LABEL%</Content>
+					<Style>userNameStyle</Style>
+				</WelcomeNote>
+			</List>
+
+			<List>
+				<Space1>
+					<Type>Space</Type>
+					<Value>&amp;#32;</Value>
+				</Space1>
+			</List>
+
+			<List>
+				<CurrentProfileDisp>%USER_ALIAS_NAME%</CurrentProfileDisp>
+			</List>
+		</ComboList>
+	</Header>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<BtnValue>%BACK%</BtnValue>
+					<Value>%BACK%</Value>
+					<Style>%btnBack%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__BACK__>
+			</List>
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Add Biller</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<Value>%LOGOUT%</Value>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnLogOut%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</LogOut>
+			</List>
+			
+			<List>
+				
+			   <Help>
+      <Type>Button</Type>
+      <Value>%HELP%</Value>
+      <BtnValue>%HELP%</BtnValue>
+      <Style>%btnhelp%</Style>
+      <ScaleFactor>.2</ScaleFactor>
+      <ValidationEnabled>False</ValidationEnabled>
+      <DisplayType>Submit</DisplayType>
+    </Help>
+</List>
+			
+			<List>
+				<__HOME__>
+					<Type>Button</Type>
+					<BtnValue>%HOME%</BtnValue>
+					<Value>%HOME%</Value>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnHome%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__HOME__>
+			</List>
+			<List>%FAVORITES%</List>
+		</ComboList>
+	</Combo1>
+
+	<line8>
+		<Type>LineBreak</Type>
+	</line8>
+
+	<Page>
+		<Combo1>
+			<Type>Combo</Type>
+			<Style>breadcrumbBar</Style>
+			<ComboList>
+				<List>
+					<Step1>
+						<Type>Display</Type>
+						<Content>Step1</Content>
+						<Style>breadcrumbActiveText</Style>
+					</Step1>
+				</List>
+				<List>
+					<Image1>
+						<Type>Image</Type>
+						<ImgSrc>default_iNav_INAVIcon.png</ImgSrc>
+						<AltText>>></AltText>
+						<Style>breadcrumbActiveText</Style>
+					</Image1>
+				</List>
+				<List>
+					<Step2>
+						<Type>Display</Type>
+						<Content>Step2</Content>
+						<Style>breadcrumbText</Style>
+					</Step2>
+				</List>
+
+				<List>
+					<Image1>
+						<Type>Image</Type>
+						<ImgSrc>default_iNav_INAVIcon.png</ImgSrc>
+						<AltText>>></AltText>
+						<Style>breadcrumbActiveText</Style>
+					</Image1>
+				</List>
+
+				<List>
+					<Step3>
+						<Type>Display</Type>
+						<Content>Step3</Content>
+						<Style>breadcrumbText</Style>
+					</Step3>
+				</List>
+			</ComboList>
+		</Combo1>
+
+	</Page>
+
+	<line7>
+		<Type>LineBreak</Type>
+	</line7>
+
+	<Header>
+		<Type>Display</Type>
+		<Content>Search Billers</Content>
+		<Style>Bodytext</Style>
+	</Header>
+
+	<line7>
+		<Type>LineBreak</Type>
+	</line7>
+
+	<BillerName>
+		<Type>Text</Type>
+		<Title>Biller Name</Title>
+		<Value/>
+		<Size>25</Size>
+		<Style>Bodytext</Style>
+	</BillerName>
+	<line7>
+		<Type>LineBreak</Type>
+	</line7>
+	<BillerType>
+		<Type>Options</Type>
+		<Style>Bodytext</Style>
+		<Title>Biller Type</Title>
+		<Options>			
+			<Option>
+				<Content>Select</Content>
+				<Value/>
+				<Selected>1</Selected>
+			</Option>
+			%BILLER_TYPE_DESC%
+		</Options>
+	</BillerType>
+
+	<SearchBiller>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Search</BtnValue>
+		<Value>Search</Value>
+		<Style>selectButton</Style>
+	</SearchBiller>
+
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+
+	<Header>
+		<Type>Display</Type>
+		<Content>List of Billers</Content>
+		<Style>Bodytext</Style>
+	</Header>
+
+	<line8>
+		<Type>LineBreak</Type>
+	</line8>
+
+	<StdBillerDisplayTable>
+		<Type>Table</Type>
+		<Style>AccountsDisplayTableStyle</Style>
+		<BillerHeader>
+			<Type>THeader</Type>
+			<Column1>
+				<BILLERNAME>
+					<Type>Display</Type>
+					<Content/>
+				</BILLERNAME>
+			</Column1>
+
+			<Column2>
+				<STDBILLER_NAME>
+					<Type>Display</Type>
+					<Content>Biller Name</Content>
+				</STDBILLER_NAME>
+			</Column2>
+
+			<Column3>
+				<STDBILLER_TYPE>
+					<Type>Display</Type>
+					<Content>Biller Type</Content>
+				</STDBILLER_TYPE>
+			</Column3>
+		</BillerHeader>
+
+		<TEST>
+			<STANDARDBILLERS>
+				<Column1>
+					<BILLER_NAME>
+						<Type>RadioButton</Type>
+						<Rqd/>
+						<Options>
+							<Option>
+								<Value>
+									%NAME%#%ID%#%TYPE%#%FORMAT%
+								</Value>
+								<Checked>%Val%</Checked>
+							</Option>
+						</Options>
+					</BILLER_NAME>
+				</Column1>
+				<Column2>
+					<STDBILLER_NAME>
+						<Type>Display</Type>
+						<Content>%NAME%</Content>
+					</STDBILLER_NAME>
+				</Column2>
+
+				<Column3>
+					<STDBILLER_TYPE>
+						<Type>Display</Type>
+						<Content>%BILLERTYPEDESC%</Content>
+					</STDBILLER_TYPE>
+				</Column3>
+			</STANDARDBILLERS>
+		</TEST>
+	</StdBillerDisplayTable>
+
+	<line8>
+		<Type>LineBreak</Type>
+	</line8>
+
+
+	<BillerRegisterRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Continue</BtnValue>
+		<Value>Continue</Value>
+		<Style>selectButton</Style>
+	</BillerRegisterRq>
+
+
+
+
+	<SessKey>%SESSKEY%</SessKey>
+
+
+
+    <helpPage>
+      <Type>HiddenDisplay</Type>
+      <Content>RegisterBillerRetrieve</Content>
+     </helpPage>
+</REGISTERBILLERMAINURLRQ>

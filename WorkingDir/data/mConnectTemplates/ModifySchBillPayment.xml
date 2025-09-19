@@ -1,0 +1,226 @@
+<ModifySchBillPaymentRq>
+<Header>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<WelcomeNote>
+					<Type>Display</Type>
+					<Content>%CURRENT_PROFILE_LABEL%</Content>
+					<Style>userNameStyle</Style>
+				</WelcomeNote>
+			</List>
+
+			<List>
+				<Space1>
+					<Type>Space</Type>
+					<Value>&amp;#32;</Value>
+				</Space1>
+			</List>
+
+			<List>
+				<CurrentProfileDisp>%USER_ALIAS_NAME%</CurrentProfileDisp>
+			</List>
+		</ComboList>
+	</Header>
+
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<BtnValue>%BACK%</BtnValue>
+					<Value>%BACK%</Value>
+					<Style>%btnBack%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ScaleFactor>.2</ScaleFactor>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__BACK__>
+			</List>
+
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Modify Scheduled Txn</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<Value>%LOGOUT%</Value>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnLogOut%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</LogOut>
+			</List>
+<List>
+				
+			   <Help>
+      <Type>Button</Type>
+      <Value>%HELP%</Value>
+      <BtnValue>%HELP%</BtnValue>
+      <Style>%btnhelp%</Style>
+      <ScaleFactor>.2</ScaleFactor>
+      <ValidationEnabled>False</ValidationEnabled>
+      <DisplayType>Submit</DisplayType>
+    </Help>
+</List>
+			<List>
+				<__HOME__>
+					<Type>Button</Type>
+					<BtnValue>%HOME%</BtnValue>
+					<Value>%HOME%</Value>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnHome%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__HOME__>
+			</List>
+
+		</ComboList>
+	</Combo1>
+
+	%MARKED_STOP%
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	
+	<DEBIT_ACCOUNT>
+		<Type>Options</Type>
+		<Rqd>True</Rqd>
+		<Style>Bodytext</Style>
+		<Title>From A/c No. </Title>
+		<Style>BodyText</Style>
+		<Options>
+			<Option>
+				<Content>Select</Content>
+				<Value>-1</Value>
+			</Option>
+			%INITOR_ID_DATA%
+		</Options>
+	</DEBIT_ACCOUNT>
+
+	<line7>
+		<Type>LineBreak</Type>
+	</line7>
+
+	<CREDIT_ACCOUNT>
+		<Type>Options</Type>
+		<Rqd>True</Rqd>
+		<Title>Biller's Nickname</Title>
+		<Style>Bodytext</Style>
+		<Options>
+			<Option>
+				<Content>Select</Content>
+				<Value>-1</Value>
+			</Option>
+			%BILLERS_DATA%
+		</Options>
+	</CREDIT_ACCOUNT>
+
+	
+	<line8>
+		<Type>LineBreak</Type>
+	</line8>
+
+	<TXN_CRN>
+		<Type>Options</Type>
+		<Rqd>True</Rqd>
+		<Title>Currency</Title>
+		<Style>Bodytext</Style>
+		<Options>
+			<Option>
+				<Content>Select</Content>
+				<Value>-1</Value>
+			</Option>
+			%CURRENCYLIST%
+		</Options>
+	</TXN_CRN>
+
+	<Line4>
+		<Type>LineBreak</Type>
+	</Line4>
+
+	<TXN_DATE>
+		<Type>Text</Type>
+		<Title>Txn. Date </Title>
+		<Style>Bodytext</Style>
+		<Value>%CURR_DATE%</Value>
+		<Rqd>True</Rqd>
+	</TXN_DATE>
+
+	<line58>
+		<Type>LineBreak</Type>
+	</line58>
+
+	<HOL_CRIT>
+		<Type>Options</Type>
+		<Rqd>False</Rqd>
+		<Title>On Holidays</Title>
+		<Style>Bodytext</Style>
+		<Options>
+			%HOLIDAY_CRITERIA% </Options>
+	</HOL_CRIT>
+
+	<Line30>
+		<Type>LineBreak</Type>
+	</Line30>
+
+	<ENTRY_AMT>
+		<Type>Number</Type>
+		<Title>Amt. </Title>
+		<Value>%AMT%</Value>
+		<Size>16</Size>
+		<Rqd>True</Rqd>
+		<Style>Bodytext</Style>
+	</ENTRY_AMT>
+
+	<Line3>
+		<Type>LineBreak</Type>
+	</Line3>
+
+	<REMARKS>
+		<Type>Text</Type>
+		<Title>Remarks</Title>
+		<Size>25</Size>
+		<Rqd>False</Rqd>
+		<Style>Bodytext</Style>
+	</REMARKS>
+
+	<Line5>
+		<Type>LineBreak</Type>
+	</Line5>
+
+	<TransferRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Proceed</BtnValue>
+		<Value>Proceed</Value>
+		<Style>selectButton</Style>
+	</TransferRq>
+
+	<HiddenHead>
+		<Type>HiddenDisplay</Type>
+		<Content>Modify Scheduled Txn</Content>
+	</HiddenHead>
+
+	<SessKey>%SESSKEY%</SessKey>
+
+
+
+    <helpPage>
+      <Type>HiddenDisplay</Type>
+      <Content>ModifySchBillPayment</Content>
+     </helpPage>
+</ModifySchBillPaymentRq>
+

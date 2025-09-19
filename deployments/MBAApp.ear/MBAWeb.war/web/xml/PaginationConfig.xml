@@ -1,0 +1,23 @@
+<TestResult>
+			<ScreenHeightRange>		
+				<MinHeight>100</MinHeight>	
+				<MaxHeight>200</MaxHeight>
+				<NumberofRecords>3</NumberofRecords> 
+			</ScreenHeightRange>
+			<ScreenHeightRange>		
+				<MinHeight>200</MinHeight>	
+				<MaxHeight>300</MaxHeight>
+				<NumberofRecords>4</NumberofRecords> 
+			</ScreenHeightRange>
+			<ScreenHeightRange>		
+				<MinHeight>300</MinHeight>	
+				<MaxHeight>400</MaxHeight>
+				<NumberofRecords>5</NumberofRecords> 
+			</ScreenHeightRange>
+			<ScreenHeightRange>		
+				<MinHeight>400</MinHeight>	
+				<MaxHeight>500</MaxHeight>
+				<NumberofRecords>7</NumberofRecords> 
+			</ScreenHeightRange>			
+			<DefaultNumberofRecords>2</DefaultNumberofRecords>
+</TestResult>

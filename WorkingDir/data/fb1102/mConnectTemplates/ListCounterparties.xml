@@ -1,0 +1,251 @@
+<CounterPartyUrlRq>
+<Header>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<WelcomeNote>
+					<Type>Display</Type>
+					<Content>%CURRENT_PROFILE_LABEL%</Content>
+					<Style>userNameStyle</Style>
+				</WelcomeNote>
+			</List>
+
+			<List>
+				<Space1>
+					<Type>Space</Type>
+					<Value>&amp;#32;</Value>
+				</Space1>
+			</List>
+
+			<List>
+				<CurrentProfileDisp>%USER_ALIAS_NAME%</CurrentProfileDisp>
+			</List>
+		</ComboList>
+	</Header>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<Value>%BACK%</Value>
+					<BtnValue>%BACK%</BtnValue>
+					<Style>%btnBack%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<ValidationEnabled>False</ValidationEnabled>
+					<DisplayType>Submit</DisplayType>
+				</__BACK__>
+
+			</List>
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Third Party Transfer</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<Value>%LOGOUT%</Value>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<Style>%btnLogOut%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<ValidationEnabled>False</ValidationEnabled>
+					<DisplayType>Submit</DisplayType>
+				</LogOut>
+			</List>
+			<List>
+				
+			   <Help>
+      <Type>Button</Type>
+      <Value>%HELP%</Value>
+      <BtnValue>%HELP%</BtnValue>
+      <Style>%btnhelp%</Style>
+      <ScaleFactor>.2</ScaleFactor>
+      <ValidationEnabled>False</ValidationEnabled>
+      <DisplayType>Submit</DisplayType>
+    </Help>
+</List>
+			<List>%FAVORITES%</List>
+
+			<List>
+				%ButtonDisplay% </List>
+		</ComboList>
+	</Combo1>
+
+	<line7>
+		<Type>LineBreak</Type>
+	</line7>
+	
+	%BREADCRUMB_DISPLAY%
+	
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+<NickName>
+		<Type>Text</Type>
+		<Title>Benf Nickname</Title>
+		<Value/>
+		<Size>25</Size>
+		<Style>Bodytext</Style>
+	</NickName>
+<line8>
+		<Type>LineBreak</Type>
+	</line8>
+<PayeeName>
+		<Type>Text</Type>
+		<Title>Payee Name</Title>
+		<Value/>
+		<Size>25</Size>
+		<Style>Bodytext</Style>
+	</PayeeName>
+	<line8>
+			<Type>LineBreak</Type>
+	</line8>
+<AccountNo>
+		<Type>Text</Type>
+		<Title>Account No.</Title>
+		<Value/>
+		<Size>25</Size>
+		<Style>Bodytext</Style>
+	</AccountNo>
+	<line8>
+		<Type>LineBreak</Type>
+	</line8>
+	<Search>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<Value>Search</Value>
+		<BtnValue>Search</BtnValue>
+		<Style>selectButton</Style>
+	</Search>
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+
+	<Header>
+		<Type>Display</Type>
+		<Content>List of Beneficiaries</Content>
+		<Style>Bodytext</Style>
+	</Header>
+
+	<CounterpartyDisplayTable>
+		<Type>Table</Type>
+		<Style>AccountsDisplayTableStyle</Style>
+		<BNF_TD_HEAD>
+			<Type>THeader</Type>
+			<Column1>
+				<Style>counterPartyColumn1</Style>
+				<BENF_ID>
+					<Type>Display</Type>
+					<Content/>
+
+				</BENF_ID>
+			</Column1>
+
+			<Column2>
+				<Style>counterPartyColumn2</Style>
+				<BenfNickName>
+					<Type>Display</Type>
+					<Content>Nickname</Content>
+
+				</BenfNickName>
+				</Column2>
+				<Column3>
+				<Style>counterPartyColumn2</Style>
+				<BenfName>
+					<Type>Display</Type>
+					<Content>Name</Content>
+
+				</BenfName>
+			</Column3>
+			
+			<Column4>
+				<Style>counterPartyColumn2</Style>
+				<AccountNO>
+					<Type>Display</Type>
+					<Content>Account number</Content>
+
+				</AccountNO>
+			</Column4>
+		</BNF_TD_HEAD>
+
+		<BENF_NICK_NAMES>
+			<BNNIFICIARYS_DATA>
+
+				<Column1>
+					<Style>counterPartyColumn1</Style>
+					<CREDIT_ACCOUNT>
+						<Type>RadioButton</Type>
+
+						<Options>
+							<Option>
+
+								<Value>%BENF_VAL%</Value>
+								<Checked>%CHECKED%</Checked>
+
+							</Option>
+						</Options>
+					</CREDIT_ACCOUNT>
+				</Column1>
+
+				<Column2>
+					<Style>counterPartyColumn2</Style>
+					<BNFName>
+						<Type>Display</Type>
+						<Content>%BENF_NICKNAME%</Content>
+
+					</BNFName>
+				</Column2>
+				
+				<Column3>
+					<Style>counterPartyColumn2</Style>
+					<BNFName>
+						<Type>Display</Type>
+						<Content>%BENF_NAME%</Content>
+
+					</BNFName>
+				</Column3>
+				
+				<Column4>
+					<Style>counterPartyColumn2</Style>
+					<ACCNO>
+						<Type>Display</Type>
+						<Content>%ACC_NO%</Content>
+
+					</ACCNO>
+				</Column4>
+
+			</BNNIFICIARYS_DATA>
+		</BENF_NICK_NAMES>
+	</CounterpartyDisplayTable>
+
+
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+
+	<ContinueTransferRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<Value>Continue</Value>
+		<BtnValue>Continue</BtnValue>
+		<Style>selectButton</Style>
+	</ContinueTransferRq>
+
+
+
+	<SessKey>%SESSKEY%</SessKey>
+
+    <helpPage>
+      <Type>HiddenDisplay</Type>
+      <Content>ListCounterparties</Content>
+     </helpPage>
+</CounterPartyUrlRq>

@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_SuccessEditBeneficiaryPage</pageName>
+        <Header>Panel_SuccessEditBeneficiary</Header>
+	<Record>	
+		<Question>What is Panel_SuccessEditBeneficiary</Question>
+		<Answer>Panel_SuccessEditBeneficiary</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

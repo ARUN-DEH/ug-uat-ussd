@@ -1,0 +1,107 @@
+<MpinRq>
+
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<Value/>
+					<Style>btnBack</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__BACK__>
+			</List>
+
+
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Create MPIN </Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+
+
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<Value/>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>btnLogOut</Style>
+					<ValidationEnabled>False</ValidationEnabled>
+				</LogOut>
+			</List>
+<List>
+				
+			   <Help>
+      <Type>Button</Type>
+      <Value>%HELP%</Value>
+      <BtnValue>%HELP%</BtnValue>
+      <Style>%btnhelp%</Style>
+      <ScaleFactor>.2</ScaleFactor>
+      <ValidationEnabled>False</ValidationEnabled>
+      <DisplayType>Submit</DisplayType>
+    </Help>
+</List>
+			<List>
+				<__HOME__>
+					<Type>Button</Type>
+					<Value/>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>btnHome</Style>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__HOME__>
+			</List>
+
+
+		</ComboList>
+	</Combo1>
+
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<MPIN1>
+		<Type>Number</Type>
+		<Title>Please enter a 4-digit MPIN of your choice</Title>
+		<Value/>
+		<Size>4</Size>
+		<Rqd>True</Rqd>
+		<Style>TextInputBox</Style>
+	</MPIN1>
+
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<message>
+		<Type>Display</Type>
+		<Content>
+			(This mPin will be used for logging into your rich client
+			application)
+		</Content>
+		<Style>TextInputBox1</Style>
+	</message>
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+
+	<DownloadRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<Value>Proceed</Value>
+		<Style>selectButton</Style>
+	</DownloadRq>
+
+	<SessKey>%SESSKEY%</SessKey>
+
+    <helpPage>
+      <Type>HiddenDisplay</Type>
+      <Content>MpinPage</Content>
+     </helpPage>
+</MpinRq>

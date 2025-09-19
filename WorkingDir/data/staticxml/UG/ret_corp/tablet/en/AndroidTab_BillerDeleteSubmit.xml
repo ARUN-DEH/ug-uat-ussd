@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>AndroidTab_BillerDeleteSubmitPage</pageName>
+        <Header>AndroidTab_BillerDeleteSubmit</Header>
+	<Record>	
+		<Question>What is AndroidTab_BillerDeleteSubmit</Question>
+		<Answer>AndroidTab_BillerDeleteSubmit</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

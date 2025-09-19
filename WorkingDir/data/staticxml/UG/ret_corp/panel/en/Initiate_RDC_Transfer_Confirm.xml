@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Initiate_RDC_Transfer_ConfirmPage</pageName>
+        <Header>Initiate_RDC_Transfer_Confirm</Header>
+	<Record>	
+		<Question>What is Initiate_RDC_Transfer_Confirm</Question>
+		<Answer>Initiate_RDC_Transfer_Confirm</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

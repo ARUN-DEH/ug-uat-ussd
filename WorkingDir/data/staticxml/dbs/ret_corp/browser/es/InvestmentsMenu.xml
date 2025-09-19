@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Investments</pageName>
+        <Header>Investments</Header>
+	<Record>	
+		<Question>What is Investments_es</Question>
+		<Answer>Investments_es</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

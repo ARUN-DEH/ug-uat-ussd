@@ -1,0 +1,57 @@
+<Viewcontainer id="Success_RDC_Transfer" styleclass="clsFMBViewcontainer" pagetype="New" bgcolor="#FFFFFF" bordercolor="#000000" sepspacing="0">
+   <Panel id="masterPanel" styleclass="clsFMBmasterpanelstyle" layout="vertical" showscrollbar="both" sepspacing="0">
+     <Panel id="headerPanel" styleclass="clsFMBHeaderPanel" showscrollbar="both" width="100%" height="15%" sepspacing="0">
+       <IncludeJSP styleclass="sample" id="customJSP"></IncludeJSP>
+       </Panel>
+     <Panel id="titlePanel" styleclass="clsFMBModuleHeaderPanel" showscrollbar="both" sepspacing="0">
+       <Panel id="moduleLabelPanel" styleclass="clsFMBModulecontentpnl" showscrollbar="both" height="20%" width="50%">
+        <Label id="module_label" styleclass="clsFMBModuleLabel" textalignment="left" fontcolor="#000000">
+          Deposit Cheque</Label>
+      </Panel>
+       <Panel id="helpPanel" styleclass="clsFMBHelpPanel" showscrollbar="both" height="20%" width="50%">
+         <HELP styleclass="clsFMBHelpPanel" id="help"></HELP>
+         </Panel>
+       <Panel id="favPanel" styleclass="clsFMBFavPanel" showscrollbar="both" height="20%" width="50%"></Panel>
+       </Panel>
+     <Panel id="bodyPanel" styleclass="clsFMBBodyPanel" layout="vertical" showscrollbar="both" sepspacing="0" left="2" top="96">
+       <Panel id="success_msg_pnl" styleclass="clsFMBRowStyle" showscrollbar="both" height="20%" width="50%">
+        <Label id="msg_lbl" styleclass="clsFMBLabelforcepasswrd" textalignment="left" fontcolor="#000000">
+          Cheque deposited successfully</Label>
+      </Panel>
+       <Panel id="transid_panel" showscrollbar="both" styleclass="clsFMBRowStyle" height="20%" width="50%">
+         <Panel id="transid_lbl_pnl" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+          <Label id="transid_lbl" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+            Transaction Id</Label>
+        </Panel>
+         <Panel id="transid_val_pnl" showscrollbar="both" styleclass="clsFMBElementStyle2" height="20%" width="50%">
+          <Label id="transid_val" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000">
+            111</Label>
+        </Panel>
+       </Panel>
+       <Panel id="acc_pnl" styleclass="clsFMBRowStyle" showscrollbar="both" height="20%" width="50%">
+         <Panel id="acc_lbl_pnl" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+           <Label id="acc_lbl" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+             Deposit To</Label>
+         </Panel>
+         <Panel id="acc_val_pnl" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+           <Label id="acc_val_lbl" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000">
+             Label</Label>
+         </Panel>
+       </Panel>
+       <Panel id="amount_cur_pnl" styleclass="clsFMBRowStyle" showscrollbar="both" height="20%" width="50%">
+         <Panel id="cur_amt_lbl_pnl" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+           <Label id="amount_lbl" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+             Amount</Label>
+         </Panel>
+         <Panel id="cur_amt_val_pnl" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+           <Label id="amt_cur_val_lbl" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000">
+             Label</Label>
+         </Panel>
+       </Panel>
+       <Panel id="btn_pnl" styleclass="clsFMBButtonPanel" showscrollbar="both" height="20%" width="50%">
+        <Button id="BtnAnotherDeposit" styleclass="clsFMBContinueButton_oprbalance" type="button" name="BtnAnotherDeposit" anchor="Panel_Initiate_RDC_Transfer">
+          Make Another Deposit</Button>
+      </Panel>
+       </Panel>
+   </Panel>
+ </Viewcontainer>

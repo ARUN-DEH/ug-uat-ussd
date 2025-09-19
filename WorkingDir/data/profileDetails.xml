@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl"?>
+<MultiEntitySpec>
+        <ProfileDefinition>
+			<fieldname>BankId</fieldname>
+			<fieldname>BrandId</fieldname>
+			<fieldname>Location</fieldname>
+	</ProfileDefinition>
+<Entities>
+	 <!-- 
+	<Entity ProfileID = "PR1">
+		  <FIELD>
+			<name>BankId</name>
+			<value>ICICI</value>
+			</FIELD>
+		<FIELD>
+		   <name>BrandId</name>
+		   <value>Loan</value>
+		</FIELD>-->
+		<!--<FIELD>
+			<name>Location</name>
+			<value>NorthZone</value>
+		</FIELD>
+	</Entity>	
+	<Entity ProfileID = "PR2" Parent='PR1'>
+		<FIELD>
+			<name>BankId</name>
+			<value>ICICI</value>
+		</FIELD>
+		<FIELD>
+			<name>BrandId</name>
+			<value>GOLD</value>
+		</FIELD>
+		</Entity>
+	<Entity ProfileID = "PR3" Parent="PR1">
+		<FIELD>
+			<name>BankId</name>
+			<value>ICICI</value>
+		</FIELD>
+		<FIELD>
+			<name>BrandId</name>
+			<value>GOLD</value>
+		</FIELD>
+		<FIELD>
+			<name>Location</name>
+			<value>NorthZone</value>
+		</FIELD>
+	</Entity>-->
+	<Entity ProfileID = "PR2">
+		<FIELD>
+			<name>BankId</name>
+			<value>DBS</value>
+		</FIELD>
+		<FIELD>
+			<name>Location</name>
+			<value>Bangalore</value>
+		</FIELD>
+		
+		<!-- 
+		<FIELD>
+		<name>Location</name>
+		<value>Bangalore</value>
+		</FIELD>
+		 -->
+	</Entity>
+</Entities>
+</MultiEntitySpec>
+		
+

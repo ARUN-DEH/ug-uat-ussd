@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_Mails_Trash_DetailPage</pageName>
+        <Header>Panel_Mails_Trash_Detail</Header>
+	<Record>	
+		<Question>What is Panel_Mails_Trash_Detail</Question>
+		<Answer>Panel_Mails_Trash_Detail</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

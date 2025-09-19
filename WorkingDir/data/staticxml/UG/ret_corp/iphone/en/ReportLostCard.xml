@@ -1,0 +1,10 @@
+<Help>
+    	<pageName>ReportLostCard</pageName>
+        <Header>Report Lost Card</Header>
+	<Record>	
+		<Question>What all inputs to be given</Question>
+		<Answer>1.Credit Card Number which is lost 2. Remarks to be given for reference. This field is non mandatory</Answer>		
+	</Record>
+	
+        <Footer>this is help page</Footer>
+</Help>

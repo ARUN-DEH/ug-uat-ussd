@@ -1,0 +1,80 @@
+<IMPSRegRq>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<Value>%BACK%</Value>
+					<Style>%btnBack%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<ValidationEnabled>False</ValidationEnabled>
+					<DisplayType>Submit</DisplayType>
+				</__BACK__>
+			</List>
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Register IMPS</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<Value>%LOGOUT%</Value>
+					<Style>%btnLogOut%</Style>
+					<ScaleFactor>.2</ScaleFactor>					
+					<ValidationEnabled>False</ValidationEnabled>
+					<DisplayType>Submit</DisplayType>
+				</LogOut>
+			</List>
+			<List>
+							
+			   <Help>
+      <Type>Button</Type>
+      <Value>%HELP%</Value>
+      <BtnValue>%HELP%</BtnValue>
+      <Style>%btnhelp%</Style>
+      <ScaleFactor>.2</ScaleFactor>
+      <ValidationEnabled>False</ValidationEnabled>
+      <DisplayType>Submit</DisplayType>
+    </Help>
+</List>
+			<List>
+				%ButtonDisplay% </List>
+		</ComboList>
+	</Combo1>
+
+	<line7>
+		<Type>LineBreak</Type>
+	</line7>
+
+	%FromAccountDisplay%
+
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+
+
+	<SubmitRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<Value>Submit</Value>
+		<Style>selectButton</Style>
+	</SubmitRq>
+
+	%HIDDEN_ACT%
+
+	<SessKey>%SESSKEY%</SessKey>
+
+    <helpPage>
+      <Type>HiddenDisplay</Type>
+      <Content>IMPSRegister</Content>
+     </helpPage>
+</IMPSRegRq>

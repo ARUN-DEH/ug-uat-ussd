@@ -1,0 +1,53 @@
+<ATMHome>
+    	<Header>
+		<Type>Display</Type>
+		<NameAnchor />
+		<Content>ATM Locator</Content>
+		<Style>HeaderDisplay</Style>
+	</Header>
+
+
+       
+        <Line2>
+		<Type>LineBreak</Type>
+	</Line2>
+
+        <Line2>
+		<Type>LineBreak</Type>
+	</Line2>
+        <NearBy>
+		<Type>HyperlinkDisplay</Type>
+		<Content>ATM NearBy</Content>
+		<URL>ATMNearBy</URL>
+	</NearBy>
+        <Line2>
+		<Type>LineBreak</Type>
+	</Line2>
+        <Location>
+		<Type>HyperlinkDisplay</Type>
+		<Content>ATM by Location</Content>
+		<URL>ATMLocateRq</URL>		
+	</Location>
+
+
+        <BackRq>
+	  <Type>Button</Type>
+	  <DisplayType>Button</DisplayType>
+	  <BtnValue>Back</BtnValue>
+          <MethodOnClick>MbankHome</MethodOnClick>
+	</BackRq>
+
+
+	<CloseRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Exit</BtnValue>
+	</CloseRq>
+
+        <Receipt>
+	     <Type>Location</Type>
+	     <Service>GoogleMap</Service>
+  	     <OnSubmit>False</OnSubmit>
+        </Receipt>
+
+</ATMHome>

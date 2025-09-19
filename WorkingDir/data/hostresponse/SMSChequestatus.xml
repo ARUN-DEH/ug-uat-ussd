@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XService>
+	<response>
+	<header>
+		<ERRORS>
+		<ERROR>
+			<ERROR_CODE>0000</ERROR_CODE>
+			<ERROR_DESC>There are no results to display.</ERROR_DESC>
+			<ERROR_TYPE>SU</ERROR_TYPE>
+			</ERROR>
+		</ERRORS>
+		
+	</header>
+	<body>
+		
+		<CHKSTS>
+			<CHKSTS_REC>
+				<ChequeStatusInquirySFG.CHEQUE_NUMBER_ARRAY>447</ChequeStatusInquirySFG.CHEQUE_NUMBER_ARRAY>
+				<ChequeStatusInquirySFG.CHEQUE_STATUS_ARRAY>Dear Customer, Status of your cheque is Paid</ChequeStatusInquirySFG.CHEQUE_STATUS_ARRAY>
+			</CHKSTS_REC>
+		</CHKSTS>
+		</body>
+		</response>
+</XService>

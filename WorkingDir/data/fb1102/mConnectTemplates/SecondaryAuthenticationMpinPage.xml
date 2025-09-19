@@ -1,0 +1,88 @@
+<SecondaryAuthenticationMpinPage>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			
+
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Secondary Authentication</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+
+		</ComboList>
+	</Combo1>
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+	%AUTHMESSAGEDISPLAY%
+	
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+	
+	<Combo2>
+	<Type>Combo</Type>
+	<ComboList>
+		<List>
+		      %SECONDARYAUTHMODE%
+		</List>
+		
+		
+			%GENERATE_OTP%
+	
+		</ComboList>
+	</Combo2>
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+	<Combo3>
+	<Type>Combo</Type>
+	<ComboList>
+		<List>
+		        <CancelRq>
+				<Type>Button</Type>
+				<DisplayType>Submit</DisplayType>
+				<Value>Cancel</Value>
+				<ValidationEnabled>False</ValidationEnabled>
+				<Style>selectButton</Style>
+			</CancelRq>
+		</List>
+		
+		<List>
+			<Space>
+				<Type>Space</Type>
+				<Value>&amp;#160&amp;#160&amp;#160&amp;#160&amp;#160&amp;#160
+				</Value>
+			</Space>
+		</List>
+		
+		
+		<List>
+			<SecondaryAuthenticateMpinRq>
+			<Type>Button</Type>
+			<DisplayType>Submit</DisplayType>
+			<Value>Submit</Value>
+			<Style>selectButton</Style>
+			</SecondaryAuthenticateMpinRq>	        
+		</List>
+	</ComboList>
+	</Combo3>
+	<SessKey>%SESSKEY%</SessKey>
+
+    <helpPage>
+      <Type>HiddenDisplay</Type>
+      <Content>SecondaryAuthenticationMpinPage</Content>
+     </helpPage>
+</SecondaryAuthenticationMpinPage>

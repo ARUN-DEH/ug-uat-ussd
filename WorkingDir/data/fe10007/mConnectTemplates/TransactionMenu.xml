@@ -1,0 +1,36 @@
+ <TransactionUrlRq> 
+	 <L1> 
+		 <Type>LineBreak</Type> 
+	 </L1> 
+	 <L2> 
+		 <Type>LineBreak</Type> 
+	 </L2> 
+	 <TransferRq> 
+		 <Type>HyperlinkDisplay</Type> 
+		 <Content>Self Fund Transfer</Content> 
+		 <Style>MenuStyle</Style> 
+		 <URL>TransferUrlRq</URL> 
+	 </TransferRq> 
+	 <L3> 
+		<Type>LineBreak</Type> 
+	 </L3> 
+	 <CounterPartyRq> 
+		 <Type>HyperlinkDisplay</Type> 
+		 <Content>Third Party Transfer</Content> 
+		 <Style>MenuStyle</Style> 
+		 <URL>SelectCounterPartyRq</URL> 
+	 </CounterPartyRq> 
+	 <L4> 
+		 <Type>LineBreak</Type> 
+	 </L4> 
+	 <L5> 
+		<Type>LineBreak</Type> 
+	 </L5> 
+	 <BackRq> 
+		 <Type>Button</Type> 
+		 <DisplayType>Submit</DisplayType> 
+		 <BtnValue>Back</BtnValue> 
+		 <Style>CancelButton</Style> 
+	 </BackRq> 
+	 <SessKey>%SESSKEY%</SessKey>
+ </TransactionUrlRq>

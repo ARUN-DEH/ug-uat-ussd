@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Response>
+	<text>Search an User(s)</text>
+	<errCode />
+	<scenarioCode>01</scenarioCode>
+	<sessionDestroyFlag>True</sessionDestroyFlag>
+	<serviceResponse>
+		<SEARCHUSER>
+			<user>
+				<userId>1234</userId>
+				<firstName>XYZ</firstName>
+				<lastName>EEE</lastName>
+				<mobile>923456789</mobile>
+				<role>SUPPORT_STAFF</role>
+				<status>Suspended</status>
+				<reason/>
+			</user>
+		</SEARCHUSER>
+	</serviceResponse>
+</Response>

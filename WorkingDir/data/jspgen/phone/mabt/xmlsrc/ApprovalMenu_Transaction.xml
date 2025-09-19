@@ -1,0 +1,33 @@
+<Viewcontainer bgcolor="#FFFFFF" bordercolor="#000000" id="TxnApprovalMenu" pagetype="New" sepspacing="0" styleclass="clsFMBViewcontainer">
+   <Panel id="masterPanel" layout="vertical" sepspacing="0" showscrollbar="both" styleclass="clsFMBmasterpanelstyle">
+     <Panel height="15%" id="headerPanel" sepspacing="0" showscrollbar="both" styleclass="clsFMBHeaderPanel" width="100%">
+       <IncludeJSP id="customJSP" styleclass="sample"/>
+       </Panel>
+     <Panel id="titlePanel" sepspacing="0" showscrollbar="both" styleclass="clsFMBModuleHeaderPanel">
+       <Panel height="20%" id="moduleLabelPanel" showscrollbar="both" styleclass="clsFMBModulecontentpnl" width="50%">
+         <Label fontcolor="#000000" id="module_label" styleclass="clsFMBModuleLabel" textalignment="left">
+           Approvals</Label>
+       </Panel>
+       <Panel height="20%" id="helpPanel" showscrollbar="both" styleclass="clsFMBHelpPanel" width="50%">
+         <Help id="INC_HELP" styleclass="Sample"/>
+         </Panel>
+       <Panel height="20%" id="favPanel" showscrollbar="both" styleclass="clsFMBFavPanel" width="50%"/>
+     </Panel>
+     <Panel id="bodyPanel" layout="vertical" left="2" sepspacing="0" showscrollbar="both" styleclass="clsFMBBodyPanel" top="96">
+       <Panel height="20%" id="list_pnl1" showscrollbar="both" styleclass="clsFMBVerticalPanel_buttons" width="50%">
+        <Label fontcolor="#000000" id="ft" styleclass="clsFMBLabelMedium" textalignment="left">
+          Fund Transfer</Label>
+        <Events>
+          <Event action="anchor" pageid="FTApproval" type="click"/>
+        </Events>
+      </Panel>
+       <Panel height="20%" id="list_pnl2" showscrollbar="both" styleclass="clsFMBVerticalPanel_buttons" width="50%">
+        <Label fontcolor="#000000" id="pay" styleclass="clsFMBLabelMedium" textalignment="left">
+          Payment</Label>
+        <Events>
+          <Event action="anchor" pageid="PmtApproval" type="click"/>
+        </Events>
+      </Panel>
+     </Panel>
+   </Panel>
+ </Viewcontainer>

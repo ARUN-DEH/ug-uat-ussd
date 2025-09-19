@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_ViewSelfTransferPage</pageName>
+        <Header>Panel_ViewSelfTransfer</Header>
+	<Record>	
+		<Question>What is Panel_ViewSelfTransfer</Question>
+		<Answer>Panel_ViewSelfTransfer</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>AndroidTab_InquireRegistrationStatusOTP</pageName>
+        <Header>AndroidTab_InquireRegistrationStatusOTP</Header>
+	<Record>	
+		<Question>What is AndroidTab_InquireRegistrationStatusOTP</Question>
+		<Answer>AndroidTab_InquireRegistrationStatusOTP</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

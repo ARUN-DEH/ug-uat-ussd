@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Android_SFTPreviewConfirmation</pageName>
+        <Header>Self Account Transfer</Header>
+	<Record>	
+		<Question>What is Android_SFTPreviewConfirmation_es</Question>
+		<Answer>Android_SFTPreviewConfirmation_es</Answer>		
+	</Record>
+        <Footer>this is help page list the billers</Footer>
+</Help>

@@ -1,0 +1,106 @@
+body { color: #000000; font-family: sans-serif; font-size:10px; }
+p { font-family: sans-serif; font-size: 10px; text-indent: 0px; }
+span { font-family: sans-serif; font-size: 10px; text-indent: 0px; }
+option { font-family: sans-serif; font-size: 9px; }
+select { font-family: sans-serif; font-size: 9px; }
+text { font-family: sans-serif; font-size: 9px; }
+ul { margin-top:0px; margin-bottom:0px;  margin-left:0px; margin-right:0px; }
+li { list-style-type:square; }
+hr { width:100px;	}
+
+    .CommonTableClass 
+	{
+		width: 100px; /* The width is same as the file name */
+        margin-left: 0px;
+		font-family: sans-serif; 
+		font-size:10px;
+       
+	}
+	.clsCenterAlign{
+            text-align: center;
+    }
+	.clsLeftAlign{
+            text-align: left;
+    }
+	.clsRightAlign{
+            text-align: right;
+    }
+	
+	.OptionDateClass 
+	{
+		width:10px;/* The width is approx. 10% of the actual width */
+		font-size: 10px; 
+		font-family: Arial, Helvetica, sans-serif; 
+	}
+	
+	.OptionYearClass 
+	{
+		width:20px;/* The width is approx. 20% of the actual width */
+		font-size: 10px; 
+		font-family: Arial, Helvetica, sans-serif; 
+	}
+	
+	.MCon_CountryCode
+	{
+		width:15px;
+		font-size: 10px; 
+		font-family: Arial, Helvetica, sans-serif; 
+	}
+	
+	.MCon_AreaCode
+	{
+		width:20px;
+		font-size: 10px; 
+		font-family: Arial, Helvetica, sans-serif; 
+	}
+	
+	.MCon_Number
+	{
+		width:45px;
+		font-size: 10px; 
+		font-family: Arial, Helvetica, sans-serif; 
+	}
+	.SpecialCharacter 
+	{
+		font-size: 10px; 
+		font-family: Arial, Helvetica, sans-serif; 
+	}
+	.Mcon_SmallFont
+	{
+		font-size: 8px;
+	}
+	.mCon_noBorder{
+		border:0px;
+	}
+	.DetailsLinkStyle{
+	background-color:grey;
+		color:white;
+		}
+	.clsMConError
+	{
+		color : red;
+	}
+	.FullTable{
+		width:100%;
+	}
+	.clsArrow{
+	 border:0;
+	}
+	.clsPaginationLine2 {}
+	.clsPageNumStyle {}
+	.clsPaginationLine1 {}
+	
+	.mCon_Bold
+	{
+	font-weight:bold;
+	}
+	.mCon_Italics
+	{
+	font-style:italic;
+	}
+	
+	.mCon_Underline
+	{
+	text-decoration:underline
+	}
+	

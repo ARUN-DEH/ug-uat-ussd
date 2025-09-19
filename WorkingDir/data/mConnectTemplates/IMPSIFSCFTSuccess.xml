@@ -1,0 +1,117 @@
+<IMPSIFSCFundsTransferSuccess>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Funds Transfer using IFSC Result</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<Value>%LOGOUT%</Value>
+					<Style>%btnLogOut%</Style>
+					<ScaleFactor>.2</ScaleFactor>					
+					<ValidationEnabled>False</ValidationEnabled>
+					<DisplayType>Submit</DisplayType>
+				</LogOut>
+			</List>
+			<List>
+				%ButtonDisplay% </List>
+		</ComboList>
+	</Combo1>
+
+	<line7>
+		<Type>LineBreak</Type>
+	</line7>
+
+
+	<message>
+		<Type>Display</Type>
+		<Content>Your Transaction is successful.</Content>
+		<Style>Bodytext</Style>
+	</message>
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<!--<message>
+		<Type>Display</Type>
+		<Content>Transaction Details are:</Content>
+		<Style>Bodytext</Style>
+	</message>
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<message>
+		<Type>Display</Type>
+		<Content>Beneficiary IFSC code :%ifscCode%</Content>
+		<Style>Bodytext</Style>
+	</message>
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<message>
+		<Type>Display</Type>
+		<Content>Beneficiary Account No :%acctNo%</Content>
+		<Style>Bodytext</Style>
+	</message>
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<message>
+		<Type>Display</Type>
+		<Content>Transaction Amount : Rs %amount%</Content>
+		<Style>Bodytext</Style>
+	</message>
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	-->
+	<Combo1>
+		<Type>Combo</Type>
+		<Style></Style>
+		<ComboList>
+			
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Retrieval Reference No </Content>
+					<Style>Bodytext</Style>
+				</Step1>
+			</List>
+			<List>
+				<message>
+		<Type>Display</Type>
+		<Content>%refNo%</Content>
+		<Style>Bodytext</Style>
+	</message>
+			</List>
+		</ComboList>
+	</Combo1>
+	
+
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<MBMenuList>
+		<Type>HyperlinkDisplay</Type>
+		<Content>IMPS</Content>
+		<Style>MainMenuStyle</Style>
+		<URL>IMPSMenu</URL>
+	</MBMenuList>
+	
+	<SessKey>%SESSKEY%</SessKey>
+</IMPSIFSCFundsTransferSuccess>

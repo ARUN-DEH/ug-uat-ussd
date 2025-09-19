@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_ChannelSelection</pageName>
+        <Header>Channel Selection</Header>
+	<Record>	
+		<Question>What is Channel Selection?</Question>
+		<Answer>The screen allows user to select channels for registration</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

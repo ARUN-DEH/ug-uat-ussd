@@ -1,0 +1,4190 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!--
+	Sample tag for Button clicks - START 
+	## REPLACE ALL THE FIELDS/DATA WITHIN "@" ## 
+	<page name="@PAGE_NAME@"> 
+	<doc> Description of the Page
+	</doc> 
+	<event name="@BUTTON_NAME@"> 
+	<doc> Description of the event
+	</doc> 
+	<event-handling-block>
+	 ## SET THE RESPECTIVE REQUEST_ID FOR THAT BUTTON CLICK ## 
+	 ## DEPENDING ON THE CONDITION IF IT EXISTS ##	
+	<step>EL::IF(@CONDITION_1@)</step>
+	<step>EI::RequestId=(@HIFRequestID_1@)</step>	
+	<step>EL::ELSEIF(@CONDITION_2@)</step>
+	<step>EI::RequestId=(@HIFRequestID_2@)</step> <step>EL::ELSE()</step>
+	<step>EI::RequestId=(@HIFRequestID_3@)</step> </event-handling-block>	
+	</event> 
+	</page> 
+	for Button clicks END -->
+<!--
+	Sample tag for hyperlinks -START 
+	## REPLACE ALL THE FIELDS/DATA WITHIN "@" ## 
+	<page name="@PAGE_NAME@">
+	 <doc> Description of the Page </doc>
+	<event name="DEFAULT"> 
+	<doc> Description of the event </doc>
+	<event-handling-block>
+	 ## SET THE RESPECTIVE REQUEST_ID FOR THAT HYPERLINK CLICK ##
+	  ## FOR HYPERLINK CLICKS, DEFAULT EVENT OF THAT PAGE IS EXECUTED ## 
+	  <step>EI::HIFRequestID=(@HIFRequestID@)</step>	
+	</event-handling-block>
+	 </event> 
+	 </page> 
+	 for hyperlinks END	-->
+<pages>
+    <!-- For USSD Start -->
+    <page name='USSD_AMTLIST_RW'>
+     <event name='Default' start_tran_flag='Y'>
+         <doc>This is invoked for Paybill Amount Bouquet List</doc>
+         <event-handling-block>
+             <step>EI::HIFRequestID=(USSD_AMTLIST_RW)</step>
+         </event-handling-block>
+     </event>
+	</page>
+	<page name='BILL_PMT_SUBMIT_RW'>
+     <event name='Default' start_tran_flag='Y'>
+         <doc>This is invoked for Bill Payment submit</doc>
+         <event-handling-block>
+             <step>EI::HIFRequestID=(BILL_PMT_SUBMIT_RW)</step>
+         </event-handling-block>
+     </event>
+	</page>
+	<page name='RPT_BK_COLPT_LIST_RW'>
+     <event name='Default' start_tran_flag='Y'>
+         <doc>This is invoked for Receipt Book Collection Points List</doc>
+         <event-handling-block>
+             <step>EI::HIFRequestID=(RPT_BK_COLPT_LIST_RW)</step>
+         </event-handling-block>
+     </event>
+	</page>
+	<page name='RPT_BK_SUBMIT_RW'>
+     <event name='Default' start_tran_flag='Y'>
+         <doc>This is invoked for Receipt Book Submission</doc>
+         <event-handling-block>
+             <step>EI::HIFRequestID=(RPT_BK_SUBMIT_RW)</step>
+         </event-handling-block>
+     </event>
+	</page>
+	<page name='PMT_ORDR_SUBMIT_RW'>
+     <event name='Default' start_tran_flag='Y'>
+         <doc>This is invoked for Payment Order Submission</doc>
+         <event-handling-block>
+             <step>EI::HIFRequestID=(PMT_ORDR_SUBMIT_RW)</step>
+         </event-handling-block>
+     </event>
+	</page>
+	<page name='LOCAL_BENF_LIST_RW'>
+     <event name='Default' start_tran_flag='Y'>
+         <doc>This is invoked for Beneficiary List for Local Transfers</doc>
+         <event-handling-block>
+             <step>EI::HIFRequestID=(LOCAL_BENF_LIST_RW)</step>
+         </event-handling-block>
+     </event>
+	</page>
+	<page name='FETCH_CHARGE_AMT_RW'>
+     <event name='Default' start_tran_flag='Y'>
+         <doc>This is invoked for Fetch the Charge Amt</doc>
+         <event-handling-block>
+             <step>EI::HIFRequestID=(FETCH_CHARGE_AMT_RW)</step>
+         </event-handling-block>
+     </event>
+	</page>
+	<page name='LOCAL_TRANSFER_SUBMIT_RW'>
+     <event name='Default' start_tran_flag='Y'>
+         <doc>This is invoked for Local Transfer submission</doc>
+         <event-handling-block>
+             <step>EI::HIFRequestID=(LOCAL_TRANSFER_SUBMIT_RW)</step>
+         </event-handling-block>
+     </event>
+	</page>
+	<page name='FETCH_SELF_MOBNO_RW'>
+     <event name='Default' start_tran_flag='Y'>
+         <doc>This is invoked for Fetch Self Mobile No MoneyMoney RW</doc>
+         <event-handling-block>
+             <step>EI::HIFRequestID=(FETCH_SELF_MOBNO_RW)</step>
+         </event-handling-block>
+     </event>
+	</page>
+	<page name='MOBILE_MONEY_SUBMIT_RW'>
+     <event name='Default' start_tran_flag='Y'>
+         <doc>This is invoked for Mobile Money submission</doc>
+         <event-handling-block>
+             <step>EI::HIFRequestID=(MOBILE_MONEY_SUBMIT_RW)</step>
+         </event-handling-block>
+     </event>
+	</page>
+	<page name='MTOPUP_UTIL_LIST_RW'>
+     <event name='Default' start_tran_flag='Y'>
+         <doc>This is invoked for Buy Airtime Utility List</doc>
+         <event-handling-block>
+             <step>EI::HIFRequestID=(MTOPUP_UTIL_LIST_RW)</step>
+         </event-handling-block>
+     </event>
+	</page>
+	<page name='MTU_SUBMIT_RW'>
+     <event name='Default' start_tran_flag='Y'>
+         <doc>This is invoked for Buy Airtime submission</doc>
+         <event-handling-block>
+             <step>EI::HIFRequestID=(MTU_SUBMIT_RW)</step>
+         </event-handling-block>
+     </event>
+	</page>
+	<page name='RRA_DETAILS'>
+     <event name='Default' start_tran_flag='Y'>
+         <doc>This is invoked for the Details for RRA reference no</doc>
+         <event-handling-block>
+             <step>EI::HIFRequestID=(RRA_DETAILS)</step>
+         </event-handling-block>
+     </event>
+	</page>
+	<page name='RRA_SUBMIT'>
+     <event name='Default' start_tran_flag='Y'>
+         <doc>This is invoked for RRA Tax payment submission</doc>
+         <event-handling-block>
+             <step>EI::HIFRequestID=(RRA_SUBMIT)</step>
+         </event-handling-block>
+     </event>
+	</page>
+	<page name='CHANGEUSSDPINTXN'>
+       <event name='Default' start_tran_flag='Y'>
+           <doc>This is invoked for Change USSD Transaction PIN</doc>
+           <event-handling-block>
+               <step>EI::HIFRequestID=(CHANGE_USSDPIN_TXN)</step>
+           </event-handling-block>
+       </event>
+    </page>
+    <page name='FORCECHGPWD'>
+        <event name='Default' start_tran_flag='Y'>
+            <doc>This is invoked on clicking Update button</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(FORCE_CHG_PWD)</step>
+            </event-handling-block>
+        </event>
+    </page>
+        <page name='CHANGEUSSDPIN'>
+        <event name='Default' start_tran_flag='Y'>
+            <doc>This is invoked on clicking Update button</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(CHANGE_USSDPIN)</step>
+            </event-handling-block>
+        </event>
+    </page>
+     <page name='FRMACT'>
+        <event name='Default' start_tran_flag='Y'>
+            <doc>This is invoked on clicking Update button</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(FRM_ACT)</step>
+            </event-handling-block>
+        </event>
+    </page>
+    <page name='USSDLOGOFF'>
+        <event name='Default' start_tran_flag='Y'>
+            <doc>This is invoked on clicking Update button</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(USSD_LOGOFF)</step>
+            </event-handling-block>
+        </event>
+    </page>
+    <page name='MCHQSTOP_USSD'>
+        <event name='Default' start_tran_flag='Y'>
+            <doc>This is invoked on clicking cheque book request</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(SMS_CHQ_STOP)</step>
+            </event-handling-block>
+        </event>
+    </page>
+    <page name='CHQBKREQ'>
+        <event name='Default' start_tran_flag='Y'>
+            <doc>This is invoked on clicking Update button</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(SMS_CHQBKREQ)</step>
+            </event-handling-block>
+        </event>
+    </page>
+	<page name='SMS_CHQBKREQ'>
+        <event name='Default' start_tran_flag='Y'>
+            <doc>This is invoked on clicking Update button</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(SMS_CHQBKREQ)</step>
+            </event-handling-block>
+        </event>
+    </page>
+    <page name='CHQINQ'>
+        <event name='Default' start_tran_flag='Y'>
+            <doc>This is invoked on clicking Update button</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(SMS_CHQ_INQ)</step>
+            </event-handling-block>
+        </event>
+    </page>
+    <page name='CHQSTOP'>
+        <event name='Default' start_tran_flag='Y'>
+            <doc>This is invoked on clicking Update button</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(SMS_CHQSTOP)</step>
+            </event-handling-block>
+        </event>
+    </page>
+    <page name='COCD'>
+        <event name='Default' start_tran_flag='Y'>
+            <doc>This is invoked on clicking Update button</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(COCD)</step>
+            </event-handling-block>
+        </event>
+    </page>
+	<page name='USSDCHANGELANG'>
+       <event name='Default' start_tran_flag='Y'>
+           <doc>This is invoked for Change USSD Language for RW</doc>
+           <event-handling-block>
+               <step>EI::HIFRequestID=(USSDCHANGELANG)</step>
+           </event-handling-block>
+       </event>
+    </page>
+    
+	<page name='INFOMAIL_REG_FREQ_LIST'>
+       <event name='Default' start_tran_flag='Y'>
+           <doc>This is invoked for Fetch Infomail Frequencies for TZ</doc>
+           <event-handling-block>
+               <step>EI::HIFRequestID=(INFOMAIL_REG_FREQ_LIST)</step>
+           </event-handling-block>
+       </event>
+    </page>
+    <page name='INFOMAILREG_SUBMIT'>
+       <event name='Default' start_tran_flag='Y'>
+           <doc>This is invoked for Infomail Registration Submission for TZ</doc>
+           <event-handling-block>
+               <step>EI::HIFRequestID=(INFOMAILREG_SUBMIT)</step>
+           </event-handling-block>
+       </event>
+    </page>
+    
+        <page name='USSD_PRELOGIN_CHECK'>
+           <event name='Default' start_tran_flag='Y'>
+               <doc>Prelogin checks for USSD for KE</doc>
+               <event-handling-block>
+                   <step>EI::HIFRequestID=(USSD_PRELOGIN_CHECK_KE)</step>
+               </event-handling-block>
+           </event>
+    </page>
+    
+    <page name='PESA_IS_DEREG_ACC'>
+     <event name='Default' start_tran_flag='Y'>
+         <doc>This is invoked for getting DLink Pesa Mob No KE</doc>
+         <event-handling-block>
+             <step>EI::HIFRequestID=(PESA_IS_DEREG_ACC)</step>
+         </event-handling-block>
+     </event>
+	</page>
+	<page name='PESA_SET_PRIM_ACC'>
+     <event name='Default' start_tran_flag='Y'>
+         <doc>This is invoked for setting Primary Account for Pesa KE</doc>
+         <event-handling-block>
+             <step>EI::HIFRequestID=(PESA_SET_PRIM_ACC)</step>
+         </event-handling-block>
+     </event>
+	</page>
+	<page name='PESA_LINK_ACC'>
+     <event name='Default' start_tran_flag='Y'>
+         <doc>This is invoked for Link Account for Pesa KE</doc>
+         <event-handling-block>
+             <step>EI::HIFRequestID=(PESA_LINK_ACC)</step>
+         </event-handling-block>
+     </event>
+	</page>
+	<page name='PESA_SEND_TO_CARD'>
+     <event name='Default' start_tran_flag='Y'>
+         <doc>This is invoked for Send to Card for Pesa KE</doc>
+         <event-handling-block>
+             <step>EI::HIFRequestID=(PESA_SEND_TO_CARD)</step>
+         </event-handling-block>
+     </event>
+	</page>
+	<page name='CUSTOMFOREXRATES'>
+     <event name='Default' start_tran_flag='Y'>
+         <doc>This is invoked while showing exchange rate list</doc>
+         <event-handling-block>
+             <step>EI::HIFRequestID=(CUSTOMFOREXRATES)</step>
+         </event-handling-block>
+     </event>
+	</page>
+	<page name='MOBMONEYCATLIST'>
+     <event name='Default' start_tran_flag='Y'>
+         <doc>This is invoked while fetching mobile money category list</doc>
+         <event-handling-block>
+             <step>EI::HIFRequestID=(MOBMONEYCATLIST)</step>
+         </event-handling-block>
+     </event>
+	</page>
+	<page name='PESALINK_NETWORK_BANKS'>
+     <event name='Default' start_tran_flag='Y'>
+         <doc>This is invoked while fetching Banks for PesaLink</doc>
+         <event-handling-block>
+             <step>EI::HIFRequestID=(PESALINK_NETWORK_BANKS)</step>
+         </event-handling-block>
+     </event>
+	</page>
+	<page name='RTGS_NETWORK_BANKS'>
+     <event name='Default' start_tran_flag='Y'>
+         <doc>This is invoked while fetching Banks for PesaLink</doc>
+         <event-handling-block>
+             <step>EI::HIFRequestID=(RTGS_NETWORK_BANKS)</step>
+         </event-handling-block>
+     </event>
+	</page>
+	
+	<page name='USSD_INM_BRANCHES'>
+	     <event name='Default' start_tran_flag='Y'>
+	         <doc>This is invoked while fetching Banks for PesaLink</doc>
+	         <event-handling-block>
+	             <step>EI::HIFRequestID=(USSD_INM_BRANCHES)</step>
+	         </event-handling-block>
+	     </event>
+	</page>
+
+	
+	<page name='CHQBKREQ_USSD_KE'>
+        <event name='Default' start_tran_flag='Y'>
+            <doc>This is invoked on clicking cheque book request</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(SMS_CHQBKREQ_KE)</step>
+            </event-handling-block>
+        </event>
+    </page>
+    
+ <page name='CHQBKREQ_USSD'>
+        <event name='Default' start_tran_flag='Y'>
+            <doc>This is invoked on clicking cheque book request</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(SMS_CHQBKREQ)</step>
+            </event-handling-block>
+        </event>
+    </page>
+    <page name='CHQINQ_USSD'>
+        <event name='Default' start_tran_flag='Y'>
+            <doc>This is invoked on clicking cheque book request</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(SMS_CHQ_INQ)</step>
+            </event-handling-block>
+        </event>
+    </page>
+    <page name='CHQSTOP_USSD'>
+        <event name='Default' start_tran_flag='Y'>
+            <doc>This is invoked on clicking cheque book request</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(SMS_CHQ_STOP)</step>
+            </event-handling-block>
+        </event>
+    </page>
+   <!-- <page name='MCHQSTOP_USSD'>
+        <event name='Default' start_tran_flag='Y'>
+            <doc>This is invoked on clicking cheque book request</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(SMS_CHQ_STOP)</step>
+            </event-handling-block>
+        </event>
+    </page>
+    <page name='CHQBKREQ'>
+        <event name='Default' start_tran_flag='Y'>
+            <doc>This is invoked on clicking Update button</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(SMS_CHQBKREQ)</step>
+            </event-handling-block>
+        </event>
+    </page>
+     <page name='CHQINQ'>
+        <event name='Default' start_tran_flag='Y'>
+            <doc>This is invoked on clicking Update button</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(SMS_CHQ_INQ)</step>
+            </event-handling-block>
+        </event>
+    </page>
+    <page name='CHQSTOP'>
+        <event name='Default' start_tran_flag='Y'>
+            <doc>This is invoked on clicking Update button</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(SMS_CHQSTOP)</step>
+            </event-handling-block>
+        </event>
+    </page>
+    <page name='COCD'>
+        <event name='Default' start_tran_flag='Y'>
+            <doc>This is invoked on clicking Update button</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(COCD)</step>
+            </event-handling-block>
+        </event>
+    </page>-->
+	
+	<page name='USSD_INM_PL_LINKPHONE_SUBMIT'>
+     <event name='Default' start_tran_flag='Y'>
+         <doc>This is invoked while Pesa Link to Phone Submit</doc>
+         <event-handling-block>
+             <step>EI::HIFRequestID=(USSD_INM_PL_LINKPHONE_SUBMIT)</step>
+         </event-handling-block>
+     </event>
+	</page>
+	
+	<page name='USSD_INM_PL_DELINKPHONE_SUBMIT'>
+	     <event name='Default' start_tran_flag='Y'>
+	         <doc>This is invoked while Pesa Link to Phone Submit</doc>
+	         <event-handling-block>
+	             <step>EI::HIFRequestID=(USSD_INM_PL_DELINKPHONE_SUBMIT)</step>
+	         </event-handling-block>
+	     </event>
+	</page>
+	
+	<page name='RTGS_LOCAL_USSD_PAYMENT'>
+     <event name='Default' start_tran_flag='Y'>
+         <doc>This is invoked for Pesa Link to Account Submit</doc>
+         <event-handling-block>
+             <step>EI::HIFRequestID=(RTGS_LOCAL_USSD_PAYMENT)</step>
+         </event-handling-block>
+     </event>
+	</page>
+	<page name='PESALINK_FETCH_MOBILENUMBER'>
+     <event name='Default' start_tran_flag='Y'>
+         <doc>This is invoked while fetching Banks for PesaLink</doc>
+         <event-handling-block>
+             <step>EI::HIFRequestID=(PESALINK_FETCH_MOBILENUMBER)</step>
+         </event-handling-block>
+     </event>
+	</page>
+	
+	<page name='PESALINK_FETCH_BANKS'>
+     <event name='Default' start_tran_flag='Y'>
+         <doc>This is invoked while fetching Banks for PesaLink</doc>
+         <event-handling-block>
+             <step>EI::HIFRequestID=(PESALINK_FETCH_BANKS)</step>
+         </event-handling-block>
+     </event>
+	</page>
+	<page name='USSD_CHARGES_PESALINK_TO_PHONE'>
+	     <event name='Default' start_tran_flag='Y'>
+	         <doc>This is invoked while fetching Banks for PesaLink</doc>
+	         <event-handling-block>
+	             <step>EI::HIFRequestID=(USSD_CHARGES_PESALINK_TO_PHONE)</step>
+	         </event-handling-block>
+	     </event>
+	</page>
+	<page name='PESA_SEND_TO_PH_SUBMIT'>
+     <event name='Default' start_tran_flag='Y'>
+         <doc>This is invoked while Pesa Link to Phone Submit</doc>
+         <event-handling-block>
+             <step>EI::HIFRequestID=(PESA_SEND_TO_PH_SUBMIT)</step>
+         </event-handling-block>
+     </event>
+	</page>
+	<page name='PESA_SEND_TO_ACC'>
+     <event name='Default' start_tran_flag='Y'>
+         <doc>This is invoked for Pesa Link to Account Submit</doc>
+         <event-handling-block>
+             <step>EI::HIFRequestID=(PESA_SEND_TO_ACC)</step>
+         </event-handling-block>
+     </event>
+	</page>
+	<page name='USSD_UTILITYCAT_LIST'>
+     <event name='Default' start_tran_flag='Y'>
+         <doc>This is invoked while fetching Utility Categories List</doc>
+         <event-handling-block>
+             <step>EI::HIFRequestID=(USSD_UTILITYCAT_LIST)</step>
+         </event-handling-block>
+     </event>
+	</page>
+	<page name='USSD_UTILITYCATBILLER_LIST'>
+     <event name='Default' start_tran_flag='Y'>
+         <doc>This is invoked while fetching Utility Categories Billers List</doc>
+         <event-handling-block>
+             <step>EI::HIFRequestID=(USSD_UTILITYCATBILLER_LIST)</step>
+         </event-handling-block>
+     </event>
+	</page>
+	<page name='USSD_FOREX_CURR'>
+     <event name='Default' start_tran_flag='Y'>
+         <doc>This is invoked while fetching the currencies for Forex</doc>
+         <event-handling-block>
+             <step>EI::HIFRequestID=(USSD_FOREX_CURR)</step>
+         </event-handling-block>
+     </event>
+	</page>
+	<page name='PAPER_STMT_SUBMIT'>
+     <event name='Default' start_tran_flag='Y'>
+         <doc>This is invoked while requesting for Paper Statement</doc>
+         <event-handling-block>
+             <step>EI::HIFRequestID=(PAPER_STMT_SUBMIT)</step>
+         </event-handling-block>
+     </event>
+	</page>
+	<page name='WITHIN_TRANSFER_SUBMIT_RW'>
+     <event name='Default' start_tran_flag='Y'>
+         <doc>This is invoked for Bill Payment submit</doc>
+         <event-handling-block>
+             <step>EI::HIFRequestID=(WITHIN_TRANSFER_SUBMIT_RW)</step>
+         </event-handling-block>
+     </event>
+	</page>
+	<!-- For USSD End -->
+    <!-- InM PaperStatement Starts --> 
+    <page name='INM_Request_PaperStatement'>
+        <event name='Init' start_tran_flag='Y'>
+            <doc>This is invoked for Closing Online Savers Account</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(REQ_PAPER_STATEMENT_INIT)</step>
+                <step>EI::OnSuccess=(InMRequestPaperStatement_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        
+        
+        <event name='Continue' start_tran_flag='N'>
+            <doc>This is invoked for continue service of request certificates</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(REQ_PAPER_STATEMENT_CONTINUE)</step>
+                <step>EI::OnSuccess=(InMRequestPaperStatementContinue_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        
+        
+          <event name='Submit' start_tran_flag='N'>
+            <doc>Page1 is displayed for 1st time</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(REQ_PAPER_STATEMENT_SUBMIT)</step>
+                <step>EI::OnSuccess=(InMRequestPaperStatementSuccess_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp))</step>
+            </event-handling-block>
+        </event>
+       
+       
+    </page>
+    <!-- InM PaperStatement Ends -->
+	<!-- InM Operative Account Starts -->
+	<page name="INM_OAO">
+		<doc>This is invoked on Open Operative Account.</doc>
+		<event name="Default" start_tran_flag="Y" menu_ids="RSREQ,CSREQ">
+			<doc>This is invoked on Open FD.</doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(OA_OPEN)</step>
+				<step>EI::OnSuccess=(InMOperativeAccount_Open_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			</event-handling-block>
+		</event>		
+	</page>
+	
+	
+	<page name="OperativeAccount_Open">
+		<doc>This is invoked on Open Operative Account.</doc>
+		<event name="Confirm" start_tran_flag="N" menu_ids="RSREQ,CSREQ">
+			<doc>This is invoked on Open Operative Account.</doc>
+			<event-handling-block>
+				 <step>EL::IF(UserType=="1")</step>
+					<step>EI::HIFRequestID=(OA_OPEN_CONFIRM)</step>
+					<step>EI::OnSuccess=(InMOperativeAccountOpening_Confirm_JSON.jsp)</step>
+					<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+				 <step>EL::IF(UserType=="2")</step>
+					<step>EI::HIFRequestID=(CORP_OA_OPEN_CONFIRM)</step>
+				<step>EI::OnSuccess=(InMOperativeAccountOpening_Confirm_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			</event-handling-block>
+		</event>		
+	</page>
+	
+	
+	
+	
+	
+	
+	
+	
+	
+     <page name='OperativeAccountOpening_Confirm'>
+   
+         <event name="InMOPSubmitToHost" start_tran_flag="N" menu_ids="RSREQ,CSREQ">
+            <doc/>
+                <event-handling-block>
+				 <step>EL::IF(UserType=="1")</step>
+					<step>EI::HIFRequestID=(InM_OA_OPEN_SUBMIT_HOST)</step>
+					<step>EI::OnSuccess=(InMOperativeAccountOpening_Success_JSON.jsp)</step>
+					<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+				 <step>EL::IF(UserType=="2")</step>
+					<step>EI::HIFRequestID=(InM_OA_OPEN_SUBMIT_RM)</step>
+				<step>EI::OnSuccess=(InMOperativeAccountOpening_Success_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+       
+       
+    </page>
+    
+	<!-- InM Operative Account Ends -->
+	
+     <!-- InM RequestCertificates Starts --> 
+    <page name='InM_NewRequestCertifiactePage'>
+        <event name='Init' start_tran_flag='Y'>
+            <doc>This is invoked for fetching cocd codes for search screen</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_REQ_CERT_INIT)</step>
+                <step>EI::OnSuccess=(InMRequestCertificatesInit_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        <event name='Continue' start_tran_flag='N'>
+            <doc>This is invoked for continue service of request certificates</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_REQ_CERT_CONTINUE)</step>
+                <step>EI::OnSuccess=(InMRequestCertificatesContinue_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        <event name='Submit' start_tran_flag='N'>
+            <doc>This is invoked for Submit of Request For certificates</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_REQ_CERT_SUBMIT)</step>
+                <step>EI::OnSuccess=(InMRequestCertificatesSubmit_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+    </page>
+    <!-- InM RequestCertificates Ends --> 
+	
+	<!-- Srikanth Changes-->
+	 <page name="InMNewChequeRequestInitPage">
+		<event name="InitReq" start_tran_flag="Y" menu_ids="BASIC">
+			<doc>Page1 is displayed for 1st time</doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(INM_REQUEST_CHK_INIT)</step>
+				<step>EI::OnSuccess=(InMNewChequeRequestInitPage_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	
+	 
+	
+	<page name="InMNewChequeRequestContinuePage">
+		<event name="ContinueReq" start_tran_flag="N" menu_ids="BASIC">
+			<doc>Page1 is displayed for 1st time</doc>
+			<event-handling-block>
+			   <step>EL::IF(BANK_ID=="RW")</step>
+              <step>EI::HIFRequestID=(INM_RW_REQUEST_CHK_CONTINUE)</step>
+				<step>EI::OnSuccess=(InMNewChequeRequestContinuePage_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			    <step>EL::ELSE()</step>
+				<step>EI::HIFRequestID=(INM_REQUEST_CHK_CONTINUE)</step>
+				<step>EI::OnSuccess=(InMNewChequeRequestContinuePage_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="InMNewChequeRequestSubmitPage">
+		<event name="SubmitReq" start_tran_flag="N" menu_ids="BASIC">
+			<doc>Page1 is displayed for 1st time</doc>
+			<event-handling-block>
+			    <step>EL::IF(BANK_ID=="KE")</step>
+				<step>EI::HIFRequestID=(INM_REQUEST_CHK_SUBMIT_KE)</step>
+				<step>EI::OnSuccess=(InMNewChequeRequestSubmitPage_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+				<step>EL::ELSEIF(BANK_ID=="RW")</step> 
+                <step>EI::HIFRequestID=(INM_REQUEST_CHK_SUBMIT_RW)</step>
+                <step>EI::OnSuccess=(InMNewChequeRequestSubmitPage_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			    <step>EL::ELSE()</step>
+				<step>EI::HIFRequestID=(INM_REQUEST_CHK_SUBMIT)</step>
+				<step>EI::OnSuccess=(InMNewChequeRequestSubmitPage_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<!-- InM Register for Estatement -->
+	<page name="InMAccountStatementRequestInitPage">
+		<event name="InitReq" start_tran_flag="Y" menu_ids="BASIC">
+			<doc>Page1 is displayed for 1st time</doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(INM_REGISTER_ESTMNT_INIT)</step>
+				<step>EI::OnSuccess=(InMAccountStatementRequestInitPage_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="InMAccountStatementRequestContinuePage">
+		<event name="ContinueReq" start_tran_flag="N" menu_ids="BASIC">
+			<doc>Page1 is displayed for 1st time</doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(INM_REGISTER_ESTMNT_CONTINUE)</step>
+				<step>EI::OnSuccess=(InMAccountStatementRequestContinuePage_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="InMAccountStatementRequestSubmitPage">
+		<event name="SubmitReq" start_tran_flag="N" menu_ids="BASIC">
+			<doc>Page1 is displayed for 1st time</doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(INM_REGISTER_ESTMNT_SUBMIT)</step>
+				<step>EI::OnSuccess=(InMAccountStatementRequestSubmitPage_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<!-- Open Loan Account -->
+	<page name="InMOpenLoanAcccountPage">
+	    <event name="InitReq" start_tran_flag="Y" menu_ids="BASIC">
+			<doc>Page1 is displayed for 1st time</doc>
+			<event-handling-block>			   
+				<step>EI::HIFRequestID=(INM_OPEN_LOANACCOUNT_INIT)</step>
+				<step>EI::OnSuccess=(InMOpenLoanAcccountInitPage_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			</event-handling-block>
+		</event>
+		<event name="ContinueReq" start_tran_flag="N" menu_ids="BASIC">
+			<doc>Page1 is displayed for 1st time</doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(INM_OPEN_LOANACCOUNT_CONTINUE)</step>
+				<step>EI::OnSuccess=(InMOpenLoanAcccountContinuePage_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			</event-handling-block>
+		</event>
+		<event name="SubmitReq" start_tran_flag="N" menu_ids="BASIC">
+			<doc>Page1 is displayed for 1st time</doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(INM_OPEN_LOANACCOUNT_SUBMIT)</step>
+				<step>EI::OnSuccess=(InMOpenLoanAcccountSubmitPage_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<!-- Open Loan Account ends-->
+	<!-- Renew TD Account -->
+	  <page name="InMRenewTDAccountPage">
+	    <event name="InitReq" start_tran_flag="Y" menu_ids="BASIC">
+			<doc>Page1 is displayed for 1st time</doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(INM_RNW_TDACCOUNT_INIT)</step>
+				<step>EI::OnSuccess=(InMRenewTDAcccountInitPage_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			</event-handling-block>
+		</event>
+		<event name="ContinueReq" start_tran_flag="N" menu_ids="BASIC">
+			<doc>Page1 is displayed for 1st time</doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(INM_RNW_TDACCOUNT_CONTINUE)</step>
+				<step>EI::OnSuccess=(InMRenewTDAcccountContinuePage_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			</event-handling-block>
+		</event>
+		<event name="SubmitReq" start_tran_flag="N" menu_ids="BASIC">
+			<doc>Page1 is displayed for 1st time</doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(INM_RNW_TDACCOUNT_SUBMIT)</step>
+				<step>EI::OnSuccess=(InMRenewTDAcccountSubmitPage_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			</event-handling-block>
+		</event>
+	</page> 
+	<!-- Renew TD Account ends-->
+	
+	<page name="InMOpenMyGoalAccPage">
+	    <event name="InitReq" start_tran_flag="Y" menu_ids="BASIC">
+			<doc>Page1 is displayed for 1st time</doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(INM_OPEN_MYGOAL_ACC_INIT)</step>
+				<step>EI::OnSuccess=(InMOpenMyGoalAccInitPage_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			</event-handling-block>
+		</event>
+		<event name="ContinueReq" start_tran_flag="N" menu_ids="BASIC">
+			<doc>Page1 is displayed for 1st time</doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(INM_OPEN_MYGOAL_ACC_CONTINUE)</step>
+				<step>EI::OnSuccess=(InMOpenMyGoalAccContinuePage_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			</event-handling-block>
+		</event>
+		<event name="SubmitReq" start_tran_flag="N" menu_ids="BASIC">
+			<doc>Page1 is displayed for 1st time</doc>
+			<event-handling-block>
+			    <step>EI::HIFRequestID=(INM_OPEN_MYGOAL_ACC_SUBMIT)</step>
+				<step>EI::OnSuccess=(InMOpenMyGoalAccSubmitPage_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			</event-handling-block>
+		</event>
+	</page> 
+	
+	<page name="InMViewMyGoalAccsPage">
+	    <event name="InitReq" start_tran_flag="Y" menu_ids="BASIC">
+			<doc>Page1 is to display the goal accounts list</doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(INM_VIEW_MYGOAL_ACCS)</step>
+				<step>EI::OnSuccess=(InMViewMyGoalInitPage_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			</event-handling-block>
+		</event>
+	</page> 
+	<page name="InMMyGoalDetailsPage">
+	    <event name="InitReq" start_tran_flag="Y" menu_ids="BASIC">
+			<doc>Page1 is to display the goal details </doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(INM_VIEW_MYGOAL_DETAILS)</step>
+				<step>EI::OnSuccess=(InMViewMyGoalDetailsPage_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			</event-handling-block>
+		</event>
+	</page> 
+		
+		
+	<!-- Forex -->
+	  <page name="InMexchangeRate">
+	    <event name="InitReq" start_tran_flag="N" menu_ids="BASIC">
+			<doc>Page1 is displayed for 1st time</doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(INM_EXCHANGE_RATE_INIT)</step>
+				<step>EI::OnSuccess=(InMexchangeRateInitPage_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			</event-handling-block>
+		</event>
+		
+		<event name="SubmitReq" start_tran_flag="N" menu_ids="BASIC">
+			<doc>Page1 is displayed for 1st time</doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(INM_EXCHANGE_RATE_SUBMIT)</step>
+				<step>EI::OnSuccess=(InMexchangeRateSubmitPage_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			</event-handling-block>
+		</event>
+	</page> 
+	<!-- Forex ends-->
+	<!-- Online Savers Transactions req -->
+	 <page name="InMFetchOnlineSaversTransaction">
+	     <event name="FetchReq" start_tran_flag="N" menu_ids="BASIC">
+			<doc>Page1 is displayed for 1st time</doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(INM_FETCH_ONLINESAVERS_TRANSACTION)</step>
+				<step>EI::OnSuccess=(InMFetchOnlineSaversTransaction_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			</event-handling-block>
+		</event>
+	 </page>
+	<!-- Online Savers Transactions req ends -->
+	 <page name='USSDLOGIN'>
+        <event name='Default' start_tran_flag='Y'>
+            <doc>This is invoked on clicking Update button</doc>
+            <event-handling-block>
+                 <step>EL::IF(INM_BANK_ID=="KE")</step>
+                 <step>EI::HIFRequestID=(USSD_LOGIN_KE)</step>
+                 <step>EL::ELSE()</step>
+                  <step>EI::HIFRequestID=(USSD_LOGIN)</step>
+            </event-handling-block>
+        </event>
+    </page>
+    
+    <page name="BAYACCT">
+		<event name="Default" start_tran_flag="Y">
+			<doc>This is invoked on clicking Update button</doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(BAY_ACCT)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	
+	<page name='USSDOPR_BAYBAL'>
+        <event name='Default' start_tran_flag='N'>
+            <doc>This is invoked on clicking Update button</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(USSDOPR_BAYBAL)</step>
+            </event-handling-block>
+        </event>
+    </page>
+    <page name='USSDDEP_BAYBAL'>
+        <event name='Default' start_tran_flag='N'>
+            <doc>This is invoked on clicking Update button</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(USSDDEP_BAYBAL)</step>
+            </event-handling-block>
+        </event>
+    </page>
+    <page name='USSDLON_BAYBAL'>
+        <event name='Default' start_tran_flag='N'>
+            <doc>This is invoked on clicking Update button</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(USSDLON_BAYBAL)</step>
+            </event-handling-block>
+        </event>
+    </page>
+	
+	<page name='USSD_MINITRAN'>
+	        <event name='Default' start_tran_flag='Y'>
+	            <doc>This is invoked on clicking Update button</doc>
+	            <event-handling-block>
+	                <step>EI::HIFRequestID=(SMS_BAYTRAN)</step>
+	            </event-handling-block>
+	        </event>
+	    </page>
+	    
+		<page name='SMS_BAYTRAN'>
+	        <event name='Default' start_tran_flag='Y'>
+	            <doc>This is invoked on clicking Update button</doc>
+	            <event-handling-block>
+	                <step>EI::HIFRequestID=(SMS_BAYTRAN)</step>
+	            </event-handling-block>
+	        </event>
+	    </page>
+		
+	    <page name='USSD_DEPMINITRAN'>
+	        <event name='Default' start_tran_flag='Y'>
+	            <doc>This is invoked on clicking Update button</doc>
+	            <event-handling-block>
+	                <step>EI::HIFRequestID=(SMS_MINISTATEMENTDEP)</step>
+	            </event-handling-block>
+	        </event>
+	    </page>
+	    
+	    <page name='USSD_LOANMINITRAN'>
+	        <event name='Default' start_tran_flag='Y'>
+	            <doc>This is invoked on clicking Update button</doc>
+	            <event-handling-block>
+	                <step>EI::HIFRequestID=(SMS_MINISTATEMENTDEPLOAN)</step>
+	            </event-handling-block>
+	        </event>
+	    </page>
+	    
+	    <page name='USSD_BAYFT'>
+	        <event name='Default' start_tran_flag='Y'>
+	            <doc>This is invoked on clicking Update button</doc>
+	            <event-handling-block>
+	                <step>EI::HIFRequestID=(SMS_RICHSELFFUNDSTRNSF)</step>
+	            </event-handling-block>
+	        </event>
+	    </page>
+	    
+	    <page name='USSD_CBAYTFT'>
+	        <event name='Default' start_tran_flag='Y'>
+	            <doc>This is invoked on clicking Update button</doc>
+	            <event-handling-block>
+	                <step>EI::HIFRequestID=(SMS_RICHTHIRDPARTYFUNDSTRANSFER)</step>
+	            </event-handling-block>
+	        </event>
+	    </page>
+	    
+	    <page name='USSD_RBLBILLPAY'>
+	        <event name='Default' start_tran_flag='Y'>
+	            <doc>This is invoked on clicking Update button</doc>
+	            <event-handling-block>
+	                <step>EI::HIFRequestID=(SMS_BILLPAY)</step>
+	            </event-handling-block>
+	        </event>
+	    </page>
+	    
+	    <page name='USSD_BAYXFRBNF'>
+	        <event name='Default' start_tran_flag='Y'>
+	            <doc>This is invoked on clicking Update button</doc>
+	            <event-handling-block>
+	                <step>EI::HIFRequestID=(SMS_BAYXFRBNF)</step>
+	            </event-handling-block>
+	        </event>
+	    </page>
+	    
+	    <page name='USSD_RBLREGBNF'>
+	        <event name='Default' start_tran_flag='Y'>
+	            <doc>This is invoked on clicking Update button</doc>
+	            <event-handling-block>
+	                <step>EI::HIFRequestID=(SMS_RBLREGBNF)</step>
+	            </event-handling-block>
+	        </event>
+	    </page>
+	
+    <page name="InMPrePaidCards">
+	     <event name="FetchReq" start_tran_flag="Y" menu_ids="BASIC">
+			<doc>Page1 is displayed for 1st time</doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(INM_FETCH_PREPIAD_CARDS)</step>
+				<step>EI::OnSuccess=(InMPrepaidCardsInit.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			</event-handling-block>
+		</event>
+	 </page>
+	 <page name='Android_CCSearchTxn'>
+        <doc/>
+        <event name='Android_SubmitCCRq' start_tran_flag='N' menu_ids='RCCARD,CCCARD'>
+            <doc/>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(ANDROID_TXNHISTORY_DETAILS)</step>
+                <step>EI::OnSuccess=(Android_CCTxnDetails_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+      </page>
+      <page name="Android_LoginRq_UserPwd">
+			<doc>Login from rich client</doc>
+			<event name="BIOMETRIC_LOGIN" start_tran_flag="Y" menu_ids="BASIC">
+				<doc>This is invoked on clicking Login button</doc>
+				<event-handling-block>
+					<step>EI::HIFRequestID=(BIOMETRIC_LOGIN)</step>
+					<step>EI::OnSuccess=(Android_AccountHome_JSON.jsp)</step>
+					<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+				</event-handling-block>
+			</event>
+			<event name="__AUTHENTICATE__" start_tran_flag="Y" menu_ids="BASIC">
+				<doc>This is invoked on clicking Login button</doc>
+				<event-handling-block>
+					<step>EI::HIFRequestID=(ANDROID_DO_RICHLOGIN_USERIDPWD)</step>				                        
+					<!--<step>EI::OnSuccess=(Android_UserHomeTabPagePWD.jsp)</step>-->
+					<step>EI::OnSuccess=(Android_AccountHome_JSON.jsp)</step>
+					<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+				</event-handling-block>
+			</event>
+			<event name="VOICE_AUTHENTICATE" start_tran_flag="Y" menu_ids="BASIC">
+				<doc>This is invoked on clicking Login button</doc>
+				<event-handling-block>
+					<step>EI::HIFRequestID=(VOICE_LOGIN_USERIDPWD)</step>				                        
+					<step>EI::OnSuccess=(VoiceLogin_JSON.jsp)</step>
+					<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+				</event-handling-block>
+			</event>
+			<!-- Splitting of Login request Android_LoginRq_UserPwd for MFP - 8 START -->
+			<event name="__AUTHENTICATE__MFP8" start_tran_flag="Y" menu_ids="BASIC">
+				<doc>This is invoked on clicking Login button</doc>
+				<event-handling-block>
+					<step>EI::HIFRequestID=(PASSWORD_LOGIN)</step>
+					<step>EI::OnSuccess=(Android_AccountHome_MFP8_JSON.jsp)</step>
+					<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+				</event-handling-block>
+			</event>
+			<event name="FETCH_DASHBOARD" start_tran_flag="N" menu_ids="BASIC">
+					<doc>This is invoked on clicking Login button</doc>
+					<event-handling-block>					   
+						<step>EI::HIFRequestID=(FETCH_DASHBOARD)</step>
+						<step>EI::OnSuccess=(Android_Dashboard_MFP8_JSON.jsp)</step>
+						<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+					</event-handling-block>
+			</event>
+			<!-- Splitting of Login request Android_LoginRq_UserPwd for MFP - 8 END -->
+		</page>
+		<page name='Android_AccountHome'>
+        <doc>Accounts Home Page</doc>
+        <event name='Default' start_tran_flag='Y' menu_ids='ROACT,COACT,RDACT,CDACT,RLACT,CLACT,RCCARD,CCCARD'>
+            <doc/>
+            <event-handling-block>                
+                <step>EI::HIFRequestID=(ANDROID_ACCOUNT_SEGREGATOR)</step>
+                <step>EI::OnSuccess=(Android_AccountHome_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+       </page>
+       <page name='InM_ActivatePrepaidCard'>
+        <doc>Activate Prepaid Card</doc>
+        <event name='Continue' start_tran_flag='N' menu_ids='BASIC'>
+            <doc/>
+            <event-handling-block>               
+                <step>EI::HIFRequestID=(INM_ACTIVATE_PC_CONTINUE)</step>
+                <step>EI::OnSuccess=(InMActivatePrepaidCardContinue_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        <event name='Submit' start_tran_flag='N' menu_ids='BASIC'>
+            <doc/>
+            <event-handling-block>               
+                <step>EI::HIFRequestID=(INM_ACTIVATE_PC_SUBMIT)</step>
+                <step>EI::OnSuccess=(InMActivatePrepaidCardSubmit_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+       </page>
+       <page name='InMUtilityBillerPackageFetch'>
+        <doc>Fetch Bouquet details</doc>
+        <event name='Fetch' start_tran_flag='N' menu_ids='BASIC'>
+            <doc/>
+            <event-handling-block>               
+                <step>EI::HIFRequestID=(INM_UTILITY_BILLER_PACKAGE_FETCH)</step>
+                <step>EI::OnSuccess=(InMUtilityBillerPackageFetch_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>       
+       </page>
+	<!-- Srikanth Changes ends-->
+	<!-- InM ModifyEstatementFrequency Starts --> 
+    <page name='InM_ModifyEStmtFrequencyPage'>
+        <event name='Init' start_tran_flag='Y'>
+            <doc>This is invoked for Modifying EStatement Frequency</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_MOD_ESTMT_FRE_INIT)</step>
+                <step>EI::OnSuccess=(InMModifyEStmtFrequencyInit_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        <event name='Continue' start_tran_flag='N'>
+            <doc>This is invoked for continue for Modifying EStatement Frequency</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_MOD_ESTMT_FRE_CONTINUE)</step>
+                <step>EI::OnSuccess=(InMModifyEStmtFrequencyContinue_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        <event name='Submit' start_tran_flag='N'>
+            <doc>This is invoked for Mofifying EStatement Frequency Success Response</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_MOD_ESTMT_FRE_SUBMIT)</step>
+                <step>EI::OnSuccess=(InMModifyEStmtFrequencySubmit_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+       
+    </page>
+    
+    <!-- InM ModifyEstatementFrequency Ends --> 
+	<!-- InM Bankers Cheque/FC Draft Starts --> 
+    <page name="INM_MB_OA_RBFC">
+        <doc>This is invoked on Service Requests - Operative Accounts - Request for Bankers Cheque/FC Draft.</doc>
+        <event name="Init" start_tran_flag="Y">
+            <doc>This is invoked on Request for Bankers Cheque/FC Draft.</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_REQ_BNK_CHEQ_FC_DRAFT)</step>
+                <step>EI::OnSuccess=(InM_Request_Bnk_Cheq_FC_Draft_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        <event name='Continue' start_tran_flag='N'>
+            <doc>This is invoked for continue service of Bankers Cheque/FC Draft.</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_REQ_BNK_CHEQ_FC_DRAFT_CONTINUE)</step>
+                <step>EI::OnSuccess=(InM_Request_Bnk_Cheq_FC_Draft_Continue_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        <event name='Submit' start_tran_flag='N'>
+            <doc>This is invoked for Submit of Request For certificates</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_REQ_BNK_CHEQ_FC_DRAFT_SUBMIT)</step>
+                <step>EI::OnSuccess=(InM_Request_Bnk_Cheq_FC_Draft_Submit_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+    </page>
+    <!-- InM Bankers Cheque/FC Draft ends --> 
+ <!-- InM StopCheque Starts --> 
+    <page name='InM_StopCheque'>
+        <event name='Init' start_tran_flag='Y'>
+            <doc>This is invoked to Stop cheque number and cheque Series</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_STP_CHQUE_INIT)</step>
+                <step>EI::OnSuccess=(InM_StopChequeInit_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        <event name='Continue' start_tran_flag='N'>
+            <doc>This is invoked for Authorisation page</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_STP_CHQUE_CONTINUE)</step>
+                <step>EI::OnSuccess=(InM_StopChequeContinue_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        <event name='Submit' start_tran_flag='N'>
+            <doc>This is invoked for Stop Cheque Success</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_STP_CHQUE_SUBMIT)</step>
+                <step>EI::OnSuccess=(InM_StopChequeSubmit_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+       
+    </page>
+    
+    <!-- InM StopCheque Ends --> 
+    <!-- InM Liquidate termDeposit Account Starts --> 
+    <page name='InM_LiquidateTermDepositAccountPage'>
+        <event name='Init' start_tran_flag='Y'>
+            <doc>This is invoked for InitPage of Liquidate Term Deposit Account</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_LIQ_TERM_DEP_ACC_INIT)</step>
+                <step>EI::OnSuccess=(InMLiquidateTermDepositInit_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        <event name='Continue' start_tran_flag='N'>
+            <doc>This is invoked for continue for Liquidate Term Deposit Account</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_LIQ_TERM_DEP_ACC_CONTINUE)</step>
+                <step>EI::OnSuccess=(InMLiquidateTermDepositContinue_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        <event name='Submit' start_tran_flag='N'>
+            <doc>This is invoked for Liquidate Term Deposit Account Success Response</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_LIQ_TERM_DEP_ACC_SUBMIT)</step>
+                <step>EI::OnSuccess=(InMLiquidateTermDepositSubmit_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        <event name='SubmitOnline' start_tran_flag='N'>
+            <doc>This is invoked for Liquidate Term Deposit Account Success Response</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_LIQ_TERM_DEP_ACC_SUBMITONLINE)</step>
+                <step>EI::OnSuccess=(InMLiquidateTermDepositSubmitOnline_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+       
+    </page>
+    
+    <!-- InM Liquidate termDeposit Account Ends --> 
+    
+    <!-- InM Update Address Starts --> 
+    <page name='INM_Request_UpdateAddress'>
+        <event name='Init' start_tran_flag='Y'>
+            <doc>This is invoked for Updating Address</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(REQ_UPDATE_ADDRESS_INIT)</step>
+                <step>EI::OnSuccess=(InMRequestUpdateAddress_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        
+         <event name='Continue' start_tran_flag='N'>
+            <doc>This is invoked for Updating Address</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(REQ_UPDATE_ADDRESS_CONTINUE)</step>
+                <step>EI::OnSuccess=(InMRequestUpdateAddressContinue_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        
+         
+          <event name='Submit' start_tran_flag='N'>
+            <doc> This is invoked for Updating Address</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(REQ_UPDATE_ADDRESS_SUBMIT)</step>
+                <step>EI::OnSuccess=(InMRequestUpdateAddressSuccess_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp))</step>
+            </event-handling-block>
+        </event>
+         
+         
+   
+    </page>
+    <!-- InM Update Address Ends -->
+    <!-- InM CloseonlineAccounts Starts --> 
+    <page name='InM_CloseOnlineSaversAccount'>
+        <event name='Init' start_tran_flag='Y'>
+            <doc>This is invoked for Closing online Savers Account</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_CLS_OL_SAVACC_INIT)</step>
+                <step>EI::OnSuccess=(InM_CloseOnlineSaversAccountInit_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        <event name='Continue' start_tran_flag='N'>
+            <doc>This is invoked for Authorisation page</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_CLS_OL_SAVACC_CONTINUE)</step>
+                <step>EI::OnSuccess=(InM_CloseOnlineSaversAccountContinue_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        <event name='Submit' start_tran_flag='N'>
+            <doc>This is invoked for Closing Account Success Response</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_CLS_OL_SAVACC_SUBMIT)</step>
+                <step>EI::OnSuccess=(InM_CloseOnlineSaversAccountSubmit_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+       
+    </page>
+    
+    <!-- InM CloseonlineAccounts Ends --> 
+     <!-- InM Open Term Deposit Account Starts --> 
+    <page name='InM_OpenTermDepositAccountPage'>
+        <event name='Init' start_tran_flag='Y'>
+            <doc>This is invoked for InitPage of Open Term Deposit Account</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_OPN_TERM_DEP_ACC_INIT)</step>
+                <step>EI::OnSuccess=(InMOpenTermDepositInit_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        <event name='Continue' start_tran_flag='N'>
+            <doc>This is invoked for continue for Open Term Deposit Account</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_OPN_TERM_DEP_ACC_CONTINUE)</step>
+                <step>EI::OnSuccess=(InMOpenTermDepositContinue_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        <event name='Submit' start_tran_flag='N'>
+            <doc>This is invoked for Open Term Deposit Account Success Response</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_OPN_TERM_DEP_ACC_SUBMIT)</step>
+                <step>EI::OnSuccess=(InMOpenTermDepositSubmit_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        <event name='SubmitOffline' start_tran_flag='N'>
+            <doc>This is invoked for Open Term Deposit Account Success Response</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_OPN_TERM_DEP_ACC_SUBMITOFFLINE)</step>
+                <step>EI::OnSuccess=(InMOpenTermDepositSubmitOffline_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        
+        <event name='DataPopulation' start_tran_flag='N'>
+            <doc>This is invoked for Open Term Deposit Account Success Response</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_OPN_TERM_DEP_ACC_DATA_POPULATION)</step>
+                <step>EI::OnSuccess=(InMOpenTermDepositList_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        
+          <event name='InterestPayout' start_tran_flag='N'>
+            <doc>This is invoked for Open Term Deposit Account Success Response</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_OPN_TERM_DEP_INT_PAYOUT)</step>
+                <step>EI::OnSuccess=(InMOpenTermDepositIntPay_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+       
+    </page>
+  <!-- InM Open Term Deposit Account Ends -->
+  <!-- InM RaiseDisputeOnTransaction Starts --> 
+    <page name='InM_RaiseDisputeOnTransactionPage'>
+        <event name='Init' start_tran_flag='Y'>
+            <doc>This is invoked for InitPage of KraPayments</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_RAISE_DIS_TRANS_INIT)</step>
+                <step>EI::OnSuccess=(InMRaiseDisputeOnTransactionInit_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        <event name='Continue' start_tran_flag='N'>
+            <doc>This is invoked for continue for KraPayments</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_RAISE_DIS_TRANS_CONTINUE)</step>
+                <step>EI::OnSuccess=(InMRaiseDisputeOnTransactionContinue_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        <event name='Submit' start_tran_flag='N'>
+            <doc>This is invoked for KraPayments Auth </doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_RAISE_DIS_TRANS_SUBMIT)</step>
+                <step>EI::OnSuccess=(InMRaiseDisputeOnTransactionSubmit_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        
+        
+       
+    </page>
+  <!-- InM RaiseDisputeOnTransaction Ends -->
+  
+   <!-- InM DeLink Your Phone Jatin Starts -->
+    <page name='InMPLDeLinkYourPhonePage'>
+        <event name='Init' start_tran_flag='Y'>
+            <doc>This is invoked for Delinking Your Phone</doc>
+            <event-handling-block>
+                <step>EL::IF(BANK_ID=="KE")</step>
+                <step>EI::HIFRequestID=(INM_DELINK_YOUR_PHONE_INIT_KE)</step>
+                <step>EI::OnSuccess=(InMPLDeLinkYourPhoneInit_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+                <step>EL::ELSE()</step>
+                <step>EI::HIFRequestID=(INM_DELINK_YOUR_PHONE_INIT)</step>
+                <step>EI::OnSuccess=(InMPLDeLinkYourPhoneInit_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+     
+
+         <event name='Continue' start_tran_flag='N'>
+            <doc>This is invoked for Delinking Your Phone</doc>
+            <event-handling-block>
+                <step>EL::IF(BANK_ID=="KE")</step>
+                <step>EI::HIFRequestID=(INM_DELINK_YOUR_PHONE_CONTINUE_KE)</step>
+                <step>EI::OnSuccess=(InMPLDeLinkYourPhoneContinue_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+                <step>EL::ELSE()</step>
+                <step>EI::HIFRequestID=(INM_DELINK_YOUR_PHONE_CONTINUE)</step>
+                <step>EI::OnSuccess=(InMPLDeLinkYourPhoneContinue_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+              
+         
+          <event name='Submit' start_tran_flag='N'>
+            <doc> This is invoked for Updating Address</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_DELINK_YOUR_PHONE_SUBMIT)</step>
+                <step>EI::OnSuccess=(InMPLDeLinkYourPhoneSuccess_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp))</step>
+            </event-handling-block>
+        </event>
+          
+         
+   
+    </page>
+   <!-- InM DeLink Your Phone Jatin Ends -->
+   
+   
+   
+    <!-- InM Krapayments Starts --> 
+    <page name='InM_KraPaymentsPage'>
+        <event name='Init' start_tran_flag='Y'>
+            <doc>This is invoked for InitPage of KraPayments</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_KRA_PAY_INIT)</step>
+                <step>EI::OnSuccess=(InMKraPaymentsInit_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+               <event name='Continue' start_tran_flag='N'>
+            <doc>This is invoked for continue for KraPayments</doc>
+            <event-handling-block>
+                              <step>EL::IF(UserType=="1")</step> 
+                <step>EI::HIFRequestID=(INM_KRA_PAY_CONTINUE)</step>
+                <step>EI::OnSuccess=(InMKraPaymentsContinue_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+                 <step>EL::ELSEIF(UserType=="2")</step> 
+                   <step>EI::HIFRequestID=(CORP_INM_KRA_PAY_CONTINUE)</step>
+                  <step>EI::OnSuccess=(InMKraPaymentsContinue_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+
+        <event name='Submit' start_tran_flag='N'>
+            <doc>This is invoked for KraPayments Auth </doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_KRA_PAY_SUBMIT)</step>
+                <step>EI::OnSuccess=(InMKraPaymentsSubmit_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+	 <event name='History' start_tran_flag='N'>
+            <doc>This is invoked for KraPayments History</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_KRA_PAY_HIS)</step>
+                <step>EI::OnSuccess=(InMKraPaymentsHistory_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        
+       
+    </page>
+  <!-- InM Krapayments Ends -->
+  <page name="InMPLLinkPhoneInitPage">
+		<event name="InitReq" start_tran_flag="Y" menu_ids="BASIC">
+			<doc>Page1 is displayed for 1st time</doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(INM_PL_LINKPHONE_INIT)</step>
+				<step>EI::OnSuccess=(InMPLLinkPhoneInitPage_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			</event-handling-block>
+		</event>
+		<event name="InitChangeReq" start_tran_flag="Y" menu_ids="BASIC">
+			<doc>Page1 is displayed for 1st time</doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(INM_PL_LINKPHONE_INIT_CHANGE)</step>
+				<step>EI::OnSuccess=(InMPLLinkPhoneInitPage_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			</event-handling-block>
+		</event>
+		<event name="ContinueReq" start_tran_flag="N" menu_ids="BASIC">
+			<doc>Page1 is displayed for 1st time</doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(INM_PL_LINKPHONE_CONTINUE)</step>
+				<step>EI::OnSuccess=(InMPLLinkPhoneContinuePage_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			</event-handling-block>
+		</event>
+		<event name="SubmitReq" start_tran_flag="N" menu_ids="BASIC">
+			<doc>Page1 is displayed for 1st time</doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(INM_PL_LINKPHONE_SUBMIT)</step>
+				<step>EI::OnSuccess=(InMPLLinkPhoneSubmitPage_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="InMPLSetPrimaryAccountInitPage">
+		<event name="InitReq" start_tran_flag="Y" menu_ids="BASIC">
+			<doc>Page1 is displayed for 1st time</doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(INM_PL_SETPRIMARYACCOUNT_INIT)</step>
+				<step>EI::OnSuccess=(InMPLSetPrimaryAccountInitPage_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			</event-handling-block>
+		</event>
+		<event name="ContinueReq" start_tran_flag="N" menu_ids="BASIC">
+			<doc>Page1 is displayed for 1st time</doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(INM_PL_SETPRIMARYACCOUNT_CONTINUE)</step>
+				<step>EI::OnSuccess=(InMPLSetPrimaryAccountContinuePage_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			</event-handling-block>
+		</event>
+		<event name="SubmitReq" start_tran_flag="N" menu_ids="BASIC">
+			<doc>Page1 is displayed for 1st time</doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(INM_PL_SETPRIMARYACCOUNT_SUBMIT)</step>
+				<step>EI::OnSuccess=(InMPLSetPrimaryAccountSubmitPage_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			</event-handling-block>
+		</event>
+	</page>
+  	<!-- Pawan changes for Mobile Money : start -->
+  <page name="InMMtoMobileInitPage">
+		<event name="InitReq" start_tran_flag="Y" menu_ids="BASIC">
+			<doc>Page1 is displayed for 1st time</doc>
+			<event-handling-block>
+			    <step>EL::IF(BANK_ID=="KE")</step>
+				<step>EI::HIFRequestID=(INM_MM_TOMOBILE_INIT_KE)</step>
+				<step>EI::OnSuccess=(InMMtoMobileInitPage_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+				<step>EL::ELSE()</step>
+				<step>EI::HIFRequestID=(INM_MM_TOMOBILE_INIT)</step>
+				<step>EI::OnSuccess=(InMMtoMobileInitPage_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			</event-handling-block>
+		</event>
+		<event name="ContinueReq" start_tran_flag="N" menu_ids="BASIC">
+			<doc>Page1 is displayed for 1st time</doc>
+			<event-handling-block>
+				<step>EL::IF(UserType=="2")</step> 
+			                  <step>EI::HIFRequestID=(CORP_INM_MM_TOMOBILE_CONTINUE)</step>
+			                  <step>EI::OnSuccess=(InMMtoMobileContinuePage_JSON.jsp)</step>
+			                  <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			                   <step>EL::ELSEIF(UserType=="1")</step> 
+			                  <step>EI::HIFRequestID=(INM_MM_TOMOBILE_CONTINUE)</step>
+			                  <step>EI::OnSuccess=(InMMtoMobileContinuePage_JSON.jsp)</step>
+	                		<step>EI::OnFailure=(Android_Error_JSON.jsp)</step> 
+			</event-handling-block>
+		</event>
+		<event name="SubmitReq" start_tran_flag="N" menu_ids="BASIC">
+			<doc>Page1 is displayed for 1st time</doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(INM_MM_TOMOBILE_SUBMIT)</step>
+				<step>EI::OnSuccess=(InMMtoMobileSubmitPage_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="InMMtoBankInitPage">
+		<event name="InitReq" start_tran_flag="Y" menu_ids="BASIC">
+			<doc>Page1 is displayed for 1st time</doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(INM_MM_TOBANK_INIT)</step>
+				<step>EI::OnSuccess=(InMMtoBankInitPage_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			</event-handling-block>
+		</event>
+		<event name="ContinueReq" start_tran_flag="N" menu_ids="BASIC">
+			<doc>Page1 is displayed for 1st time</doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(INM_MM_TOBANK_CONTINUE)</step>
+				<step>EI::OnSuccess=(InMMtoBankContinuePage_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			</event-handling-block>
+		</event>
+		<event name="SubmitReq" start_tran_flag="N" menu_ids="BASIC">
+			<doc>Page1 is displayed for 1st time</doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(INM_MM_TOBANK_SUBMIT)</step>
+				<step>EI::OnSuccess=(InMMtoBankSubmitPage_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="InMMtoPayInitPage">
+		<event name="InitReq" start_tran_flag="Y" menu_ids="BASIC">
+			<doc>Page1 is displayed for 1st time</doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(INM_MM_TOPAY_INIT)</step>
+				<step>EI::OnSuccess=(InMMtoPayInitPage_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			</event-handling-block>
+		</event>
+		<event name="ContinueReq" start_tran_flag="N" menu_ids="BASIC">
+			<doc>Page1 is displayed for 1st time</doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(INM_MM_TOPAY_CONTINUE)</step>
+				<step>EI::OnSuccess=(InMMtoPayContinuePage_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			</event-handling-block>
+		</event>
+		<event name="SubmitReq" start_tran_flag="N" menu_ids="BASIC">
+			<doc>Page1 is displayed for 1st time</doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(INM_MM_TOPAY_SUBMIT)</step>
+				<step>EI::OnSuccess=(InMMtoPaySubmitPage_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			</event-handling-block>
+		</event>
+		<event name="SearchReq" start_tran_flag="N" menu_ids="BASIC">
+			<doc>Page1 is displayed for 1st time</doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(INM_MM_TOPAY_SEARCH)</step>
+				<step>EI::OnSuccess=(InMMtoPaySearchPage_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="InMMtoAgentInitPage">
+		<event name="InitReq" start_tran_flag="Y" menu_ids="BASIC">
+			<doc>Page1 is displayed for 1st time</doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(INM_MM_TOAGENT_INIT)</step>
+				<step>EI::OnSuccess=(InMMtoAgentInitPage_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			</event-handling-block>
+		</event>
+		<event name="ContinueReq" start_tran_flag="N" menu_ids="BASIC">
+			<doc>Page1 is displayed for 1st time</doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(INM_MM_TOAGENT_CONTINUE)</step>
+				<step>EI::OnSuccess=(InMMtoAgentContinuePage_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			</event-handling-block>
+		</event>
+		<event name="SubmitReq" start_tran_flag="N" menu_ids="BASIC">
+			<doc>Page1 is displayed for 1st time</doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(INM_MM_TOAGENT_SUBMIT)</step>
+				<step>EI::OnSuccess=(InMMtoAgentSubmitPage_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			</event-handling-block>
+		</event>
+		<event name="SearchReq" start_tran_flag="N" menu_ids="BASIC">
+			<doc>Page1 is displayed for 1st time</doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(INM_MM_TOAGENT_SEARCH)</step>
+				<step>EI::OnSuccess=(InMMtoAgentSearchPage_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<!-- Pawan changes: end -->
+   <!-- InM View Mobile Money Beneficiary List Jatin Starts -->
+	    <page name='InMMobMnyViewBenfListPage'>
+	        <event name='Init' start_tran_flag='Y'>
+	            <doc>This is invoked for Viewing Beneficiary List</doc>
+	            <event-handling-block>
+	                <step>EI::HIFRequestID=(INM_MBMY_VIEW_BENLIST_INIT)</step>
+	                <step>EI::OnSuccess=(InMMobMnyViewBeneficiaryList_JSON.jsp)</step>
+	                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+	            </event-handling-block>
+	        </event>
+	    
+	        <event name='DelBenfRq' start_tran_flag='N' menu_ids='RMANCP,CMANCP'>
+	            <doc>This is invoked on clicking Delete Beneficiary button</doc>
+	            <event-handling-block>
+	                      	<step>EL::IF(UserType=="2")</step> 
+			                  <step>EI::HIFRequestID=(DeleteBenf_RULE)</step>
+			                  <step>EI::OnSuccess=(DeleteBeneficiaryPreview_JSON.jsp)</step>
+			                  <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			                   <step>EL::ELSEIF(UserType=="1")</step> 
+			                  <step>EI::HIFRequestID=(DeleteBenf)</step>
+			                  <step>EI::OnSuccess=(DeleteBeneficiaryPreview_JSON.jsp)</step>
+	                		<step>EI::OnFailure=(Android_Error_JSON.jsp)</step> 
+	            </event-handling-block>
+	        </event>
+	         <event name='TransRq' start_tran_flag='N' menu_ids='RMANCP,CMANCP,RVSTXN,CVSTXN,RVRTXN,CVRTXN,RVCTXN,CVCTXN,RVITXN,CVITXN'>
+	            <doc>
+						This is invoked on clicking Submit button
+					</doc>
+	            <event-handling-block>
+	                <step>EI::HIFRequestID=(SUBMIT_DELBENF)</step>
+	                <step>EI::OnSuccess=(SuccessDelBenf_JSON.jsp)</step>
+	                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+	            </event-handling-block>
+	        </event>   
+	   	    </page>
+    <!-- InM View Mobile Money Beneficiary List Jatin Ends -->
+    
+   <!-- InM Mobile Money Add Frequent Numbers  Jatin Starts -->
+	      <page name='InMMobMnyAddFreqNumPage'>
+	        <event name='Init' start_tran_flag='Y'>
+	            <doc>This is invoked for Adding Frequency Numbers</doc>
+	            <event-handling-block>
+	                <step>EI::HIFRequestID=(INM_MBMY_ADDFREQNUM_INIT)</step>
+	                <step>EI::OnSuccess=(InMMobMnyAddFreqNumInit_JSON.jsp)</step>
+	                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+	            </event-handling-block>
+	        </event>
+	       
+	        <event name='Continue' start_tran_flag='N'>
+	            <doc>This is invoked for Adding Frequency Numbers</doc>
+	            <event-handling-block>
+	                <step>EL::IF(UserType=="1")</step> 
+	                <step>EI::HIFRequestID=(INM_MBMY_ADDFREQNUM_CONTINUE)</step>
+	                <step>EI::OnSuccess=(InMMobMnyAddFreqNumContinue_JSON.jsp)</step>
+	                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+	                <step>EL::ELSEIF(UserType=="2")</step>
+	                <step>EI::HIFRequestID=(CORP_INM_MBMY_ADDFREQNUM_CONTINUE)</step>
+	                <step>EI::OnSuccess=(InMMobMnyAddFreqNumContinue_JSON.jsp)</step>
+	                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+	            </event-handling-block>
+	        </event>
+	        
+	        <event name='Submit' start_tran_flag='N'>
+	            <doc>This is invoked for Adding Frequency Numbers</doc>
+	            <event-handling-block>
+	                <step>EI::HIFRequestID=(INM_MBMY_ADDFREQNUM_SUBMIT)</step>
+	                <step>EI::OnSuccess=(InMMobMnyAddFreqNumSuccess_JSON.jsp)</step>
+	                <step>EI::OnFailure=(Android_Error_JSON.jsp))</step>
+	            </event-handling-block>
+	        </event>
+	        </page>
+    <!-- InM Mobile Money Add Frequent Numbers  Jatin Ends -->
+	 <!-- InM Mobile Topup Jatin Starts -->
+    <page name="Android_MobileRecharge">
+				<doc>Description of the Page</doc>
+				<event name="continueRecharge" start_tran_flag="N" menu_ids="BASIC">
+					<doc></doc>
+					<event-handling-block>
+						<step>EI::HIFRequestID=(REQ_MOBILERECHARGE)</step>
+						  <step>EI::OnSuccess=(InMMobRechargeConfSreen_JSON.jsp)</step>
+		               	<step>EI::OnFailure=(Android_Error_JSON.jsp)</step> 
+					</event-handling-block>
+				</event>
+				<event name="Default" start_tran_flag="N" menu_ids="BASIC">
+					<doc></doc>
+					<event-handling-block>
+						<step>EI::HIFRequestID=(REQ_SERVICE_PROVIDER_DETAILS)</step>
+						<step>EI::OnSuccess=(Android_MobileRechargeHome_JSON.jsp)</step>
+						<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+					</event-handling-block>
+				</event>
+				<event name="LogOut" start_tran_flag="N" menu_ids="BASIC">
+						<doc></doc>
+						<event-handling-block>
+							<step>EI::HIFRequestID=(LOGOUT_CONFIRM)</step>
+						</event-handling-block>
+					</event> 
+			</page>
+    
+    
+    <!-- InM Mobile Topup Jatin Ends -->
+	<!-- offers link: Pawan -->
+    <page name="InMProfilePicLoad">
+		<doc>Continue Login post switch context</doc>
+        <event name="download" start_tran_flag="N" menu_ids="BASIC">
+            <doc></doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_PROFILE_PIC_LOAD)</step>
+                <step>EI::OnSuccess=(InM_ProfilePic_JSON.jsp)</step>
+				<step>EI::OnFailure=(InM_ProfilePic_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        <event name="upload" start_tran_flag="N" menu_ids="BASIC">
+            <doc></doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(PROFILE_PIC_UPLOAD)</step>
+                <step>EI::OnSuccess=(ProfilePicUploadSuccess_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+	</page>
+  
+	<!-- PI-1.1 : customer details pre-population START -->
+     <page name="preferredAddress">
+        <doc>To obtain preferred Address</doc>
+        <event name="Default" start_tran_flag="N" menu_ids="BASIC">
+        <doc>This can be invoked when we need to show user preferred Address</doc>
+        <event-handling-block>
+           <step>EL::IF(UserType=="1")</step>
+            <step>EI::HIFRequestID=(INM_PREFERRED_ADDRESS)</step>
+            <step>EI::OnSuccess=(preferredAddress_JSON.jsp)</step>
+            <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+             <step>EL::IF(UserType=="2")</step>  
+             <step>EI::HIFRequestID=(CORP_ADDRESS_FETCH)</step>
+            <step>EI::OnSuccess=(preferredAddress_JSON.jsp)</step>
+            <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+        </event-handling-block>
+        </event>
+     </page>
+     <!-- PI-1.1 : customer details pre-population END -->
+       <!-- open savers : pawan  -->
+     <page name='SaversOperativeAccountOpening_Confirm'>
+   
+         <event name="InMSaversOPSubmitToHost" start_tran_flag="N" menu_ids="RSREQ,CSREQ">
+            <doc/>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_SAVERS_OA_OPEN_SUBMIT_HOST)</step>
+                <step>EI::OnSuccess=(InMOperativeAccountOpening_Success_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+    </page>
+    <!-- open savers : pawan : end -->
+	
+	
+	<!-- InM Added for InM Send To Card Starts -->
+  <page name="InMPLtoCardPage">
+		<event name="InitReq" start_tran_flag="Y" menu_ids="BASIC">
+			<doc>Page1 is displayed for 1st time</doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(INMPLTOCARD_INIT)</step>
+				<step>EI::OnSuccess=(InMPLtoCardInitPage_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			</event-handling-block>
+		</event>
+		<event name="ContinueReq" start_tran_flag="N" menu_ids="BASIC">
+			<doc>Page1 is displayed for 1st time</doc>
+			<event-handling-block>
+			    
+	                      	<step>EL::IF(UserType=="2")</step> 
+			                  <step>EI::HIFRequestID=(INMPLTOCARD_CONTINUE_RULE)</step>
+			                  <step>EI::OnSuccess=(InMPLtoCardContinuePage_JSON.jsp)</step>
+			                  <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			                   <step>EL::ELSEIF(UserType=="1")</step> 
+			                  <step>EI::HIFRequestID=(INMPLTOCARD_CONTINUE)</step>
+			                  <step>EI::OnSuccess=(InMPLtoCardContinuePage_JSON.jsp)</step>
+	                		<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			</event-handling-block>
+		</event>
+		<event name="SubmitReq" start_tran_flag="N" menu_ids="BASIC">
+			<doc>Page1 is displayed for 1st time</doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(INMPLTOCARD_SUBMIT)</step>
+				<step>EI::OnSuccess=(InMPLtoCardSubmitPage_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			</event-handling-block>
+		</event>
+	</page>
+  <page name="InMPLtoBankPage">
+		<event name="ContinueReq" start_tran_flag="N" menu_ids="BASIC">
+			<doc>Page1 is displayed for 1st time</doc>
+			<event-handling-block>
+			    
+	                      	<step>EL::IF(UserType=="2")</step>  
+				<step>EI::HIFRequestID=(INMPLTOBANK_CONTINUE_RULE)</step>
+				<step>EI::OnSuccess=(InMPLtoBankContinuePage_JSON.jsp)</step>
+			                  <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			                   <step>EL::ELSEIF(UserType=="1")</step> 
+				<step>EI::HIFRequestID=(INMPLTOBANK_CONTINUE)</step>
+				<step>EI::OnSuccess=(InMPLtoBankContinuePage_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			</event-handling-block>
+		</event>
+		<event name="SubmitReq" start_tran_flag="N" menu_ids="BASIC">
+			<doc>Page1 is displayed for 1st time</doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(INMPLTOBANK_SUBMIT)</step>
+				<step>EI::OnSuccess=(InMPLtoBankSubmitPage_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			</event-handling-block>
+		</event>
+	</page>
+   <!-- InM Added for InM Send To Card Ends -->
+   
+   <!-- InM Change USSD Pin  Starts:Swathy --> 
+    <page name='InM_ChangeUSSDTxnPinPage'>
+        <event name='Default' start_tran_flag='Y'>
+            <doc>This is invoked on clicking Update button</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_CHGE_USSD_TXN_PIN)</step>
+            </event-handling-block>
+        </event>
+        <event name='Ussdpin' start_tran_flag='Y'>
+            <doc>This is invoked on clicking Update button</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_CHGE_USSD_PIN)</step>
+                <step>EI::OnSuccess=(InMChangeUSSDpinChannelG_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        
+    </page>
+  <!-- InM Change USSD Pin Swathy Ends -->
+	
+    <!-- InM Pesalink Send money to phone : start --> 
+    <page name='InMPLGetbankdetailsByPhone'>
+        <event name='Default' start_tran_flag='N' menu_ids="BASIC">
+            <doc>This is invoked for Fetch Page of Pesalink Send money to phone </doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_PL_GET_BANKDETAILS_BY_PHONE)</step>
+                <step>EI::OnSuccess=(InMPL_GetbankdetailsByPhone_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        <event name="ContinueReq" start_tran_flag="N" menu_ids="BASIC">
+			<doc>Page1 is displayed for 1st time</doc>
+			<event-handling-block>
+	                      	<step>EL::IF(UserType=="2")</step>  
+				<step>EI::HIFRequestID=(INMPLTOPHONE_CONTINUE_RULE)</step>
+				<step>EI::OnSuccess=(InMPLtoPhoneContinuePage_JSON.jsp)</step>
+			                  <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			                   <step>EL::ELSEIF(UserType=="1")</step>
+				<step>EI::HIFRequestID=(INMPLTOPHONE_CONTINUE)</step>
+				<step>EI::OnSuccess=(InMPLtoPhoneContinuePage_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			</event-handling-block>
+		</event>
+		<event name="SubmitReq" start_tran_flag="N" menu_ids="BASIC">
+			<doc>Page1 is displayed for 1st time</doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(INMPLTOPHONE_SUBMIT)</step>
+				<step>EI::OnSuccess=(InMPLtoPhoneSubmitPage_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			</event-handling-block>
+		</event>
+    </page>
+    
+     <page name='InMGetAgentDetailsServicePage'>
+	        <event name='Init' start_tran_flag='N'>
+	            <doc>This is invoked to get the Agent details</doc>
+	            <event-handling-block>
+	                <step>EI::HIFRequestID=(INM_GET_AGENT_DETAILS)</step>
+	                <step>EI::OnSuccess=(InMGetAgentDetails_JSON.jsp)</step>
+	                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+	            </event-handling-block>
+	        </event>
+	   </page>     
+  <!-- InM Pesalink Send money to phone : end -->
+  	<!-- InM Mobile Money Edit/Delete Beneficiary Swathy Starts -->
+	      <page name='InMMobMoneyEditBenePage'>
+	        <event name='Init' start_tran_flag='N'>
+	            <doc>This is invoked for DisPlaying Beneficiary Page</doc>
+	            <event-handling-block>
+	                <step>EI::HIFRequestID=(INM_MBMY_BENF_LIST)</step>
+	                <step>EI::OnSuccess=(InMMobMnyBeneficiaryList_JSON.jsp)</step>
+	                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+	            </event-handling-block>
+	        </event>
+	       
+	        <event name='EditInit' start_tran_flag='N'>
+	            <doc>This is invoked Moving to edit  Beneficiary Page</doc>
+	            <event-handling-block>
+	                <step>EI::HIFRequestID=(NOHOST)</step>
+	                <step>EI::OnSuccess=(InMMobMoneyEditBeneficiaryInit_JSON.jsp)</step>
+	                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+	            </event-handling-block>
+	        </event>
+	        
+	        <event name='Continue' start_tran_flag='N'>
+	            <doc>This is invoked for Adding Frequency Numbers</doc>
+	            <event-handling-block>
+	                <step>EI::HIFRequestID=(INM_MBMY_BENF_EDIT_CONTINUE)</step>
+	                <step>EI::OnSuccess=(InMMobMoneyEditBeneficiaryContinue_JSON.jsp)</step>
+	                <step>EI::OnFailure=(Android_Error_JSON.jsp))</step>
+	            </event-handling-block>
+	        </event>
+	        <event name='Submit' start_tran_flag='N'>
+	            <doc>This is invoked for Adding Frequency Numbers</doc>
+	            <event-handling-block>
+	                <step>EI::HIFRequestID=(INM_MBMY_BENF_EDIT_SUBMIT)</step>
+	                <step>EI::OnSuccess=(InMMobMoneyEditBeneficiarySubmit_JSON.jsp)</step>
+	                <step>EI::OnFailure=(Android_Error_JSON.jsp))</step>
+	            </event-handling-block>
+	        </event>
+	        
+	        <event name='DelContinue' start_tran_flag='N'>
+	            <doc>This is invoked for Adding Frequency Numbers</doc>
+	            <event-handling-block>
+	                <step>EI::HIFRequestID=(INM_MBMY_BENF_DEL_CONTINUE)</step>
+	                <step>EI::OnSuccess=(InMMobMoneyDeleteBeneficiaryContinue_JSON.jsp)</step>
+	                <step>EI::OnFailure=(Android_Error_JSON.jsp))</step>
+	            </event-handling-block>
+	        </event>
+	        <event name='DelSubmit' start_tran_flag='N'>
+	            <doc>This is invoked for Adding Frequency Numbers</doc>
+	            <event-handling-block>
+	                <step>EI::HIFRequestID=(INM_MBMY_BENF_DEL_SUBMIT)</step>
+	                <step>EI::OnSuccess=(InMMobMoneyDeleteBeneficiarySubmit_JSON.jsp)</step>
+	                <step>EI::OnFailure=(Android_Error_JSON.jsp))</step>
+	            </event-handling-block>
+	        </event>
+	        </page>
+    <!-- InM InM Mobile Money Edit/Delete Beneficiary  Swathy Ends -->	
+	
+	 <page name='InMRTGAndroid_Initiate_Recurring_BeneficiaryTransfer_PreviewConfirmation'>
+        <doc>Initiate beneficiary transfer - Submit after transaction password</doc>
+        <event name='TransRq' start_tran_flag='N' menu_ids='RINFT,CINFT'>
+            <doc>User clicks on submit with transaction password</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(InMRTGANDROID_INITIATE_RECURRING_BENEFICIARY_TRANSFER_SUBMIT)</step>
+                <step>EI::OnSuccess=(InMRTGAndroid_Initiate_Recurring_BeneficiaryTransfer_Success_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        <event name='Default' start_tran_flag='N'  menu_ids='RINFT,CINFT'>
+            <doc>This is invoked on clicking of generate OTP Button.</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(GEN_SMS_OTP)</step>
+                <step>EI::OnSuccess=(Android_Initiate_Recurring_BeneficiaryTransfer_PreviewConfirmation.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+    </page>
+	
+    
+	    
+	       <!-- InM  Mobile Money Fetch Beneficiaries  Jatin  Starts -->	
+	     <page name='InMMtoMobileGetTranBenfPage'>
+        <doc>Initiate beneficiary transfer - Submit after transaction password</doc>
+        <event name='InitInfo' start_tran_flag='N' menu_ids='RINFT,CINFT'>
+            <doc>User clicks on submit with transaction password</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_MM_TOMOBILE_GET_TRANSACTIONBENF)</step>
+                <step>EI::OnSuccess=(InMMtoMobileTransactionTypePage_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+      
+    </page>
+	       <!-- InM  Mobile Money Fetch Beneficiaries  Jatin Ends -->
+	        <!-- InM MobileMoney Swathy Starts -->
+    <page name="InM_MobileMoney">
+				<doc>Description of the Page</doc>
+				<event name='History' start_tran_flag='N'>
+            <doc>This is invoked for TopupHistory</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_MOB_MONEY_HIS)</step>
+                <step>EI::OnSuccess=(InMMobileMobileHistory_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+			</page>
+    
+    
+    <!-- InM MobileMoney Swathy Ends -->	
+<!-- pawan: changes for self register set ussd pin -->
+  
+				<page name="InM_Android_SelfEnrollmentSetPwd">
+			<doc></doc>
+			<event name="__AUTHENTICATE__" start_tran_flag="N" menu_ids="BASIC">
+				<doc></doc>
+				<event-handling-block>
+					<step>EI::HIFRequestID=(INM_SELF_ENROLLMENT_SET_PWD)</step>
+					<step>EI::OnSuccess=(Android_SelfEnrollmentChannelSelection_JSON.jsp)</step>
+					<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+				</event-handling-block>
+			</event>
+			<event name="__MPIN__" start_tran_flag="N" menu_ids="BASIC">
+				<doc></doc>
+				<event-handling-block>
+					<step>EI::HIFRequestID=(INM_SELF_ENROLLMENT_SET_PWD)</step>
+					<step>EI::OnSuccess=(Android_InquireRegistrationStatusOTP.jsp)</step>					
+					<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+				</event-handling-block>
+			</event>
+		</page>
+		
+  		<!-- pawan: changes for self register set ussd pin end -->
+		 <!-- InM CBK Payments Starts :Swathy --> 
+    <page name='InM_CBKPayementsPage'>
+        <event name='Init' start_tran_flag='Y'>
+            <doc>This is invoked for InitPage of CBKPayments</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_CBK_PAYMENTS_INIT)</step>
+                <step>EI::OnSuccess=(InM_CBKPaymentsInit_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        <event name='Continue' start_tran_flag='N'>
+            <doc>This is invoked for continue for CBKPayments</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_CBK_PAYMENTS_CONTINUE)</step>
+                <step>EI::OnSuccess=(InM_CBKPaymentsContinue_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        <event name='Submit' start_tran_flag='N'>
+            <doc>This is invoked for KraPayments Auth </doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_CBK_PAYMENTS_SUBMIT)</step>
+                <step>EI::OnSuccess=(InM_CBKPaymentsSubmit_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        
+        
+       
+    </page>
+  <!-- InM CBK Payments Ends : Swathy -->	    
+    <!-- pawan: changes for forgot password -->
+    <page name="InM_Android_ForgotPwd">
+					<doc></doc>
+					<event name="InM_SubmitCard" start_tran_flag="N" menu_ids="BASIC">
+						<doc></doc>
+						<event-handling-block>
+							<step>EI::HIFRequestID=(INM_ANDROID_FRGT_PWD_OTPMSG)</step>
+							<step>EI::OnSuccess=(Android_FrgtPwdOtpMsg_JSON.jsp)</step>
+							<step>EI::OnFailure=(InMAndroid_Error_JSON.jsp)</step>
+						</event-handling-block>
+					</event>
+	</page>
+	<!-- pawan: changes for forgot password : end -->
+	
+
+	
+	<!-- pawan: forgot password flow: changes to handle login request sending back ebanking form id from response -->
+	<page name="Android_SelfEnrollmentOfflineDetails">
+                     <doc></doc>
+                     <event name="__AUTHENTICATE__" start_tran_flag="Y" menu_ids="BASIC">
+                           <doc></doc>
+                           <event-handling-block>
+                                  <step>EI::HIFRequestID=(SELF_ENROLLMENT_VIRTUAL_USER_AUTH)</step>
+                                  <step>EI::OnSuccess=(InM_Android_SelfEnrollmentDetails_JSON.jsp)</step>
+                                  <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+                           </event-handling-block>
+                     </event>
+              </page>
+     <!-- pawan: forgot password flow: changes to handle login request sending back ebanking form id from response :End -->	
+	 
+	     <!-- InM UnBlock Debit card Starts :Swathy --> 
+    <page name='InM_UnBlockDebitCardAccounts'>
+        <event name='Init' start_tran_flag='Y'>
+            <doc>This is invoked for InitPage of UnblockDebitcard Page</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_UNBLCK_DC_INIT)</step>
+                <step>EI::OnSuccess=(InMUnBlockDebitCardInit_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        <event name='Fetch' start_tran_flag='N'>
+            <doc>This is invoked for fetch debitcards</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_UNBLCK_DC_FETCH)</step>
+                <step>EI::OnSuccess=(InMUnBlockDebitCardFetch_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        <event name='continue' start_tran_flag='N'>
+            <doc>This is invoked for UnblockdebitCard Auth </doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_UNBLCK_DC_CONTINUE)</step>
+                <step>EI::OnSuccess=(InMUnBlockDebitCardContinue_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        <event name='Submit' start_tran_flag='N'>
+            <doc>This is invoked for UnblockdebitCard Success </doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_UNBLCK_DC_SUBMIT)</step>
+                <step>EI::OnSuccess=(InMUnBlockDebitCardSubmit_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        
+        
+       
+    </page>
+  <!-- InM UnBlock DebitCard  Ends : Swathy -->
+  <!-- InM Block Debit card Starts :Swathy --> 
+    <page name='InM_BlockDebitCardAccounts'>
+        <event name='Init' start_tran_flag='Y'>
+            <doc>This is invoked for InitPage of blockDebitcard Page</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_BLCK_DC_INIT)</step>
+                <step>EI::OnSuccess=(InMBlockDebitCardInit_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        <event name='Fetch' start_tran_flag='N'>
+            <doc>This is invoked for fetch debitcards</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_BLCK_DC_FETCH)</step>
+                <step>EI::OnSuccess=(InMBlockDebitCardFetch_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        <event name='continue' start_tran_flag='N'>
+            <doc>This is invoked for blockdebitCard Auth </doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_BLCK_DC_CONTINUE)</step>
+                <step>EI::OnSuccess=(InMBlockDebitCardContinue_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        <event name='Submit' start_tran_flag='N'>
+            <doc>This is invoked for UnblockdebitCard Success </doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_BLCK_DC_SUBMIT)</step>
+                <step>EI::OnSuccess=(InMBlockDebitCardSubmit_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        
+        
+       
+    </page>
+  <!-- InM Block DebitCard  Ends : Swathy -->
+  
+  <!-- InM Apply new DC Starts :Swathy --> 
+    <page name='InM_ApplyDebitCardAccounts'>
+        <event name='Init' start_tran_flag='Y'>
+            <doc>This is invoked for InitPage of Apply New DC Page</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_APPLY_DC_INIT)</step>
+                <step>EI::OnSuccess=(InMApplyDebitCardAccounts_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        <event name='continue' start_tran_flag='N'>
+            <doc>This is invoked for Apply new DC Auth </doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_APPLY_DC_CONTINUE)</step>
+                <step>EI::OnSuccess=(InMApplyDebitCardPreviewConf_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        <event name='Submit' start_tran_flag='N'>
+            <doc>This is invoked for Apply new DC Success </doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_APPLY_DC_SUBMIT)</step>
+                <step>EI::OnSuccess=(InMApplyDebitCardSuccess_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        
+        
+       
+    </page>
+  <!-- InM Apply new DC  Ends : Swathy -->
+  
+  <!-- InM Activate DC Starts :Swathy --> 
+    <page name='InM_ActivateDebitCardLoadAccnts'>
+        <event name='Init' start_tran_flag='Y'>
+            <doc>This is invoked for InitPage of Apply New DC Page</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_ACTIVATEDEBITCARD_INIT)</step>
+                <step>EI::OnSuccess=(InMActivateDebitCardLoadAccnts_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        <event name='Fetch' start_tran_flag='N'>
+            <doc>This is invoked for Apply new DC Auth </doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_ACTIVATEDEBITCARD_FETCH)</step>
+                <step>EI::OnSuccess=(InMActivateDebitCardSelect_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        <event name='Continue' start_tran_flag='N'>
+            <doc>This is invoked for Apply new DC Auth </doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_ACTIVATEDEBITCARD_CONTINUE)</step>
+                <step>EI::OnSuccess=(InMActivateDebitCardConf_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        <event name='Submit' start_tran_flag='N'>
+            <doc>This is invoked for Apply new DC Success </doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_ACTIVATEDEBITCARD_SUBMIT)</step>
+                <step>EI::OnSuccess=(InMActivateDebitCardSuccess_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        
+        
+       
+    </page>
+  <!-- InM Activate DC  Ends : Swathy -->
+  
+  <!-- InM Replace DC Starts :Swathy --> 
+    <page name='InM_CancelDebitCardLoadAccts'>
+        <event name='Init' start_tran_flag='Y'>
+            <doc>This is invoked for InitPage of Replace DC Page</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_REPLACE_DC_INIT)</step>
+                <step>EI::OnSuccess=(InMCancelDebitCardLoadAccts_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        <event name='Fetch' start_tran_flag='N'>
+            <doc>This is invoked for Replace Auth </doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_REPLACE_DC_FETCH)</step>
+                <step>EI::OnSuccess=(InMCancelDebitCardSelect_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        <event name='Continue' start_tran_flag='N'>
+            <doc>This is invoked for Replace Auth </doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_REPLACE_DC_CONTINUE)</step>
+                <step>EI::OnSuccess=(InMCancelDebitCardConf_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        <event name='Submit' start_tran_flag='N'>
+            <doc>This is invoked for Replace Success </doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_REPLACE_DC_SUBMIT)</step>
+                <step>EI::OnSuccess=(InMCancelDebitCardSuccess_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        
+        
+       
+    </page>
+  <!-- InM Replace DC  Ends : Swathy -->
+  
+  <!-- InM Change DC limit Starts :Swathy --> 
+    <page name='InM_ChangeDCLimitsLoadAccnts'>
+        <event name='Init' start_tran_flag='Y'>
+            <doc>This is invoked for InitPage of Replace DC Page</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_CHANGEDEBITCARDLIMITS_LOADACCNTS_INIT)</step>
+                <step>EI::OnSuccess=(InMChangeDCLimitsLoadAccnts_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        <event name='Fetch' start_tran_flag='N'>
+            <doc>This is invoked for Replace Auth </doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_CHANGEDEBITCARDLIMITS_LOADDEBITCARDS_FETCH)</step>
+                <step>EI::OnSuccess=(InMChangeDebitCardLimitsCardSelect_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        <event name='Continue' start_tran_flag='N'>
+            <doc>This is invoked for Replace Auth </doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_CHANGEDEBITCARDLIMITS_CONTINUE)</step>
+                <step>EI::OnSuccess=(InMChangeDebitCardLimitConf_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        <event name='Submit' start_tran_flag='N'>
+            <doc>This is invoked for Replace Success </doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_CHANGEDEBITCARDLIMITS_SUBMIT)</step>
+                <step>EI::OnSuccess=(InMChangeDebitCardLimitSuccess_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        
+        
+       
+    </page>
+  <!-- InM Change DC limit  Ends : Swathy -->
+  
+   <!-- InM MarklostCard Starts :Swathy --> 
+    <page name='InM_MarkLostDebitCardAccounts'>
+        <event name='Init' start_tran_flag='Y'>
+            <doc>This is invoked for InitPage of Replace DC Page</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_MARKLOST_DC_INIT)</step>
+                <step>EI::OnSuccess=(InMMarkLostDebitCardInit_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        <event name='Fetch' start_tran_flag='N'>
+            <doc>This is invoked for Replace Auth </doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_MARKLOST_DC_FETCH)</step>
+                <step>EI::OnSuccess=(InMMarkLostDebitCardFetch_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        <event name='Continue' start_tran_flag='N'>
+            <doc>This is invoked for Replace Auth </doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_MARKLOST_DC_CONTINUE)</step>
+                <step>EI::OnSuccess=(InMMarklostDebitCardContinue_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        <event name='Submit' start_tran_flag='N'>
+            <doc>This is invoked for Replace Success </doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_MARKLOST_DC_SUBMIT)</step>
+                <step>EI::OnSuccess=(InMMarklostDebitCardSubmit_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        
+        
+       
+    </page>
+  <!-- InM MarklostCardS  Ends : Swathy -->
+  
+    <!-- InM Replace credit card Starts :Swathy --> 
+    <page name='InM_ReplaceCreditCardAccounts'>
+        <event name='Init' start_tran_flag='Y'>
+            <doc>This is invoked for InitPage of Replace CC Page</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_REPLACE_CC_INIT)</step>
+                <step>EI::OnSuccess=(InMReplaceCreditCardInit_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        
+        <event name='Continue' start_tran_flag='N'>
+            <doc>This is invoked for Replace Auth </doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_REPLACE_CC_CONTINUE)</step>
+                <step>EI::OnSuccess=(InMReplaceCreditCardContinue_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        <event name='Submit' start_tran_flag='N'>
+            <doc>This is invoked for Replace Success </doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_REPLACE_CC_SUBMIT)</step>
+                <step>EI::OnSuccess=(InMReplaceCreditCardSubmit_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        
+        
+       
+    </page>
+  <!-- InM Replace credit card Ends : Swathy -->
+  
+  
+    <!-- InM Applycreditcard :Swathy --> 
+    <page name='InM_ApplycreditCardAccounts'>
+        <event name='Init' start_tran_flag='Y'>
+            <doc>This is invoked for InitPage of Apply CC Page</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_APPLY_CC_INIT)</step>
+                <step>EI::OnSuccess=(InMApplyCreditCard_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        <event name='Continue' start_tran_flag='N'>
+            <doc>This is invoked for ApplyCC Auth </doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_APPLY_CC_CONTINUE)</step>
+                <step>EI::OnSuccess=(InMApplyCreditCardConfirm_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        <event name='Submit' start_tran_flag='N'>
+            <doc>This is invoked for Apply CC Success </doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_APPLY_CC_SUBMIT)</step>
+                <step>EI::OnSuccess=(InMApplyCreditCardSuccess_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        
+        
+       
+    </page>
+  <!-- InM Apply Credit Card  Ends : Swathy -->
+  
+  
+    <!-- InM Unblock block credit card Starts :Swathy --> 
+    <page name='InM_UnblockblockCreditCardAccounts'>
+        <event name='Init' start_tran_flag='Y'>
+            <doc>This is invoked for InitPage of unblock DC Page</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_UNBLOCK_BLOCK_CC_INIT)</step>
+                <step>EI::OnSuccess=(InMUnblockBlockCreditCardInit_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        <event name='Fetch' start_tran_flag='N'>
+            <doc>This is invoked for Replace Auth </doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_UNBLOCK_BLOCK_FETCH)</step>
+                <step>EI::OnSuccess=(InMUnblockBlockCreditCardFetch_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        <event name='Continue' start_tran_flag='N'>
+            <doc>This is invoked for Replace Auth </doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_UNBLOCK_BLOCK_CC_CONTINUE)</step>
+                <step>EI::OnSuccess=(InMUnblockBlockCreditCardContinue_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        <event name='Submit' start_tran_flag='N'>
+            <doc>This is invoked for Replace Success </doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_UNBLOCK_BLOCK_CC_SUBMIT)</step>
+                <step>EI::OnSuccess=(InMUnblockBlockCreditCardSubmit_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        
+        
+       
+    </page>
+  <!-- InM Unblock block credit card Ends : Swathy -->
+  
+  
+    <!-- InM International Benf Starts : Jatin -->
+  	  <page name='InMInternational_BankDetails'>
+        <doc/>
+        <event name='ContinueRq' start_tran_flag='N' menu_ids='RMANCP,CMANCP'>
+            <doc/>
+            <event-handling-block>
+            	<step>EL::IF(UserType=="1")</step> 
+                <step>EI::HIFRequestID=(INM_ANDROID_ADD_OTRBENF_PREVIEW)</step>
+                <step>EI::OnSuccess=(Android_PreviewAddOtherBankBeneficiary_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            	<step>EL::ELSEIF(UserType=="2")</step>
+                <step>EI::HIFRequestID=(INM_ANDROID_ADD_OTRBENF_PREVIEW_RULE)</step>
+                <step>EI::OnSuccess=(Android_PreviewAddOtherBankBeneficiary_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+    </page>
+    
+	    <page name='InM_PreviewAddInternationalBankBeneficiary'>
+        <doc/>
+        <event name='SubmitRq' start_tran_flag='N' menu_ids='RMANCP,CMANCP'>
+            <doc/>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_ANDROID_ADD_OTRBENF_SUBMIT)</step>
+                <step>EI::OnSuccess=(Android_SuccessAddBeneficiary_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        <event name='Default' start_tran_flag='N'  menu_ids='RINFT,CINFT'>
+            <doc>This is invoked on clicking of generate OTP Button.</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(GEN_SMS_OTP)</step>
+                <step>EI::OnSuccess=(Android_PreviewAddOtherBankBeneficiary.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+    </page>
+  
+  <!-- InM International Benf Ends : Jatin -->
+  
+  <!-- InM Corporate pending approvals Starts -->
+  <page name="Android_MyApprovals_List">
+                <doc>Transfers Tab Page</doc>
+                <event name='Default' start_tran_flag='Y' menu_ids='CAPPQ'>
+                                <doc />
+                                <event-handling-block>
+									 <step>EL::IF(UserType=="1")</step>
+										<step>EI::HIFRequestID=(INM_ANDROID_RETRIEVE_FIN_TXN)</step>
+										<step>EI::OnSuccess=(InM_Android_MyApprovalsList_JSON.jsp)</step>
+										<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+									 <step>EL::IF(UserType=="2")</step>
+										<step>EI::HIFRequestID=(ANDROID_RETRIEVE_FIN_TXN)</step>
+										<step>EI::OnSuccess=(Android_MyApprovalsList_JSON.jsp)</step>
+										<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+                                </event-handling-block>
+                </event>
+                <event name='nonFin' start_tran_flag='Y' menu_ids='CAPPQ'>
+                                <doc />
+                                <event-handling-block>
+                                                <step>EI::HIFRequestID=(ANDROID_RETRIEVE_NONFIN_TXN)</step>
+                                                <step>EI::OnSuccess=(Android_MyApprovalsList_JSON.jsp)</step>
+                                                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+                                </event-handling-block>
+                </event>
+                <event name='srTxn' start_tran_flag='Y' menu_ids='CAPPQ'>
+                                <doc />
+                                <event-handling-block>
+                                                <step>EI::HIFRequestID=(ANDROID_RETRIEVE_SR_TXN)</step>
+                                                <step>EI::OnSuccess=(Android_MyApprovalsList_JSON.jsp)</step>
+                                                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+                                </event-handling-block>
+                </event>
+</page>
+
+<!-- InM Corporate pending approvals ends -->
+
+<!-- InM openoperativeaccounts : Swathy -->
+  <page name='InM_OperativeAccFetchPage'>
+        <event name='fetchcurrencylist' start_tran_flag='N'>
+            <doc>This is invoked for fetching currenct list</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_FETCH_CURRENCY_LIST)</step>
+                <step>EI::OnSuccess=(InMOpenOperativeaccountFetchcurrencyList_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        <event name='FetchMinimumamount' start_tran_flag='N'>
+            <doc>This is invoked fetching minimum amount </doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_FETCH_MIN_AMOUNT)</step>
+                <step>EI::OnSuccess=(InMOpenOperativeaccountamount_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        
+        
+       
+    </page>
+  <!-- InM Open operative accounts Ends : Swathy -->
+   <page name='USSD_UTILITYPACKAGE_LIST'>
+		<event name='Default' start_tran_flag='Y'>
+		                <doc>This is invoked while fetching package list for Utility Biller</doc>
+		                <event-handling-block>
+		                                <step>EI::HIFRequestID=(USSD_UTILITYPACKAGE_LIST)</step>
+		                </event-handling-block>
+		</event>
+	</page>
+		<page name='UTILITY_PMT_SUBMIT_RW'>
+				<event name='Default' start_tran_flag='Y'>
+				                <doc>This is invoked while Utility Payment submit</doc>
+				                <event-handling-block>
+				                    <step>EI::HIFRequestID=(UTILITY_PMT_SUBMIT_RW)</step>
+				                </event-handling-block>
+				</event>
+		</page>
+		
+		
+		 <page name='InMMtoPayBillInitPage'>
+        <doc>Initiate beneficiary transfer - scheduled and recurring</doc>
+        <event name='InitReq' start_tran_flag='Y' menu_ids='RINFT,CINFT'>
+            <doc>The link is invoked from Transactions Home page</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_MM_PAYBILL_INIT)</step>
+                <!--<step>EI::OnSuccess=(Android_InitiateBeneficiaryTransfer.jsp)</step>-->
+                <step>EI::OnSuccess=(InMMtoPayInitPage_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        
+         <event name='ContinueReq' start_tran_flag='N' menu_ids='RINFT,CINFT'>
+            <doc>The link is invoked during Continue Event</doc>
+            <event-handling-block>
+              
+                <step>EL::IF(UserType=="1")</step>
+					<step>EI::HIFRequestID=(INM_MM_PAYBILL_CONTINUE)</step>
+					<step>EI::OnSuccess=(InMMtoPayBillContinuePage_JSON.jsp)</step>
+					<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+					
+					 <step>EL::IF(UserType=="2")</step>
+					<step>EI::HIFRequestID=(CORP_INM_MM_PAYBILL_CONTINUE)</step>
+				<step>EI::OnSuccess=(InMMtoPayBillContinuePage_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+				
+            </event-handling-block>
+        </event>
+        
+         
+         
+         <event name='TransRq' start_tran_flag='N' menu_ids='BASIC'>
+            <doc>The link is invoked during Submit Event</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_MM_PAYBILL_SUBMIT)</step>
+                <step>EI::OnSuccess=(InMMPayBillSubmitPage_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+	
+      
+    </page>
+  <!-- InM reset debit card pin Starts :Swathy --> 
+    <page name='InM_ChangedebitcardpinPage'>
+        
+        <event name='Fetch' start_tran_flag='N'>
+            <doc>This is invoked for Replace Auth </doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_CHANGE_RESET_PIN_DC_FETCH)</step>
+                <step>EI::OnSuccess=(InMChangeDebitCardPinSelect_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        
+        
+        
+       
+    </page>
+  <!-- InM reset debit card pin Ends : Swathy -->
+  
+  <!--InM Recall txn starts: Vishal  -->
+  
+  <page name='InM_Android_TransactionRecallDetails'>
+        <event name='Default' start_tran_flag='N' menu_ids='CAPPQ'>
+            <doc/>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(ANDROID_TXNROLE_FETCH_RECALL)</step>
+                <step>EI::OnSuccess=(Android_TransactionDetails_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+    </page>
+    
+  <page name='Inm_Android_TxnRecall'>
+        
+        <event name='Default' start_tran_flag='N' menu_ids='CAPPQ'>
+            <doc/>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(FT_RECALL)</step>
+                <step>EI::OnSuccess=(TxnApproveRejectSuccess_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        
+        <event name='sendForRepair' start_tran_flag='N' menu_ids='CAPPQ'>
+            <doc/>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_UPDATE_NEXTAPPROVER)</step>
+                <step>EI::OnSuccess=(TxnApproveRejectSuccess_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+         <event name='Continue' start_tran_flag='N' menu_ids='CAPPQ'>
+            <doc/>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_CONTINUE_NEXTAPPROVER)</step>
+                <step>EI::OnSuccess=(Android_UpdateApproveCnf_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+    </page>
+    
+    <!--InM Recall txn Endss : Vishal  -->
+	<page name='EStatementCriteria'>
+            <doc>eStatements Page</doc>
+            <event name='Default' start_tran_flag='N' menu_ids='ROACT,COACT'>
+                <doc/>
+                <event-handling-block>
+                    <step>EI::HIFRequestID=(ESTATEMENTS_CRITERIA)</step>
+                    <step>EI::OnSuccess=(InM_EStatementCriteria_JSON.jsp)</step>
+                        <step>EI::OnFailure=(Android_Error_JSON.jsp))</step>
+                </event-handling-block>
+            </event>
+              <event name='eStatementSubmitRq' start_tran_flag='N' menu_ids='ROACT,COACT'>
+                <doc/>
+                <event-handling-block>
+                    <step>EI::HIFRequestID=(ESTATEMENTS_SUBMIT)</step>
+                    <step>EI::OnSuccess=(InM_EStatementDownload_JSON.jsp)</step>
+                        <step>EI::OnFailure=(Android_Error_JSON.jsp))</step>
+                </event-handling-block>
+            </event>
+    </page>
+        
+  	     <!-- InM UnBlock Prepaid card Starts : Pawan --> 
+    <page name='InM_UnBlockPrepaidCardAccounts'>
+        <event name='Init' start_tran_flag='Y'>
+            <doc>This is invoked for InitPage of UnblockPrepaidcard Page</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_UNBLCK_PC_INIT)</step>
+                <step>EI::OnSuccess=(InMUnBlockPrepaidCardInit_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        <event name='Fetch' start_tran_flag='N'>
+            <doc>This is invoked for fetch Prepaidcards</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_UNBLCK_PC_FETCH)</step>
+                <step>EI::OnSuccess=(InMUnBlockPrepaidCardFetch_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        <event name='continue' start_tran_flag='N'>
+            <doc>This is invoked for UnblockPrepaidCard Auth </doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_UNBLCK_PC_CONTINUE)</step>
+                <step>EI::OnSuccess=(InMUnBlockPrepaidCardContinue_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        <event name='Submit' start_tran_flag='N'>
+            <doc>This is invoked for UnblockPrepaidCard Success </doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_UNBLCK_PC_SUBMIT)</step>
+                <step>EI::OnSuccess=(InMUnBlockPrepaidCardSubmit_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        
+        
+       
+    </page>
+  <!-- InM UnBlock PrepaidCard  Ends : Pawan -->
+  
+   <!-- InM Send for Repair Starts: vishal -->
+    
+    <page name='Inm_Android_TxnSendForRepair'>
+        
+        <event name='Default' start_tran_flag='N' menu_ids='CAPPQ'>
+            <doc/>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(FT_SendForRepair)</step>
+                <step>EI::OnSuccess=(TxnApproveRejectSuccess_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+    </page>
+    
+    <!--Inm Send for Repair Ends : Vishal  -->
+	
+	
+	
+	
+	
+	   <!-- InM Request for Supplement Card Starts : Jatin--> 
+    <page name='INM_Request_SupplementCard'>
+        <event name='Init' start_tran_flag='Y'>
+            <doc>This is invoked for Closing Online Savers Account</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(REQ_SUPPLEMENT_CARD_INIT)</step>
+                <step>EI::OnSuccess=(InMRequestSupplementCard_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        
+        
+        <event name='Continue' start_tran_flag='N'>
+            <doc>This is invoked for continue service of request certificates</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(REQ_SUPPLEMENTCARD_CONTINUE)</step>
+                <step>EI::OnSuccess=(InMSupplementCardContinue_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        
+        
+          <event name='Submit' start_tran_flag='N'>
+            <doc>Page1 is displayed for 1st time</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(REQ_SUPPLEMENTCARD_SUBMIT)</step>
+                <step>EI::OnSuccess=(InMSupplementCardSuccess_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp))</step>
+            </event-handling-block>
+        </event>
+       
+       
+    </page>
+    
+     <page name="CashRedeeem">
+            <doc>Change credit card limit</doc>
+
+            <event name="Default" start_tran_flag="N" menu_ids="RSREQ,CSREQ">
+                  <doc>This is invoked on Change credit card limit.</doc>
+                  <event-handling-block>
+                        <step>EI::HIFRequestID=(CASHBACK_REDEEEM)</step>
+                        <step>EI::OnSuccess=(InMCreditCardCashBack_JSON.jsp)</step>
+                        <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+                  </event-handling-block>
+            </event>
+      </page>
+      <page name="CashRedeeemConfirm">
+		<doc>This is invoked on Change credit card limit</doc>
+
+		<event name="Confirm" start_tran_flag="N" menu_ids="RSREQ,CSREQ">
+			<doc>This is invoked on Change credit card limit</doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(CASHBACK_REDEEM_CONFIRM)</step>
+				<step>EI::OnSuccess=(InMCreditCardCashBack_Confirm_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			</event-handling-block>
+		</event>
+			<event name="SubmitOFFline" start_tran_flag="N" menu_ids="RSREQ,CSREQ">
+			<doc>This is invoked on Change credit card limit</doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(CASHBACK_REDEEM_SUBMIT)</step>
+				<step>EI::OnSuccess=(InMCreditCardCashBackSuccesss_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			</event-handling-block>
+		</event>
+		
+		
+		</page>
+		  <page name='Android_CCDetailRq'>
+        <doc/>
+        <event name='Default' start_tran_flag='N' menu_ids='RCCARD,CCCARD'>
+            <doc/>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(CC_DETAILS)</step>
+                <step>EI::OnSuccess=(Android_CCDetails_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+    </page>
+    <!-- InM Request for Supplement Card Ends :Jatin -->
+  
+  
+    <!-- InM Request CreditCard Statement Starts --> 
+    <page name='InM_BlockPrepaidCardAccounts'>
+        <event name='Init' start_tran_flag='Y'>
+            <doc>This is invoked for  Block Prepaid card</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_BLOCK_PC_INIT)</step>
+                <step>EI::OnSuccess=(InMBlockPrepaidCardInit_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        
+              <event name='continue' start_tran_flag='N'>
+            <doc>This is invoked for continue service of request certificates</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_BLOCK_PC_CONTINUE)</step>
+                <step>EI::OnSuccess=(InMBlockPrepaidCardContinue_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        
+               <event name='Submit' start_tran_flag='N'>
+            <doc>Page1 is displayed for 1st time</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_BLOCK_PC_SUBMIT)</step>
+                <step>EI::OnSuccess=(InMBlockPrepaidCardSubmit_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp))</step>
+            </event-handling-block>
+        </event>
+       
+       
+    </page>
+    <!-- InM Request CreditCard Statement Ends -->
+  
+  
+   <!-- InM Replace Prepaid Card Starts --> 
+    <page name='InM_ReplacePrepaidCards'>
+        <event name='Init' start_tran_flag='Y'>
+            <doc>This is invoked for  Replace Prepaid card</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_REPLACE_PC_INIT)</step>
+                <step>EI::OnSuccess=(InMReplacePrepaidCardInit_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        
+              <event name='Continue' start_tran_flag='N'>
+            <doc>This is invoked for  Replace Prepaid card</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_REPLACE_PC_CONTINUE)</step>
+                <step>EI::OnSuccess=(InMReplacePrepaidCardContinue_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        
+               <event name='Submit' start_tran_flag='N'>
+            <doc>This is invoked for  Replace Prepaid card</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_REPLACE_PC_SUBMIT)</step>
+                <step>EI::OnSuccess=(InMReplacePrepaidCardSubmit_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp))</step>
+            </event-handling-block>
+        </event>
+       
+       
+    </page>
+    <!-- InM Replace Prepaid card Ends -->
+    
+    
+     <page name='InM_Enquireamount'>
+        <event name='Default' start_tran_flag='N'>
+            <doc>This is invoked for  Block Prepaid card</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_FETCH_ENQUIRE_AMOUNT)</step>
+                <step>EI::OnSuccess=(InMEnquireAmountFetch_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        
+               
+       
+    </page>
+    
+       <!-- InM Apply Prepaid Card Starts --> 
+    <page name='InM_ApplyPrepaidCard'>
+        <event name='Init' start_tran_flag='Y'>
+            <doc>This is invoked for  Replace Prepaid card</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_APPLY_PC_INIT)</step>
+                <step>EI::OnSuccess=(InMApplyPrepaidCardInit_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        
+              <event name='Continue' start_tran_flag='N'>
+            <doc>This is invoked for  Replace Prepaid card</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_APPLY_CC_CONTINUE)</step>
+                <step>EI::OnSuccess=(InMApplyPrepaidCardContinue_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        
+               <event name='Submit' start_tran_flag='N'>
+            <doc>This is invoked for  Replace Prepaid card</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_APPLY_PC_SUBMIT)</step>
+                <step>EI::OnSuccess=(InMApplyPrepaidCardSubmit_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp))</step>
+            </event-handling-block>
+        </event>
+       
+       
+    </page>
+    <!-- InM Apply Prepaid card Ends -->
+  
+<!-- prepaid for KE -->
+<!--  <page name="Android_LoginRq_UserPwd">
+<event name="__AUTHENTICATE__" start_tran_flag="Y" menu_ids="BASIC">
+				<doc>This is invoked on clicking Login button</doc>
+				<event-handling-block>
+				<step>EL::IF(BANK_ID=="KE")</step>
+					<step>EI::HIFRequestID=(ANDROID_DO_RICHLOGIN_USERIDPWD)</step>
+					<step>EI::OnSuccess=(Android_AccountHome_JSON.jsp)</step>
+					<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+					<step>EL::ELSE()</step>
+					<step>EI::HIFRequestID=(ANDROID_DO_RICHLOGIN_USERIDPWD_NO_PREP)</step>
+					<step>EI::OnSuccess=(Android_AccountHome_JSON.jsp)</step>
+					<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+				</event-handling-block>
+			</event>
+</page> -->
+
+			<page name="Android_FPChangePWDSuccess">
+			  <event name="LoginButton" start_tran_flag="N" menu_ids="BASIC">
+			   <doc>This is invoked on clicking logout button.</doc>
+			   <event-handling-block>
+			    <step>EL::IF(BANK_ID=="KE")</step>
+					<step>EI::HIFRequestID=(ANDROID_DO_RICHLOGIN_USERIDPWD)</step>
+					<step>EI::OnSuccess=(Android_AccountHome_JSON.jsp)</step>
+				    <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			    <step>EL::ELSE()</step>
+					<step>EI::HIFRequestID=(ANDROID_DO_RICHLOGIN_USERIDPWD_NO_PREP)</step>
+					<step>EI::OnSuccess=(Android_AccountHome_JSON.jsp)</step>
+				    <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			</event-handling-block>
+			  </event>
+			  </page>
+			  
+			  
+			  <event name="LoginButtonPwd" start_tran_flag="N" menu_ids="BASIC">
+			   <doc>This is invoked on clicking logout button.</doc>
+			   <event-handling-block>
+			   <step>EL::IF(BANK_ID=="KE")</step>
+				           <step>EI::HIFRequestID=(ANDROID_DO_RICHLOGIN_USERIDPWD)</step>
+				           <step>EI::OnSuccess=(Android_UserHomeTabPagePWD.jsp)</step>
+				           <step>EI::OnFailure=(Common_Error.jsp)</step>
+						<step>EL::ELSE()</step>   
+				           <step>EI::HIFRequestID=(ANDROID_DO_RICHLOGIN_USERIDPWD_NO_PREP)</step>
+				           <step>EI::OnSuccess=(Android_UserHomeTabPagePWD.jsp)</step>
+				           <step>EI::OnFailure=(Common_Error.jsp)</step>
+				 </event-handling-block>
+			</event>
+			
+			
+			<event name="PanelLoginButtonPwd" start_tran_flag="N" menu_ids="BASIC">
+			   <doc>This is invoked on clicking logout button.</doc>
+			   <event-handling-block>
+			   
+			   <step>EL::IF(BANK_ID=="KE")</step> 
+				           <step>EI::HIFRequestID=(ANDROID_DO_RICHLOGIN_USERIDPWD)</step>
+				             <step>EI::OnSuccess=(Panel_LoginNavigationPage.jsp)</step>
+                             <step>EI::OnFailure=(Common_Error.jsp)</step>
+							 
+						<step>EL::ELSE()</step>   
+				           <step>EI::HIFRequestID=(ANDROID_DO_RICHLOGIN_USERIDPWD_NO_PREP)</step>
+				             <step>EI::OnSuccess=(Panel_LoginNavigationPage.jsp)</step>
+                             <step>EI::OnFailure=(Common_Error.jsp)</step>
+				 </event-handling-block>
+			</event>
+			
+			<page name='Panel_LoginRq_UserPwd'>
+        <doc>Login from rich client</doc>
+        
+        <event name='__AUTHENTICATE__' start_tran_flag='Y' menu_ids='BASIC'>
+            <doc>This is invoked on clicking Login button</doc>
+            <event-handling-block>
+			
+			   <step>EL::IF(BANK_ID=="KE")</step>
+				<step>EI::HIFRequestID=(ANDROID_DO_RICHLOGIN_USERIDPWD)</step>
+                <step>EI::OnSuccess=(Panel_LoginNavigationPage.jsp)</step>
+                <step>EI::OnFailure=(Common_Error.jsp)</step>
+				
+						<step>EL::ELSE()</step>   
+                <step>EI::HIFRequestID=(ANDROID_DO_RICHLOGIN_USERIDPWD_NO_PREP)</step>
+                <step>EI::OnSuccess=(Panel_LoginNavigationPage.jsp)</step>
+                <step>EI::OnFailure=(Common_Error.jsp)</step>
+            </event-handling-block>
+        </event>
+    </page>
+	
+	<page name="Panel_FPChangePWDSuccess">
+			  <event name="LoginButton" start_tran_flag="N" menu_ids="BASIC">
+			   <doc>This is invoked on clicking logout button.</doc>
+			   <event-handling-block>
+			   
+			   <step>EL::IF(BANK_ID=="KE")</step>
+				           <step>EI::HIFRequestID=(ANDROID_DO_RICHLOGIN_USERIDPWD)</step>
+				           <step>EI::OnSuccess=(Panel_LoginNavigationPage.jsp)</step>
+				           <step>EI::OnFailure=(Common_Error.jsp)</step>
+						   
+						<step>EL::ELSE()</step>   
+				           <step>EI::HIFRequestID=(ANDROID_DO_RICHLOGIN_USERIDPWD_NO_PREP)</step>
+				           <step>EI::OnSuccess=(Panel_LoginNavigationPage.jsp)</step>
+				           <step>EI::OnFailure=(Common_Error.jsp)</step>
+				 </event-handling-block>
+			  </event>
+			  </page>
+			  
+			  
+			  
+			  <page name='SetSecurityQuestionSuccessInMoreMenu'>
+	  
+			<event name="PanelLoginButtonPwd" start_tran_flag="N" menu_ids="BASIC">
+			   <doc>This is invoked on clicking logout button.</doc>
+			   <event-handling-block>
+			   
+			   <step>EL::IF(BANK_ID=="KE")</step>
+				           <step>EI::HIFRequestID=(ANDROID_DO_RICHLOGIN_USERIDPWD)</step>
+				             <step>EI::OnSuccess=(Panel_LoginNavigationPage.jsp)</step>
+                             <step>EI::OnFailure=(Common_Error.jsp)</step>
+							 
+						<step>EL::ELSE()</step>   
+				           <step>EI::HIFRequestID=(ANDROID_DO_RICHLOGIN_USERIDPWD_NO_PREP)</step>
+				             <step>EI::OnSuccess=(Panel_LoginNavigationPage.jsp)</step>
+                             <step>EI::OnFailure=(Common_Error.jsp)</step>
+				 </event-handling-block>
+			</event>
+			
+			
+			
+        </page>
+		
+		
+<!-- End of prepaid for KE -->
+
+
+	<!-- InM Load Prepaid Card Starts --> 
+    <page name='InM_LoadPrepaidCard'>
+        <event name='Init' start_tran_flag='Y'>
+            <doc>This is invoked for  Load Prepaid card</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_LOAD_PC_INIT)</step>
+                <step>EI::OnSuccess=(InMLoadPrepaidCardInit_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        
+        <event name='FetchCards' start_tran_flag='N'>
+            <doc>This is invoked fetching minimum amount </doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_LOAD_PC_FETCH_CARDLIST)</step>
+                <step>EI::OnSuccess=(InMLoadPrepaidCardFetchCardList_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        
+              <event name='Continue' start_tran_flag='N'>
+            <doc>This is invoked for  Load Prepaid card</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_LOAD_PC_CONTINUE)</step>
+                <step>EI::OnSuccess=(InMLoadPrepaidCardConfirm_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        
+               <event name='Submit' start_tran_flag='N'>
+            <doc>This is invoked for  Load Prepaid card</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_LOAD_PC_SUBMIT)</step>
+                <step>EI::OnSuccess=(InMLoadPrepaidCardSubmit_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp))</step>
+            </event-handling-block>
+        </event>
+       
+       
+    </page>
+    <!-- InM Load Prepaid card Ends -->
+    
+		<!-- InM Credit Card Statement Starts --> 
+    <page name='InM_RequestCreditCardStatement'>
+        <event name='Init' start_tran_flag='N'>
+            <doc>This is invoked for  Load Prepaid card</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_REQ_CC_STMT_INIT)</step>
+                <step>EI::OnSuccess=(InMRequestForCreditCardStatementInit_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        
+        
+              <event name='Continue' start_tran_flag='N'>
+            <doc>This is invoked for  Load Prepaid card</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_CC_PC_STMT_CONTINUE)</step>
+                <step>EI::OnSuccess=(InMRequestForCreditCardStatementConfirm_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+        
+               <event name='Submit' start_tran_flag='N'>
+            <doc>This is invoked for  Load Prepaid card</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_CC_PC_STMT_SUBMIT)</step>
+                <step>EI::OnSuccess=(InMRequestForCreditCardStatementSubmit_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp))</step>
+            </event-handling-block>
+        </event>
+       
+       
+    </page>
+    <!-- InM Credit Card Statement Ends -->
+    
+     <page name='InM_ApplyPrepaidCardAmtFetchPage'>
+       
+        <event name='FetchMinimumamount' start_tran_flag='N'>
+            <doc>This is invoked fetching minimum amount </doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(INM_APPLY_PC_FETCH_MIN_AMOUNT)</step>
+                <step>EI::OnSuccess=(InMPrepaidCardMinimumamount_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+       
+    </page>
+    
+     
+      <page name='USSD_CHARGES_PESALINK_TO_CARD'>
+     <event name='Default' start_tran_flag='Y'>
+         <doc>This is invoked while fetching Banks for PesaLink</doc>
+         <event-handling-block>
+             <step>EI::HIFRequestID=(USSD_CHARGES_PESALINK_TO_CARD)</step>
+         </event-handling-block>
+     </event>
+	</page>
+     <page name='USSD_CHARGES_FUNDS_TRANSFER'>
+     <event name='Default' start_tran_flag='Y'>
+         <doc>This is invoked while fetching Banks for PesaLink</doc>
+         <event-handling-block>
+             <step>EI::HIFRequestID=(USSD_CHARGES_FUNDS_TRANSFER)</step>
+         </event-handling-block>
+     </event>
+	</page>
+	 <page name='USSD_CHARGES_FUNDS_TRANSFER_WITHIN'>
+     <event name='Default' start_tran_flag='Y'>
+         <doc>This is invoked while fetching Banks for PesaLink</doc>
+         <event-handling-block>
+             <step>EI::HIFRequestID=(USSD_CHARGES_FUNDS_TRANSFER_WITHIN)</step>
+         </event-handling-block>
+     </event>
+	</page>
+	<page name='USSD_CHARGES_FUNDS_TRANSFER_RTGS'>
+     <event name='Default' start_tran_flag='Y'>
+         <doc>This is invoked while fetching Banks for PesaLink</doc>
+         <event-handling-block>
+             <step>EI::HIFRequestID=(USSD_CHARGES_FUNDS_TRANSFER_RTGS)</step>
+         </event-handling-block>
+     </event>
+	</page>
+	
+     <page name='USSD_CHARGES_PESALINK_TO_ACC'>
+     <event name='Default' start_tran_flag='Y'>
+         <doc>This is invoked while fetching Banks for PesaLink</doc>
+         <event-handling-block>
+             <step>EI::HIFRequestID=(USSD_CHARGES_PESALINK_TO_ACC)</step>
+         </event-handling-block>
+     </event>
+	</page>
+	
+     <page name='USSD_CHARGES_MM'>
+     <event name='Default' start_tran_flag='Y'>
+         <doc>This is invoked while fetching Banks for PesaLink</doc>
+         <event-handling-block>
+             <step>EI::HIFRequestID=(USSD_CHARGES_MM)</step>
+         </event-handling-block>
+     </event>
+	</page>
+	 <page name='USSD_CHARGES_REQ_CHK_BOOK'>
+     <event name='Default' start_tran_flag='Y'>
+         <doc>This is invoked while fetching Banks for PesaLink</doc>
+         <event-handling-block>
+             <step>EI::HIFRequestID=(USSD_CHARGES_REQ_CHK_BOOK)</step>
+         </event-handling-block>
+     </event>
+	</page>
+	
+	 <page name='USSD_CHARGES_STOP_CHK'>
+     <event name='Default' start_tran_flag='Y'>
+         <doc>This is invoked while fetching Banks for PesaLink</doc>
+         <event-handling-block>
+             <step>EI::HIFRequestID=(USSD_CHARGES_STOP_CHK)</step>
+         </event-handling-block>
+     </event>
+	</page>
+	
+			<page name='USSD_CHARGES_UTILITY_PAYMENT'>
+     <event name='Default' start_tran_flag='Y'>
+         <doc>This is invoked for Bill Payment submit</doc>
+         <event-handling-block>
+             <step>EI::HIFRequestID=(USSD_CHARGES_UTILITY_PAYMENT)</step>
+         </event-handling-block>
+     </event>
+	</page>
+	<page name="exchangeRateMobileRecharge">
+             <doc>To fetch Exchange Rate Data</doc>
+             <event name="Default" start_tran_flag="N" menu_ids="BASIC">
+             <doc>This is invoked to fetch Exchange Rate Data</doc>
+             <event-handling-block>
+                 <step>EI::HIFRequestID=(FETCH_EXCHANGE_RATE_MOBILE_RECHARGE)</step>
+                 <step>EI::OnSuccess=(InMExchangeRateMobileRecharge_JSON.jsp)</step>
+                 <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+             </event-handling-block>
+             </event>
+     </page>
+
+      <page name='ChequeImageInquiry'>
+			        <event name='Default' start_tran_flag='N' menu_ids='CMSDS'>
+			            <doc/>
+			            <event-handling-block>
+			                <step>EI::HIFRequestID=(INITIATE_VIEW_CHEQUE)</step>
+			                <step>EI::OnSuccess=(ChequeImageInquiry_JSON.jsp)</step>
+			                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			            </event-handling-block>
+			        </event>
+			        <event name='BtnView' start_tran_flag='N' menu_ids='CMSDS'>
+			            <doc/>
+			            <event-handling-block>
+			                <step>EI::HIFRequestID=(VIEW_CHEQUE_IMG)</step>
+			                <step>EI::OnSuccess=(ChequeImage_JSON.jsp)</step>
+			                <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			            </event-handling-block>
+			        </event>
+			        <event name='LogOut' start_tran_flag='N' menu_ids='CMSDS'>
+            		<doc/>
+			            <event-handling-block>
+			                <step>EI::HIFRequestID=(LOGOUT_CONFIRM)</step>
+			            </event-handling-block>
+			        </event>
+			        <event name='Help' start_tran_flag='N' menu_ids='BASIC'>
+			            <doc/>
+			            <event-handling-block>
+			                <step>EI::HIFRequestID=(HELP)</step>
+			                <step>EI::OnSuccess=(ContextHelp.jsp)</step>
+			                <step>EI::OnFailure=(ContextHelp.jsp)</step>
+			            	</event-handling-block>
+			        	</event>
+			        
+			          <event name='Submit' start_tran_flag='N'>
+            <doc>This is invoked for  Load Prepaid card</doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(FETCH_CHEQUE_IMG)</step>
+                <step>EI::OnSuccess=(InMFetchChequeImage_JSON.jsp)</step>
+                <step>EI::OnFailure=(Android_Error_JSON.jsp))</step>
+            </event-handling-block>
+        </event>	
+			        
+			        
+	        </page>
+			
+			
+			<!--  Master Card Starts-->
+	        
+			 <!--  Mastercard global Use :: To fetch Card List , CardTyes and Txn types -->
+		     <page name="InMMCFetchCardList">
+		             <doc>To fetch Mastercard List</doc>
+		             <event name="Fetch" start_tran_flag="N" menu_ids="BASIC">
+		             <doc>This is invoked to fetch Exchange Rate Data</doc>
+		             <event-handling-block>
+		                 <step>EI::HIFRequestID=(INM_MC_FETCH_CARD_LIST)</step>
+		                 <step>EI::OnSuccess=(InMMFetchCardList_JSON.jsp)</step>
+		                 <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+		             </event-handling-block>
+		             </event>
+		     </page>
+		     
+		     <page name="InMMFetchCardTypes">
+		<doc>To fetch Mastercard Card Types</doc>
+		<event name="FetchCardTypes" start_tran_flag="Y" menu_ids="BASIC">
+			<doc>This is invoked to fetch card type</doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(INM_MC_FETCH_CARDTYPES)</step>
+				<step>EI::OnSuccess=(InMMCFetchCardTypes_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			</event-handling-block>
+		</event>
+			</page>
+			
+			<page name="InMMFetchTxnTypes">
+		<doc>To fetch Mastercard Txn Types</doc>
+		<event name="FetchTxnTypes" start_tran_flag="Y" menu_ids="BASIC">
+			<doc>This is invoked to fetch Txn type</doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(INM_MC_FETCH_TXNTYPES)</step>
+				<step>EI::OnSuccess=(InMMCFetchTxnTypes_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			</event-handling-block>
+		</event>
+			</page>
+		      <!--  Mastercard global Use :: To fetch Card List , CardTyes and Txn types -->	        
+	        
+	        <!-- Intdisable :: start -->
+	          <page name="InMMCIntDisable">
+		             <doc>To preview and confirm</doc>
+		             
+		            <event name="FetchIntFlagStatus" start_tran_flag="N" menu_ids="BASIC">
+		             <doc>This is invoked to submit</doc>
+		             	<event-handling-block>
+		                 <step>EI::HIFRequestID=(INM_MC_FETCH_INT_FLAG_STATUS)</step>
+		                 <step>EI::OnSuccess=(InMMCFetchIntFlagStatus_JSON.jsp)</step>
+		                 <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+		             	</event-handling-block>
+		            </event>  
+		             
+		            <event name="Continue" start_tran_flag="N" menu_ids="BASIC">
+		             <doc>This is invoked to submit</doc>
+		             	<event-handling-block>
+		                 <step>EI::HIFRequestID=(INM_MC_INT_DISABLE_CONTINUE)</step>
+		                 <step>EI::OnSuccess=(InMMCInternationalContinue_JSON.jsp)</step>
+		                 <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+		             	</event-handling-block>
+		            </event>
+		             
+		             <event name="Submit" start_tran_flag="N" menu_ids="BASIC">
+		             <doc>This is invoked to submit</doc>
+		             <event-handling-block>
+		                 <step>EI::HIFRequestID=(INM_MC_INT_DISABLE_SUBMIT)</step>
+		                 <step>EI::OnSuccess=(InMMCInternationalSubmit_JSON.jsp)</step>
+		                 <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+		             </event-handling-block>
+		             </event>
+		     </page>
+		     <!-- Intdisable :: end -->
+		     
+		    <!-- PINSET :: start -->
+		    <page name="InMMCSetResetPin">
+		             <doc>To Continue to PIN set Preview and Confirm</doc>
+		             
+		        <event name="ContinueEnterPin" start_tran_flag="N" menu_ids="BASIC">
+		             <doc>This is invoked to Continue to Enter PIN</doc>
+		             	<event-handling-block>
+		                 <step>EI::HIFRequestID=(INM_MC_SET_RESET_PIN_CONTINUE_ENTER)</step>
+		                 <step>EI::OnSuccess=(InMMCSetResetPinContinueEnter_JSON.jsp)</step>
+		                 <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+		             	</event-handling-block>
+		        </event>     
+		             
+		            <event name="Continue" start_tran_flag="N" menu_ids="BASIC">
+		             <doc>This is invoked to Continue</doc>
+		             	<event-handling-block>
+		                 <step>EI::HIFRequestID=(INM_MC_SET_RESET_PIN_CONTINUE)</step>
+		                 <step>EI::OnSuccess=(InMMCSetResetPinContinue_JSON.jsp)</step>
+		                 <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+		             	</event-handling-block>
+		            </event>
+		            
+		           <event name="Submit" start_tran_flag="N" menu_ids="BASIC">
+		             <doc>This is invoked to submit</doc>
+		             <event-handling-block>
+		                 <step>EI::HIFRequestID=(INM_MC_SET_RESET_PIN_SUBMIT)</step>
+		                 <step>EI::OnSuccess=(InMMCSetResetPinSubmit_JSON.jsp)</step>
+		                 <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+		             </event-handling-block>
+		          </event>
+		     </page>
+		    <!-- PINSET :: end -->
+		      
+		     <!-- Supplement card :: start -->
+		      <page name="InMMCSupplementCard">
+		             <doc>To Continue to PIN set Preview and Confirm</doc>
+		            <event name="Continue" start_tran_flag="N" menu_ids="BASIC">
+		             <doc>This is invoked to Continue</doc>
+		             	<event-handling-block>
+		                 <step>EI::HIFRequestID=(INM_MC_SUPPLEMENT_CONTINUE)</step>
+		                 <step>EI::OnSuccess=(InMMCSupplementCardContinue_JSON.jsp)</step>
+		                 <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+		             	</event-handling-block>
+		            </event>
+		            
+		           <event name="Submit" start_tran_flag="N" menu_ids="BASIC">
+		             <doc>This is invoked to submit</doc>
+		             <event-handling-block>
+		                 <step>EI::HIFRequestID=(INM_MC_SUPPLEMENT_SUBMIT)</step>
+		                 <step>EI::OnSuccess=(InMMCSupplementCardSubmit_JSON.jsp)</step>
+		                 <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+		             </event-handling-block>
+		          </event>
+		     </page>
+		     <!-- Supplement card :: end --> 
+		   
+		   <!-- Bal Inq :: start -->
+		   <page name="InMMCBalInquiry">
+		             <doc>To fetch Mastercard List</doc>
+		             <event name="Fetch" start_tran_flag="N" menu_ids="BASIC">
+		             <doc>This is invoked to fetch Exchange Rate Data</doc>
+		             <event-handling-block>
+		                 <step>EI::HIFRequestID=(INM_MC_BAL_INQUIRY_FETCH)</step>
+		                 <step>EI::OnSuccess=(InMMCBalanceInquiry_JSON.jsp)</step>
+		                 <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+		             </event-handling-block>
+		             </event>
+		     </page>
+		   <!-- Bal Inq :: end -->
+		   
+		    <!-- Wallet Priority card :: start -->
+		      <page name="InMMcChangePriorityInit">
+		             <doc>To Continue to WLP set Preview and Confirm</doc>
+		            <event name="Continue" start_tran_flag="N" menu_ids="BASIC">
+		             <doc>This is invoked to Continue</doc>
+		             	<event-handling-block>
+		                 <step>EI::HIFRequestID=(INM_MC_WALPRIOR_CONTINUE)</step>
+		                 <step>EI::OnSuccess=(InMMCPriorChangeContinue_JSON.jsp)</step>
+		                 <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+		             	</event-handling-block>
+		            </event>
+		            
+		           <event name="Submit" start_tran_flag="N" menu_ids="BASIC">
+		             <doc>This is invoked to submit</doc>
+		             <event-handling-block>
+		                 <step>EI::HIFRequestID=(INM_MC_WALPRIOR_SUBMIT)</step>
+		                 <step>EI::OnSuccess=(InMMCPriorChangeSubmit_JSON.jsp)</step>
+		                 <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+		             </event-handling-block>
+		          </event>
+		     </page>
+		     <!-- Wallet Priority card :: end --> 
+		   
+		   <!-- Payment Inq :: start -->
+		   <page name="InMMcTransactionsInquiryList">
+		             <doc>To fetch Mastercard Payment Inq List</doc>
+		             <event name="Fetch" start_tran_flag="N" menu_ids="BASIC">
+		             <doc>This is invoked to fetch Exchange Rate Data</doc>
+		             <event-handling-block>
+		                 <step>EI::HIFRequestID=(INM_MC_PMT_INQ_FETCH)</step>
+		                 <step>EI::OnSuccess=(InMFetchPmtInquiryList_JSON.jsp)</step>
+		                 <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+		             </event-handling-block>
+		             </event>
+		     </page>
+		     <page name="InMMcTransactionsInquirySearchList">
+		             <doc>To fetch Mastercard Payment Inq Search List</doc>
+		             <event name="Fetch" start_tran_flag="N" menu_ids="BASIC">
+		             <doc>This is invoked to fetch Exchange Rate Data</doc>
+		             <event-handling-block>
+		                 <step>EI::HIFRequestID=(INM_MC_PMT_INQ_SEARCH_LIST)</step>
+		                 <step>EI::OnSuccess=(InMFetchPmtInquirySearchList_JSON.jsp)</step>
+		                 <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+		             </event-handling-block>
+		             </event>
+		     </page>
+			 
+			  <page name="InMMcTransactionDetails">
+		             <doc>To fetch Mastercard Payment Inq Search List</doc>
+		             <event name="FetchTxnDetails" start_tran_flag="N" menu_ids="BASIC">
+		             <doc>This is invoked to fetch Exchange Rate Data</doc>
+		             <event-handling-block>
+		                 <step>EI::HIFRequestID=(INM_MC_FETCH_TXN_DETAILS)</step>
+		                 <step>EI::OnSuccess=(InMFetchMCTxnDetails_JSON.jsp)</step>
+		                 <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+		             </event-handling-block>
+		             </event>
+		     </page>
+		   <!-- Payment Inq :: end -->
+		   
+		   <!-- WTW TXN :: start -->
+		   <page name="InMMCOwnWalletTransfer">
+		             <doc>To fetch Mastercard Wallet List</doc>
+		             <event name="FetchWalList" start_tran_flag="N" menu_ids="BASIC">
+		             <doc>This is invoked to fetch Wallet List</doc>
+		             <event-handling-block>
+		                 <step>EI::HIFRequestID=(INM_MC_WTW_FETCH_WALLET_LIST)</step>
+		                 <step>EI::OnSuccess=(InMMCFetchWalList_JSON.jsp)</step>
+		                 <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+		             </event-handling-block>
+		             </event>
+		     
+		             <event name="FetchWalBal" start_tran_flag="N" menu_ids="BASIC">
+		             <doc>This is invoked to fetch Wallet Balance</doc>
+		             <event-handling-block>
+		                 <step>EI::HIFRequestID=(INM_MC_FETCH_WALBAL)</step>
+		                 <step>EI::OnSuccess=(InMMCFetchWalBal_JSON.jsp)</step>
+		                 <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+		             </event-handling-block>
+		             </event>
+					 
+					 <event name="ContinueWTW" start_tran_flag="N" menu_ids="BASIC">
+		             <doc>This is invoked to  Wallet continue</doc>
+		             <event-handling-block>
+		                 <step>EI::HIFRequestID=(INM_MC_WTW_CONTINUE)</step>
+		                 <step>EI::OnSuccess=(InMMCWTWContinue_JSON.jsp)</step>
+		                 <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+		             </event-handling-block>
+		             </event>
+		             
+		             <event name="Submit" start_tran_flag="N" menu_ids="BASIC">
+		             <doc>This is invoked to submit</doc>
+		             <event-handling-block>
+		                 <step>EI::HIFRequestID=(INM_MC_WTW_SUBMIT)</step>
+		                 <step>EI::OnSuccess=(InMMCWalletToWalletSubmit_JSON.jsp)</step>
+		                 <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+		             </event-handling-block>
+		          </event>
+		             
+					 
+		     </page>
+		   <!-- WTW TXN :: end -->
+		   
+		   		   
+		   <!-- IWT TXN :: start -->
+		   <page name="InMMCCardToCardTransfer">
+		             <doc>To fetch Mastercard Wallet List</doc>
+		             <event name="ContinueIWT" start_tran_flag="N" menu_ids="BASIC">
+		             <doc>This is invoked to fetch Wallet Balance</doc>
+		             <event-handling-block>
+		                 <step>EI::HIFRequestID=(INM_MC_IWT_CONTINUE)</step>
+		                 <step>EI::OnSuccess=(InMMCIWTContinue_JSON.jsp)</step>
+		                 <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+		             </event-handling-block>
+		             </event>
+		             
+		             <event name="Submit" start_tran_flag="N" menu_ids="BASIC">
+		             <doc>This is invoked to submit</doc>
+		             <event-handling-block>
+		                 <step>EI::HIFRequestID=(INM_MC_IWT_SUBMIT)</step>
+		                 <step>EI::OnSuccess=(InMMCCardtToCardSubmit_JSON.jsp)</step>
+		                 <step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+		             </event-handling-block>
+		          </event>
+		             
+		     </page>
+		   <!-- IWT TXN :: end -->
+		   
+		   
+	<!-- Card Replacement start -->
+
+	<page name="InMMCCardReplacement">
+		<event name="FetchCardDetails" start_tran_flag="N" menu_ids="BASIC">
+			<doc>Fetch reasons </doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(INM_MC_FETCH_CARD_DETAILS)</step>
+				<step>EI::OnSuccess=(InMMCFetchCardDetails_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			</event-handling-block>
+		</event>
+
+
+		<event name="FetchReasons" start_tran_flag="N" menu_ids="BASIC">
+			<doc>Fetch reasons </doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(INM_MC_FETCH_REASONS)</step>
+				<step>EI::OnSuccess=(InMMCFetchReasonsForCardReplmnt_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			</event-handling-block>
+		</event>
+
+		<event name="Continue" start_tran_flag="N" menu_ids="BASIC">
+			<doc>Fetch reasons </doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(INM_MC_CARD_RPLMT_CONTINUE)</step>
+				<step>EI::OnSuccess=(InMMCCardReplacementContinue_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			</event-handling-block>
+		</event>
+
+		<event name="Submit" start_tran_flag="N" menu_ids="BASIC">
+			<doc>Fetch reasons </doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(INM_MC_CARD_RPLMT_SUBMIT)</step>
+				<step>EI::OnSuccess=(InMMCCardReplacementSubmit_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			</event-handling-block>
+		</event>
+
+	</page>
+
+	<!-- Card Replacement end -->
+	
+	<!--  Temp Block Unblock start-->
+	
+	
+	<page name="InMMcTempBlockUnblock">
+		<doc>Temp block unblock</doc>
+		<event name="FetchCardStatus" start_tran_flag="N" menu_ids="BASIC">
+			<doc>This is invoked to FetchCardStatus</doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(INM_MC_FETCH_CARD_STATUS)</step>
+				<step>EI::OnSuccess=(InMMCFetchCardStatus_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			</event-handling-block>
+		</event>
+
+
+		<event name="Continue" start_tran_flag="N" menu_ids="BASIC">
+			<doc>This is invoked to continue temp block unblock</doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(INM_MC_CARD_BLK_UNBLK_CONTINUE)</step>
+				<step>EI::OnSuccess=(InMMCBlockUnblockContinue_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			</event-handling-block>
+		</event>
+
+		<event name="Submit" start_tran_flag="N" menu_ids="BASIC">
+			<doc>This is invoked to submit  temp block unblock</doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(INM_MC_CARD_BLK_UNBLK_SUBMIT)</step>
+				<step>EI::OnSuccess=(InMMCBlockUnblockSubmit_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			</event-handling-block>
+		</event>
+	</page>
+
+	<!--  Temp Block Unblock end-->
+		
+	
+	<!-- Activate Card start -->
+
+	
+	<page name="InMMcActivateCard">
+		<doc>Activate Card</doc>
+		<event name="Continue" start_tran_flag="N" menu_ids="BASIC">
+			<doc>This is invoked to continue Activate card</doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(INM_MC_ACT_CARD_CONTINUE)</step>
+				<step>EI::OnSuccess=(InMMcActivateCardContinue_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			</event-handling-block>
+		</event>
+
+		<event name="Submit" start_tran_flag="N" menu_ids="BASIC">
+			<doc>This is invoked to submit  Activate Card</doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(INM_MC_ACT_CARD_SUBMIT)</step>
+				<step>EI::OnSuccess=(InMMcActivateCardSubmit_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	
+	<!-- Activate Card end -->
+	
+	<!-- Mini Statement by shiva start-->
+	
+	<page name="InMMcFetchMiniStatement">
+		<doc>Mini Satement</doc>
+
+		<event name="FetchMiniStatement" start_tran_flag="N" menu_ids="BASIC">
+			<doc>This is invoked to Fetch mini statement</doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(INM_MC_FETCH_MINI_STATEMENT)</step>
+				<step>EI::OnSuccess=(InMMCFetchMiniStatement_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			</event-handling-block>
+		</event>
+	</page>	
+	<!-- Mini Statement by shiva end -->
+	
+<!-- Channel Restriction by shiva start-->
+	
+	<page name="InMMCChannelRestiction">
+		<doc>Channel Restriction</doc>
+
+		<event name="FetchCurntChannelRestrictionDetails" start_tran_flag="N" menu_ids="BASIC">
+			<doc>This is invoked to Channel Restriction</doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(INM_MC_FETCH_CURNT_CHANNEL_RESTRICTION)</step>
+				<step>EI::OnSuccess=(InMMCFetchCruntChannelRestrictionDetals_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			</event-handling-block>
+		</event>
+		
+		
+			<event name="Continue" start_tran_flag="N" menu_ids="BASIC">
+			<doc>This is invoked to continue Channel Restriction</doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(INM_MC_CHANNEL_RESTRICTION_CONTINUE)</step>
+				<step>EI::OnSuccess=(InMMCChannelRestrictionContinue_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			</event-handling-block>
+		</event>
+
+		<event name="Submit" start_tran_flag="N" menu_ids="BASIC">
+			<doc>This is invoked to submit  Channel Restriction</doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(INM_MC_CHANNEL_RESTRICTION_SUBMIT)</step>
+				<step>EI::OnSuccess=(InMMCChannelRestictionSubmit_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			</event-handling-block>
+		</event>
+		
+		
+	</page>	
+
+	<!-- Channel Restriction by shiva end -->
+	
+	<!-- Card Statement by shiva start-->
+	
+	<page name="InMMcFetchCardStatement">
+		<doc>Card Satement</doc>
+		<event name="FetchCardStatement" start_tran_flag="N" menu_ids="BASIC">
+			<doc>This is invoked to Fetch card statement</doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(INM_MC_FETCH_CARD_STATEMENT)</step>
+				<step>EI::OnSuccess=(InMMCFetchCardStatementDetails_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			</event-handling-block>
+		</event>
+	</page>	
+	<!-- Card Statement by shiva end -->
+	
+	<!--  wallet create start-->
+	
+	
+	<page name="InMMcFetchWalletList">
+		<doc>FEtch wallet list</doc>
+		<event name="FetchWalletList" start_tran_flag="N" menu_ids="BASIC">
+			<doc>This is invoked to Fetch card wallet details</doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(INM_MC_FETCH_WALLET_LIST)</step>
+				<step>EI::OnSuccess=(InMMCFetchWalletDetails_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			</event-handling-block>
+		</event>
+	</page>	
+	
+	<page name="InMMcCreateNewWallet">
+		<!-- <doc>Create new wallet</doc>
+		<event name="CreateNewWallet" start_tran_flag="N" menu_ids="BASIC">
+			<doc>This is invoked to create new  wallet </doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(INM_MC_CREATE_NEW_WALLET)</step>
+				<step>EI::OnSuccess=(InMMCCreateNewWallet_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			</event-handling-block>
+		</event> -->
+	
+	
+	<event name="Continue" start_tran_flag="N" menu_ids="BASIC">
+			<doc>This is invoked to continue wallet create</doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(INM_MC_CREATE_NEW_WALLET_CONTINUE)</step>
+				<step>EI::OnSuccess=(InMMCCreateNewWalletContinue_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			</event-handling-block>
+		</event>
+
+		<event name="Submit" start_tran_flag="N" menu_ids="BASIC">
+			<doc>This is invoked to submit  wallet create</doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(INM_MC_CREATE_NEW_WALLET_SUBMIT)</step>
+				<step>EI::OnSuccess=(InMMCCreateNewWalletSubmit_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			</event-handling-block>
+		</event>
+	
+	</page>	
+	
+		
+	<!--  wallet create end-->
+	<!-- Load pre paid card start-->
+	
+	<page name="InMMcLoadPrePaidCard">
+		<doc> Load pre paid card </doc>
+		<event name="FetchInitDetails" start_tran_flag="Y" menu_ids="BASIC">
+			<doc>This is invoked to  Load pre paid card  </doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(INM_MC_FETCH_LOAD_PRE_PAID_INIT_DETAILS)</step>
+				<step>EI::OnSuccess=(InMMcLoadPrePaidCardInit_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			</event-handling-block>
+		</event>
+	
+	
+	<event name="Continue" start_tran_flag="N" menu_ids="BASIC">
+			<doc>This is invoked to continue Load pre paid card </doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(INM_MC_LOAD_PRE_PAID_CARD_CONTINUE)</step>
+				<step>EI::OnSuccess=(InMMCLoadPrePaidCardContinue_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			</event-handling-block>
+		</event>
+
+		<event name="Submit" start_tran_flag="N" menu_ids="BASIC">
+			<doc>This is invoked to submit  Load pre paid card </doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(INM_MC_LOAD_PRE_PAID_CARD_SUBMIT)</step>
+				<step>EI::OnSuccess=(InMMCLoadPrePaidCardSubmit_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			</event-handling-block>
+		</event>
+	
+	
+	</page>	
+	
+	<!--  Load pre paid card end-->	
+	<!-- CREDIT CARD PAYMENT START-->
+	
+	<page name="InMMcCreditCardPayment">
+		<doc> Credit Card Payment</doc>
+		<event name="FetchInitDetails" start_tran_flag="Y" menu_ids="BASIC">
+			<doc>This is invoked to Credit Card fetch init details  </doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(INM_MC_FETCH_CREDIT_CARD_PMT_INIT_DETAILS)</step>
+				<step>EI::OnSuccess=(InMMcCreditCardPaymentInit_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			</event-handling-block>
+		</event>
+		
+		<event name="FetchOutStandingBalance" start_tran_flag="N" menu_ids="BASIC">
+			<doc>This is invoked to continue Credit card fetch outstanding balance </doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(INM_MC_FETCH_OUTSTANDING_BAL)</step>
+				<step>EI::OnSuccess=(InMMCOutstandingBal_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			</event-handling-block>
+		</event>
+	
+	<event name="Continue" start_tran_flag="N" menu_ids="BASIC">
+			<doc>This is invoked to continue Credit card pmt</doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(INM_MC_CREDIT_CARD_PAYMENT_CONTINUE)</step>
+				<step>EI::OnSuccess=(InMMCCreditCardPaymentContinue_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			</event-handling-block>
+		</event>
+	
+		<event name="Submit" start_tran_flag="N" menu_ids="BASIC">
+			<doc>This is invoked to submit Credit card pmt </doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(INM_MC_CREDIT_CARD_PAYMENT_SUBMIT)</step>
+				<step>EI::OnSuccess=(InMMCCreditCardPaymentSubmit_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			</event-handling-block>
+		</event>
+	</page>	
+	
+	<!-- CREDIT CARD PAYMENT END-->
+	<!--  WALLET ACTIVATE/DEACTIVAE START-->
+	
+	<page name="InMMcActivateDeactivateWallet">
+		<doc>wallet act or deactivate</doc>
+	<event name="Continue" start_tran_flag="N" menu_ids="BASIC">
+			<doc>This is invoked to continue wallet act or deactivate</doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(INM_MC_ACT_DACT_WALLET_CONTINUE)</step>
+				<step>EI::OnSuccess=(InMMcActivateDeactivateWalletContinue_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			</event-handling-block>
+		</event>
+	
+		<event name="Submit" start_tran_flag="N" menu_ids="BASIC">
+			<doc>This is invoked to submit wallet act or deactivate</doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(INM_MC_ACT_DACT_WALLET_SUBMIT)</step>
+				<step>EI::OnSuccess=(InMMCActivateDeactivateWalletSubmit_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+			</event-handling-block>
+		</event>
+	
+		
+	</page>	
+	
+	<!-- WALLET ACTIVATE/DEACTIVAE END-->
+	<!--  Master Card ends-->
+	<!-- USSD - UG Customization starts -->
+		
+	<page name='TV_BILL_SUB_PERIOD'>
+     <event name='Default' start_tran_flag='Y'>
+         <doc>This is invoked for Buy TV subsciption List</doc>
+         <event-handling-block>
+             <step>EI::HIFRequestID=(TV_BILL_SUB_PERIOD)</step>
+         </event-handling-block>
+     </event>
+	</page>
+	<page name='USSD_BILL_PAYMENT_TV'>
+     <event name='Default' start_tran_flag='Y'>
+         <doc>This is invoked for TV bill payment</doc>
+         <event-handling-block>
+             <step>EI::HIFRequestID=(USSD_BILL_PAYMENT_TV)</step>
+         </event-handling-block>
+     </event>
+	</page>
+	<page name='USSD_BILL_PAYMENT_NAT_WATER'>
+     <event name='Default' start_tran_flag='Y'>
+         <doc>This is invoked for Natural water bill payment</doc>
+         <event-handling-block>
+             <step>EI::HIFRequestID=(USSD_BILL_PAYMENT_NAT_WATER)</step>
+         </event-handling-block>
+     </event>
+	</page>
+	<page name='USSD_BILL_PAYMENT_UMEME'>
+     <event name='Default' start_tran_flag='Y'>
+         <doc>This is invoked for UMEME Yaka</doc>
+         <event-handling-block>
+             <step>EI::HIFRequestID=(USSD_BILL_PAYMENT_UMEME)</step>
+         </event-handling-block>
+     </event>
+	</page>
+	<page name='USSD_URA_DETAILS'>
+     <event name='Default' start_tran_flag='Y'>
+         <doc>This is invoked for the Details for URA reference no</doc>
+         <event-handling-block>
+             <step>EI::HIFRequestID=(USSD_URA_DETAILS)</step>
+         </event-handling-block>
+     </event>
+	</page>
+	<page name='USSD_URA_SUBMIT'>
+     <event name='Default' start_tran_flag='Y'>
+         <doc>This is invoked for URA Tax payment submission</doc>
+         <event-handling-block>
+             <step>EI::HIFRequestID=(USSD_URA_SUBMIT)</step>
+         </event-handling-block>
+     </event>
+	</page>
+	<page name='USSD_NSSF_DETAILS'>
+     <event name='Default' start_tran_flag='Y'>
+         <doc>This is invoked for the Details for NSSF reference no</doc>
+         <event-handling-block>
+             <step>EI::HIFRequestID=(USSD_NSSF_DETAILS)</step>
+         </event-handling-block>
+     </event>
+	</page>
+	<page name='USSD_NSSF_SUBMIT'>
+     <event name='Default' start_tran_flag='Y'>
+         <doc>This is invoked for NSSF payment submission</doc>
+         <event-handling-block>
+             <step>EI::HIFRequestID=(USSD_NSSF_SUBMIT)</step>
+         </event-handling-block>
+     </event>
+	</page>
+	<page name='DATA_TOPUP_PACKAGE_LIST'>
+     <event name='Default' start_tran_flag='Y'>
+         <doc>This is invoked for the Details for data top-up package list</doc>
+         <event-handling-block>
+             <step>EI::HIFRequestID=(DATA_TOPUP_PACKAGE_LIST)</step>
+         </event-handling-block>
+     </event>
+	</page>
+	<page name='USSD_DATA_TOPUP_BNF'>
+     <event name='Default' start_tran_flag='Y'>
+         <doc>This is invoked for Data top-up beneficiary details</doc>
+         <event-handling-block>
+             <step>EI::HIFRequestID=(USSD_DATA_TOPUP_BNF)</step>
+         </event-handling-block>
+     </event>
+	</page>
+	<page name='USSD_DATA_TOPUP_SUBMIT'>
+     <event name='Default' start_tran_flag='Y'>
+         <doc>This is invoked for the Data top-up submit</doc>
+         <event-handling-block>
+             <step>EI::HIFRequestID=(USSD_DATA_TOPUP_SUBMIT)</step>
+         </event-handling-block>
+     </event>
+	</page>
+	<page name='USSD_ACTFIL'>
+     <event name='Default' start_tran_flag='Y'>
+         <doc>This is invoked for USSD fetch card list</doc>
+         <event-handling-block>
+             <step>EI::HIFRequestID=(USSD_CCDISP)</step>
+         </event-handling-block>
+     </event>
+	</page>
+	<page name='USSD_BLOCKCARD'>
+     <event name='Default' start_tran_flag='Y'>
+         <doc>This is invoked for the block lost card</doc>
+         <event-handling-block>
+             <step>EI::HIFRequestID=(USSD_BLOCKCARD)</step>
+         </event-handling-block>
+     </event>
+	</page>
+	<page name='USSD_REG_ESTATEMENT'>
+     <event name='Default' start_tran_flag='Y'>
+         <doc>This is invoked for USSD register e-statement</doc>
+         <event-handling-block>
+             <step>EI::HIFRequestID=(USSD_REG_ESTATEMENT)</step>
+         </event-handling-block>
+     </event>
+	</page>
+	 <page name="FILTEREDACCT">
+		<event name="Default" start_tran_flag="Y">
+			<doc>This is invoked on clicking Update button</doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(FILTERED_ACCT)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="USSDURADETAILS">
+		<event name="Default" start_tran_flag="Y">
+			<doc>This is invoked on clicking Update button</doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(USSD_URA_DETAILS)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name='BILL_PMT_SUBMIT_UG'>
+     <event name='Default' start_tran_flag='Y'>
+         <doc>This is invoked for Bill Payment submit</doc>
+         <event-handling-block>
+             <step>EI::HIFRequestID=(BILL_PMT_SUBMIT_UG)</step>
+         </event-handling-block>
+     </event>
+	</page>
+	<page name='USSD_UTILITYCAT_SUB_KEY'>
+     <event name='Default' start_tran_flag='Y'>
+         <doc>This is invoked for Bill Payment submit</doc>
+         <event-handling-block>
+             <step>EI::HIFRequestID=(USSD_UTILITYCAT_SUB_KEY)</step>
+         </event-handling-block>
+     </event>
+	</page>
+	<page name='WITHIN_TRANSFER_SUBMIT_UG'>
+     <event name='Default' start_tran_flag='N'>
+         <doc>This is invoked for Bill Payment submit</doc>
+         <event-handling-block>
+             <step>EI::HIFRequestID=(WITHIN_TRANSFER_SUBMIT_UG)</step>
+         </event-handling-block>
+     </event>
+	</page>
+	<page name='OWN_TRANSFER_SUBMIT_UG'>
+     <event name='Default' start_tran_flag='N'>
+         <doc>This is invoked for Bill Payment submit</doc>
+         <event-handling-block>
+             <step>EI::HIFRequestID=(OWN_TRANSFER_SUBMIT_UG)</step>
+         </event-handling-block>
+     </event>
+	</page>
+    <page name='MOBILE_MONEY_SUBMIT_UG'>
+     <event name='Default' start_tran_flag='N'>
+         <doc>This is invoked for Mobile Money submission</doc>
+         <event-handling-block>
+             <step>EI::HIFRequestID=(MOBILE_MONEY_SUBMIT_UG)</step>
+         </event-handling-block>
+     </event>
+	</page>
+	 <page name='MOB_MONEY_RECEIVE_UG'>
+     <event name='Default' start_tran_flag='N'>
+         <doc>This is invoked for Mobile Money submission</doc>
+         <event-handling-block>
+             <step>EI::HIFRequestID=(MOB_MONEY_RECEIVE_UG)</step>
+         </event-handling-block>
+     </event>
+	</page>
+	<page name='MOBMONEYCATLIST_UG'>
+     <event name='Default' start_tran_flag='N'>
+         <doc>This is invoked while fetching mobile money category list</doc>
+         <event-handling-block>
+             <step>EI::HIFRequestID=(MOBMONEYCATLIST_UG)</step>
+         </event-handling-block>
+     </event>
+	</page>
+	<page name='REGESTATEMENT'>
+     <event name='Default' start_tran_flag='N'>
+         <doc>This is invoked while get e-statement</doc>
+         <event-handling-block>
+             <step>EI::HIFRequestID=(REGESTATEMENT)</step>
+         </event-handling-block>
+     </event>
+	</page>
+	<page name='USSD_VALIDATE_MOB'>
+     <event name='Default' start_tran_flag='N'>
+         <doc>This is invoked to get payee name</doc>
+         <event-handling-block>
+             <step>EI::HIFRequestID=(USSD_VALIDATE_MOB)</step>
+         </event-handling-block>
+     </event>
+	</page>
+	<page name='BILL_PMT_SUBMIT_NW_UG'>
+     <event name='Default' start_tran_flag='N'>
+         <doc>This is invoked to get payee name</doc>
+         <event-handling-block>
+             <step>EI::HIFRequestID=(BILL_PMT_SUBMIT_NW_UG)</step>
+         </event-handling-block>
+     </event>
+	</page>
+	<page name='USSD_UTILITYCAT_SUB_NW_KEY'>
+     <event name='Default' start_tran_flag='N'>
+         <doc>This is invoked to get payee name</doc>
+         <event-handling-block>
+             <step>EI::HIFRequestID=(USSD_UTILITYCAT_SUB_NW_KEY)</step>
+         </event-handling-block>
+     </event>
+	</page>
+</pages>

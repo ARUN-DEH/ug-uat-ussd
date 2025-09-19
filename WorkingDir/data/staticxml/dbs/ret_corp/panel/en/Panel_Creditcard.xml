@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_CreditcardPage</pageName>
+        <Header>Panel_Creditcard</Header>
+	<Record>	
+		<Question>What is Panel_Creditcard</Question>
+		<Answer>Panel_Creditcard</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

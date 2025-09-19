@@ -1,0 +1,67 @@
+<referafriend>
+
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Refer a Friend</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+		</ComboList>
+	</Combo1>
+
+<LineBreak>
+<Type>LineBreak</Type>
+</LineBreak>
+	
+<LineBreak>
+<Type>LineBreak</Type>
+</LineBreak>
+	
+	<Combo2>
+		<Type>Combo</Type>
+		<ComboList>
+			
+
+			<List>
+			
+				<Type>Display</Type>
+				<Style>BodyText</Style>
+				<Content>%RESULT%</Content>
+					
+			</List>
+			
+		</ComboList>
+	</Combo2>
+
+
+<LineBreak>
+<Type>LineBreak</Type>
+</LineBreak>
+
+	
+<LineBreak>
+<Type>LineBreak</Type>
+</LineBreak>	
+	
+
+<__HOME__>
+	<Type>Button</Type>
+	<DisplayType>Submit</DisplayType>
+	<BtnValue>OK</BtnValue>
+	<Value>OK</Value>
+	<Style>commonbutton</Style>
+</__HOME__>
+
+
+
+<LineBreak>
+<Type>LineBreak</Type>
+</LineBreak>
+<SessKey>%SESSKEY%</SessKey>
+
+</referafriend>

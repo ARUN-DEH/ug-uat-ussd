@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<navigation-info>
+	<module-id>
+		<id>User</id>
+		<doc>User Login</doc>
+	</module-id>
+	<action name="LOADRET">
+		<on-success>L001/jsp/user/Login.jsp</on-success>
+		<on-failure>L001/jsp/user/Login.jsp</on-failure>
+	</action>
+	<action name="LOADCORP">
+		<on-success>CorpSignOn</on-success>
+		<on-failure>CorpSignOn</on-failure>
+	</action>
+</navigation-info>

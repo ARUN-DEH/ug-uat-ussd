@@ -1,0 +1,38 @@
+<HIFConfig>
+    <includeConfig fileNames="etc/mobile/fb1102/HIF_Host.xml|etc/mobile/fb1102/HIF_Request.xml|etc/mobile/fb1102/HIF_Message.xml" />
+	<implementationConfigList>
+		<implementationConfig>
+			<messageAdaptorConfig class="messageAdaptorConfig">
+				<messageAdaptorClassName>com.infosys.radien6.subframework.integration.core.impl.MessageAdaptorImpl</messageAdaptorClassName>
+				<MessageValidatorConfig class="messageValidatorConfig">
+					<messageValidatorClassName>com.infosys.radien6.subframework.integration.core.impl.MessageValidatorImpl</messageValidatorClassName>
+					<properties>
+						<property name="configFileName" value="validator-config.xml" />
+						<property name="resourceBundle" value="applicationResources" />
+					</properties>
+				</MessageValidatorConfig>
+				<routingManagerConfig class="routingManagerConfig">
+					<routingManagerClassName>com.infosys.radien6.subframework.integration.core.impl.RoutingManagerImpl</routingManagerClassName>
+					<properties>
+						<property name="defaultChannelName" value="FI"/>
+						<property name="fallbackChannelName" value="Database"/>
+						<property name="fallbackHostName" value="FallbackHost"/>
+						<property name="defaultHostName" value="CRM"/>
+					</properties>
+				</routingManagerConfig>
+			</messageAdaptorConfig>
+		   <transactionHandlerConfigList>
+				<transactionHandlerConfig transactionHandlerType="LOG_ERROR_AND_STOP">
+					<transactionHandlerClassName>com.infosys.radien6.subframework.integration.core.impl.LogErrorAndStopTransactionHandlerImpl</transactionHandlerClassName>
+					<properties>
+					</properties>
+				</transactionHandlerConfig>
+			</transactionHandlerConfigList>
+			<!-- This entry causes an error in the HIF.xml. Commented out by Sowmya_Mani [16-10-2012]. Has to be checked later.
+			<offlineHandlerConfig>
+				<MBDefaultOfflineHandlerClassName>com.infosys.mbanking.hif.protocolhandler.MBOfflineHandlerImpl</MBDefaultOfflineHandlerClassName>
+			</offlineHandlerConfig>
+			-->
+		</implementationConfig>
+    </implementationConfigList>
+</HIFConfig>

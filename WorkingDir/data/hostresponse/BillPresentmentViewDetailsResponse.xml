@@ -1,0 +1,30 @@
+<XService>
+
+	<response>
+	<header>
+		<ERRORS>
+		<ERROR>
+			<ERROR_CODE>0000</ERROR_CODE>
+			<ERROR_DESC>SUCCESS</ERROR_DESC>
+			<ERROR_TYPE>SU</ERROR_TYPE>
+		</ERROR>
+		</ERRORS>
+		 <PAGINATION>
+			<CURRENT_PAGE_SIZE>2</CURRENT_PAGE_SIZE>
+			<NUM_REC_RETURNED>10</NUM_REC_RETURNED>
+			<HAS_MORE_RECORDS>false</HAS_MORE_RECORDS>
+		</PAGINATION>
+	</header>
+	
+  <body>
+
+    <BILLSFG.BILL_REF_NO>1565616</BILLSFG.BILL_REF_NO>
+    <BillPresentmentDetailsSFG.BILL_AMOUNT>USD|101.0</BillPresentmentDetailsSFG.BILL_AMOUNT>
+    <BillPresentmentDetailsSFG.BILL_DATE>12-11-2010 00:00:00</BillPresentmentDetailsSFG.BILL_DATE>
+    <BillPresentmentDetailsSFG.BILL_EXP_DATE>23-06-2011 00:00:00</BillPresentmentDetailsSFG.BILL_EXP_DATE>
+    <BillPresentmentDetailsSFG.BNF_NICKNAME>BSNL</BillPresentmentDetailsSFG.BNF_NICKNAME>
+    <BILLSFG.BILL_CURRENCY>INR</BILLSFG.BILL_CURRENCY>
+</body>
+</response>
+</XService>
+ 

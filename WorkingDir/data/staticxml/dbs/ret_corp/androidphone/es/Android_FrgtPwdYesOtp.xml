@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>ForgotPassword_es</pageName>
+        <Header>Forgot Password_es</Header>
+	<Record>	
+		<Question></Question>
+		<Answer>Please enter the OTP recieved to proceed_es</Answer>		
+	</Record>
+        <Footer>this is help page_es</Footer>
+</Help>

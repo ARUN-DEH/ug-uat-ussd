@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>AndroidTab_ReferAFriendPage</pageName>
+        <Header>AndroidTab_ReferAFriend</Header>
+	<Record>	
+		<Question>What is AndroidTab_ReferAFriend</Question>
+		<Answer>AndroidTab_ReferAFriend</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

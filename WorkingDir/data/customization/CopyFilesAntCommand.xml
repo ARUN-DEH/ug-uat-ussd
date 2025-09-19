@@ -1,0 +1,104 @@
+<project name="COPY" default="copyFiles">
+ 
+ <property file="customization.properties" />
+
+ <tstamp>
+    <format property="TODAY_IN" pattern="dd-MMMM-yyyy HH:mm:ss:sss zzz"/>
+ </tstamp>
+
+ <!-- Write the inputs out to the log file -->
+    <echo message="${line.separator}" file="${logFile.File}" append="true"/>
+    <echo message="${line.separator}" file="${logFile.File}" append="true"/>
+    <echo message="--------xxxxx--------- ${TODAY_IN} --------------xxxxx-----------" file="${logFile.File}" append="true"/>
+    <echo message="${line.separator}" file="${logFile.File}" append="true"/>
+    
+    <echo message="imagesSrc.Dir: ${imagesSrc.Dir}" file="${logFile.File}" append="true"/>
+    <echo message="${line.separator}" file="${logFile.File}" append="true"/>
+    <echo message="imagesDest.Dir: ${imagesDest.Dir}" file="${logFile.File}" append="true"/>
+    <echo message="${line.separator}" file="${logFile.File}" append="true"/>
+    <echo message="xmlSrc.Dir: ${xmlSrc.Dir}" file="${logFile.File}" append="true"/>
+    <echo message="${line.separator}" file="${logFile.File}" append="true"/>
+    <echo message="xmlDest.Dir: ${xmlDest.Dir}" file="${logFile.File}" append="true"/>
+    <echo message="${line.separator}" file="${logFile.File}" append="true"/>
+    <echo message="styleSrc.Dir: ${styleSrc.Dir}" file="${logFile.File}" append="true"/>
+    <echo message="${line.separator}" file="${logFile.File}" append="true"/>
+    <echo message="styleDest.Dir: ${styleDest.Dir}" file="${logFile.File}" append="true"/>
+    <echo message="${line.separator}" file="${logFile.File}" append="true"/>
+    <echo message="logFile.File: ${logFile.File}" file="${logFile.File}" append="true"/>
+    <echo message="${line.separator}" file="${logFile.File}" append="true"/>
+
+<!-- TARGET TO SET THE CONDITIONS FOR CHECKING PROPER INPUTS -->
+<target name="declareInputConditions">
+    <record name="${logFile.File}" action="start" append="true" loglevel="${record.logLevel}"/>
+    <!-- Condition to check if images directory entries are not empty -->
+	<condition property="imageDirInputsNotEmpty">
+	<and>
+	<length string="${imagesSrc.Dir}" trim="true" when="greater" length="0"/>  
+	<length string="${imagesDest.Dir}" trim="true" when="greater" length="0"/>	
+	</and>
+	</condition>
+ 
+	<!-- Condition to check if xml directory entries are not empty -->
+	<condition property="xmlDirInputsNotEmpty">
+	<and>	 
+	<length string="${xmlSrc.Dir}" trim="true" when="greater" length="0"/>
+	<length string="${xmlDest.Dir}" trim="true" when="greater" length="0"/>
+	</and>
+	</condition>
+
+
+	<!-- Condition to check if style directory entries are not empty --> 
+	<condition property="styleDirInputsNotEmpty">
+	<and>	 
+	<length string="${styleSrc.Dir}" trim="true" when="greater" length="0"/>
+	<length string="${styleDest.Dir}" trim="true" when="greater" length="0"/>
+	</and>
+	</condition>
+</target>
+
+<target name="copyFiles" description="Copy files from customization folders to product folders" 
+    depends="declareInputConditions,copyImages,copyXmlFiles,copyCssFiles">	
+</target>
+
+<target name="copyImages"  description="Copy images from customization folders to product folders" if="imageDirInputsNotEmpty">
+	<echo message="----------------- Copying images Started ----------------------- " file="${logFile.File}" append="true"/>
+	<echo message="${line.separator}" file="${logFile.File}" append="true"/> 
+	<!-- Copy images -->
+	<copy todir="${imagesDest.Dir}" overwrite="true" verbose="true">  
+	  <fileset dir="${imagesSrc.Dir}">    
+	  </fileset>  
+	</copy>
+	<echo message="----------------- Copying images finished successfully ----------------------- " file="${logFile.File}" append="true"/>
+	<echo message="${line.separator}" file="${logFile.File}" append="true"/>	
+</target>
+
+<target name="copyXmlFiles"  description="Copy XML files from customization folders to product folders" if="xmlDirInputsNotEmpty">
+	<echo message="${line.separator}" file="${logFile.File}" append="true"/> 
+	<echo message="----------------- Copying xmls Started ----------------------- " file="${logFile.File}" append="true"/>
+	<echo message="${line.separator}" file="${logFile.File}" append="true"/>
+	<!-- Copy xmls --> 
+	<copy todir="${xmlDest.Dir}" overwrite="true" verbose="true">  
+	  <fileset dir="${xmlSrc.Dir}">    
+	      <include name="**/*.xml"/>      
+	  </fileset>  
+	</copy>
+	<echo message="----------------- Copying xmls finished successfully ----------------------- " file="${logFile.File}" append="true"/>
+	<echo message="${line.separator}" file="${logFile.File}" append="true"/>	
+</target>
+
+<target name="copyCssFiles"  description="Copy css files from customization folders to product folders" if="styleDirInputsNotEmpty">
+	<echo message="${line.separator}" file="${logFile.File}" append="true"/> 
+	<echo message="----------------- Copying css files Started ----------------------- " file="${logFile.File}" append="true"/>
+	<echo message="${line.separator}" file="${logFile.File}" append="true"/>
+	<!-- Copy xmls --> 
+	<copy todir="${styleDest.Dir}" overwrite="true" verbose="true">  
+	  <fileset dir="${styleSrc.Dir}">    
+	      <include name="**/*.css"/>      
+	  </fileset>  
+	</copy>
+	<echo message="----------------- Copying css files finished successfully ----------------------- " file="${logFile.File}" append="true"/>
+	<echo message="${line.separator}" file="${logFile.File}" append="true"/>	
+</target>
+
+</project>
+ 

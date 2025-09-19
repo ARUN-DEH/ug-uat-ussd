@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_SetMPINRqPage</pageName>
+        <Header>Panel_SetMPINRq</Header>
+	<Record>	
+		<Question>What is Panel_SetMPINRq</Question>
+		<Answer>Panel_SetMPINRq</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

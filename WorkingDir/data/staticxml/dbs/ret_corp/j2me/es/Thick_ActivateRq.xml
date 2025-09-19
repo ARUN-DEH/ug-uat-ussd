@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Activation</pageName>
+        <Header>Activation</Header>
+	<Record>	
+		<Question>What is Activation_es</Question>
+		<Answer>Activation_es</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

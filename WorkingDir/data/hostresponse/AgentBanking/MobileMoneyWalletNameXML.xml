@@ -1,0 +1,31 @@
+<Response>
+<text>WALLET_NAME</text>
+<errCode />
+<scenarioCode>01</scenarioCode>
+<sessiondestroyflag>True</sessiondestroyflag>
+	<serviceResponse>
+		<WALLETNAMELIST>
+			<WalletName>
+				<IdentityName>VODACOM</IdentityName>
+				<IdentityId>1</IdentityId>
+				<IdentityCategory>category1</IdentityCategory>
+				<IdentityDescription>test</IdentityDescription>
+				<Selected>true</Selected>
+			</WalletName>
+			<WalletName>
+				<IdentityName>Airtel</IdentityName>
+				<IdentityId>2</IdentityId>
+				<IdentityCategory>category2</IdentityCategory>
+				<IdentityDescription>test2</IdentityDescription>
+				<Selected>false</Selected>
+			</WalletName>
+			<WalletName>
+				<IdentityName>CellC</IdentityName>
+				<IdentityId>3</IdentityId>
+				<IdentityCategory>category3</IdentityCategory>
+				<IdentityDescription>test3</IdentityDescription>
+				<Selected>true</Selected>
+			</WalletName>
+		</WALLETNAMELIST>
+	</serviceResponse>
+</Response>

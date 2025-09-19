@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<INITXN>
+	<Header>
+		<ERRORS>
+			<ERROR_CODE>0000</ERROR_CODE>
+			<ERROR_DESC>SUCCESS</ERROR_DESC>
+			<ERROR_TYPE>SU</ERROR_TYPE>
+		</ERRORS>
+	</Header>
+	<RESPONSE>
+		<MESSAGE>1 INR = 2 USD</MESSAGE>
+	</RESPONSE>
+</INITXN>
+

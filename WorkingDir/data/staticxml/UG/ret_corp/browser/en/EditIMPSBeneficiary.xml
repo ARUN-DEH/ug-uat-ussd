@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>EditIMPSBeneficiary</pageName>
+        <Header>EditIMPSBeneficiary</Header>
+	<Record>	
+		<Question>What is EditIMPSBeneficiary?</Question>
+		<Answer>The screen where you can edit the details of a Beneficiary!</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

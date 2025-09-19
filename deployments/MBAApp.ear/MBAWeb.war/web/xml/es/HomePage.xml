@@ -1,0 +1,119 @@
+<HomePage>
+	<MCon_Ads name="ContextBasedAd_1" height="height" width="width"
+		scalefactor="90">
+	</MCon_Ads>
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Welcome to Finacle Mobile Banking_es</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+		</ComboList>
+	</Combo1>
+	
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<Language>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<Link>
+					<Type>HyperlinkDisplay</Type>
+					<Content>English</Content>
+					<URL>HomePage.xml&amp;MBLocale=en&amp;language=en</URL>
+					<Style>Language</Style>
+				</Link>
+			</List>
+			<List>
+				<Space>
+					<Type>Space</Type>
+					<Value>&amp;#160;</Value>
+				</Space>
+			</List>
+			
+			<List>
+				<Link>
+					<Type>Display</Type>
+					<Content>Spanish</Content>
+					<Style>Language_Selected</Style>
+				</Link>
+			</List>
+		</ComboList>
+	</Language>
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<message>
+		<Type>Display</Type>
+		<Content>Tentang Bank</Content>
+		<Style>AboutBank_Head</Style>
+		<Rqd>True</Rqd>
+	</message>
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<message>
+		<Type>Display</Type>
+		<Content>This Bank offers a wide range of banking products and financial
+			services to corporate and retail customers through a variety of
+			delivery channels and through its specialised subsidiaries in the
+			areas of investment banking, life and non-life insurance, venture
+			capital and asset management_es.</Content>
+		<Style>Bodytext</Style>
+		<Rqd>True</Rqd>
+	</message>
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<RetailUser>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Inic</Content>
+		<URL>Thin_SignOnRetRq&amp;isFirstRequest=True&amp;MBLocale=es&amp;__AUTHENTICATE__=Authenticate&amp;USER_TYPE=1&amp;AUTHENTICATION_REQUEST=True</URL>
+		<Style>MainMenuStyle</Style>
+	</RetailUser>
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+    <!-- MBK_008 : Self-Enrollment enhancement - Browser-J2ME-BB - Start -->
+	<!-- <CorpUser>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Registrar</Content>
+		<URL>OtaSignOnRetRq&amp;isFirstRequest=True&amp;MBLocale=es&amp;__AUTHENTICATE__=Authenticate&amp;USER_TYPE=1&amp;AUTHENTICATION_REQUEST=True</URL>
+		<Style>MainMenuStyle</Style>
+	</CorpUser> -->
+	<SelfRegister>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Registrar</Content>
+		<URL>SelectRegistrationMode&amp;__AUTHENTICATE__=__AUTHENTICATE__&amp;USER_TYPE=1&amp;AUTHENTICATION_REQUEST=True&amp;MBLocale=es</URL>
+		<Style>MainMenuStyle</Style>
+	</SelfRegister>
+ 	<ExistingEBUser>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Existing E-Banking User?_es</Content>
+		<URL>ExistingEBUser&amp;isFirstRequest=True&amp;MBLocale=es&amp;__AUTHENTICATE__=Authenticate&amp;USER_TYPE=1&amp;AUTHENTICATION_REQUEST=True</URL>
+		<Style>MainMenuStyle</Style>
+	</ExistingEBUser>
+    <!-- MBK_008 : Self-Enrollment enhancement - Browser-J2ME-BB - End -->
+	<!-- ContactUs Changes Start -->
+	<MBMenuList>
+	  <Type>HyperlinkDisplay</Type> 
+	  <Content>Contact Us_es</Content> 
+	  <URL>ContactUs&amp;__AUTHENTICATE__=__AUTHENTICATE__&amp;USER_TYPE=1&amp;AUTHENTICATION_REQUEST=True&amp;MBLocale=es</URL> 
+	  <Style>MainMenuStyle</Style> 
+	 </MBMenuList>
+	<!-- ContactUs Changes End -->
+	<!-- ATM/Branch Locator Changes Start -->
+      <ATMBranchLocator>
+        <Type>HyperlinkDisplay</Type> 
+        <Content>Locate Us_es</Content> 
+        <URL>LocatorMenu&amp;AUTHENTICATION_REQUEST=True&amp;USER_TYPE=1&amp;__AUTHENTICATE__=True&amp;MBLocale=es</URL> 
+        <Style>MainMenuStyle</Style> 
+       </ATMBranchLocator>
+    <!-- ATM/Branch Locator Changes End -->
+</HomePage>

@@ -1,0 +1,182 @@
+<PANEL_REJECTEDBILLDETAILS>
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_RejectedBillDetails.pnl_master.body_panel.pnl_BillerNickName.pnl_lblbillernickname.lbl_BillerNickName</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Payment.BillPayment.BillerNickNameLabel</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_RejectedBillDetails.pnl_master.body_panel.pnl_DueDate.pnllbl_duedate.lbl_DueDate</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Payment.BillPayment.DueDateLabel</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_RejectedBillDetails.pnl_master.body_panel.pnl_DueDate.pnllbl_duedatevalue.lbl_DueDateValue</KEY>
+	<SCOPE>cache</SCOPE>
+	<VALUE>DUE_DATE</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_RejectedBillDetails.pnl_master.body_panel.pnl_AmountDue.pnllbl_amount.lbl_AmountDue</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Payment.BillPayment.AmountdueLabel</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_RejectedBillDetails.pnl_master.module_header.pnl_modlab.module_label</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Payment.BillPaymentlabel</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_RejectedBillDetails.pnl_master.body_panel.pnl_BillerNickName.pnl_billernamevalue.lbl_BillerNickNameValue</KEY>
+	<SCOPE>cache</SCOPE>
+	<VALUE>BILLER_NICK_NAME</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>BUTTON|#document.Panel_RejectedBillDetails.pnl_master.body_panel.pnl_btns.ButtonOk</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Payment.BillPayment.OkButton</VALUE>
+	<TYPE>Button</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_RejectedBillDetails.pnl_master.body_panel.pnl_consumerCode.pnl_llbl_consumercodevalue.lbl_ConsumerCodeValue|VALUEOBJECT4</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>ValueObject4|fieldValue</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST>ValueObject4</LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_RejectedBillDetails.pnl_master.body_panel.pnl_BillerName.lbl_billnickvalue.lbl_BillerNameValue</KEY>
+	<SCOPE>cache</SCOPE>
+	<VALUE>BILLER_NAME</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_RejectedBillDetails.pnl_master.body_panel.pnl_consumerCode.pnl_lblconcode.lbl_ConsumerCode|VALUEOBJECT4</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>ValueObject4|fieldName</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST>ValueObject4</LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_RejectedBillDetails.pnl_master.body_panel.pnl_BillerName.pnl_lbl_billernickname.lbl_BillerName</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Payment.BillPayment.BillerNameLabel</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INCLUDEJSP|#document.Panel_RejectedBillDetails.pnl_master.header_panel.INC_HEADER</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Panel_Header.jsp</VALUE>
+	<TYPE>IncludeJSP</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_RejectedBillDetails.pnl_master.body_panel.pnl_BillDate.pnllb_billdate.lbl_BillDate</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Payment.BillPayment.BillDateLabel</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_RejectedBillDetails.pnl_master.body_panel.pnl_AmountDue.pnllbl_amountvalue.lbl_AmountDueValue</KEY>
+	<SCOPE>cache</SCOPE>
+	<VALUE>BilAmtRq</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_RejectedBillDetails.pnl_master.body_panel.pnl_BillDate.pnlpbl_billdatevalue.lbl_billDateValue</KEY>
+	<SCOPE>cache</SCOPE>
+	<VALUE>BILL_DATE</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+</PANEL_REJECTEDBILLDETAILS>

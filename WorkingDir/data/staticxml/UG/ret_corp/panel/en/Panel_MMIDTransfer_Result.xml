@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_MMIDTransfer_ResultPage</pageName>
+        <Header>Panel_MMIDTransfer_Result</Header>
+	<Record>	
+		<Question>What is Panel_MMIDTransfer_Result</Question>
+		<Answer>Panel_MMIDTransfer_Result</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

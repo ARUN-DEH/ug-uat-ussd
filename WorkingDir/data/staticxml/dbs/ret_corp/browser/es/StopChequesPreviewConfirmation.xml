@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Stop_Cheques</pageName>
+        	<Header>Stop Cheque</Header>
+	<Record>
+		<Question>What is Stop Cheque_es</Question>
+		<Answer>Stop Cheque_es</Answer>		
+	</Record>
+        <Footer/>
+</Help>

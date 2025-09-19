@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>User Acceptance</pageName>
+        <Header>User Acceptance</Header>
+	<Record>	
+		<Question>What is User Acceptance_es</Question>
+		<Answer>User Acceptance_es</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

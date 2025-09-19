@@ -1,0 +1,172 @@
+<HoldingInquiryISIN>
+
+
+
+<Header>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>pl 
+				<WelcomeNote>
+					<Type>Display</Type>
+					<Content>%CURRENT_PROFILE_LABEL%</Content>
+					<Style>userNameStyle</Style>
+				</WelcomeNote>
+			</List>
+
+			<List>
+				<Space1>
+					<Type>Space</Type>
+					<Value>&amp;#32;</Value>
+				</Space1>
+			</List>
+
+			<List>
+				<CurrentProfileDisp>%USER_ALIAS_NAME%</CurrentProfileDisp>
+			</List>
+		</ComboList> 
+	</Header>
+	
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<BtnValue>%Back%</BtnValue>
+					<Style>btnBack</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<ValidationEnabled>False</ValidationEnabled>
+					<DisplayType>Submit</DisplayType>
+				</__BACK__>
+			</List>
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Holding Inquiry</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>btnLogOut</Style>
+					<ValidationEnabled>False</ValidationEnabled>
+					<DisplayType>Submit</DisplayType>
+				</LogOut>
+			</List>
+			<List>
+				<__HOME__>
+					<Type>Button</Type>
+					<BtnValue>%HOME%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>btnHome</Style>
+					<ValidationEnabled>False</ValidationEnabled>
+					<DisplayType>Submit</DisplayType>
+				</__HOME__>
+			</List>
+		</ComboList>
+	</Combo1>
+	<L1>
+		<Type>LineBreak</Type>
+	</L1>
+		<L1>
+		<Type>LineBreak</Type>
+	</L1>
+	
+<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	
+		
+<List>
+				
+								<ISIN>
+					<Type>Display</Type>
+					<Content>ISIN Number  : %ISIN%
+					</Content>
+		
+	
+					<Style>userNameStyle</Style>
+				</ISIN>>
+
+</List>
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+<List>
+				
+								<COMPANY_NAME>
+					<Type>Display</Type>
+					<Content>Company Name : %COMPANY_NAME%
+					</Content>
+		
+	
+					<Style>userNameStyle</Style>
+				</COMPANY_NAME>
+
+</List>
+<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+<List>
+				
+								<SCRIP_NAME>
+					<Type>Display</Type>
+					<Content>Scrip Name : %SCRIP_NAME%
+					</Content>
+		
+	
+					<Style>userNameStyle</Style>
+				</SCRIP_NAME>
+
+</List>
+
+<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<List>
+				
+								<FACE_VALUE>
+					<Type>Display</Type>
+					<Content>Face Value : %FACE_VALUE%
+					</Content>
+		
+	
+					<Style>userNameStyle</Style>
+				</FACE_VALUE>
+
+</List>
+
+<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	
+	<List>
+				
+								<ISIN_STATUS>
+					<Type>Display</Type>
+					<Content>Status : %ISIN_STATUS%
+					</Content>
+		
+	
+					<Style>userNameStyle</Style>
+				</ISIN_STATUS>>
+
+</List>
+<SessKey>%SESSKEY%</SessKey>	
+				
+				
+</HoldingInquiryISIN>

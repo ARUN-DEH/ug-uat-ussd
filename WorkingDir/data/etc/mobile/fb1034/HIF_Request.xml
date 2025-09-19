@@ -1,0 +1,2991 @@
+<HIFConfig>
+
+	<implementationConfigList>
+
+		<implementationConfig>
+
+			<requestConfigList>
+
+
+
+				<!--
+					Example For the deployment mode XML/HTTP START sudhir //Will be
+					used for XML/HTTP <requestConfig
+					requestName="SubmitUserDetailedActivityCommand">
+
+					<requestToMessageConfigList> <requestToMessageConfig
+					messageName="SubmitUserDetailedActivityMessage"/>
+
+					</requestToMessageConfigList> </requestConfig> For the deployment
+					mode XML/HTTP END
+				-->
+
+
+				<!--
+					<requestConfig requestName = 'DO_IMPS'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+
+
+
+					<requestToMessageConfigList> <requestToMessageConfig
+					messageName="AccountListing" sequenceNumber="0"/>
+					<requestToMessageConfig messageName="IMPSTransfer"
+					sequenceNumber="1"/> </requestToMessageConfigList> </requestConfig>
+
+					<requestConfig requestName = 'DO_IMPSReg'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList> <requestToMessageConfig
+					messageName="IMPSReg" sequenceNumber="0"/>
+					</requestToMessageConfigList> </requestConfig> <requestConfig
+					requestName = 'DO_IMPS_REGRq'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+
+
+
+					<requestToMessageConfigList> <requestToMessageConfig
+					messageName="IMPSRegRq" sequenceNumber="0"/>
+
+					</requestToMessageConfigList> </requestConfig> <requestConfig
+					requestName = 'DO_IMPSView'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+
+
+
+					<requestToMessageConfigList> <requestToMessageConfig
+					messageName="IMPSView" sequenceNumber="0"/>
+
+					</requestToMessageConfigList> </requestConfig> <requestConfig
+					requestName = 'DO_IMPS_VIEWRq'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+
+
+
+					<requestToMessageConfigList> <requestToMessageConfig
+					messageName="IMPSViewRq" sequenceNumber="0"/>
+
+					</requestToMessageConfigList> </requestConfig> <requestConfig
+					requestName = 'DO_IMPSTransfer'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+
+
+
+					<requestToMessageConfigList> <requestToMessageConfig
+					messageName="DO_IMPSTransfer" sequenceNumber="0"/>
+
+					</requestToMessageConfigList> </requestConfig> <requestConfig
+					requestName = 'DO_IMPSMenu'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+
+
+
+					<requestToMessageConfigList> <requestToMessageConfig
+					messageName="IMPSMenu" sequenceNumber="0"/>
+
+					</requestToMessageConfigList> </requestConfig>
+				-->
+
+				<requestConfig requestName='MOBILEREG'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+
+
+
+					<requestToMessageConfigList>
+
+						<requestToMessageConfig messageName="MOBILEREGISTER"
+							sequenceNumber="0" />
+
+					</requestToMessageConfigList>
+
+				</requestConfig>
+
+
+				<!-- Example FOR deployment mode is EJB START-->
+
+				<requestConfig requestName='DO_LOGIN'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.AuthenticateMessageResolverImpl</messageResolverClassName>
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="Authenticate"
+							sequenceNumber="0" />
+						<requestToMessageConfig messageName="FetchAccounts"
+							sequenceNumber="1" />
+						<requestToMessageConfig messageName="DisplayDashboard"
+							sequenceNumber="2" />
+						<!--<requestToMessageConfig messageName="ThickDisplayDashboard"
+							sequenceNumber="3" />
+					--></requestToMessageConfigList>
+				</requestConfig>
+
+				<requestConfig requestName="CHANGE_PWDS"
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+
+					<requestToMessageConfigList>
+
+						<requestToMessageConfig messageName="ForcedPasswordChange"
+							sequenceNumber="0" />
+
+					</requestToMessageConfigList>
+
+				</requestConfig>
+
+
+
+				<!--
+					FOR static Page display which does not need any protocol handler as
+					such
+				-->
+
+				<requestConfig requestName="DisplayUserDetailedActivityCommand">
+
+					<requestToMessageConfigList>
+
+						<requestToMessageConfig messageName="DisplayUserDetailedActivityPage" />
+
+					</requestToMessageConfigList>
+
+				</requestConfig>
+
+
+
+
+
+				<!-- FOR  Getting Beneficiaries  START -->
+
+				<requestConfig requestName="GET_BNF_LIST">
+
+					<requestToMessageConfigList>
+
+						<requestToMessageConfig messageName="GetApprovedBeneficiaryList"
+							transactionHandlerType="LOG_ERROR_AND_STOP" />
+
+					</requestToMessageConfigList>
+
+				</requestConfig>
+
+				<!-- FOR  Getting Beneficiaries END -->
+
+				<!-- FOR static page display of initiate funds tranfer END -->
+
+
+
+				<!-- FOR  validate and submit self funds tranfer START -->
+
+
+
+				<requestConfig requestName="SLF_SUBMIT_TXN"
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl
+					</messageResolverClassName>
+
+					<requestToMessageConfigList>
+
+						<!-- FOR  validate txn pwd added by Pavan M START -->
+
+						<requestToMessageConfig messageName="ValidateTxn"
+							sequenceNumber="0" />
+
+						<!-- FOR  validate txn pwd added by Pavan M END -->
+
+						<requestToMessageConfig messageName="ValidateSelfFundsTransfer"
+							sequenceNumber="1" />
+
+						<requestToMessageConfig messageName="SubmitSelfFundsTransfer"
+							sequenceNumber="2" />
+
+					</requestToMessageConfigList>
+
+				</requestConfig>
+
+
+
+				<!-- FOR  validate and submit self funds tranfer START -->
+
+
+				<!--
+					FOR static page display of initiate Third party funds tranfer START
+				-->
+
+				<requestConfig requestName="LOAD_INITIATE_TXN">
+
+					<requestToMessageConfigList>
+
+						<requestToMessageConfig messageName="InitiateThirdPartyFundsTranfer"
+							transactionHandlerType="LOG_ERROR_AND_STOP" />
+
+					</requestToMessageConfigList>
+
+				</requestConfig>
+
+
+
+				<!--
+					FOR static page display of self funds transfer initiate funds
+					tranfer END
+				-->
+
+
+
+
+
+
+
+				<!-- FOR  validate and submit Third party funds tranfer START -->
+
+				<requestConfig requestName="SUBMIT_TXN"
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl
+					</messageResolverClassName>
+
+					<requestToMessageConfigList>
+
+						<!-- FOR  validate txn pwd added by Pavan M START -->
+
+						<requestToMessageConfig messageName="ValidateTxn"
+							sequenceNumber="0" />
+
+						<!-- FOR  validate txn pwd added by Pavan M END -->
+
+						<requestToMessageConfig messageName="CustPersonalPayeeList"
+							sequenceNumber="1" />
+
+						<requestToMessageConfig messageName="PopulateThirdPartyFundsTransfer"
+							sequenceNumber="2" />
+
+						<requestToMessageConfig messageName="NetWorkList"
+							sequenceNumber="3" />
+
+						<!--
+							<requestToMessageConfig messageName="GetValidNetWork"
+							sequenceNumber="4"/>
+						-->
+
+						<requestToMessageConfig messageName="RoutingNumberList"
+							sequenceNumber="4" />
+
+						<requestToMessageConfig messageName="ValidateThirdPartyFundsTransfer"
+							sequenceNumber="5" />
+
+						<requestToMessageConfig messageName="SubmitThirdPartyFundsTransfer"
+							sequenceNumber="6" />
+
+					</requestToMessageConfigList>
+
+				</requestConfig>
+
+				<!-- FOR  validate and submit Third party funds tranfer END -->
+
+				<!-- Added by Paritosh for application cache Start-->
+
+				<requestConfig requestName="COCD">
+
+					<requestToMessageConfigList>
+
+						<requestToMessageConfig messageName="CommomCodeCacheFetch" />
+
+					</requestToMessageConfigList>
+
+				</requestConfig>
+
+				<requestConfig requestName="PRPM">
+
+					<requestToMessageConfigList>
+
+						<requestToMessageConfig messageName="PropertyManagerCacheFetch" />
+
+					</requestToMessageConfigList>
+
+				</requestConfig>
+
+				<requestConfig requestName="LANG">
+
+					<requestToMessageConfigList>
+
+						<requestToMessageConfig messageName="LanguageCacheFetch" />
+
+					</requestToMessageConfigList>
+
+				</requestConfig>
+
+				<requestConfig requestName="CRDC">						
+		<requestToMessageConfigList>
+			<requestToMessageConfig messageName="CurrencyCodeCacheFetchUSD"/>
+		</requestToMessageConfigList>
+	</requestConfig>
+
+				<requestConfig requestName="ACMM">
+
+					<requestToMessageConfigList>
+
+						<requestToMessageConfig messageName="MatrixRulesCacheFetch" />
+
+					</requestToMessageConfigList>
+
+				</requestConfig>
+
+				<requestConfig requestName="ACML">
+
+					<requestToMessageConfigList>
+
+						<requestToMessageConfig messageName="AccountMatrixCacheFetch" />
+
+					</requestToMessageConfigList>
+
+				</requestConfig>
+
+				<requestConfig requestName="VERT">
+
+					<requestToMessageConfigList>
+
+						<requestToMessageConfig messageName="ErrorCodeCacheFetch" />
+
+					</requestToMessageConfigList>
+
+				</requestConfig>
+
+				<requestConfig requestName="STCT">
+
+					<requestToMessageConfigList>
+
+						<requestToMessageConfig messageName="STCDescriptionCacheFetch" />
+
+					</requestToMessageConfigList>
+
+				</requestConfig>
+
+				<!-- Added by Paritosh for application cache END-->
+
+
+
+
+
+				<!-- Added by Chinmayee Start-->
+
+
+
+				<!-- Change credit Limit entry-->
+
+				<requestConfig requestName="LOADCCL" transactionHandlerType="LOG_ERROR_AND_STOP">
+					 <messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl</messageResolverClassName>
+						<requestToMessageConfigList>
+							<requestToMessageConfig messageName="CreditLimitRequest" />
+						</requestToMessageConfigList>
+				</requestConfig>
+
+
+				<requestConfig requestName="SUBMIT_CCL" transactionHandlerType="LOG_ERROR_AND_STOP">
+					 <messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.TxnAuthMessageResolverImpl</messageResolverClassName>
+						<requestToMessageConfigList>
+						<requestToMessageConfig messageName="TxnAuthorization" sequenceNumber="0"/>
+							<requestToMessageConfig messageName="CreditLimitRequestSubmit" sequenceNumber="1"/>
+						</requestToMessageConfigList>
+				</requestConfig>
+
+
+				<!-- Mini statement entry-->
+
+				<requestConfig requestName="MiniTxn"
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName></messageResolverClassName>
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="MiniStatement" />
+					</requestToMessageConfigList>
+				</requestConfig>
+
+<requestConfig requestName="MiniTxn_TC"
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName></messageResolverClassName>
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="MiniStatement_TC" />
+					</requestToMessageConfigList>
+				</requestConfig>
+
+<!-- edited by Nikhita_k for transaction history in Mini Statement -->
+
+				<requestConfig requestName="FILTEREDTXN_HISTORY_TC"
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName></messageResolverClassName>
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="FilteredTransactionHistory_TC" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				
+				<requestConfig requestName="FILTEREDTXN_HISTORY"
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName></messageResolverClassName>
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="FilteredTransactionHistory" />
+					</requestToMessageConfigList>
+				</requestConfig>
+			
+
+				<!-- LostCardRequest entry-->
+
+				<requestConfig requestName="LOADLCR"
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl
+					</messageResolverClassName>
+
+
+
+					<requestToMessageConfigList>
+
+						<requestToMessageConfig messageName="LostCardRequest" />
+
+					</requestToMessageConfigList>
+
+
+
+				</requestConfig>
+
+
+
+				<requestConfig requestName="SUBMIT_LCR" transactionHandlerType="LOG_ERROR_AND_STOP">
+					 <messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.TxnAuthMessageResolverImpl</messageResolverClassName>
+						<requestToMessageConfigList>
+							<requestToMessageConfig messageName="TxnAuthorization" sequenceNumber="0"/>
+							<requestToMessageConfig messageName="LostCardRequestSubmit" sequenceNumber="1" />
+						</requestToMessageConfigList>
+				</requestConfig>
+
+
+				<!-- LoanAccountOpening entry-->
+
+				<requestConfig requestName="LOAD"
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl
+					</messageResolverClassName>
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="CarLoanRequest" />
+					</requestToMessageConfigList>
+				</requestConfig>
+
+				<requestConfig requestName="LOADLOR"
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl
+					</messageResolverClassName>
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="LoanAccountOpeningReq" />
+					</requestToMessageConfigList>
+				</requestConfig>
+
+
+
+				<requestConfig requestName="SUBMIT_NXT_LOR"
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl
+					</messageResolverClassName>
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="CarLoanRequestSubmit"
+							sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+
+
+
+				<requestConfig requestName="LOAD_PAID_BILLS"
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl
+					</messageResolverClassName>
+
+
+
+					<requestToMessageConfigList>
+
+						<requestToMessageConfig messageName="LoadPaidBills" />
+
+
+
+					</requestToMessageConfigList>
+
+
+
+				</requestConfig>
+
+
+
+				<requestConfig requestName="VIEW_TRANSACTION_DETAIL"
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl
+					</messageResolverClassName>
+
+
+
+					<requestToMessageConfigList>
+
+						<requestToMessageConfig messageName="ViewTransactionDetail" />
+
+
+
+					</requestToMessageConfigList>
+
+
+
+				</requestConfig>
+
+
+
+				<!-- Added by Varsha End-->
+
+				<!--
+					********************************Activity Inquiry Start by Rajesh M
+					*******************************************
+				-->
+
+				<requestConfig requestName='DisActivityInq'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl
+					</messageResolverClassName>
+
+					<requestToMessageConfigList>
+
+						<requestToMessageConfig messageName="DisplayActivityInquiry"
+							sequenceNumber="0" />
+
+					</requestToMessageConfigList>
+
+				</requestConfig>
+
+
+
+				<requestConfig requestName='DisActivityInqConf'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl
+					</messageResolverClassName>
+
+					<requestToMessageConfigList>
+
+						<requestToMessageConfig messageName="DisActivityInqConfirm"
+							sequenceNumber="0" />
+
+					</requestToMessageConfigList>
+
+				</requestConfig>
+
+				<!--
+					********************************Activity Inquiry End by Rajesh M
+					*******************************************
+				-->
+
+
+
+				<!--
+					********************************Personalization Start by Rajesh M
+					*******************************************
+				-->
+
+				<requestConfig requestName='Personalization'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl
+					</messageResolverClassName>
+
+					<requestToMessageConfigList>
+
+						<requestToMessageConfig messageName="PersonalizationMenu"
+							sequenceNumber="0" />
+
+					</requestToMessageConfigList>
+
+				</requestConfig>
+
+
+
+				<requestConfig requestName='CngLoginPswd'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl
+					</messageResolverClassName>
+
+					<requestToMessageConfigList>
+
+						<requestToMessageConfig messageName="ChangeLoginPswd"
+							sequenceNumber="0" />
+
+					</requestToMessageConfigList>
+
+				</requestConfig>
+
+
+
+				<requestConfig requestName='CngLoginPswdCnf'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl
+					</messageResolverClassName>
+
+					<requestToMessageConfigList>
+
+						<requestToMessageConfig messageName="ChangeLoginPswdConfirm"
+							sequenceNumber="0" />
+
+					</requestToMessageConfigList>
+
+				</requestConfig>
+
+
+
+
+
+				<requestConfig requestName='CngTransPswd'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl
+					</messageResolverClassName>
+
+					<requestToMessageConfigList>
+
+						<requestToMessageConfig messageName="ChangeTransPswd"
+							sequenceNumber="0" />
+
+					</requestToMessageConfigList>
+
+				</requestConfig>
+
+
+
+				<requestConfig requestName='CngTransPswdCnf'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl
+					</messageResolverClassName>
+
+					<requestToMessageConfigList>
+
+						<requestToMessageConfig messageName="ChangeTransPswdConfirm"
+							sequenceNumber="0" />
+
+					</requestToMessageConfigList>
+
+				</requestConfig>
+
+
+
+				<!--
+					********************************TransactionSupport End by Rajesh M
+					*******************************************
+				-->
+
+
+
+
+
+				<!--
+					********************************TransactionSupport Start by Rajesh
+					M *******************************************
+				-->
+
+				<requestConfig requestName='TransactionSupport'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl
+					</messageResolverClassName>
+
+					<requestToMessageConfigList>
+
+						<requestToMessageConfig messageName="TransactionSupportMenu"
+							sequenceNumber="0" />
+
+					</requestToMessageConfigList>
+
+				</requestConfig>
+
+				<!--
+					********************************TransactionSupport End by Rajesh M
+					*******************************************
+				-->
+
+
+
+				<!--
+					********************************Add Home Bank Counter Party Start
+					by Rajesh M *******************************************
+				-->
+
+				<requestConfig requestName='AddHomeBankBnf'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl
+					</messageResolverClassName>
+
+					<requestToMessageConfigList>
+
+						<requestToMessageConfig messageName="AddHomeBankBeneficiary"
+							sequenceNumber="0" />
+
+					</requestToMessageConfigList>
+
+				</requestConfig>
+
+				<requestConfig requestName='AddOtherBankBnf'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl
+					</messageResolverClassName>
+
+					<requestToMessageConfigList>
+
+						<requestToMessageConfig messageName="AddOtherBankBeneficiary"
+							sequenceNumber="0" />
+
+					</requestToMessageConfigList>
+
+				</requestConfig>
+
+
+
+				<requestConfig requestName='AddOtherBankBnfCnf'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl
+					</messageResolverClassName>
+
+					<requestToMessageConfigList>
+
+						<!-- FOR  validate txn pwd added by Pavan M START -->
+
+						<requestToMessageConfig messageName="ValidateTxn"
+							sequenceNumber="0" />
+
+						<!-- FOR  validate txn pwd added by Pavan M END -->
+
+						<requestToMessageConfig messageName="AddOtherBankBnfConfirm"
+							sequenceNumber="1" />
+
+						<requestToMessageConfig messageName="GetCountryParam"
+							sequenceNumber="2" />
+
+						<requestToMessageConfig messageName="ConfirmBeneficiaryInsertion"
+							sequenceNumber="3" />
+
+						<requestToMessageConfig messageName="ValidateTxnEnty"
+							sequenceNumber="4" />
+
+						<requestToMessageConfig messageName="RMApprovalRequirementStatus"
+							sequenceNumber="5" />
+
+						<requestToMessageConfig messageName="UniqueOtherBankBeneficiaryValidator"
+							sequenceNumber="6" />
+
+						<requestToMessageConfig messageName="InsertBeneficiary"
+							sequenceNumber="7" />
+
+					</requestToMessageConfigList>
+
+				</requestConfig>
+
+
+
+
+				<requestConfig requestName='REGISTER'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl
+					</messageResolverClassName>
+
+					<requestToMessageConfigList>
+
+						<!-- FOR  validate txn pwd added by Pavan M START -->
+
+						<requestToMessageConfig messageName="ValidateTxn"
+							sequenceNumber="0" />
+
+						<!-- FOR  validate txn pwd added by Pavan M END -->
+
+						<requestToMessageConfig messageName="RMApprovalReqd"
+							sequenceNumber="1" />
+
+						<requestToMessageConfig messageName="UniqueNickNameValidator"
+							sequenceNumber="2" />
+
+						<requestToMessageConfig messageName="RegisterBiller"
+							sequenceNumber="3" />
+
+					</requestToMessageConfigList>
+
+				</requestConfig>
+
+
+
+				<!--  Register Biller_ Pavan END -->
+
+
+
+				<!--  Bill Support-Pavan START -->
+
+				<requestConfig requestName="LOAD_BILLSSUP_MENU">
+
+					<requestToMessageConfigList>
+
+						<requestToMessageConfig messageName="BillSupportMenu" />
+
+					</requestToMessageConfigList>
+
+				</requestConfig>
+
+				<!-- Bill Support-Pavan END -->
+
+				<!--  Exchange Rate-Pavan START -->
+
+				<requestConfig requestName="GET_EXCHANGE_RATE"
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl
+					</messageResolverClassName>
+
+					<requestToMessageConfigList>
+
+						<requestToMessageConfig messageName="GetExchangeRate" />
+
+					</requestToMessageConfigList>
+
+				</requestConfig>
+
+				<!--  Exchange Rate-Pavan END -->
+
+				<!--
+					added by Vineetha_Vijayan for accounts module,credit card details
+					module and log off START
+				-->
+
+
+
+
+
+				<requestConfig requestName='LOGOUT_CONFIRM'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl
+					</messageResolverClassName>
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="LogOutConfirm"
+							sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+
+				<requestConfig requestName='DO_LOGOUT'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl
+					</messageResolverClassName>
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="LogOut"
+							sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+
+<requestConfig requestName="LOADLCR"
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl
+					</messageResolverClassName>
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="LostCardRequest" />
+					</requestToMessageConfigList>
+				</requestConfig>
+
+
+
+				<requestConfig requestName="ACCOUNT_MENU"
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl
+					</messageResolverClassName>
+
+					<requestToMessageConfigList>
+
+						<requestToMessageConfig messageName="FetchAccountMenu"
+							sequenceNumber="0" />
+
+					</requestToMessageConfigList>
+
+				</requestConfig>
+
+
+
+				<requestConfig requestName="ACCOUNT_TYPE_LIST"
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl
+					</messageResolverClassName>
+
+					<requestToMessageConfigList>
+
+						<requestToMessageConfig messageName="FetchAccountList"
+							sequenceNumber="0" />
+
+					</requestToMessageConfigList>
+
+				</requestConfig>
+
+
+
+				<requestConfig requestName="OPR_ACCOUNTLIST"
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl
+					</messageResolverClassName>
+
+					<requestToMessageConfigList>
+
+						<requestToMessageConfig messageName="OperativeAccountsDisplay"
+							sequenceNumber="0" />
+
+					</requestToMessageConfigList>
+
+				</requestConfig>
+
+
+
+				<requestConfig requestName="OPR_BALANCE"
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl
+					</messageResolverClassName>
+
+					<requestToMessageConfigList>
+
+						<requestToMessageConfig messageName="OperativeAccountsDetails"
+							sequenceNumber="0" />
+
+					</requestToMessageConfigList>
+
+				</requestConfig>
+
+
+
+				<requestConfig requestName="DEP_ACCOUNTLIST"
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl
+					</messageResolverClassName>
+
+					<requestToMessageConfigList>
+
+						<requestToMessageConfig messageName="DepositAccountsDisplay"
+							sequenceNumber="0" />
+
+					</requestToMessageConfigList>
+
+				</requestConfig>
+
+
+
+				<requestConfig requestName="DEP_BALANCE"
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl
+					</messageResolverClassName>
+
+					<requestToMessageConfigList>
+
+						<requestToMessageConfig messageName="DepositAccountsDetails"
+							sequenceNumber="0" />
+
+					</requestToMessageConfigList>
+
+				</requestConfig>
+
+
+
+				<requestConfig requestName="LON_ACCOUNTLIST"
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl
+					</messageResolverClassName>
+
+					<requestToMessageConfigList>
+
+						<requestToMessageConfig messageName="LoanAccountsDisplay"
+							sequenceNumber="0" />
+
+					</requestToMessageConfigList>
+
+				</requestConfig>
+
+
+
+				<requestConfig requestName="LON_BALANCE"
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl
+					</messageResolverClassName>
+
+					<requestToMessageConfigList>
+
+						<requestToMessageConfig messageName="LoanAccountsDetails"
+							sequenceNumber="0" />
+
+					</requestToMessageConfigList>
+
+				</requestConfig>
+
+
+
+				<requestConfig requestName="TXN_HISTORY"
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl
+					</messageResolverClassName>
+
+					<requestToMessageConfigList>
+
+						<requestToMessageConfig messageName="TransactionHistoryDetails"
+							sequenceNumber="0" />
+
+					</requestToMessageConfigList>
+
+				</requestConfig>
+			
+
+
+				<requestConfig requestName="LON_TXN_HISTORY"
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl
+					</messageResolverClassName>
+
+					<requestToMessageConfigList>
+
+						<requestToMessageConfig messageName="LoanTransactionHistoryDetails"
+							sequenceNumber="0" />
+
+					</requestToMessageConfigList>
+
+				</requestConfig>
+
+
+
+				<requestConfig requestName="DEP_TXN_HISTORY"
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl
+					</messageResolverClassName>
+
+					<requestToMessageConfigList>
+
+						<requestToMessageConfig messageName="DepTransactionHistoryDetails"
+							sequenceNumber="0" />
+
+					</requestToMessageConfigList>
+
+				</requestConfig>
+
+
+
+				<requestConfig requestName="CHK_QUERY"
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl
+					</messageResolverClassName>
+
+					<requestToMessageConfigList>
+
+						<requestToMessageConfig messageName="chequeBookEnquiry"
+							sequenceNumber="0" />
+
+					</requestToMessageConfigList>
+
+				</requestConfig>
+
+
+
+				<requestConfig requestName="CHK_INQUIRE"
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl
+					</messageResolverClassName>
+
+					<requestToMessageConfigList>
+
+						<requestToMessageConfig messageName="ChequeBookDetails"
+							sequenceNumber="0" />
+
+					</requestToMessageConfigList>
+
+				</requestConfig>
+
+
+
+				<requestConfig requestName="CHBINQ_GET_LEAF"
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl
+					</messageResolverClassName>
+
+					<requestToMessageConfigList>
+
+						<requestToMessageConfig messageName="CHBookInquiryGetLeaf" />
+
+					</requestToMessageConfigList>
+
+				</requestConfig>
+
+
+
+				<requestConfig requestName="CCD_ACCOUNTLIST"
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl
+					</messageResolverClassName>
+
+					<requestToMessageConfigList>
+
+						<requestToMessageConfig messageName="CreditCardAccounts" />
+
+					</requestToMessageConfigList>
+
+				</requestConfig>
+
+
+
+				<requestConfig requestName="CC_DETAILS"
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl
+					</messageResolverClassName>
+
+					<requestToMessageConfigList>
+
+						<requestToMessageConfig messageName="CreditCardDetails" />
+
+					</requestToMessageConfigList>
+
+				</requestConfig>
+
+
+
+				<requestConfig requestName="NEW_ATM_PIN_DISPLAY"
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl
+					</messageResolverClassName>
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="NewAtmPinDisplay" />
+					</requestToMessageConfigList>
+				</requestConfig>
+
+
+
+				<requestConfig requestName="NEW_ATM_PIN_SUBMIT"
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.TxnAuthMessageResolverImpl</messageResolverClassName>
+					<requestToMessageConfigList>
+					<requestToMessageConfig messageName="TxnAuthorization" sequenceNumber="0"/>
+						<requestToMessageConfig messageName="NewAtmPinSubmit" sequenceNumber="1" />
+					</requestToMessageConfigList>
+				</requestConfig>
+
+
+
+				<requestConfig requestName="TXNHISTORY_QUERY"
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl
+					</messageResolverClassName>
+
+					<requestToMessageConfigList>
+
+						<requestToMessageConfig messageName="TxnHistoryQueryDisplay" />
+
+					</requestToMessageConfigList>
+
+				</requestConfig>
+
+
+
+				<requestConfig requestName="TXNHISTORY_DETAILS"
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl
+					</messageResolverClassName>
+
+					<requestToMessageConfigList>
+
+						<requestToMessageConfig messageName="CreditCardTxnHistoryDetails" />
+
+					</requestToMessageConfigList>
+
+				</requestConfig>
+
+
+
+
+
+				<!--
+					added by Vineetha_Vijayan for accounts module,credit card details
+					module and log off END
+				-->
+
+
+
+				<!--RAKESH_KAMBLE  START-->
+
+				<requestConfig requestName="LISTSERE"
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl
+					</messageResolverClassName>
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="ListServiceRequests" />
+					</requestToMessageConfigList>
+				</requestConfig>
+
+				<requestConfig requestName="LOADCHK"
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl
+					</messageResolverClassName>
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="ChequeBookReqPrepareMsg" />
+					</requestToMessageConfigList>
+				</requestConfig>
+
+
+
+				<requestConfig requestName="SUBMIT_CHK"
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.TxnAuthMessageResolverImpl</messageResolverClassName>
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="TxnAuthorization" sequenceNumber="0"/>
+						<requestToMessageConfig messageName="ChequeBookReqSubmitMsg" sequenceNumber="1" />
+					</requestToMessageConfigList>
+
+				</requestConfig>
+
+				<requestConfig requestName="LOADACO" transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl</messageResolverClassName>
+						<requestToMessageConfigList>
+							<requestToMessageConfig messageName="OpenOperativeAcPrepareMsg"/>
+						</requestToMessageConfigList>
+				</requestConfig>
+
+				<requestConfig requestName="SUBMIT_ACO" transactionHandlerType="LOG_ERROR_AND_STOP">
+		<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.TxnAuthMessageResolverImpl</messageResolverClassName>
+		<requestToMessageConfigList>
+		<requestToMessageConfig messageName="TxnAuthorization" sequenceNumber="0"/>
+			<requestToMessageConfig messageName="OpenOperativeAcSubmitMsg" sequenceNumber="1"/>
+		</requestToMessageConfigList>
+	</requestConfig>
+
+				<requestConfig requestName="LOADFDO"
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl
+					</messageResolverClassName>
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="FDOpeningPrepareMsg" />
+					</requestToMessageConfigList>
+				</requestConfig>
+
+				<requestConfig requestName="SUBMIT_NXT_FDOPEN" transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl
+					</messageResolverClassName>
+						<requestToMessageConfigList>
+							<requestToMessageConfig messageName="FDOpeningPrepareNextMsg" />
+						</requestToMessageConfigList>
+				</requestConfig>
+
+				<requestConfig requestName="PREVIOUS_FDO"
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl
+					</messageResolverClassName>
+
+					<requestToMessageConfigList>
+
+						<requestToMessageConfig messageName="FDOpeningPrepareMsg" />
+
+					</requestToMessageConfigList>
+
+				</requestConfig>
+
+				<requestConfig requestName="SUBMIT_FDOPEN" transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.TxnAuthMessageResolverImpl</messageResolverClassName>
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="TxnAuthorization" sequenceNumber="0"/>
+						<requestToMessageConfig messageName="FDOpeningSubmitMsg" sequenceNumber="1" />
+					</requestToMessageConfigList>
+
+				</requestConfig>
+
+				<!--RAKESH_KAMBLE END-->
+
+
+				<requestConfig requestName="SUBMIT_SCR" transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.TxnAuthMessageResolverImpl</messageResolverClassName>
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="TxnAuthorization" sequenceNumber="0"/>
+						<requestToMessageConfig messageName="ChequeStatus" sequenceNumber="1" />
+						<requestToMessageConfig messageName="ResponseStopCheque" sequenceNumber="2" />
+					</requestToMessageConfigList>
+				</requestConfig>
+
+				<!-- TRANSACTION MENU START -->
+
+
+
+				<requestConfig requestName='LOAD_TRANSFER_MENU'
+
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="TransactionMenu"
+							sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+
+				<!-- TRANSACTION MENU END-->
+	
+				<!-- sms register and deregister-->
+
+
+
+				<requestConfig requestName="SMS_Register">
+
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl
+					</messageResolverClassName>
+
+					<requestToMessageConfigList>
+
+						<requestToMessageConfig messageName="SMSRegister" />
+
+					</requestToMessageConfigList>
+
+				</requestConfig>
+
+
+
+				<requestConfig requestName="SMS_DeRegister">
+
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl
+					</messageResolverClassName>
+
+					<requestToMessageConfigList>
+
+						<requestToMessageConfig messageName="SMSDeRegister" />
+
+					</requestToMessageConfigList>
+
+				</requestConfig>
+
+
+
+				<!-- sms register and deregister-->
+
+				
+
+				<!--
+					********************************OTA SIGN OFF
+					START*******************************************
+				-->
+
+
+
+				<requestConfig requestName='OTA_SIGNOFF_CONFIRM'>
+
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl
+					</messageResolverClassName>
+
+					<requestToMessageConfigList>
+
+						<requestToMessageConfig messageName="OTASignoffConfirm" />
+
+					</requestToMessageConfigList>
+
+				</requestConfig>
+
+
+
+				<requestConfig requestName='OTA_SIGNOFF'>
+
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl
+					</messageResolverClassName>
+
+					<requestToMessageConfigList>
+
+						<requestToMessageConfig messageName="OTALogOut" />
+
+					</requestToMessageConfigList>
+
+				</requestConfig>
+
+
+
+
+
+				<!--
+					********************************OTA SIGN OFF
+					END*******************************************
+				-->
+
+				<!-- Browser Based DashBoard Starts -->
+				
+				<requestConfig requestName="DO_Dashboard" transactionHandlerType="LOG_ERROR_AND_STOP">
+                              <messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.AuthenticateMessageResolverImpl</messageResolverClassName>
+                              <requestToMessageConfigList>
+                                    <requestToMessageConfig messageName="FetchAccounts"      sequenceNumber="0" />
+                                    <requestToMessageConfig messageName="DisplayDashboard" sequenceNumber="1" />
+                              </requestToMessageConfigList>
+                        </requestConfig>
+				<requestConfig requestName="Display_Dashboard" transactionHandlerType="LOG_ERROR_AND_STOP">
+                              <messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.AuthenticateMessageResolverImpl</messageResolverClassName>
+                              <requestToMessageConfigList>                                  
+                                    <requestToMessageConfig messageName="DisplayDashboard" sequenceNumber="0" />
+                              </requestToMessageConfigList>
+                        </requestConfig>
+				
+				<requestConfig requestName="DO_MainMenu"
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="DashBoard_MainMenu" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				
+				<requestConfig requestName="SUBMIT_LOR"
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.TxnAuthMessageResolverImpl</messageResolverClassName>
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="TxnAuthorization"
+							sequenceNumber="0" />
+						<requestToMessageConfig messageName="LoanSubmit"
+							sequenceNumber="1" />
+					</requestToMessageConfigList>
+				</requestConfig>
+	
+	<requestConfig requestName="SUBMIT_NXT_SRS"
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl</messageResolverClassName>
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="SubmitSRS"
+							sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+	
+	<requestConfig requestName="REQ_LCR" transactionHandlerType="LOG_ERROR_AND_STOP">	
+	<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.TxnModeDispMessageResolverImpl</messageResolverClassName>								
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="TransactionModeFetch" sequenceNumber="0"/>						
+						<requestToMessageConfig messageName="TxnAuthDisplay" sequenceNumber="1"/>				
+					</requestToMessageConfigList>
+				</requestConfig>
+				
+				<requestConfig requestName="REQ_LOR" transactionHandlerType="LOG_ERROR_AND_STOP">
+				<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.TxnModeDispMessageResolverImpl</messageResolverClassName>									
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="TransactionModeFetch" sequenceNumber="0"/>						
+						<requestToMessageConfig messageName="TxnAuthDisplay" sequenceNumber="1"/>				
+					</requestToMessageConfigList>
+				</requestConfig>
+				
+				<requestConfig requestName="REQ_CCL" transactionHandlerType="LOG_ERROR_AND_STOP">				
+				<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.TxnModeDispMessageResolverImpl</messageResolverClassName>					
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="TransactionModeFetch" sequenceNumber="0"/>						
+						<requestToMessageConfig messageName="TxnAuthDisplay" sequenceNumber="1"/>				
+					</requestToMessageConfigList>
+				</requestConfig>
+				
+				<requestConfig requestName="REQ_CHK" transactionHandlerType="LOG_ERROR_AND_STOP">							
+				<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.TxnModeDispMessageResolverImpl</messageResolverClassName>		
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="TransactionModeFetch" sequenceNumber="0"/>						
+						<requestToMessageConfig messageName="TxnAuthDisplay" sequenceNumber="1"/>				
+					</requestToMessageConfigList>
+				</requestConfig>
+				
+				<requestConfig requestName="REQ_NXT_LOR" transactionHandlerType="LOG_ERROR_AND_STOP">
+				<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.TxnModeDispMessageResolverImpl</messageResolverClassName>									
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="TransactionModeFetch" sequenceNumber="0"/>						
+						<requestToMessageConfig messageName="TxnAuthDisplay" sequenceNumber="1"/>				
+					</requestToMessageConfigList>
+				</requestConfig>
+				
+				<requestConfig requestName="REQ_FDR" transactionHandlerType="LOG_ERROR_AND_STOP">
+				<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.TxnModeDispMessageResolverImpl</messageResolverClassName>									
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="TransactionModeFetch" sequenceNumber="0"/>						
+						<requestToMessageConfig messageName="TxnAuthDisplay" sequenceNumber="1"/>				
+					</requestToMessageConfigList>
+				</requestConfig>
+				
+				<requestConfig requestName="REQ_SRS" transactionHandlerType="LOG_ERROR_AND_STOP">
+				<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.TxnModeDispMessageResolverImpl</messageResolverClassName>									
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="TransactionModeFetch" sequenceNumber="0"/>						
+						<requestToMessageConfig messageName="TxnAuthDisplay" sequenceNumber="1"/>				
+					</requestToMessageConfigList>
+				</requestConfig>
+				
+				<requestConfig requestName="REQ_SRS_NXT" transactionHandlerType="LOG_ERROR_AND_STOP">						
+				<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.TxnModeDispMessageResolverImpl</messageResolverClassName>			
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="TransactionModeFetch" sequenceNumber="0"/>						
+						<requestToMessageConfig messageName="TxnAuthDisplay" sequenceNumber="1"/>				
+					</requestToMessageConfigList>
+				</requestConfig>
+				
+				<requestConfig requestName="REQ_SCR" transactionHandlerType="LOG_ERROR_AND_STOP">							
+				<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.TxnModeDispMessageResolverImpl</messageResolverClassName>		
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="TransactionModeFetch" sequenceNumber="0"/>						
+						<requestToMessageConfig messageName="TxnAuthDisplay" sequenceNumber="1"/>				
+					</requestToMessageConfigList>
+				</requestConfig>
+				
+				<requestConfig requestName="REQ_NXT_FDOPEN" transactionHandlerType="LOG_ERROR_AND_STOP">
+				<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.TxnModeDispMessageResolverImpl</messageResolverClassName>									
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="TransactionModeFetch" sequenceNumber="0"/>						
+						<requestToMessageConfig messageName="TxnAuthDisplay" sequenceNumber="1"/>				
+					</requestToMessageConfigList>
+				</requestConfig>
+				
+				<requestConfig requestName="REQ_NAP" transactionHandlerType="LOG_ERROR_AND_STOP">							
+				<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.TxnModeDispMessageResolverImpl</messageResolverClassName>		
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="TransactionModeFetch" sequenceNumber="0"/>						
+						<requestToMessageConfig messageName="TxnAuthDisplay" sequenceNumber="1"/>				
+					</requestToMessageConfigList>
+				</requestConfig>
+				
+				<requestConfig requestName="REQ_ACO" transactionHandlerType="LOG_ERROR_AND_STOP">							
+				<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.TxnModeDispMessageResolverImpl</messageResolverClassName>		
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="TransactionModeFetch" sequenceNumber="0"/>						
+						<requestToMessageConfig messageName="TxnAuthDisplay" sequenceNumber="1"/>				
+					</requestToMessageConfigList>
+				</requestConfig>
+				
+				<requestConfig requestName="REQ_FDO" transactionHandlerType="LOG_ERROR_AND_STOP">									
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.TxnModeDispMessageResolverImpl</messageResolverClassName>								
+					<requestToMessageConfigList>	
+					<requestToMessageConfig messageName="TransactionModeFetch" sequenceNumber="0"/>						
+						<requestToMessageConfig messageName="TxnAuthDisplay" sequenceNumber="1"/>				
+					</requestToMessageConfigList>
+				</requestConfig>
+	
+	
+	<!-- View rec txns search page Start-->
+			<requestConfig requestName="LOAD_REC_TXNS"
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl
+					</messageResolverClassName>
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="ViewRecTxn" />
+					</requestToMessageConfigList>
+				</requestConfig>
+		<!-- View rec txns search page End-->	
+			
+			<!-- View Rec Txns Continued Start-->
+			
+			<requestConfig requestName="VIEW_RECLIST_CONT_TXN"
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl
+					</messageResolverClassName>
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AccountListing"
+							sequenceNumber="0" />
+						<requestToMessageConfig messageName="ViewRecTxnCont"
+							sequenceNumber="1" />
+					</requestToMessageConfigList>
+				</requestConfig>
+	        <!-- View Rec Txns Continued End-->
+	        
+	        <!-- View rec txns list Start -->
+			<requestConfig requestName="VIEW_REC_TXNS"
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl
+					</messageResolverClassName>
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="ViewRecTxnList" />
+					</requestToMessageConfigList>
+				</requestConfig>
+	      <!-- View rec txns list End -->
+	      
+	      <!-- View rec txns details list Start-->
+			<requestConfig requestName="VIEW_REC_TXN_DET"
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl
+					</messageResolverClassName>
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="ViewRecTxnDet" />
+					</requestToMessageConfigList>
+				</requestConfig>
+	       <!-- View rec txns details list Start-->
+	       
+	        <!-- Modify Rec Txn Start-->
+			<requestConfig requestName="MODIFY_SELF_REC_TXN"
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl
+					</messageResolverClassName>
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="ModifySelfRecTxn" />
+					</requestToMessageConfigList>
+				</requestConfig>
+	       <!-- Modify Rec Txn End-->
+	       
+	       <!-- Modify Rec Txn Start-->
+			<requestConfig requestName="MODIFY_TP_REC_TXN"
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl
+					</messageResolverClassName>
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="ThirdPartyList"
+							sequenceNumber="0" />
+						<requestToMessageConfig messageName="ModifyTPRecTxn"
+							sequenceNumber="1" />
+					</requestToMessageConfigList>
+				</requestConfig>
+	       <!-- Modify Rec Txn End-->
+	       
+	       <!-- Submit Modify Rec Txn Start-->
+			<requestConfig requestName="SUBMIT_MOD_REC_TXN"
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.TxnAuthMessageResolverImpl</messageResolverClassName>
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="TxnAuthorization"
+							sequenceNumber="0" />
+						<requestToMessageConfig messageName="SubmitModifyRecTxn"
+							sequenceNumber="1" />
+					</requestToMessageConfigList>
+				</requestConfig>
+			 <!-- Submit Modify Rec Txn End-->
+			 <requestConfig requestName="REQ_MODIFY_REC_TXN"
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.ExchangeRateResolverImpl</messageResolverClassName>
+						<requestToMessageConfigList>
+
+						<requestToMessageConfig messageName="ExchangeRateSelf" sequenceNumber="0"/>
+
+						<requestToMessageConfig messageName="TransactionModeFetch"
+							sequenceNumber="1" />
+						<requestToMessageConfig messageName="TxnAuthDisplay"
+							sequenceNumber="2" />
+					</requestToMessageConfigList>
+				</requestConfig>
+
+				<requestConfig requestName="VIEW_COMP_TXN_LIST"
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl
+					</messageResolverClassName>
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="ViewCompletedTxnList" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<!-- View Incomplete Txn List-->
+				<requestConfig requestName="VIEW_INCOMP_TXN_LIST"
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl
+					</messageResolverClassName>
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="ViewInCompleteTxnList" />
+					</requestToMessageConfigList>
+				</requestConfig>
+
+				<!-- View Completed Txn Details -->
+				<requestConfig requestName="VIEW_COMP_TXN_DETAIL"
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl
+					</messageResolverClassName>
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="ViewCompletedTxnDetails" />
+					</requestToMessageConfigList>
+				</requestConfig>
+
+				<requestConfig requestName="VIEW_INCOMP_TXN_DETAIL"
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl
+					</messageResolverClassName>
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="ViewInCompletedTxnDetails" />
+					</requestToMessageConfigList>
+				</requestConfig>
+
+				<!-- View Complete Txn -->
+
+				<requestConfig requestName="ACCTS_TXN_LIST"
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl
+					</messageResolverClassName>
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AccountListing"
+							sequenceNumber="0" />
+						<requestToMessageConfig messageName="ViewCompleteTxn"
+							sequenceNumber="1" />
+					</requestToMessageConfigList>
+				</requestConfig>
+
+				<requestConfig requestName="VIEW_C_TXN"
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl
+					</messageResolverClassName>
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="ViewCompIncomp_Static" />
+					</requestToMessageConfigList>
+				</requestConfig>
+
+				<requestConfig requestName="VIEW_INC_TXN"
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl
+					</messageResolverClassName>
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="ViewCompIncomp_Static" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<!-- View InComplete Txn -->
+
+				<requestConfig requestName="ACCTS_INCOMP"
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl
+					</messageResolverClassName>
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AccountListing"
+							sequenceNumber="0" />
+						<requestToMessageConfig messageName="ViewInCompleteTxn"
+							sequenceNumber="1" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<!-- Mapping for view Comp-InComp txn ENDS -->
+
+				<requestConfig requestName="DISPLAY_USER_DETAILED_ACTIVITY"
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl
+					</messageResolverClassName>
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="DisplayUserDetailedActivity" />
+					</requestToMessageConfigList>
+				</requestConfig>
+
+				<requestConfig requestName="SUBMIT_USER_DETAILED_ACTIVITY"
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl
+					</messageResolverClassName>
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="SubmitUserDetailedActivity" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				
+				<requestConfig requestName="SUB_NXT_FDR"
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl
+					</messageResolverClassName>
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="SubmitNxtFDR" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				
+				<requestConfig requestName="LOADFDR"
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl
+					</messageResolverClassName>
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="LoadFDRenewalMsg" />
+					</requestToMessageConfigList>
+				</requestConfig>
+
+				<requestConfig requestName="SUBMIT_FDR"
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.TxnAuthMessageResolverImpl</messageResolverClassName>
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="TxnAuthorization"
+							sequenceNumber="0" />
+						<requestToMessageConfig messageName="SubmitOfflineFDRenewalMsg"
+							sequenceNumber="1" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				
+				<requestConfig requestName="LOADSRS"
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl
+					</messageResolverClassName>
+
+					<requestToMessageConfigList>
+
+						<requestToMessageConfig messageName="StatusOfServiceRequest" />
+
+					</requestToMessageConfigList>
+
+				</requestConfig>
+
+
+
+				<requestConfig requestName="SUBMIT_SRS" transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.TxnAuthMessageResolverImpl</messageResolverClassName>
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="TxnAuthorization" sequenceNumber="0"/>
+						<requestToMessageConfig messageName="ResponseStatusOfServiceRequest" sequenceNumber="1"/>
+					</requestToMessageConfigList>
+
+				</requestConfig>
+				
+				<requestConfig requestName="LOADSCR"
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl
+					</messageResolverClassName>
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="StopCheque" />
+					</requestToMessageConfigList>
+				</requestConfig>
+
+<!-- Rich Client Dashboard -->
+<requestConfig requestName="ACC_DISP" transactionHandlerType="LOG_ERROR_AND_STOP">									
+					<requestToMessageConfigList>						
+						<requestToMessageConfig messageName="AccDisplay"/>				
+					</requestToMessageConfigList>
+				</requestConfig>
+				
+				 <requestConfig requestName="ACC_TYPES" transactionHandlerType="LOG_ERROR_AND_STOP">									
+					<requestToMessageConfigList>						
+						<requestToMessageConfig messageName="AccTypes"/>				
+					</requestToMessageConfigList>
+				</requestConfig>
+				
+				
+				<requestConfig requestName="DASHBOARD" transactionHandlerType="LOG_ERROR_AND_STOP">									
+					<requestToMessageConfigList>						
+						<requestToMessageConfig messageName="Thick_DisplayDashboard"/>				
+					</requestToMessageConfigList>
+				</requestConfig>
+				<!-- Rich Client dashboard -->
+				
+				<requestConfig requestName="MINI_OPR_ACCOUNTLIST"
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="OperativeMiniAccountsDisplay"
+							sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				
+				<requestConfig requestName="TXNCRIT_HISTORY"
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl
+					</messageResolverClassName>
+
+					<requestToMessageConfigList>
+
+						<requestToMessageConfig messageName="TransactionHistoryDisplay"
+							sequenceNumber="0" />
+
+					</requestToMessageConfigList>
+
+				</requestConfig>
+
+				<!-- Sand Codes Start -->
+
+				<!--  Account centric 2nd page start -->
+				<requestConfig requestName="DO_Transaction"	transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="XfrAccountsListing" sequenceNumber="0"/>
+						<requestToMessageConfig messageName="PmtAccountsListing" sequenceNumber="1"/>
+						<requestToMessageConfig messageName="DashBoard_Transaction" sequenceNumber="2" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<!--  Account centric 2nd page End -->
+
+				<!-- FOR page display of self initiate funds tranfer START -->
+				<requestConfig requestName="INITIATE_SELF_TRANSFER" transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AccountsListing" sequenceNumber="0"/>
+						<requestToMessageConfig messageName="InitiateSelfFundsTranfer" sequenceNumber="1"/>
+					</requestToMessageConfigList>
+				</requestConfig>
+
+				<!-- FOR page display of self initiate funds tranfer END -->
+
+				<!-- Txn auth start -->
+				<requestConfig requestName="REQ_SLF" transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.ExchangeRateResolverImpl</messageResolverClassName>
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="ExchangeRateSelf" sequenceNumber="0"/>
+						<requestToMessageConfig messageName="TransactionModeFetch" sequenceNumber="1"/>
+						<requestToMessageConfig messageName="TxnAuthDisplay" sequenceNumber="2"/>
+					</requestToMessageConfigList>
+				</requestConfig>
+				<!-- Txn auth end -->
+
+				<!-- FOR page display of submit self initiate funds tranfer START -->
+				<requestConfig requestName="SUBMIT_SELF_TRANSFER" transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.TxnAuthMessageResolverImpl</messageResolverClassName>
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="TxnAuthorization" sequenceNumber="0"/>
+						<requestToMessageConfig messageName="SubmitSelfFundsTranfer" sequenceNumber="1"/>
+					</requestToMessageConfigList>
+				</requestConfig>
+
+				<!-- FOR page display of submit self initiate funds tranfer END -->
+
+				<!-- FOR page display of schedule initiate funds tranfer START -->
+				<requestConfig requestName="SLF_LOAD_INITIATE_TXN" transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AccountsListing" sequenceNumber="0"/>
+						<requestToMessageConfig messageName="InitiateScheduleSelfFundsTranfer" sequenceNumber="1"/>
+					</requestToMessageConfigList>
+				</requestConfig>
+
+				<!-- FOR page display of schedule initiate funds tranfer END -->
+
+				<!-- FOR page display of success schedule funds tranfer START -->
+				<requestConfig requestName="SUBMIT_SCH_TXN" transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.TxnAuthMessageResolverImpl</messageResolverClassName>
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="TxnAuthorization" sequenceNumber="0"/>
+						<requestToMessageConfig messageName="SubmitScheduleFundsTranfer" sequenceNumber="1"/>
+					</requestToMessageConfigList>
+				</requestConfig>
+
+				<!-- FOR page display of success schedule funds tranfer END -->
+
+				<!-- FOR  page display of Recurring Txn START -->
+				<requestConfig requestName="REC_TXN" transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="RecurringTxn"/>
+					</requestToMessageConfigList>
+				</requestConfig>
+
+				<!-- FOR  page display of Recurring Txn END -->
+
+				<!-- Txn auth for sch and rec self start -->
+				<requestConfig requestName="REQ_SCH_SLF" transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.ExchangeRateResolverImpl</messageResolverClassName>
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="ExchangeRateSelf" sequenceNumber="0"/>
+						<requestToMessageConfig messageName="TransactionModeFetch" sequenceNumber="1"/>
+						<requestToMessageConfig messageName="TxnAuthDisplay" sequenceNumber="2"/>
+					</requestToMessageConfigList>
+				</requestConfig>
+
+				<requestConfig requestName="REQ_SCHR_SLF" transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.ExchangeRateResolverImpl</messageResolverClassName>
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="ExchangeRateSelf" sequenceNumber="0"/>
+						<requestToMessageConfig messageName="TransactionModeFetch" sequenceNumber="1"/>
+						<requestToMessageConfig messageName="TxnAuthDisplay" sequenceNumber="2"/>
+					</requestToMessageConfigList>
+				</requestConfig>
+				<!-- Txn auth for sch and rec self end -->
+
+				<!-- FOR page display of third party initiate funds tranfer START -->
+				<requestConfig requestName="INITIATE_TP_TXN" transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="InitiateTPFundsTranfer"/>
+					</requestToMessageConfigList>
+				</requestConfig>
+
+				<requestConfig requestName="SEARCH_BENF" transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="SearchBeneficiary"/>
+					</requestToMessageConfigList>
+				</requestConfig>
+				<!-- FOR page display of third party initiate funds tranfer END -->
+
+				<!-- FOR page display of continue third party funds tranfer START -->
+				<requestConfig requestName="CONTINUE_TP_TXN" transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AccountsListing" sequenceNumber="0"/>
+						<requestToMessageConfig messageName="ContinueTPFundsTranfer" sequenceNumber="1"/>
+					</requestToMessageConfigList>
+				</requestConfig>
+
+				<!-- FOR page display of continue third party funds tranfer END -->
+
+				<!-- Txn Auth for TP transfer start -->
+				<requestConfig requestName="REQ_TPF" transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.ExchangeRateResolverImpl</messageResolverClassName>
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="ExchangeRateSelf" sequenceNumber="0"/>						
+						<requestToMessageConfig messageName="TransactionModeFetch" sequenceNumber="1"/>
+						<requestToMessageConfig messageName="TxnAuthDisplay" sequenceNumber="2"/>
+					</requestToMessageConfigList>
+				</requestConfig>
+				<!-- Txn Auth for TP transfer end -->
+
+				<!-- FOR page display of submit third party funds tranfer START -->
+				<requestConfig requestName="SUBMIT_TP_TXN" transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.TxnAuthMessageResolverImpl</messageResolverClassName>
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="TxnAuthorization" sequenceNumber="0"/>
+						<requestToMessageConfig messageName="SubmitTPFundsTranfer" sequenceNumber="1"/>
+					</requestToMessageConfigList>
+				</requestConfig>
+				<!-- FOR page display of submit third party funds tranfer END -->
+
+
+
+				<!-- FOR  page display of Sch TP initiate funds tranfer START -->
+				<requestConfig requestName="INITIATE_SCH_TP_TXN" transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+
+						<requestToMessageConfig messageName="InitiateScheduleTPFundsTranfer"/>
+					</requestToMessageConfigList>
+				</requestConfig>
+
+				<!-- FOR  page display of Sch TP initiate funds tranfer END -->
+
+				<!-- FOR  page display of TP next funds tranfer START -->
+				<requestConfig requestName="CONTINUE_SCH_TP_TXN" transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AccountsListing" sequenceNumber="0"/>
+						<requestToMessageConfig messageName="InputInitiateTPFundsTranfer" sequenceNumber="1"/>
+					</requestToMessageConfigList>
+				</requestConfig>
+				
+				<requestConfig requestName="SEARCH_BENIFICIARY" transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="SearchBeneficiaryList"/>
+					</requestToMessageConfigList>
+				</requestConfig>
+
+				<!-- FOR  page display of TP next funds tranfer END -->
+
+
+				<!-- FOR  page display of TP Recurring Txn START -->
+				<requestConfig requestName="TP_REC_TXN" transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="ThirdPartyRecurringTxn"/>
+					</requestToMessageConfigList>
+				</requestConfig>
+
+				<!-- FOR  page display of TP Recurring Txn END -->
+
+				<requestConfig requestName="REQ_SCH_TPF" transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.ExchangeRateResolverImpl</messageResolverClassName>
+						<requestToMessageConfigList>
+						<requestToMessageConfig messageName="ExchangeRateSelf" sequenceNumber="0"/>
+						<requestToMessageConfig messageName="TransactionModeFetch" sequenceNumber="1"/>
+						<requestToMessageConfig messageName="TxnAuthDisplay" sequenceNumber="2"/>
+					</requestToMessageConfigList>
+				</requestConfig>
+
+				<requestConfig requestName="REQ_SCHR_TPF" transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.ExchangeRateResolverImpl</messageResolverClassName>
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="ExchangeRateSelf" sequenceNumber="0"/>						
+						<requestToMessageConfig messageName="TransactionModeFetch" sequenceNumber="1"/>
+						<requestToMessageConfig messageName="TxnAuthDisplay" sequenceNumber="2"/>
+					</requestToMessageConfigList>
+				</requestConfig>
+
+
+				<!-- FOR page display of success TP schedule funds tranfer START -->
+				<requestConfig requestName="SUBMIT_TP_SCH_TXN" transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.TxnAuthMessageResolverImpl</messageResolverClassName>
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="TxnAuthorization" sequenceNumber="0"/>
+						<requestToMessageConfig messageName="SubmitTPScheduleFundsTranfer" sequenceNumber="1"/>
+					</requestToMessageConfigList>
+				</requestConfig>
+
+				<!-- FOR page display of success TP schedule funds tranfer END -->
+
+
+				<!-- IMPS start -->
+
+				<requestConfig requestName='DO_IMPS' transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="IMPSTransfer" sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+
+
+				<requestConfig requestName='DO_IMPSReg'	transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="IMPSReg" sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+
+				<requestConfig requestName='DO_IMPS_REGRq'	transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="IMPSRegRq"	sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+
+				<requestConfig requestName='DO_IMPSView' transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="IMPSView"	sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+
+				<requestConfig requestName='DO_IMPS_VIEWRq'	transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="IMPSViewRq" sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+
+				<requestConfig requestName='DO_IMPSTransfer' transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="DO_IMPSTransfer" sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+
+				<requestConfig requestName='DO_IMPSMenu' transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="IMPSMenu"		sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+
+				<!--  IMPS End -->
+
+				<!---View Scheduled Transactions start-->
+				<!-- first page for view sch txn start -->
+				<requestConfig requestName="SELECT_TXN_TYPE" transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="SelectTxnType"/>
+					</requestToMessageConfigList>
+				</requestConfig>
+
+				<!-- first page for view sch txn end -->
+
+				<!-- FOR page display of 1st page of view sch txn START -->
+				<requestConfig requestName="VIEW_SCH_TXN" transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AccountsListing" sequenceNumber="0"/>
+						<requestToMessageConfig messageName="ViewScheduledTxn" sequenceNumber="1"/>
+					</requestToMessageConfigList>
+				</requestConfig>
+
+				<!-- FOR page display of 1st page of view sch txn END -->
+
+				<!-- FOR page display of List of scheduled txn START -->
+				<requestConfig requestName="LIST_SCH_TXN" transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="ListedScheduledTxn"/>
+					</requestToMessageConfigList>
+				</requestConfig>
+
+				<!-- FOR page display of List of scheduled txn END -->
+
+				<!-- FOR page display of Details of selected scheduled txn START -->
+				<requestConfig requestName="VIEW_DETAILED_SCH_TXN" transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="DetailedScheduledTxn"/>
+					</requestToMessageConfigList>
+				</requestConfig>
+
+				<!-- FOR page display of Details of selected scheduled txn END -->
+
+
+				<!-- FOR page display of modify scheduled txn START -->
+				<requestConfig requestName="MODIFY_SELF_SCH_TXN" transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="ModifysSelfScheduledTxn"/>
+					</requestToMessageConfigList>
+				</requestConfig>
+				<!-- FOR page display of modify scheduled txn END -->
+
+				<!-- FOR page display of modify scheduled txn START -->
+				<requestConfig requestName="MODIFY_TP_SCH_TXN" transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="ModifysTPScheduledTxn"/>
+					</requestToMessageConfigList>
+				</requestConfig>
+				<!-- FOR page display of modify scheduled txn END -->
+
+				<requestConfig requestName="REQ_Modify_SLF" transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.ExchangeRateResolverImpl</messageResolverClassName>
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="ExchangeRateSelf" sequenceNumber="0"/>
+						<requestToMessageConfig messageName="TransactionModeFetch" sequenceNumber="1"/>
+						<requestToMessageConfig messageName="TxnAuthDisplay" sequenceNumber="2"/>
+					</requestToMessageConfigList>
+				</requestConfig>
+
+				<requestConfig requestName="REQ_Modify_TP" transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.ExchangeRateResolverImpl</messageResolverClassName>
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="ExchangeRateSelf" sequenceNumber="0"/>
+						<requestToMessageConfig messageName="TransactionModeFetch" sequenceNumber="1"/>
+						<requestToMessageConfig messageName="TxnAuthDisplay" sequenceNumber="2"/>
+					</requestToMessageConfigList>
+				</requestConfig>
+
+				<!-- FOR page SUBMIT of modify scheduled txn START -->
+				<requestConfig requestName="SUBMIT_MODIFY_SELF_SCH_TXN" transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.TxnAuthMessageResolverImpl</messageResolverClassName>
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="TxnAuthorization" sequenceNumber="0"/>
+						<requestToMessageConfig messageName="SubmitModifySelfScheduledTxn" sequenceNumber="1"/>
+					</requestToMessageConfigList>
+				</requestConfig>
+
+				<!-- FOR page SUBMIT of modify scheduled txn END -->
+
+				<!-- FOR page SUBMIT of modify scheduled txn START -->
+				<requestConfig requestName="SUBMIT_MODIFY_TP_SCH_TXN" transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.TxnAuthMessageResolverImpl</messageResolverClassName>
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="TxnAuthorization" sequenceNumber="0"/>
+						<requestToMessageConfig messageName="SubmitModifyTPScheduledTxn" sequenceNumber="1"/>
+					</requestToMessageConfigList>
+				</requestConfig>
+
+				<!-- FOR page SUBMIT of modify scheduled txn END -->
+
+				<!---View Scheduled Transactions ends-->
+				<!-- Sand code Ends -->
+			
+	<!-- ********************************Workflow Start by Dency Augustine *******************************************-->
+		<requestConfig requestName = 'LIST_TXN_TYPE' transactionHandlerType="LOG_ERROR_AND_STOP">
+			<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl</messageResolverClassName>
+			<requestToMessageConfigList>
+				<requestToMessageConfig messageName="ListTxnType" sequenceNumber="0"/> 
+			</requestToMessageConfigList>
+		</requestConfig>
+		
+		<requestConfig requestName = 'CRIT_FIN_TXN' transactionHandlerType="LOG_ERROR_AND_STOP">
+			<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl</messageResolverClassName>
+			<requestToMessageConfigList>
+				<requestToMessageConfig messageName="CritFinTxn" sequenceNumber="0"/> 
+			</requestToMessageConfigList>
+		</requestConfig>
+	
+		<requestConfig requestName = 'RETRIEVE_FIN_TXN' transactionHandlerType="LOG_ERROR_AND_STOP">
+			<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl</messageResolverClassName>
+			<requestToMessageConfigList>
+				<requestToMessageConfig messageName="RetrieveFinTxn" sequenceNumber="0"/> 
+			</requestToMessageConfigList>
+		</requestConfig>
+	
+		
+	
+	
+		<requestConfig requestName = 'APPROVE_FINTXN_CNF' transactionHandlerType="LOG_ERROR_AND_STOP">
+			<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.TxnAuthMessageResolverImpl</messageResolverClassName>
+			<requestToMessageConfigList>
+			<requestToMessageConfig messageName="TxnAuthorization" sequenceNumber="0"/>
+				<requestToMessageConfig messageName="ApproveFinTxnCnf" sequenceNumber="1"/> 
+			</requestToMessageConfigList>
+		</requestConfig>
+	
+		<requestConfig requestName = 'RETRIEVE_REGD_BILLER' transactionHandlerType="LOG_ERROR_AND_STOP">
+			<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl</messageResolverClassName>
+			<requestToMessageConfigList>
+				<requestToMessageConfig messageName="RetrieveRegdBiller" sequenceNumber="0"/> 
+			</requestToMessageConfigList>
+		</requestConfig>
+	
+		
+		
+		<requestConfig requestName = 'APPROVE_REGD_BILLERCNF' transactionHandlerType="LOG_ERROR_AND_STOP">
+			<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.TxnAuthMessageResolverImpl</messageResolverClassName>
+			<requestToMessageConfigList>
+			<requestToMessageConfig messageName="TxnAuthorization" sequenceNumber="0"/>
+				<requestToMessageConfig messageName="ApproveRegdBillerCnf" sequenceNumber="1"/> 
+			</requestToMessageConfigList>
+		</requestConfig>
+	 
+	 	<!--  <requestConfig requestName = 'CRIT_COUNTERPARTY' transactionHandlerType="LOG_ERROR_AND_STOP">
+			<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl</messageResolverClassName>
+			<requestToMessageConfigList>
+				<requestToMessageConfig messageName="CritCounterparty" sequenceNumber="0"/> 
+			</requestToMessageConfigList>
+		</requestConfig>-->
+	
+	
+		<requestConfig requestName = 'RETRIEVE_COUNTERPARTY' transactionHandlerType="LOG_ERROR_AND_STOP">
+			<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl</messageResolverClassName>
+			<requestToMessageConfigList>
+				<requestToMessageConfig messageName="RetrieveCounterparty" sequenceNumber="0"/> 
+			</requestToMessageConfigList>
+		</requestConfig>
+		
+		
+		
+		<requestConfig requestName = 'APPROVE_CPTY_CNF' transactionHandlerType="LOG_ERROR_AND_STOP">
+			<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.TxnAuthMessageResolverImpl</messageResolverClassName>
+			<requestToMessageConfigList>
+			<requestToMessageConfig messageName="TxnAuthorization" sequenceNumber="0"/>
+				<requestToMessageConfig messageName="ApproveCounterpartyCnf" sequenceNumber="1"/> 
+			</requestToMessageConfigList>
+		</requestConfig>
+		
+		<requestConfig requestName="REQ_APP" transactionHandlerType="LOG_ERROR_AND_STOP">	
+		<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.TxnModeDispMessageResolverImpl</messageResolverClassName>								
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="TransactionModeFetch" sequenceNumber="0"/>						
+						<requestToMessageConfig messageName="TxnAuthDisplayCorp" sequenceNumber="1"/>				
+					</requestToMessageConfigList>
+				</requestConfig>
+	
+	<!-- ********************************Workflow End by Dency Augustine *******************************************-->
+	
+	<!-- ********************************Workflow Start by Shilpa Thomas*******************************************-->
+	
+	                                                
+	                                 <requestConfig requestName="FT_REJECT" transactionHandlerType="LOG_ERROR_AND_STOP">
+	                                                 		<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.TxnAuthMessageResolverImpl</messageResolverClassName>
+	                                                                <requestToMessageConfigList>
+	                                                                <requestToMessageConfig messageName="TxnAuthorization" sequenceNumber="0"/>
+	                                                                <requestToMessageConfig messageName="FtRejection"  sequenceNumber="1"/>
+	                                                                </requestToMessageConfigList>
+	                                                </requestConfig>
+	                                                
+	                                                  
+	                                                
+	                                              
+	                                                
+	                                                <requestConfig requestName="RB_REJECT" transactionHandlerType="LOG_ERROR_AND_STOP">
+	                                                 <messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.TxnAuthMessageResolverImpl</messageResolverClassName>
+	                                                                <requestToMessageConfigList>
+	                                                                 <requestToMessageConfig messageName="TxnAuthorization" sequenceNumber="0"/>
+	                                                                <requestToMessageConfig messageName="RbReject" sequenceNumber="1"/>
+	                                                                </requestToMessageConfigList>
+	                                                </requestConfig>
+	                                                
+	                                                                
+	                                                
+	                                                
+	                                                               
+	                                                
+	                                               
+	                                                
+	                                                <requestConfig requestName="CP_REJECT" transactionHandlerType="LOG_ERROR_AND_STOP">
+	                                                 <messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.TxnAuthMessageResolverImpl</messageResolverClassName>
+	                                                                <requestToMessageConfigList>
+	                                                                <requestToMessageConfig messageName="TxnAuthorization" sequenceNumber="0"/>
+	                                                                <requestToMessageConfig messageName="CPReject" sequenceNumber="1"/>
+	                                                                </requestToMessageConfigList>
+	                                                </requestConfig>
+	
+	<!-- ********************************Workflow End by Shilpa Thomas*******************************************-->
+	
+	<requestConfig requestName="REQ_MYFAVOURITE"
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl
+					</messageResolverClassName>
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="MyFavourite" />
+					</requestToMessageConfigList>
+				</requestConfig>
+			
+			
+			
+			<!-- *******************************************Added by shilpa for bills module start******************************************* -->
+			
+	 
+	                                                <requestConfig requestName="LOAD_BILL_MENU" transactionHandlerType="LOG_ERROR_AND_STOP">
+	                                                 <messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl</messageResolverClassName>
+	                                                                <requestToMessageConfigList>
+	                                                                <requestToMessageConfig messageName="ListBillMenu"  />
+	                                                                </requestToMessageConfigList>
+	                                                </requestConfig>
+	
+
+
+
+	<requestConfig requestName="LIST_BILLER_ID"	transactionHandlerType="LOG_ERROR_AND_STOP">
+		<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl</messageResolverClassName>
+		<requestToMessageConfigList>
+			<requestToMessageConfig messageName="AccountsListing"	sequenceNumber="0" />
+			<requestToMessageConfig messageName="ListBillerId"	sequenceNumber="1" />
+		</requestToMessageConfigList>
+	</requestConfig>
+
+	<requestConfig requestName="SUBMIT_BILL_PAYMENT" transactionHandlerType="LOG_ERROR_AND_STOP">
+		<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.TxnAuthMessageResolverImpl</messageResolverClassName>
+		<requestToMessageConfigList>
+		<requestToMessageConfig messageName="TxnAuthorization" sequenceNumber="0"/>
+			<requestToMessageConfig messageName="SubmitBillPayment" sequenceNumber="1"/>
+		</requestToMessageConfigList>
+	</requestConfig>
+
+	<requestConfig requestName="LOAD_SCHEDULE_BILL_PAY"	transactionHandlerType="LOG_ERROR_AND_STOP">
+		<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.TxnAuthMessageResolverImpl</messageResolverClassName>
+		<requestToMessageConfigList>
+		<requestToMessageConfig messageName="TxnAuthorization" sequenceNumber="0"/>
+			<requestToMessageConfig messageName="LoadScheduleBillPay" sequenceNumber="1"/>
+		</requestToMessageConfigList>
+	</requestConfig>
+
+	<requestConfig requestName="LOAD_REC_BILL_PAY"	transactionHandlerType="LOG_ERROR_AND_STOP">
+		<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl</messageResolverClassName>
+		<requestToMessageConfigList>
+			<requestToMessageConfig messageName="LoadRecBillPay" />
+		</requestToMessageConfigList>
+	</requestConfig>
+
+	<requestConfig requestName="SUBMIT_BILL_PAY_DETAILS" transactionHandlerType="LOG_ERROR_AND_STOP">
+		<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.TxnAuthMessageResolverImpl</messageResolverClassName>
+		<requestToMessageConfigList>
+		<requestToMessageConfig messageName="TxnAuthorization" sequenceNumber="0"/>
+			<requestToMessageConfig messageName="LoadRecBillPaydetails" sequenceNumber="1"/>
+		</requestToMessageConfigList>
+	</requestConfig>
+
+	<requestConfig requestName="SUBMIT_BILL_PAY" transactionHandlerType="LOG_ERROR_AND_STOP">
+		<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.TxnAuthMessageResolverImpl</messageResolverClassName>
+		<requestToMessageConfigList>
+		<requestToMessageConfig messageName="TxnAuthorization" sequenceNumber="0"/>
+			<requestToMessageConfig messageName="SubmitBillPay" sequenceNumber="1"/>
+		</requestToMessageConfigList>
+	</requestConfig>
+	<!-- Biller's Search -->
+	<requestConfig requestName="LOAD_BILLER_LIST"	transactionHandlerType="LOG_ERROR_AND_STOP">
+		<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl</messageResolverClassName>
+		<requestToMessageConfigList>
+			<requestToMessageConfig messageName="LoadBillersList"/>
+		</requestToMessageConfigList>
+	</requestConfig>
+	
+	<requestConfig requestName="REQ_SCH_BILLER" transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+					<requestToMessageConfig messageName="AccountsListing"	sequenceNumber="0" />
+						<requestToMessageConfig messageName="ContinueSchBill" sequenceNumber="1" />
+					</requestToMessageConfigList>
+				</requestConfig>
+	<requestConfig requestName="SEARCH_BILLERLIST" transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="SearchBillerlist"/>
+					</requestToMessageConfigList>
+				</requestConfig>
+
+	<requestConfig requestName="LOAD_REJECTED_BILLS" transactionHandlerType="LOG_ERROR_AND_STOP">
+		<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl</messageResolverClassName>
+		<requestToMessageConfigList>
+			<requestToMessageConfig messageName="ListRejectedBills" />
+		</requestToMessageConfigList>
+	</requestConfig>
+
+	<requestConfig requestName="VIEW_TRAN_DETAILS" transactionHandlerType="LOG_ERROR_AND_STOP">
+		<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl</messageResolverClassName>
+		<requestToMessageConfigList>
+			<requestToMessageConfig messageName="RejectedBillDetails" />
+		</requestToMessageConfigList>
+	</requestConfig>
+
+
+	<requestConfig requestName='RETRIEVE_LIST' transactionHandlerType="LOG_ERROR_AND_STOP">
+		<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl</messageResolverClassName>
+		<requestToMessageConfigList>
+			<requestToMessageConfig messageName="GetStdBnfList"	sequenceNumber="0" />
+		</requestToMessageConfigList>
+	</requestConfig>
+
+	<requestConfig requestName='SUBMIT' transactionHandlerType="LOG_ERROR_AND_STOP">
+		<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl</messageResolverClassName>
+		<requestToMessageConfigList>
+			<requestToMessageConfig messageName="SubmitBiller" sequenceNumber="0" />
+		</requestToMessageConfigList>
+	</requestConfig>
+
+	<requestConfig requestName='REGISTER_BILLER' transactionHandlerType="LOG_ERROR_AND_STOP">
+		<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.TxnAuthMessageResolverImpl</messageResolverClassName>
+		<requestToMessageConfigList>
+		<requestToMessageConfig messageName="TxnAuthorization" sequenceNumber="0"/>
+			<requestToMessageConfig messageName="RegisterBiller" sequenceNumber="1" />
+		</requestToMessageConfigList>
+	</requestConfig>
+	
+	<requestConfig requestName='RETRIEVE_LIST' transactionHandlerType="LOG_ERROR_AND_STOP">
+		<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl</messageResolverClassName>
+		<requestToMessageConfigList>
+			<requestToMessageConfig messageName="GetStdBnfList"	sequenceNumber="0" />
+		</requestToMessageConfigList>
+	</requestConfig>
+	
+	<requestConfig requestName='SUBMIT' transactionHandlerType="LOG_ERROR_AND_STOP">
+		<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl</messageResolverClassName>
+		<requestToMessageConfigList>
+			<requestToMessageConfig messageName="SubmitBiller" sequenceNumber="0" />
+		</requestToMessageConfigList>
+	</requestConfig>
+
+	<requestConfig requestName="PRESENTMENT_BILLS" transactionHandlerType="LOG_ERROR_AND_STOP">
+
+		<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl</messageResolverClassName>
+		<requestToMessageConfigList>
+			<requestToMessageConfig messageName="ListPresentmentBills" />
+		</requestToMessageConfigList>
+	</requestConfig>
+
+
+	<requestConfig requestName="VIEW_BILL_DETAILS" transactionHandlerType="LOG_ERROR_AND_STOP">
+		<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl</messageResolverClassName>
+		<requestToMessageConfigList>
+			<requestToMessageConfig messageName="DetailsPresentmentBills" />
+		</requestToMessageConfigList>
+	</requestConfig>
+
+
+	<requestConfig requestName="BILL_PRESENTMENT_ACCEPT" transactionHandlerType="LOG_ERROR_AND_STOP">
+		<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl</messageResolverClassName>
+		<requestToMessageConfigList>
+			<requestToMessageConfig messageName="AccountsListing" sequenceNumber="0" />
+			<requestToMessageConfig messageName="DetailsAcceptPresentment"	sequenceNumber="1" />
+		</requestToMessageConfigList>
+	</requestConfig>
+
+	<requestConfig requestName="PAY_BILL" transactionHandlerType="LOG_ERROR_AND_STOP">
+		<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.TxnAuthMessageResolverImpl</messageResolverClassName>
+		<requestToMessageConfigList>
+		<requestToMessageConfig messageName="TxnAuthorization" sequenceNumber="0"/>
+			<requestToMessageConfig messageName="AccountsListing" sequenceNumber="1" />
+			<requestToMessageConfig messageName="PayPresentmentBills" sequenceNumber="2" />
+		</requestToMessageConfigList>
+	</requestConfig>
+
+	<requestConfig requestName="BILL_PRESENTMENT_REJECT" transactionHandlerType="LOG_ERROR_AND_STOP">
+		<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl</messageResolverClassName>
+		<requestToMessageConfigList>
+			<requestToMessageConfig messageName="DetailsRejectPresentment" />
+		</requestToMessageConfigList>
+	</requestConfig>
+
+	<requestConfig requestName="REJECT_CONFM" transactionHandlerType="LOG_ERROR_AND_STOP">
+		<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.TxnAuthMessageResolverImpl</messageResolverClassName>
+		<requestToMessageConfigList>
+		<requestToMessageConfig messageName="TxnAuthorization" sequenceNumber="0"/>
+			<requestToMessageConfig messageName="RejectPresentmentBills" sequenceNumber="1" />
+		</requestToMessageConfigList>
+	</requestConfig>
+
+	<requestConfig requestName="REQ_BILL_PAY" transactionHandlerType="LOG_ERROR_AND_STOP">
+	<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.TxnModeDispMessageResolverImpl</messageResolverClassName>									
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="TransactionModeFetch" sequenceNumber="0"/>						
+						<requestToMessageConfig messageName="TxnAuthDisplay" sequenceNumber="1"/>				
+					</requestToMessageConfigList>
+				</requestConfig>
+				
+				<requestConfig requestName="REQ_SCH_BILL_PAY" transactionHandlerType="LOG_ERROR_AND_STOP">
+				<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.TxnModeDispMessageResolverImpl</messageResolverClassName>									
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="TransactionModeFetch" sequenceNumber="0"/>						
+						<requestToMessageConfig messageName="TxnAuthDisplay" sequenceNumber="1"/>				
+					</requestToMessageConfigList>
+				</requestConfig>
+				
+				<requestConfig requestName="REQ_REC_TXN" transactionHandlerType="LOG_ERROR_AND_STOP">			
+				<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.TxnModeDispMessageResolverImpl</messageResolverClassName>						
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="TransactionModeFetch" sequenceNumber="0"/>						
+						<requestToMessageConfig messageName="TxnAuthDisplay" sequenceNumber="1"/>				
+					</requestToMessageConfigList>
+				</requestConfig>
+				
+				<requestConfig requestName="REQ_RGB_TXN" transactionHandlerType="LOG_ERROR_AND_STOP">			
+				<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.TxnModeDispMessageResolverImpl</messageResolverClassName>						
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="TransactionModeFetch" sequenceNumber="0"/>						
+						<requestToMessageConfig messageName="TxnAuthDisplay" sequenceNumber="1"/>				
+					</requestToMessageConfigList>
+				</requestConfig>
+	
+	
+			<!-- Added by shilpa for bills module end -->
+			<!---Add counterparty start -->
+			<requestConfig requestName = 'AddBnf' transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl</messageResolverClassName>
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AddBeneficiary" sequenceNumber="0"/> 
+					</requestToMessageConfigList>
+				</requestConfig>
+				<requestConfig requestName = 'AddHomeBankBnfCnf' transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl</messageResolverClassName>
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AddHomeBankBnfConfirm" sequenceNumber="0"/> 
+					</requestToMessageConfigList>
+				</requestConfig>
+				<requestConfig requestName = 'AddOtherBankBnfCnf'  transactionHandlerType="LOG_ERROR_AND_STOP">
+						<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl</messageResolverClassName>
+						<requestToMessageConfigList>
+						   <requestToMessageConfig messageName="AddOtherBankBnfConfirm" sequenceNumber="0"/> 
+						</requestToMessageConfigList>
+	</requestConfig>
+	<!-- Add counterparty end-->
+	<requestConfig requestName='DO_OTA_LOGIN' transactionHandlerType="LOG_ERROR_AND_STOP">
+
+	<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl </messageResolverClassName>
+
+	<requestToMessageConfigList>
+
+		<requestToMessageConfig messageName="OTAAuthenticate" sequenceNumber="0" />
+
+	</requestToMessageConfigList>
+
+</requestConfig>
+<requestConfig requestName='OTA_REGISTRATION' transactionHandlerType="LOG_ERROR_AND_STOP">
+
+	<messageResolverClassName> com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl </messageResolverClassName>
+
+	<requestToMessageConfigList>
+
+	<requestToMessageConfig messageName="OTARegistration" />
+
+	</requestToMessageConfigList>
+
+</requestConfig>
+<requestConfig requestName='OTA_UPDATE' transactionHandlerType="LOG_ERROR_AND_STOP">
+<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.UserRegistrationMessageResolverImpl</messageResolverClassName>
+<requestToMessageConfigList>
+<requestToMessageConfig messageName="OTARegistrationUpdateCheck" sequenceNumber="0"/>
+<requestToMessageConfig messageName="OTARegistrationAdd" sequenceNumber="1"/>
+<requestToMessageConfig messageName="OTARegistrationDel" sequenceNumber="2"/> 
+<requestToMessageConfig messageName="OTARegistrationResponse" sequenceNumber="3"/> 
+	
+	
+</requestToMessageConfigList>
+	
+			</requestConfig>
+			
+			<requestConfig requestName="REQ_TXN" transactionHandlerType="LOG_ERROR_AND_STOP">
+			<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.TxnModeDispMessageResolverImpl</messageResolverClassName>									
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="TransactionModeFetch" sequenceNumber="0"/>						
+						<requestToMessageConfig messageName="TxnAuthDisplay" sequenceNumber="1"/>				
+					</requestToMessageConfigList>
+				</requestConfig>
+				
+				<requestConfig requestName="REQ_REG_BILLER" transactionHandlerType="LOG_ERROR_AND_STOP">		
+				<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.TxnModeDispMessageResolverImpl</messageResolverClassName>							
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="TransactionModeFetch" sequenceNumber="0"/>						
+						<requestToMessageConfig messageName="TxnAuthDisplay" sequenceNumber="1"/>				
+					</requestToMessageConfigList>
+				</requestConfig>
+				
+				<requestConfig requestName="REQ_REC_BILLPAY" transactionHandlerType="LOG_ERROR_AND_STOP">
+				<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.TxnModeDispMessageResolverImpl</messageResolverClassName>									
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="TransactionModeFetch" sequenceNumber="0"/>						
+						<requestToMessageConfig messageName="TxnAuthDisplay" sequenceNumber="1"/>				
+					</requestToMessageConfigList>
+				</requestConfig>
+				
+				<requestConfig requestName="REQ_PAY_PRESENTMENT" transactionHandlerType="LOG_ERROR_AND_STOP">
+				<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.TxnModeDispMessageResolverImpl</messageResolverClassName>									
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="TransactionModeFetch" sequenceNumber="0"/>						
+						<requestToMessageConfig messageName="TxnAuthDisplay" sequenceNumber="1"/>				
+					</requestToMessageConfigList>
+				</requestConfig>
+				<requestConfig requestName="REQ_BILLS_REJECT" transactionHandlerType="LOG_ERROR_AND_STOP">	
+				<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.TxnModeDispMessageResolverImpl</messageResolverClassName>								
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="TransactionModeFetch" sequenceNumber="0"/>						
+						<requestToMessageConfig messageName="TxnAuthDisplay" sequenceNumber="1"/>				
+					</requestToMessageConfigList>
+				</requestConfig>
+				
+			<!-- Biller Serach -->	
+				<requestConfig requestName="REQ_BILLER" transactionHandlerType="LOG_ERROR_AND_STOP">									
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AccountsListing" sequenceNumber="0" />					
+						<requestToMessageConfig messageName="BillerDetails" sequenceNumber="1"/>				
+					</requestToMessageConfigList>
+				</requestConfig>
+				
+				<requestConfig requestName="SEARCH_BILLER" transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="SearchBiller"/>
+					</requestToMessageConfigList>
+				</requestConfig>
+				<requestConfig requestName="REQ_LOAD_BILLER" transactionHandlerType="LOG_ERROR_AND_STOP">	
+				<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.TxnModeDispMessageResolverImpl</messageResolverClassName>								
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="TransactionModeFetch" sequenceNumber="0"/>						
+						<requestToMessageConfig messageName="TxnAuthDisplay" sequenceNumber="1"/>				
+					</requestToMessageConfigList>
+				</requestConfig>
+				<!-- Added for SMS Module Start -->
+				<!-- *******************************Mapping for Rich SMS START***********************************-->		
+
+ <requestConfig requestName="SMS_BAYBAL" >
+		<requestToMessageConfigList>
+			<requestToMessageConfig messageName="SMSBalanceEnquiry" sequenceNumber="0"/>
+</requestToMessageConfigList>
+
+</requestConfig>
+ 
+<requestConfig requestName="SMS_GETFILACCLIST" >
+
+            <messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl</messageResolverClassName>
+
+            <requestToMessageConfigList>
+
+                  <requestToMessageConfig messageName="SMSGetFilteredAccountList" sequenceNumber="0"/>
+
+            </requestToMessageConfigList>
+
+ </requestConfig>
+
+      
+<requestConfig requestName="SMS_CBAYTFT">
+
+  <messageResolverClassName />
+  
+	<requestToMessageConfigList>
+	
+  <requestToMessageConfig messageName="SMSThirdPartyTransfer" /> 
+  
+  </requestToMessageConfigList>
+  
+ </requestConfig>
+  
+  
+<requestConfig requestName="SMS_CBAYTFT">
+  <messageResolverClassName /> 
+<requestToMessageConfigList>
+  <requestToMessageConfig messageName="SMSThirdPartyTransfer" /> 
+  </requestToMessageConfigList>
+  </requestConfig>
+<!-- *************************************Mapping for Rich SMS ENDS*********************************-->	
+
+<!-- testing-->		
+
+
+<requestConfig requestName="SMS_SUSPSMS" >
+            <messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl</messageResolverClassName>
+            <requestToMessageConfigList>
+                  <requestToMessageConfig messageName="SMSSuspend" sequenceNumber="0"/>
+            </requestToMessageConfigList>
+      </requestConfig>
+      
+<requestConfig requestName="SMS_ACTIVSMS" >
+            <messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl</messageResolverClassName>
+            <requestToMessageConfigList>
+                  <requestToMessageConfig messageName="SMSActivate" sequenceNumber="0"/>
+            </requestToMessageConfigList>
+      </requestConfig>
+
+<!--  Added by Nikhita_K for Cheque Book Request USSD -->
+<requestConfig requestName="SMS_CHK_BOOK" >
+		<messageResolverClassName/>
+		<requestToMessageConfigList>
+			<requestToMessageConfig messageName="SMSChequeBookRequest" sequenceNumber="0"/>
+		</requestToMessageConfigList>
+	</requestConfig>
+   
+   <!-- Added by Nikhita_K for fetching account no's depending upon account type for USSD --> 
+    <requestConfig requestName="BAY_ACCT" >
+		<messageResolverClassName/>
+		<requestToMessageConfigList>
+			<requestToMessageConfig messageName="SMSAccountsList" sequenceNumber="0"/>
+		</requestToMessageConfigList>
+	</requestConfig>
+	
+	<requestConfig requestName="FRM_ACT" >
+		<messageResolverClassName/>
+		<requestToMessageConfigList>
+			<requestToMessageConfig messageName="SMSFundsTransferAccountsList" sequenceNumber="0"/>
+		</requestToMessageConfigList>
+	</requestConfig>
+	
+	<requestConfig requestName="USSD_LOGIN" >
+            <messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl</messageResolverClassName>
+            <requestToMessageConfigList>
+                  <requestToMessageConfig messageName="SMSLogIn" sequenceNumber="0"/>
+            </requestToMessageConfigList>
+      </requestConfig>
+      
+      <requestConfig requestName="USSD_LOGOFF" >
+            <messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl</messageResolverClassName>
+            <requestToMessageConfigList>
+                  <requestToMessageConfig messageName="SMSLogOff" sequenceNumber="0"/>
+            </requestToMessageConfigList>
+      </requestConfig>
+
+	
+      <!-- Added for SMS Transaction authorization, Chinmayee -->
+       <requestConfig requestName="SMS_RICHSELFFUNDSTRNSF">
+            <messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.SMSTxnAuthMessageResolverImpl</messageResolverClassName>
+            <requestToMessageConfigList>
+                  <requestToMessageConfig messageName="SMSTransactionAuthorization" sequenceNumber="0"/>
+                 <requestToMessageConfig messageName="SMSGetFilteredAccountList" sequenceNumber="1"/>
+                  <requestToMessageConfig messageName="SMSSelfFundsTransfer" sequenceNumber="2"/>
+            </requestToMessageConfigList>
+      </requestConfig>
+      
+      <requestConfig requestName="SMS_RICHTHIRDPARTYFUNDSTRANSFER">
+            <messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.SMSTxnAuthMessageResolverImpl</messageResolverClassName>
+            <requestToMessageConfigList>
+                  <requestToMessageConfig messageName="SMSTransactionAuthorization" sequenceNumber="0"/>
+                  <requestToMessageConfig messageName="SMSGetFilteredAccountList" sequenceNumber="1"/>
+                  <requestToMessageConfig messageName="SMSGetApprovedBnfList" sequenceNumber="2"/>
+                  <requestToMessageConfig messageName="SMSThirdPartyTransfer" sequenceNumber="3"/>
+            </requestToMessageConfigList>
+       </requestConfig>
+       
+      
+      <requestConfig requestName="SMS_BAYFT" >
+            <messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl</messageResolverClassName>
+            <requestToMessageConfigList>
+                  <requestToMessageConfig messageName="SMSSelfFundsTransfer" sequenceNumber="0"/>
+            </requestToMessageConfigList>
+ </requestConfig>
+
+
+<requestConfig requestName="SMS_BAYTRAN">
+            <messageResolverClassName></messageResolverClassName>
+            <requestToMessageConfigList>
+                  <requestToMessageConfig messageName="SMSMiniStatement" />
+            </requestToMessageConfigList>
+</requestConfig>
+
+<requestConfig requestName="SMS_RBLREGBNF" >
+            <messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl</messageResolverClassName>
+            <requestToMessageConfigList>
+                  <requestToMessageConfig messageName="SMSBeneficiaryList" sequenceNumber="0"/>
+            </requestToMessageConfigList>
+      </requestConfig>
+
+
+<requestConfig requestName="SMS_RBLBILLPAY" >
+            <messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl</messageResolverClassName>
+            <requestToMessageConfigList>
+				<requestToMessageConfig messageName="SMSBillPay" sequenceNumber="0"/>
+            </requestToMessageConfigList>
+      </requestConfig>
+      
+      <requestConfig requestName="SMS_BAYCHQSTOP">
+            <messageResolverClassName></messageResolverClassName>
+            <requestToMessageConfigList>
+                  <requestToMessageConfig messageName="SMSStopCheque" />
+            </requestToMessageConfigList>
+</requestConfig>
+      
+
+<requestConfig requestName="SMS_CBAYTFT">
+
+  <messageResolverClassName />
+  
+	<requestToMessageConfigList>
+	
+  <requestToMessageConfig messageName="SMSThirdPartyTransfer" /> 
+  
+  </requestToMessageConfigList>
+  
+ </requestConfig>
+	    <!-- Added for merging end-->
+
+  
+ <requestConfig requestName="SMS_BAYXFRBNF">
+  <messageResolverClassName /> 
+<requestToMessageConfigList>
+  <requestToMessageConfig messageName="SMSGetApprovedBnfList" /> 
+  </requestToMessageConfigList>
+  </requestConfig>
+
+ <requestConfig requestName="SMS_CHQSTAT">
+  <messageResolverClassName /> 
+<requestToMessageConfigList>
+  <requestToMessageConfig messageName="SMSGetChequeStatus" /> 
+  </requestToMessageConfigList>
+  </requestConfig>
+  
+	
+
+<requestConfig requestName = 'SMSTxnAuthrzn'  transactionHandlerType="LOG_ERROR_AND_STOP">
+		<requestToMessageConfigList>
+			<requestToMessageConfig messageName="SMSTransactionAuthorization" sequenceNumber="0"/>
+		</requestToMessageConfigList>
+</requestConfig>
+				
+				
+				<!-- Added for SMS Module End -->
+				
+				<requestConfig requestName = 'SMS_BILLPAY'  transactionHandlerType="LOG_ERROR_AND_STOP">
+				<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.SMSTxnAuthMessageResolverImpl</messageResolverClassName>
+		<requestToMessageConfigList>
+			<requestToMessageConfig messageName="SMSTransactionAuthorization" sequenceNumber="0"/>
+			<requestToMessageConfig messageName="SMSGetFilteredAccountList" sequenceNumber="1"/>
+			<requestToMessageConfig messageName="SMSBeneficiaryList" sequenceNumber="2"/>
+			<requestToMessageConfig messageName="SMSBillPay" sequenceNumber="3"/>
+		</requestToMessageConfigList>
+</requestConfig>
+
+<requestConfig requestName = 'SMS_CHQSTOP'  transactionHandlerType="LOG_ERROR_AND_STOP">
+		<requestToMessageConfigList>
+			<requestToMessageConfig messageName="SMSGetChequeStatus" sequenceNumber="0"/>
+			<requestToMessageConfig messageName="SMSStopCheque" sequenceNumber="1"/>
+		</requestToMessageConfigList>
+</requestConfig>
+				
+	<!-- ********************************View CounterParty Start *******************************************-->
+	<requestConfig requestName = 'GetBenfList' transactionHandlerType="LOG_ERROR_AND_STOP">
+			<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl</messageResolverClassName>
+			<requestToMessageConfigList>
+				<requestToMessageConfig messageName="ListBenefeciaries" sequenceNumber="0"/> 
+			</requestToMessageConfigList>
+	</requestConfig>
+		
+	<requestConfig requestName = 'EditBenf' transactionHandlerType="LOG_ERROR_AND_STOP">
+			<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl</messageResolverClassName>
+			<requestToMessageConfigList>
+				<requestToMessageConfig messageName="EditBeneficiaryDetails" sequenceNumber="0"/>
+			</requestToMessageConfigList>
+	</requestConfig>
+		
+	<requestConfig requestName = 'UpdateHome' transactionHandlerType="LOG_ERROR_AND_STOP">
+                  <messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.TxnAuthMessageResolverImpl</messageResolverClassName>
+                  <requestToMessageConfigList>
+                  <requestToMessageConfig messageName="TxnAuthorization" sequenceNumber="0"/>
+                      <requestToMessageConfig messageName="UpdateBeneficiary" sequenceNumber="1"/>
+                  </requestToMessageConfigList>
+      </requestConfig>
+      <requestConfig requestName = 'UpdateOther' transactionHandlerType="LOG_ERROR_AND_STOP">
+                  <messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.TxnAuthMessageResolverImpl</messageResolverClassName>
+                  <requestToMessageConfigList>
+                  <requestToMessageConfig messageName="TxnAuthorization" sequenceNumber="0"/>
+                      <requestToMessageConfig messageName="UpdateBeneficiary" sequenceNumber="1"/>
+                  </requestToMessageConfigList>
+      </requestConfig>
+
+	<requestConfig requestName = 'REQ_HBK' transactionHandlerType="LOG_ERROR_AND_STOP">
+	<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.TxnModeDispMessageResolverImpl</messageResolverClassName>
+			<requestToMessageConfigList>
+						<requestToMessageConfig messageName="TransactionModeFetch" sequenceNumber="0"/>						
+						<requestToMessageConfig messageName="TxnAuthDisplay" sequenceNumber="1"/>				
+					</requestToMessageConfigList>
+	</requestConfig>
+	
+	<requestConfig requestName = 'REQ_ABK' transactionHandlerType="LOG_ERROR_AND_STOP">
+	<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.TxnModeDispMessageResolverImpl</messageResolverClassName>
+			<requestToMessageConfigList>
+						<requestToMessageConfig messageName="TransactionModeFetch" sequenceNumber="0"/>						
+						<requestToMessageConfig messageName="TxnAuthDisplay" sequenceNumber="1"/>				
+					</requestToMessageConfigList>
+	</requestConfig>
+
+<!-- ********************************View CounterParty Start END*******************************************-->		
+
+		<!-- OTA START -->
+				
+				
+			<requestConfig requestName = 'DisplayMBThickClientsCommand'>
+				<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl</messageResolverClassName>
+				<requestToMessageConfigList>
+					<requestToMessageConfig messageName="DisplayMBThick" sequenceNumber="0"/> 
+				</requestToMessageConfigList>
+			</requestConfig>
+
+			<requestConfig requestName = 'DisplayCredDetailsGPRSCommand'>
+				<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl</messageResolverClassName>
+				<requestToMessageConfigList>
+					<requestToMessageConfig messageName="DisplayCredDetails" sequenceNumber="0"/> 
+				</requestToMessageConfigList>
+			</requestConfig>
+
+			<requestConfig requestName = 'DownloadMbClientCommand' transactionHandlerType="LOG_ERROR_AND_STOP">
+				<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl</messageResolverClassName>
+				<requestToMessageConfigList>
+					<requestToMessageConfig messageName="ValidateOTACredentials" sequenceNumber="0"/> 
+				</requestToMessageConfigList>
+			</requestConfig>
+
+			<requestConfig requestName = 'StoreMPIN'>
+				<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.MessageResolverImpl</messageResolverClassName>
+				<requestToMessageConfigList>
+					<requestToMessageConfig messageName="store_MPIN" sequenceNumber="0"/> 
+				</requestToMessageConfigList>
+			</requestConfig>
+		<!-- OTA END -->
+<!-- added for merging -->
+
+
+			
+		</requestConfigList>	
+		</implementationConfig>
+	</implementationConfigList>
+</HIFConfig>

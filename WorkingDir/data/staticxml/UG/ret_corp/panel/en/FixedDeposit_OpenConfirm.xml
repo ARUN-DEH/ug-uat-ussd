@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>FixedDeposit_OpenConfirmPage</pageName>
+        <Header>FixedDeposit_OpenConfirm</Header>
+	<Record>	
+		<Question>What is FixedDeposit_OpenConfirm</Question>
+		<Answer>FixedDeposit_OpenConfirm</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

@@ -1,0 +1,143 @@
+<AccountIDSelectRq>
+<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<BtnValue>%BACK%</BtnValue>
+					<Style>%btnBack%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<ValidationEnabled>False</ValidationEnabled>
+					<DisplayType>Submit</DisplayType>
+				</__BACK__>
+			</List>
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>%Title%</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnLogOut%</Style>
+					<ValidationEnabled>False</ValidationEnabled>
+					<DisplayType>Submit</DisplayType>
+				</LogOut>
+			</List>
+			<List>
+				<__HOME__>
+					<Type>Button</Type>
+					<BtnValue>%HOME%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnHome%</Style>
+					<ValidationEnabled>False</ValidationEnabled>
+					<DisplayType>Submit</DisplayType>
+				</__HOME__>
+			</List>
+		</ComboList>
+	</Combo1>
+	<line8>
+		<Type>LineBreak</Type>
+	</line8>
+%BREADCRUMBBAR%
+	<SelectAccount>
+		<Type>Display</Type>
+		<Content>Select Deposit A/c.:</Content>
+		<Style>Bodytext</Style>
+	</SelectAccount>
+
+	<AccountsDisplayTable border="0">
+		<Type>Table</Type>
+		<Style>AccountsDisplayTableStyle</Style>
+		<AccountsHeader>
+			<Type>THeader</Type>
+			<Column1>
+				<acc1>
+					<Type>Display</Type>
+					<Content>Select</Content>
+				</acc1>
+			</Column1>
+			<Column2>
+				<acc2>
+					<Type>Display</Type>
+					<Content>A/c. ID</Content>
+				</acc2>
+			</Column2>
+			<Column3>
+				<acc3>
+					<Type>Display</Type>
+					<Content>A/c. Type</Content>
+				</acc3>
+			</Column3>
+			<Column4>
+				<acc4>
+					<Type>Display</Type>
+					<Content>Currency</Content>
+				</acc4>
+			</Column4>
+		</AccountsHeader>
+
+
+		<ACCOUNTS>
+			<ACC>
+				<Column1>
+					<acc1>
+						<Type>RadioButton</Type>
+						<Rqd>True</Rqd>
+						<Options>
+							<Option>
+								<Value>%ACCOUNT_TYPE%|%ACCOUNT_NO%|%TYPE%</Value>
+								<Checked>%check%</Checked>
+							</Option>
+						</Options>
+					</acc1>
+				</Column1>
+				<Column2>
+					<acc2>
+						<Type>Display</Type>
+						<Content>%ACCOUNT_NO%</Content>
+					</acc2>
+				</Column2>
+				<Column3>
+					<acc3>
+						<Type>Display</Type>
+						<Content>%TYPE%</Content>
+					</acc3>
+				</Column3>
+				<Column4>
+					<acc4>
+						<Type>Display</Type>
+						<Content>%CURRENCY%</Content>
+					</acc4>
+				</Column4>
+			</ACC>
+		</ACCOUNTS>
+
+
+	</AccountsDisplayTable>
+
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+				%BUTTON%
+
+
+	<MAIN_ACCOUNT_TYPE>
+		<Type>HiddenDisplay</Type>
+		<Content>%MACCTYPE%</Content>
+	</MAIN_ACCOUNT_TYPE>
+
+	<SessKey>%SESSKEY%</SessKey>
+
+</AccountIDSelectRq>

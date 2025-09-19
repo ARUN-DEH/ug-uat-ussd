@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>DeleteIMPSBeneficiaryPreview</pageName>
+        <Header>DeleteIMPSBeneficiary</Header>
+	<Record>	
+		<Question>What is DeleteIMPSBeneficiaryPreview?_es</Question>
+		<Answer>The screen where you can view the details of a Beneficiary to be Deleted!_es</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

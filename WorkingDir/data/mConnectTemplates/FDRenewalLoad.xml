@@ -1,0 +1,201 @@
+<LoadRs>
+	<depositAccount>
+		<Type>Options</Type>
+		<Title>Deposit Account:</Title>
+		<Rqd>True</Rqd>
+		<Options>
+			<Option>
+				<Content>Select</Content>
+				<Value>-1</Value>
+			</Option>
+			<FDACCOUNTLIST>
+				<Option>
+					<Content>%FDACCOUNTID%</Content>
+					<Value>%FDACCOUNTID%</Value>
+				</Option>
+			</FDACCOUNTLIST>
+		</Options>
+	</depositAccount>
+	<Line1>
+		<Type>LineBreak</Type>
+	</Line1>
+	<renewalInstructions>
+		<Type>Options</Type>
+		<Title>Renewal Instructions:</Title>
+		<Rqd>True</Rqd>
+		<Options>
+			<Option>
+				<Content>Select</Content>
+				<Value>-1</Value>
+			</Option>
+			<Option>
+				<Content>Renew Principal And Interst</Content>
+				<Value>PI</Value>
+			</Option>
+			<Option>
+				<Content>Renew Principal And Redeem Interst On</Content>
+				<Value>PR</Value>
+			</Option>
+			<Option>
+				<Content>Renew Interst On Only And Redeem Principal Only</Content>
+				<Value>RI</Value>
+			</Option>
+		</Options>
+	</renewalInstructions>
+	<Line2>
+		<Type>LineBreak</Type>
+	</Line2>
+	<intInstructType>
+		<Type>RadioButton</Type>
+		<Title>Instructions for Interest Calculation:*</Title>
+		<DisplayStyle>OBO</DisplayStyle>
+		<Options>
+			<Option>
+				<Content>Calculate Inflow</Content>
+				<Value>R</Value>
+			</Option>
+			<Option>
+				<Content>Calculate Outflow</Content>
+				<Value>I</Value>
+			</Option>
+		</Options>
+	</intInstructType>
+	<intCalPeriodInflow>
+		<Type>Options</Type>
+		<Title>Note : Select option from this drop down when Calculate Inflow option is chosen</Title>
+		<Options>
+			<Option>
+				<Content>Select</Content>
+				<Value>-1</Value>
+			</Option>
+			<Option>
+				<Content>On Maturity</Content>
+				<Value>1</Value>
+			</Option>
+			<Option>
+				<Content>On Monthly basis</Content>
+				<Value>2</Value>
+			</Option>
+			<Option>
+				<Content>On Quarterly basis</Content>
+				<Value>3</Value>
+			</Option>
+			<Option>
+				<Content>On Yearly basis</Content>
+				<Value>4</Value>
+			</Option>
+		</Options>
+		<New_Header>
+			<Type>Display</Type>
+			<Content>and Reinvest Interest</Content>
+			<Style>BodyText</Style>
+		</New_Header>
+	</intCalPeriodInflow>
+	<intCalPeriodOutflow>
+		<Type>Options</Type>
+		<Title>Note : Select option from this drop down when Calculate Outflow option is chosen</Title>
+		<Options>
+			<Option>
+				<Content>Select</Content>
+				<Value>-1</Value>
+			</Option>
+			<Option>
+				<Content>On Maturity</Content>
+				<Value>1</Value>
+			</Option>
+			<Option>
+				<Content>On Monthly basis</Content>
+				<Value>2</Value>
+			</Option>
+			<Option>
+				<Content>On Quarterly basis</Content>
+				<Value>3</Value>
+			</Option>
+			<Option>
+				<Content>On Yearly basis</Content>
+				<Value>4</Value>
+			</Option>
+		</Options>
+		<New_Header>
+			<Type>Display</Type>
+			<Content>and Redeem Interest</Content>
+			<Style>BodyText</Style>
+		</New_Header>
+	</intCalPeriodOutflow>
+	<Line4>
+		<Type>LineBreak</Type>
+	</Line4>
+	<fDRenewMonths>
+		<Type>Text</Type>
+		<Title>Fixed Deposit Renewal Period: </Title>
+		<Size>5</Size>
+		<Rqd>True</Rqd>
+		<Style>TextInputBox</Style>
+		<New_Header>
+			<Type>Display</Type>
+			<Content>(Months)</Content>
+			<Style>BodyText</Style>
+		</New_Header>
+	</fDRenewMonths>
+	<fDRenewDays>
+		<Type>Text</Type>
+		<Title></Title>
+		<Size>5</Size>
+		<Rqd>True</Rqd>
+		<Style>TextInputBox</Style>
+		<New_Header>
+			<Type>Display</Type>
+			<Content>(Days)</Content>
+			<Style>BodyText</Style>
+		</New_Header>
+	</fDRenewDays>
+	<Line5>
+		<Type>LineBreak</Type>
+	</Line5>
+	<Remarks>
+		<Type>Text</Type>
+		<Title>Transaction Remarks :</Title>
+		<Size>25</Size>
+		<Rqd>False</Rqd>
+		<Style>TextInputBox</Style>
+	</Remarks>
+	<Line6>
+		<Type>LineBreak</Type>
+	</Line6>
+	<DrChargeAcid>
+		<Type>Options</Type>
+		<Title>Debit Charge Account Id :</Title>
+		<Options>
+			<Option>
+				<Content>Select</Content>
+				<Value>-1</Value>
+			</Option>
+			<ACCOUNTLIST>
+				<Option>
+					<Content>%ACCOUNTID%</Content>
+					<Value>%ACCOUNTID%</Value>
+				</Option>
+			</ACCOUNTLIST>
+		</Options>
+	</DrChargeAcid>
+	<REQUESTID>
+		<Type>HiddenDisplay</Type>
+		<Content>FDR</Content>
+	</REQUESTID>
+	<Line7>
+		<Type>LineBreak</Type>
+	</Line7>
+	<SubmitOnlineRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Submit</BtnValue>
+	</SubmitOnlineRq>
+	<CancelRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Cancel</BtnValue>
+		<ValidationEnabled>False</ValidationEnabled>
+	</CancelRq>
+	<SessKey>%SESSKEY%</SessKey>
+</LoadRs>
+

@@ -1,0 +1,17 @@
+<Help>
+    	<pageName>FDRenewal_Confirm</pageName>
+        <Header>Renew Fixed Deposit</Header>
+	<Record>	
+		<Question>What is FD renewal</Question>
+		<Answer>You can extend the FD period</Answer>		
+	</Record>
+	<Record>	
+			<Question>What is online submit</Question>
+			<Answer>your request will be submitted to host</Answer>		
+	</Record>
+	<Record>	
+				<Question>What is RM submit</Question>
+				<Answer>your request will be submitted to Relationship manager.RM will process the request</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

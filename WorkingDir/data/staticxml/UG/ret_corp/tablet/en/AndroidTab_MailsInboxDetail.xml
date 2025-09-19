@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>AndroidTab_MailsInboxDetail</pageName>
+        <Header>AndroidTab_MailsInboxDetail</Header>
+	<Record>	
+		<Question>What is AndroidTab_MailsInboxDetail</Question>
+		<Answer>AndroidTab_MailsInboxDetail</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

@@ -1,0 +1,677 @@
+<?xml version='1.0' encoding='utf-8'?>
+<pages>
+    <!-- 
+		Sample tag for Button clicks - START ## Replace page_name and
+		formfields of that particular page ## ## FormField includes buttons
+		and input fields ## ## NOTE: NO HYPERLINKS ## <page
+		name="@page_name@"> <form_fields>
+		<form_field>@FormField_1@</form_field>
+		<form_field>@FormField_2@</form_field>
+		<form_field>@FormField_3@</form_field>
+		<form_field>@FormField_4@</form_field>
+		<form_field>@FormField_5@</form_field>
+		<form_field>@FormField_6@</form_field>
+		<form_field>@FormField_7@</form_field>
+		<form_field>@FormField_8@</form_field> </form_fields> <client_params>
+		<client_param>User_Agent</client_param> </client_params> </page> END
+		of sample tag
+	 -->
+	<!-- For validating TXN PWD for InM Start -->
+	<page name='USSD_BAYFT'>
+		<url_params>
+			<url_param>BENF_ACCOUNT</url_param>
+			<url_param>AMOUNT</url_param>
+			<url_param>USER_ACCOUNT</url_param>
+			<url_param>TXN_PWD</url_param>
+		</url_params>
+	</page>
+	<!-- For validating TXN PWD for InM End -->
+	<!-- For RW USSD Start -->
+	<page name='USSD_AMTLIST_RW'>
+		<url_params>
+			<url_param>UTILITY_CAT</url_param>
+		</url_params>
+	</page>
+	<page name='BILL_PMT_SUBMIT_RW'>
+		<url_params>
+			<url_param>FROM_ACCOUNT</url_param>
+			<url_param>UTILITY_CAT</url_param>
+			<url_param>UTILITY_NO</url_param>
+			<url_param>AMOUNT</url_param>
+			<url_param>BILLER_ID_NAME</url_param>
+			<url_param>TXN_PWD</url_param>
+		</url_params>
+	</page>
+	<page name='RPT_BK_COLPT_LIST_RW'>
+		<url_params>
+			<url_param>FROM_ACCOUNT</url_param>
+			<url_param>RECEIPT_BOOK_NO</url_param>
+		</url_params>
+	</page>
+	<page name='RPT_BK_SUBMIT_RW'>
+		<url_params>
+			<url_param>FROM_ACCOUNT</url_param>
+			<url_param>RECEIPT_BOOK_NO</url_param>
+			<url_param>COLLECTION_POINT_NAME</url_param>
+		</url_params>
+	</page>
+	<page name='PMT_ORDR_SUBMIT_RW'>
+		<url_params>
+			<url_param>FROM_ACCOUNT</url_param>
+			<url_param>PMT_ORDR_NO_LEAVES</url_param>
+		</url_params>
+	</page>
+	<page name='LOCAL_BENF_LIST_RW'>
+		<url_params>
+			<url_param>FROM_ACCOUNT</url_param>
+		</url_params>
+	</page>
+	<page name='FETCH_CHARGE_AMT_RW'>
+		<url_params>
+			<url_param>FROM_ACCOUNT</url_param>
+			<url_param>BNF_NAME</url_param>
+			<url_param>AMOUNT</url_param>
+		</url_params>
+	</page>
+	<page name='LOCAL_TRANSFER_SUBMIT_RW'>
+		<url_params>
+			<url_param>FROM_ACCOUNT</url_param>
+			<url_param>BNF_NAME</url_param>
+			<url_param>AMOUNT</url_param>
+			<url_param>TXN_PWD</url_param>
+		</url_params>
+	</page>
+	<page name='MOBILE_MONEY_SUBMIT_RW'>
+		<url_params>
+			<url_param>FROM_ACCOUNT</url_param>
+			<url_param>MOBNO_CAT</url_param>
+			<url_param>MOB_NO</url_param>
+			<url_param>AMOUNT</url_param>
+			<url_param>TXN_PWD</url_param>
+		</url_params>
+	</page>
+	<page name='MTU_SUBMIT_RW'>
+		<url_params>
+			<url_param>FROM_ACCOUNT</url_param>
+			<url_param>MTU_UTILCAT</url_param>
+			<url_param>MTU_MOBNO</url_param>
+			<url_param>AMOUNT</url_param>
+			<url_param>TXN_PWD</url_param>
+			<!-- <url_param>SELF_OR_OTH</url_param> -->
+		</url_params>
+	</page>
+	<page name='RRA_DETAILS'>
+		<url_params>
+			<url_param>RRA_REF_NO</url_param>
+		</url_params>
+	</page>
+	<page name='RRA_SUBMIT'>
+		<url_params>
+			<url_param>FROM_ACCOUNT</url_param>
+			<url_param>RRA_REF_NO</url_param>
+			<url_param>AMOUNT</url_param>
+			<url_param>TXN_PWD</url_param>
+		</url_params>
+	</page>
+	<page name='CHANGEUSSDPINTXN'>
+		<url_params>
+			<url_param>EXISTING_PIN</url_param>
+			<url_param>NEW_PIN</url_param>
+			<url_param>CONFIRMED_PIN</url_param>
+		</url_params>
+	</page>
+	<page name='USSDCHANGELANG'>
+		<url_params>
+			<url_param>NEW_LANG</url_param>
+		</url_params>
+	</page>
+	<page name='INFOMAILREG_SUBMIT'>
+		<url_params>
+			<url_param>FROM_ACCOUNT</url_param>
+			<url_param>INFOMAIL_FREQ</url_param>
+			<!-- <url_param>INFOMAIL_EMAIL</url_param> -->
+		</url_params>
+	</page>
+	<page name='PESA_IS_DEREG_ACC'>
+		<url_params>
+			<url_param>FROM_ACCOUNT</url_param>
+			<url_param>PESA_IS_DEREG</url_param>
+		</url_params>
+	</page>
+	
+	<page name='PESALINK_NETWORK_BANKS'>
+		<url_params>
+			<url_param>BANK_CATEGORY</url_param>
+		</url_params>
+	</page>
+	<page name='RTGS_NETWORK_BANKS'>
+		<url_params>
+			<url_param>BANK_CATEGORY</url_param>
+		</url_params>
+	</page>
+	
+	<page name='PESALINK_FETCH_MOBILENUMBER'>
+		<url_params>
+			<url_param>PESA_FROMACCNUM</url_param>
+		</url_params>
+	</page>
+		
+	<page name='USSD_INM_PL_LINKPHONE_SUBMIT'>
+		<url_params>
+		    <url_param>PESA_FROMACCNUM</url_param>
+			<url_param>PESA_MOBNO</url_param>
+			<url_param>TXN_PWD</url_param>
+
+		</url_params>
+	</page>
+	<page name='USSD_INM_PL_DELINKPHONE_SUBMIT'>
+			<url_params>
+			    <url_param>PESA_FROMACCNUM</url_param>
+				<url_param>PESA_MOBNO</url_param>
+				<url_param>TXN_PWD</url_param>
+	
+			</url_params>
+	</page>
+	<page name='RTGS_LOCAL_USSD_PAYMENT'>
+		<url_params>
+			<url_param>FROM_ACCOUNT</url_param>
+			<url_param>TO_ACC_NO</url_param>
+			<url_param>AMT_TO_SEND</url_param>
+			<url_param>PESA_BANKNAME</url_param>
+			<url_param>TXN_PWD</url_param>
+			<url_param>BANK_CATEGORY</url_param>
+			<url_param>BNF_NAME</url_param>
+		</url_params>
+	</page>
+	
+	
+	<page name='PESA_SET_PRIM_ACC'>
+		<url_params>
+			<url_param>PESA_FROMACCNUM</url_param>
+			<url_param>TXN_PWD</url_param>
+		</url_params>
+	</page>
+	<page name='PESA_LINK_ACC'>
+		<url_params>
+			<url_param>FROM_ACCOUNT</url_param>
+			<url_param>PESA_IS_PRIM</url_param>
+			<url_param>MOB_NO_2_LINK</url_param>
+		</url_params>
+	</page>
+	<page name='PESA_SEND_TO_CARD'>
+		<url_params>
+			<url_param>FROM_ACCOUNT</url_param>
+			<url_param>TO_CARD_NO</url_param>
+			<url_param>AMT_TO_SEND</url_param>
+			<url_param>TXN_PWD</url_param>
+		</url_params>
+	</page>
+	<page name='CUSTOMFOREXRATES'>
+		<url_params>
+			<url_param>FROM_CURR</url_param>
+			<url_param>TO_CURR</url_param>
+		</url_params>
+	</page>
+	<page name='MOBMONEYCATLIST'>
+		<url_params>
+			<url_param>USER_ACCOUNT</url_param>
+		</url_params>
+	</page>
+	<page name='PESALINK_FETCH_BANKS'>
+		<url_params>
+			<url_param>PESA_MOBNO</url_param>
+		</url_params>
+	</page>
+	<page name='USSD_CHARGES_PESALINK_TO_PHONE'>
+		<url_params>
+			<url_param>AMT_TO_SEND</url_param>
+			<url_param>FROM_ACCOUNT</url_param>
+			<url_param>PESA_MOBNO</url_param>
+		</url_params>
+	</page>
+	<page name='PESA_SEND_TO_PH_SUBMIT'>
+		<url_params>
+		    <url_param>FROM_ACCOUNT</url_param>
+			<url_param>PESA_MOBNO</url_param>
+			<url_param>PESA_BANKNAME</url_param>
+			<url_param>AMT_TO_SEND</url_param>
+			<url_param>TXN_PWD</url_param>
+		</url_params>
+	</page>
+	<page name='PESA_SEND_TO_ACC'>
+		<url_params>
+			<url_param>FROM_ACCOUNT</url_param>
+			<url_param>TO_ACC_NO</url_param>
+			<url_param>AMT_TO_SEND</url_param>
+			<url_param>PESA_BANKNAME</url_param>
+			<url_param>TXN_PWD</url_param>
+			<url_param>BANK_CATEGORY</url_param>
+		</url_params>
+	</page>
+	<page name='USSD_UTILITYCAT_LIST'>
+		<url_params>
+			<url_param>USER_ACCOUNT</url_param>
+			<url_param>UCAT_NAME</url_param>
+		</url_params>
+	</page>
+	<page name='USSD_UTILITYCATBILLER_LIST'>
+		<url_params>
+			<url_param>UTIL_CAT</url_param>
+		</url_params>
+	</page>
+	<page name='USSD_FOREX_CURR'>
+		<url_params>
+			<url_param>USER_ACCOUNT</url_param>
+		</url_params>
+	</page>
+	<page name='PAPER_STMT_SUBMIT'>
+		<url_params>
+			<url_param>FROM_ACCOUNT</url_param>
+			<url_param>FROM_DATE</url_param>
+			<url_param>TO_DATE</url_param>
+		</url_params>
+	</page>
+	<page name='CHQBKREQ_USSD'>
+		<url_params>
+			<url_param>USER_ACCOUNT</url_param>
+			<url_param>NO_OF_LEAVES</url_param>
+			<url_param>BRANCH_CODE</url_param>
+		</url_params>
+	</page>
+	<page name='CHQBKREQ_USSD_KE'>
+			<url_params>
+				<url_param>USER_ACCOUNT</url_param>
+				<url_param>NO_OF_CHEQUES</url_param>
+				<url_param>BRANCH_CATEGORY</url_param>
+				<url_param>SEL_BRANCH_NAME</url_param>
+			</url_params>
+	</page>
+
+	<page name='USSD_INM_BRANCHES'>
+			<url_params>
+				<url_param>BRANCH_CATEGORY</url_param>
+			</url_params>
+	</page>
+
+	<page name='WITHIN_TRANSFER_SUBMIT_RW'>
+		<url_params>
+			<url_param>FROM_ACCOUNT</url_param>
+			<url_param>BNF_NAME</url_param>
+			<url_param>AMOUNT</url_param>
+			<url_param>TXN_PWD</url_param>
+		</url_params>
+	</page>
+	<!-- For USSD End -->
+	<!-- For Paper Statement Start -->
+		<page name='INM_Request_PaperStatement'>
+		<url_params>
+			<url_param>menuId</url_param>
+		</url_params>
+		<form_fields>
+			<form_field>selectedPSAccount</form_field>
+			<form_field>Branch_Name</form_field>
+			<form_field>fromDate</form_field>
+			<form_field>toDate</form_field>
+			<form_field>fromDay</form_field>
+			<form_field>fromMonth</form_field>
+			<form_field>fromYear</form_field>
+			<form_field>toDay</form_field>
+			<form_field>toMonth</form_field>
+			<form_field>toYear</form_field>
+			<form_field>CollectionBySelf</form_field>
+			<form_field>CollectorsName</form_field>
+			<form_field>IdType</form_field>
+			<form_field>IdNumber</form_field>
+			<form_field type='button'>SubmitRq</form_field>
+				<form_field>SessKey</form_field>
+		</form_fields>
+	</page>
+	<!-- For Paper Statement End -->
+		<!-- InM Changes for Open Operative Account Jatin  Start -->
+	
+		<page name="OperativeAccount_Open">
+	<url_params>
+			<url_param>accountIndex</url_param>
+			<url_param>ACC_IDX</url_param>
+				<url_param>USERCHOSENACCID</url_param>
+		</url_params>
+		<form_fields>
+			<form_field type='button'>DeleteFromFavorite</form_field>
+			<form_field type='button'>AddToFavorite</form_field>
+			<form_field>PROCESS_DATE</form_field>
+			<form_field>PROCESS_DATE_day</form_field>
+			<form_field>PROCESS_DATE_month</form_field>
+			<form_field>PROCESS_DATE_year</form_field>
+			<form_field>USERENTEREDAMOUNT</form_field>
+			<form_field>USERCHOSENCURRENCY</form_field>
+			<form_field>OPERATIVEBRANCH</form_field>
+			<form_field>USERNAME</form_field>
+			<form_field>ADDRESS</form_field>
+			<form_field>CITY</form_field>
+			<form_field>PINCODE</form_field>
+			<form_field>COUNTRY</form_field>
+			<form_field>PRODUCT_TYPE</form_field>
+			<form_field>EMAIL_ID1</form_field>
+			<form_field type="button">Confirm</form_field>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">__BACK__</form_field>
+			<form_field type="button">LogOut</form_field>
+			<form_field type='button'>Help</form_field>
+			<form_field>helpPage</form_field>
+		</form_fields>
+	</page>
+	<page name='WITHIN_TRANSFER_SUBMIT_RW'>
+                <url_params>
+                                <url_param>FROM_ACCOUNT</url_param>
+                                <url_param>BNF_NAME</url_param>
+                                <url_param>AMOUNT</url_param>
+                                <url_param>TXN_PWD</url_param>
+                </url_params>
+      </page>
+      <page name='USSD_UTILITYPACKAGE_LIST'>
+                <url_params>
+                                <url_param>UTILITY_NO</url_param>
+                                <url_param>BILLER_ID_NAME</url_param>
+                </url_params>
+     </page>
+     <page name='UTILITY_PMT_SUBMIT_RW'>
+           <url_params>
+                    <url_param>FROM_ACCOUNT</url_param>
+                    <url_param>UTILITY_CAT</url_param>
+                    <url_param>UTILITY_NO</url_param>
+                    <url_param>PACKAGE_ID_NAME</url_param>
+                    <url_param>BILLER_ID_NAME</url_param>
+			        <url_param>TXN_PWD</url_param>
+           </url_params>
+      </page>
+     
+      
+	
+		<!-- InM Changes for Open Operative Account Jatin  End -->
+	<!-- Added for USSD Charges -Rajesh Start -->
+	<page name='USSD_CHARGES_PESALINK_TO_CARD'>
+		<url_params>
+			<url_param>AMT_TO_SEND</url_param>
+			<url_param>FROM_ACCOUNT</url_param>		 
+		</url_params>
+	</page>
+	<page name='USSD_CHARGES_FUNDS_TRANSFER'>
+		<url_params>
+		    <url_param>USER_ACCOUNT</url_param>
+		    <url_param>BENF_ACCOUNT</url_param>
+		   	<url_param>AMOUNT</url_param>
+		</url_params>
+	</page>
+	<page name='USSD_CHARGES_FUNDS_TRANSFER_WITHIN'>
+		<url_params>
+		   <url_param>FROM_ACCOUNT</url_param>
+			<url_param>BNF_NAME</url_param>
+			<url_param>AMOUNT</url_param>
+		</url_params>
+	</page>
+	<page name='USSD_CHARGES_FUNDS_TRANSFER_RTGS'>
+		<url_params>
+		   <url_param>FROM_ACCOUNT</url_param>
+			<url_param>TO_ACC_NO</url_param>
+			<url_param>AMT_TO_SEND</url_param>
+			<url_param>PESA_BANKNAME</url_param>
+			<url_param>BANK_CATEGORY</url_param>
+			<url_param>BNF_NAME</url_param>
+		</url_params>
+	</page>
+	<page name='USSD_CHARGES_PESALINK_TO_ACC'>
+		<url_params>
+			<url_param>AMT_TO_SEND</url_param>
+			<url_param>FROM_ACCOUNT</url_param>		 
+		</url_params>
+	</page>
+	<page name='USSD_CHARGES_MM'>
+		<url_params>
+			<url_param>AMT_TO_SEND</url_param>
+			<url_param>FROM_ACCOUNT</url_param>
+			<url_param>AGGREGATOR_ID</url_param>
+		</url_params>
+	</page>
+	<page name='USSD_CHARGES_REQ_CHK_BOOK'>
+		<url_params>
+			<url_param>FROM_ACCOUNT</url_param>		 
+		</url_params>
+	</page>
+	<page name='USSD_CHARGES_STOP_CHK'>
+		<url_params>
+			<url_param>FROM_ACCOUNT</url_param>		 
+		</url_params>
+	</page>
+	<page name='USSD_CHARGES_UTILITY_PAYMENT'>
+		<url_params>
+			<url_param>FROM_ACCOUNT</url_param>
+			<url_param>UTILITY_CAT</url_param>
+			<url_param>UTILITY_NO</url_param>
+			<url_param>AMOUNT</url_param>
+			<url_param>BILLER_ID_NAME</url_param>
+		</url_params>
+	</page>
+	<!-- Added for USSD Charges -Rajesh End -->
+	
+	
+	<!-- USSD - UG Customization starts -->
+	<page name='TV_BILL_SUB_PERIOD'>
+		<url_params>
+			<url_param>UTILITY_CAT</url_param>
+		</url_params>
+	</page>
+	<page name='USSD_BAYXFRBNF'>
+		<url_params>
+			<url_param>FROM_ACCOUNT</url_param>
+		</url_params>
+	</page>
+	<page name='USSD_BILL_PAYMENT_TV'>
+		<url_params>
+			<url_param>FROM_ACCOUNT</url_param>
+			<url_param>UTILITY_CAT</url_param>
+			<url_param>BENF_ACCT</url_param>
+			<url_param>AMOUNT</url_param>
+		</url_params>
+	</page>
+	<page name='USSD_BILL_PAYMENT_NAT_WATER'>
+		<url_params>
+			<url_param>FROM_ACCOUNT</url_param>
+			<url_param>UTILITY_CAT</url_param>
+			<url_param>BENF_ACCT</url_param>
+			<url_param>AMOUNT</url_param>
+		</url_params>
+	</page>
+	<page name='USSD_BILL_PAYMENT_UMEME'>
+		<url_params>
+			<url_param>FROM_ACCOUNT</url_param>
+			<url_param>UTILITY_CAT</url_param>
+			<url_param>BENF_ACCT</url_param>
+			<url_param>AMOUNT</url_param>
+		</url_params>
+	</page>
+	<page name='USSDURADETAILS'>
+		<url_params>
+			<url_param>REF_NO</url_param>
+		</url_params>
+	</page>
+	<page name='USSD_URA_SUBMIT'>
+		<url_params>
+			<url_param>FROM_ACCOUNT</url_param>
+			<url_param>REF_NO</url_param>
+			<url_param>URA_DEATILS</url_param>
+		</url_params>
+	</page>
+	<page name='USSD_NSSF_DETAILS'>
+		<url_params>
+			<url_param>REF_NO</url_param>
+		</url_params>
+	</page>
+	<page name='USSD_NSSF_SUBMIT'>
+		<url_params>
+			<url_param>FROM_ACCOUNT</url_param>
+			<url_param>REF_NO</url_param>
+			<url_param>NSSF_DEATILS</url_param>
+		</url_params>
+	</page>
+	<page name='DATA_TOPUP_PACKAGE_LIST'>
+		<url_params>
+			<url_param>UTILITY_CAT</url_param>
+		</url_params>
+	</page>
+	<page name='USSD_DATA_TOPUP_BNF'>
+		<url_params>
+			<url_param>FROM_ACCOUNT</url_param>
+			<url_param>UTILITY_CAT</url_param>
+		</url_params>
+	</page>
+	<page name='USSD_DATA_TOPUP_SUBMIT'>
+		<url_params>
+			<url_param>FROM_ACCOUNT</url_param>
+			<url_param>UTILITY_CAT</url_param>
+			<url_param>AMOUNT</url_param>
+		</url_params>
+	</page>
+	<page name='USSD_ACTFIL'>
+		<url_params>
+			<url_param>CARD_TYPE</url_param>
+		</url_params>
+	</page>
+	<page name='USSD_BLOCKCARD'>
+		<url_params>
+			<url_param>FROM_ACCOUNT</url_param>
+			<url_param>CARD_TYPE</url_param>
+			<url_param>REASON</url_param>
+		</url_params>
+	</page>
+	<page name='USSD_REG_ESTATEMENT'>
+		<url_params>
+			<url_param>FROM_ACCOUNT</url_param>
+		</url_params>
+	</page>
+	<page name='CHQSTOP_USSD'>
+		<url_params>
+			<url_param>ACCT_ID</url_param>
+			<url_param>START_CHK</url_param>
+			<url_param>CHK_REASON</url_param>
+		</url_params>
+	</page>
+	<page name='MCHQSTOP_USSD'>
+		<url_params>
+			<url_param>ACCT_ID</url_param>
+			<url_param>START_CHK</url_param>
+			<url_param>STOP_CHK</url_param>
+			<url_param>CHK_REASON</url_param>
+		</url_params>
+	</page>
+	<page name='USSDLOGOFF'>
+		<url_params>
+			<url_param>FROM_ACCOUNT</url_param>
+		</url_params>
+	</page>
+	<page name='FORCECHGPWD'>
+		<url_params>
+			<url_param>OLD_PWD</url_param>
+			<url_param>NEW_PWD</url_param>
+			<url_param>CONFIRMED_PWD</url_param>
+		</url_params>
+	</page>
+	<page name='CHANGEUSSDPIN'>
+		<url_params>
+			<url_param>EXISTING_PIN</url_param>
+			<url_param>NEW_PIN</url_param>
+			<url_param>CONFIRMED_PIN</url_param>
+		</url_params>
+	</page>
+	<page name='FILTEREDACCT'>
+		<url_params>
+			<url_param>ACCOUNT_TYPE</url_param>
+		</url_params>
+	</page>
+	<page name='BILL_PMT_SUBMIT_UG'>
+		<url_params>
+			<url_param>FROM_ACCOUNT</url_param>
+			<url_param>CONSUMER_CODE</url_param>
+			<url_param>UCAT_ID</url_param>
+			<url_param>SUBKEY_ID</url_param>
+		</url_params>
+	</page>
+	<page name='USSD_UTILITYCAT_SUB_KEY'>
+		<url_params>
+			<url_param>CONSUMER_CODE</url_param>
+			<url_param>UCAT_ID</url_param>
+		</url_params>
+	</page>
+	<page name='WITHIN_TRANSFER_SUBMIT_UG'>
+		<url_params>
+			<url_param>FROM_ACCOUNT</url_param>
+			<url_param>BNF_ACCT</url_param>
+			<url_param>AMOUNT</url_param>
+		</url_params>
+	</page>
+	<page name='OWN_TRANSFER_SUBMIT_UG'>
+		<url_params>
+			<url_param>FROM_ACCOUNT</url_param>
+			<url_param>BNF_ACCT</url_param>
+			<url_param>AMOUNT</url_param>
+		</url_params>
+	</page>
+	<page name='MOBILE_MONEY_SUBMIT_UG'>
+		<url_params>
+			<url_param>FROM_ACCOUNT</url_param>
+			<url_param>MOB_NO</url_param>
+			<url_param>AMOUNT</url_param>
+			<url_param>SERVICE_PROVIDER</url_param>
+			<url_param>PAYEE_NAME</url_param>
+		</url_params>
+	</page>
+	<page name='MOB_MONEY_RECEIVE_UG'>
+		<url_params>
+			<url_param>FROM_ACCOUNT</url_param>
+			<url_param>MOB_NO</url_param>
+			<url_param>AMOUNT</url_param>
+			<url_param>MOB_CATEGORY</url_param>
+			<url_param>PAYEE_NAME</url_param>
+
+		</url_params>
+	</page>
+	<page name='MOBMONEYCATLIST_UG'>
+		<url_params>
+			<url_param>USER_ACCOUNT</url_param>
+		</url_params>
+	</page>
+	<page name='REGESTATEMENT'>
+		<url_params>
+			<url_param>USER_ACCOUNT</url_param>
+			<url_param>BRANCH_CODE</url_param>
+		</url_params>
+	</page>
+		<page name='SMS_CHQBKREQ'>
+		<url_params>
+			<url_param>USER_ACCOUNT</url_param>
+			<url_param>NO_OF_LEAVES</url_param>
+			<url_param>BRANCH_CODE</url_param>
+		</url_params>
+	</page>
+	<page name='USSD_VALIDATE_MOB'>
+		<url_params>
+			<url_param>MOBILE_NUMBER</url_param>
+			<url_param>SERVICE_PROVIDER</url_param>
+		</url_params>
+	</page>
+	<page name='BILL_PMT_SUBMIT_NW_UG'>
+		<url_params>
+			<url_param>FROM_ACCOUNT</url_param>
+			<url_param>CONSUMER_CODE</url_param>
+			<url_param>UCAT_ID</url_param>
+			<url_param>SUBKEY_ID</url_param>
+			<url_param>AREA</url_param>
+		</url_params>
+	</page>
+	<page name='USSD_UTILITYCAT_SUB_NW_KEY'>
+		<url_params>
+			<url_param>CONSUMER_CODE</url_param>
+			<url_param>UCAT_ID</url_param>
+			<url_param>AREA</url_param>
+		</url_params>
+	</page>
+</pages>

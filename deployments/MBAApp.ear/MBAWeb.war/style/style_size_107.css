@@ -1,0 +1,130 @@
+input {
+	color: #000000;
+}
+
+select {
+	color: #000000;
+}
+
+body {
+	color: #000000;
+	font-family: sans-serif;
+	font-size: 11px;
+	background: #ECE8D3;
+}
+
+p {
+	font-family: sans-serif;
+	font-size: 11px;
+	text-indent: 0px;
+}
+
+option {
+	font-family: sans-serif;
+	font-size: 10px;
+	color: #000000;
+	background-color: #ffd9b3
+}
+
+select {
+	font-family: sans-serif;
+	font-size: 10px;
+}
+
+text {
+	font-family: sans-serif;
+	font-size: 10px;
+}
+
+ul {
+	margin-top: 0px;
+	margin-bottom: 0px;
+	margin-left: 0px;
+	margin-right: 0px;
+}
+
+li {
+	list-style-type: square;
+}
+
+hr {
+	color: #990033;
+}
+
+.CommonTableClass {
+	width: 107px; /* The width is same as the file name */
+	margin-left: 0px;
+	text-align: left;
+	color: #990033;
+	line-height:20px;
+}
+
+.TextInputBox {
+	width: 85px; /* The width is approx. 70% of the actual width */
+	font-size: 11px;
+	font-family: Arial, Helvetica, sans-serif;
+	padding-left: 2px;
+	color: #990033;
+}
+
+.Header {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	font-weight: bold;
+	width: 107px;
+	background-color: #860000;
+}
+
+.Footer {
+	font-family: Arial, Helvetica, sans-serif;
+	margin-left: 0px;
+	text-align: left;
+	width: 107px;
+	background-color: #860000;
+}
+
+.mapColor {
+	background-color: #860000;
+	width: 107px;
+}
+
+.clsLine {
+	margin-left: 0px;
+	width: 107px;
+	background-color: #C2E2F8;
+}
+
+.Bodytext {
+	font-size: 115%;
+	font-family: Arial, Helvetica, sans-serif;
+	color: #990033;
+	font-weight: bold;
+}
+
+.Footerlinks {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+}
+
+.ErrorTextBold {
+	font-size: 11px;
+	font-family: Arial, Helvetica, sans-serif;
+	font-weight: bold;
+	color: blue;
+}
+
+.ErrorText {
+	font-size: 11px;
+	font-family: Arial, Helvetica, sans-serif;
+	color: blue;
+}
+
+.clsCenterAlign {
+	text-align: center;
+}
+
+.HeaderLink {
+	margin-left: 0px;
+	font-weight: bold;
+	background-color: #860000;
+}

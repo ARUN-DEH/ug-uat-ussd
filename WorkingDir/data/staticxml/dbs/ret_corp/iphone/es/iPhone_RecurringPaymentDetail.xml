@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>iPhone_RecurringPaymentDetail</pageName>
+        <Header>View Payment Details</Header>
+	<Record>	
+		<Question>What is Recurring Payment Detail._es</Question>
+		<Answer>Details of Recurring Payment._es</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

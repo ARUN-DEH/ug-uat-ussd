@@ -1,0 +1,98 @@
+<PANEL_PAYMENTMENU>
+<PROPFILERECORD>
+	<KEY>BUTTON|#document.Panel_PaymentMenu.pnl_master.body_panel.pnl_Menu.pnl_btn3.Button_3</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Payment.ViewPaymentDetailLabel</VALUE>
+	<TYPE>Button</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>BUTTON|#document.Panel_PaymentMenu.pnl_master.body_panel.pnl_Menu.pnl_btn4.Button_04</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Payment.IncomingPaymentRequestLabel</VALUE>
+	<TYPE>Button</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>BUTTON|#document.Panel_PaymentMenu.pnl_master.body_panel.pnl_Menu.pnl_btn5.Button_05</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Payment.MangageBillerLabel</VALUE>
+	<TYPE>Button</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>BUTTON|#document.Panel_PaymentMenu.pnl_master.body_panel.pnl_Menu.pnl_btn1.Button_1</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Payment.ViewandPayBillLabel</VALUE>
+	<TYPE>Button</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INCLUDEJSP|#document.Panel_PaymentMenu.pnl_master.header_panel.INC_HEADER</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Panel_Header.jsp</VALUE>
+	<TYPE>IncludeJSP</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>BUTTON|#document.Panel_PaymentMenu.pnl_master.body_panel.pnl_Menu.pnl_btn2.Button_2</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Payment.AdhocBillPaymLabel</VALUE>
+	<TYPE>Button</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_PaymentMenu.pnl_master.module_header.module_label</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Payment.PaymentLabel</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>BUTTON|#document.Panel_PaymentMenu.pnl_master.body_panel.pnl_Menu.pnl_btn0.Button_0</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Payment.BillPaymentslabel</VALUE>
+	<TYPE>Button</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+</PANEL_PAYMENTMENU>

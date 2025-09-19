@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_Demat_TransactionStatusOutputPage</pageName>
+        <Header>Panel_Demat_TransactionStatusOutput</Header>
+	<Record>	
+		<Question>What is Panel_Demat_TransactionStatusOutput</Question>
+		<Answer>Panel_Demat_TransactionStatusOutput</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

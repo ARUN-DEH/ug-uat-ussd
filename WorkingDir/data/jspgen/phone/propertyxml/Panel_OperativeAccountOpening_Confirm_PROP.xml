@@ -1,0 +1,314 @@
+<PANEL_OPERATIVEACCOUNTOPENING_CONFIRM>
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_OperativeAccountOpening_Confirm.master_panel.body_panel.account_panel.account_label_panel.account_label</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Panel.Label.AccountNo</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_OperativeAccountOpening_Confirm.master_panel.body_panel.Personal_detail.personal_details</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Panel.Label.Personaldetails</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_OperativeAccountOpening_Confirm.master_panel.body_panel.currency_panel.currency_label_panel.currency_label</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Panel.Label.Currency</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INCLUDEJSP|#document.Panel_OperativeAccountOpening_Confirm.master_panel.header_panel.header_jsp</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Panel_Header.jsp</VALUE>
+	<TYPE>IncludeJSP</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_OperativeAccountOpening_Confirm.master_panel.body_panel.amount_panel.amount_value.USERENTEREDAMOUNT_P</KEY>
+	<SCOPE>Cache</SCOPE>
+	<VALUE>USERENTEREDAMOUNT</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_OperativeAccountOpening_Confirm.master_panel.body_panel.operative_branch_panel.branch_value.OPERATIVEBRANCH_P</KEY>
+	<SCOPE>Cache</SCOPE>
+	<VALUE>OPERATIVEBRANCHDESC</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>HELP|#document.Panel_OperativeAccountOpening_Confirm.master_panel.module_header_panel.help_panel.help</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>HELP</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_OperativeAccountOpening_Confirm.master_panel.body_panel.address_panel.address_label_panel.addresslabel</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Panel.Label.Address</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_OperativeAccountOpening_Confirm.master_panel.body_panel.account_panel.account_value.USERCHOSENACCID_P</KEY>
+	<SCOPE>Cache</SCOPE>
+	<VALUE>USERCHOSENACCID</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_OperativeAccountOpening_Confirm.master_panel.body_panel.name_panel.name_value.USERNAME_P</KEY>
+	<SCOPE>Cache</SCOPE>
+	<VALUE>USERNAME</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_OperativeAccountOpening_Confirm.master_panel.body_panel.city_panel.city_label_panel.citylabel</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Panel.Label.City</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_OperativeAccountOpening_Confirm.master_panel.body_panel.operative_branch_panel.branch_label_panel.branch_label</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Panel.Label.Branch</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_OperativeAccountOpening_Confirm.master_panel.body_panel.amount_panel.amount_display.amountlabel</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Panel.Label.Amount</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_OperativeAccountOpening_Confirm.master_panel.module_header_panel.module_panel.module_label</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Panel.Label.OOA</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_OperativeAccountOpening_Confirm.master_panel.body_panel.currency_panel.currency_value.USERCHOSENCURRENCY_P</KEY>
+	<SCOPE>Cache</SCOPE>
+	<VALUE>USERCHOSENCURRENCYDESC</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_OperativeAccountOpening_Confirm.master_panel.body_panel.country_panel.country_value.COUNTRY_P</KEY>
+	<SCOPE>Cache</SCOPE>
+	<VALUE>COUNTRY</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_OperativeAccountOpening_Confirm.master_panel.body_panel.Date_panel.date_input_panel.PROCESS_DATE_P</KEY>
+	<SCOPE>Cache</SCOPE>
+	<VALUE>PROCESS_DATE</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_OperativeAccountOpening_Confirm.master_panel.body_panel.button_panel.button_label</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION>Y</CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>AUTHORIZATION|#document.Panel_OperativeAccountOpening_Confirm.master_panel.body_panel.auth_panel.auth</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>AUTHORIZATION</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_OperativeAccountOpening_Confirm.master_panel.body_panel.postal_code_panel.pincode_label.pincodelabel</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Panel.Label.Pincode</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_OperativeAccountOpening_Confirm.master_panel.body_panel.postal_code_panel.pincode_value.PINCODE_P</KEY>
+	<SCOPE>Cache</SCOPE>
+	<VALUE>PINCODE</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_OperativeAccountOpening_Confirm.master_panel.body_panel.name_panel.name_label_panel.name_label</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Panel.Label.Name</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_OperativeAccountOpening_Confirm.master_panel.body_panel.address_panel.addressvalue.ADDRESS_P</KEY>
+	<SCOPE>Cache</SCOPE>
+	<VALUE>ADDRESS</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_OperativeAccountOpening_Confirm.master_panel.body_panel.city_panel.city_value.CITY_P</KEY>
+	<SCOPE>Cache</SCOPE>
+	<VALUE>CITY</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_OperativeAccountOpening_Confirm.master_panel.body_panel.country_panel.country_label_panel.country_label</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Panel.Label.Country</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_OperativeAccountOpening_Confirm.master_panel.body_panel.Date_panel.date_label_panel.date_label</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Panel.Label.Date</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+</PANEL_OPERATIVEACCOUNTOPENING_CONFIRM>

@@ -1,0 +1,359 @@
+<getMiniStatRq>
+	<Header>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<WelcomeNote>
+					<Type>Display</Type>
+					<Content>%CURRENT_PROFILE_LABEL%</Content>
+					<Style>userNameStyle</Style>
+				</WelcomeNote>
+			</List>
+
+			<List>
+				<Space1>
+					<Type>Space</Type>
+					<Value>&amp;#32;</Value>
+				</Space1>
+			</List>
+
+			<List>
+				<CurrentProfileDisp>
+					%USER_ALIAS_NAME%
+				</CurrentProfileDisp>
+			</List>
+		</ComboList>
+	</Header>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<Value>%BACK%</Value>
+					<BtnValue>%BACK%</BtnValue>
+					<Style>%btnBack%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__BACK__>
+			</List>
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Mini Statement</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<Value>%LOGOUT%</Value>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnLogOut%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</LogOut>
+			</List>
+			<List>
+							
+			   <Help>
+      <Type>Button</Type>
+      <Value>%HELP%</Value>
+      <BtnValue>%HELP%</BtnValue>
+      <Style>%btnhelp%</Style>
+      <ScaleFactor>.2</ScaleFactor>
+      <ValidationEnabled>False</ValidationEnabled>
+      <DisplayType>Submit</DisplayType>
+    </Help>
+</List>
+			<List>
+				<__HOME__>
+					<Type>Button</Type>
+					<Value>%HOME%</Value>
+					<BtnValue>%HOME%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnHome%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__HOME__>
+			</List>
+		</ComboList>
+	</Combo1>
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+	<SampleDivStart>
+		<Type>DIVStart</Type>
+		<Value>miniStmtBackGrd</Value>
+	</SampleDivStart>
+	<!--added  for ticket 685998-->
+<Combo4>
+<Type>Combo</Type>
+		<ComboList>
+<List>
+			
+					<Header>
+						<Type>Display</Type>
+						<Content>Selected A/c:</Content>
+						<Style>BodytextCol1</Style>
+					</Header>
+			</List>
+				<List>
+					<CP>
+						<Type>Display</Type>
+						<Content>%account_id%</Content>
+						<Style>BodytextCol2</Style>
+					</CP>
+				</List>
+</ComboList>
+</Combo4>
+<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+	<s1>
+				<Type>Combo</Type>
+				<ComboList>
+					<List>
+						<Header>
+							<Type>Display</Type>
+							<Content>Available Balance:</Content>
+							<Style>BodytextCol1</Style>
+						</Header>
+					</List>
+					<List>
+						<H>
+							<Type>Display</Type>
+							<Content>%account_bal%</Content>
+							<Style>BodytextCol2</Style>
+						</H>
+					</List>
+				</ComboList>
+			</s1>
+	%NO_TRASACTION_MSG%
+	<SampleDivEnd>
+		<Type>DIVEnd</Type>
+	</SampleDivEnd>
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+	<ministmtTAB>
+	<MiniStmtTable cellspacing='0' cellpadding='3px'>
+		<Type>Table</Type>
+		<Style>AccountsDisplayTableStyle</Style>
+		<STMT>
+			<Type>THeader</Type>
+			<Column1>
+				<mini11>
+					<Type>Display</Type>
+					<Content>DATE</Content>
+					<!--added style for ticket 685998-->
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+				</mini11>
+			</Column1>
+
+			<Column2>
+				<mini12>
+					<Type>Display</Type>
+					<Content>AMOUNT</Content>
+					<!--added style for ticket 685998-->
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+				</mini12>
+			</Column2>
+
+			<Column3>
+				<mini13>
+					<Type>Display</Type>
+					<Content>TYPE OF OPERATION</Content>
+					<!--added style for ticket 685998-->
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+				</mini13>
+			</Column3>
+
+			<Column4>
+				<mini14>
+					<Type>Display</Type>
+					<Content>REMARKS</Content>
+					<!--added style for ticket 685998-->
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+				</mini14>
+			</Column4>
+
+			<Column5>
+				<mini15>
+					<Type>Display</Type>
+					<Content>LAST AVAILABLE BALANCE</Content>
+					<!--added style for ticket 685998-->
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+				</mini15>
+			</Column5>
+		</STMT>
+
+		<!-- MBK_009.8 : Trandetails enhancement - Browser-J2ME-BB - Modified - Start -->
+		<MINISTMT>
+			<Mini>
+				<Style>%styledisp%</Style>
+				<Column1>
+					<mini1>
+						<Type>HyperlinkDisplay</Type>
+						<Content>%DATE%</Content>
+						<URL>MSTranDetailsRq&amp;TRAN_VAL=%VALUE%</URL>
+						<Style>HyperTable</Style>
+					</mini1>
+				</Column1>
+
+				<Column2>
+					<mini2>
+						<Type>HyperlinkDisplay</Type>
+						<Content>%AMOUNT%</Content>
+						<URL>MSTranDetailsRq&amp;TRAN_VAL=%VALUE%</URL>
+						<Style>HyperTable</Style>
+					</mini2>
+				</Column2>
+
+				<Column3>
+					<mini3>
+						<Type>HyperlinkDisplay</Type>
+						<Content>%TYPE%</Content>
+						<URL>MSTranDetailsRq&amp;TRAN_VAL=%VALUE%</URL>
+						<Style>HyperTable</Style>
+					</mini3>
+				</Column3>
+
+				<Column4>
+					<mini4>
+						<Type>HyperlinkDisplay</Type>
+						<Content>%TxnRemark%</Content>
+						<URL>MSTranDetailsRq&amp;TRAN_VAL=%VALUE%</URL>
+						<Style>HyperTable</Style>
+					</mini4>
+				</Column4>
+
+				<Column5>
+					<mini5>
+						<Type>HyperlinkDisplay</Type>
+						<Content>%LAST_AVAILABLE_BALANCE%</Content>
+						<URL>MSTranDetailsRq&amp;TRAN_VAL=%VALUE%</URL>
+						<Style>HyperTable</Style>
+					</mini5>
+				</Column5>
+
+<!-- 				<Column6>
+					<mini6>
+	                    <Type>Image</Type>
+	                    <ImgSrc>arrow.png</ImgSrc>
+	                    <AltText></AltText>
+	                    <Style>breadcrumbActiveText</Style>
+					</mini6>
+				</Column6>
+ -->			</Mini>
+		</MINISTMT>
+		<!-- MBK_009.8 : Trandetails enhancement - Browser-J2ME-BB - Modified - End -->
+	</MiniStmtTable>
+	</ministmtTAB>
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+
+	<!--added  for ticket 685998-->
+<Combo7>
+		<Type>Combo</Type>
+		<Style>PrevNextCombo</Style>
+		<ComboList>
+					<List>
+						%PREV_LINK%
+					</List>
+					<List>
+					%NEXT_LINK%
+					</List>
+				</ComboList>
+			</Combo7>
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+	<SampleDivStart>
+		<Type>DIVStart</Type>
+		<Value>successLinkBar</Value>
+	</SampleDivStart>
+	<message>
+		<Type>Display</Type>
+		<Content>You may like to browse other related services</Content>
+	</message>
+	<SampleDivEnd>
+		<Type>DIVEnd</Type>
+	</SampleDivEnd>
+	<MENU_ID id='ROACT,COACT,RDACT,CDACT,RLACT,CLACT'>
+		<AccountMenuList>
+			<Type>HyperlinkDisplay</Type>
+			<Content>Balance Inquiry</Content>
+			<URL>BalanceInqRq&amp;BBIDN=MM&amp;menuId=BALINQ</URL>
+			<Style>TabStyle</Style>
+		</AccountMenuList>
+	</MENU_ID>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<MENU_ID id='ROACT,COACT,RDACT,CDACT,RLACT,CLACT'>
+		<AccountMenuList>
+			<Type>HyperlinkDisplay</Type>
+			<Content>Transaction History</Content>
+			<URL>TranHistoryRq&amp;BBIDN=MM&amp;menuId=TRNHIS</URL>
+			<Style>TabStyle</Style>
+		</AccountMenuList>
+	</MENU_ID>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<MENU_ID id='RSREQ,CSREQ'>
+		<AccountMenuList>
+			<Type>HyperlinkDisplay</Type>
+			<Content>Cheque Book Inquiry</Content>
+			<URL>ChequeInqRq&amp;BBIDN=MM&amp;menuId=CHQINQ</URL>
+			<Style>TabStyle</Style>
+		</AccountMenuList>
+	</MENU_ID>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<MENU_ID id='RCCARD,CCCARD'>
+		<AccountMenuList>
+			<Type>HyperlinkDisplay</Type>
+			<Content>View Credit Card Details</Content>
+			<URL>CCSummaryUrlRq&amp;BBIDN=MM&amp;menuId=ACCARD</URL>
+			<Style>TabStyle</Style>
+		</AccountMenuList>
+	</MENU_ID>
+	<SessKey>%SESSKEY%</SessKey>
+
+
+    <helpPage>
+      <Type>HiddenDisplay</Type>
+      <Content>MiniStatement_TC</Content>
+     </helpPage>
+</getMiniStatRq>

@@ -1,0 +1,29 @@
+
+
+<Viewcontainer id="Panel_Activation_SecurityQuestionRq" styleclass="clsFMBViewcontainer" pagetype="New">
+  <Panel id="master_panel" styleclass="clsFMBmasterpanelstyle" showscrollbar="both" sepspacing="0">
+    <Panel id="header_panel" styleclass="clsFMBHeaderPanel" showscrollbar="none" widget-id="NonLoggedHeaderWidget_prathamesh_r" width="100%">
+      <IncludeJSP styleclass="sample" id="header_jsp"></IncludeJSP>
+      </Panel>
+    <Panel id="module_header_panel" styleclass="clsFMBModuleHeaderPanel" showscrollbar="both">
+	 <Panel id="module_panel" styleclass="clsFMBModulecontentpnl" >
+      <Label id="module_label" styleclass="clsFMBModuleLabel" textalignment="left" fontcolor="#000000">
+        ModuleLabel</Label>
+		</Panel>
+  <Panel id="help_panel" styleclass="clsFMBHelpPanel" >
+       <HELP styleclass="clsFMBHelpPanel" id="help"></HELP>
+      </Panel>  
+
+    </Panel>
+    <Panel id="body_panel" styleclass="clsFMBBodyPanel" showscrollbar="both">
+      <Panel id="dob_panel" styleclass="clsFMBUsername" showscrollbar="both" widget-id="PPassword_prathamesh_r" list="SECURITY_LIST">
+        <Label id="dob_display" styleclass="clsFMBLabelSQ"></Label>
+        <Input id="Question0" styleclass="clsFMBTextbox" name="Question0" type="text"></Input>
+      </Panel>
+      <Panel id="button_panel" styleclass="clsFMBButtonPanel" showscrollbar="both" widget-id="FMBFormTwoButton_sivanagaraju_k">
+        <Button id="Cancel " styleclass="clsFMBButtonCancel" type="button" name="Cancel" anchor="Panel_LoginRq"></Button>
+        <Button id="Validate_Credentials" styleclass="clsFMBContinueButton" type="submit" name="Validate_Credentials"></Button>
+        </Panel>
+    </Panel>
+  </Panel>
+</Viewcontainer>

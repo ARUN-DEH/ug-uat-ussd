@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Response>
+<text>ID_LIST</text>
+<errCode />
+<scenarioCode>01</scenarioCode>
+<sessiondestroyflag>True</sessiondestroyflag>
+<serviceResponse>
+	<IDENTITYLIST>
+		<Identity>
+			<IdentityName>SSN</IdentityName>
+			<IdentityId>1</IdentityId>
+			<IdentityCategory>category1</IdentityCategory>
+			<IdentityDescription>test</IdentityDescription>
+			<Selected>true</Selected>
+		</Identity>
+		<Identity>
+			<IdentityName>Dr. License</IdentityName>
+			<IdentityId>2</IdentityId>
+			<IdentityCategory>category2</IdentityCategory>
+			<IdentityDescription>test2</IdentityDescription>
+			<Selected>false</Selected>
+		</Identity>
+		<Identity>
+			<IdentityName>PAN Card</IdentityName>
+			<IdentityId>3</IdentityId>
+			<IdentityCategory>category3</IdentityCategory>
+			<IdentityDescription>test3</IdentityDescription>
+			<Selected>true</Selected>
+		</Identity>
+	</IDENTITYLIST>
+</serviceResponse>
+</Response>

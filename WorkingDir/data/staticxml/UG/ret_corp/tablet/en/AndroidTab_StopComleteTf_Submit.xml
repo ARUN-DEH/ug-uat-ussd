@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>AndroidTab_StopComleteTf_SubmitPage</pageName>
+        <Header>AndroidTab_StopComleteTf_Submit</Header>
+	<Record>	
+		<Question>What is AndroidTab_StopComleteTf_Submit</Question>
+		<Answer>AndroidTab_StopComleteTf_Submit</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

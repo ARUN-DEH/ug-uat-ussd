@@ -1,0 +1,47 @@
+<CheqBookInqRq>
+<FROM_DATE>
+<Type>Text</Type>
+<Title>From Date</Title>
+<Value>%SYSDATE%</Value>
+<Size>12</Size>
+<Rqd>True</Rqd>
+<Style>TextInputBox</Style>
+</FROM_DATE>
+<Header>
+<Type>Display</Type>
+<Content>%DATEFORMAT%</Content>
+</Header>
+<TO_DATE>
+<Type>Text</Type>
+<Title>To Date</Title>
+<Value>%SYSDATE%</Value>
+<Size>12</Size>
+<Rqd>True</Rqd>
+<Style>TextInputBox</Style>
+</TO_DATE>
+<Header>
+<Type>Display</Type>
+<Content>%DATEFORMAT%</Content>
+</Header>
+<ACCOUNT_ID>
+<Type>HiddenDisplay</Type>
+<Content>%ACCOUNTID%</Content>
+</ACCOUNT_ID>
+<Type>Combo</Type><ComboList><List>
+<GetCheqBooksRq>
+<Type>Button</Type>
+<DisplayType>Submit</DisplayType>
+<BtnValue>Get Cheq Books</BtnValue>
+<Style>SelectButton</Style>
+</GetCheqBooksRq>
+</List><List><Space><Type>Space</Type><Value>&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;</Value></Space></List><List>
+<CancelRq>
+<Type>Button</Type>
+<DisplayType>Submit</DisplayType>
+<ValidationEnabled>False</ValidationEnabled>
+<BtnValue>Cancel</BtnValue>
+<Style>CancelButton</Style>
+</CancelRq>
+<SessKey>%SESSKEY%</SessKey>
+</List></ComboList>
+</CheqBookInqRq>

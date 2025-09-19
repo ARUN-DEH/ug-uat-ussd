@@ -1,0 +1,49 @@
+<SignOnRetRq>
+	<Header>Welcome to PNB Mobile Banking</Header>
+	<CorpId>
+		<Type>Text</Type>
+		<Title>Enter User Id</Title>
+		<Size>25</Size>
+		<Rqd>True</Rqd>
+	</CorpId>
+	<PassWord>
+		<Type>Password</Type>
+		<Title>Enter Password</Title>
+		<Size>25</Size>
+		<Rqd>True</Rqd>
+	</PassWord>
+	<Language>
+		<Type>Options</Type>
+		<Title>Language:</Title>
+		<Options>
+		<Option>
+		<Content>US English</Content>
+		<Value>001</Value>
+		</Option>
+		<Option>
+		<Content>Hindi</Content>
+		<Value>002</Value>
+		</Option>
+		<Option>
+		<Content>Russian</Content>
+		<Value>003</Value>
+		</Option>
+		</Options>
+	</Language>
+	
+	<Location>
+		<Type>HyperlinkDisplay</Type>
+		<Content>ATM Locator</Content>
+		<URL>ATMHome</URL>
+	</Location>
+	
+	<LoginRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Login</BtnValue>
+	</LoginRq>
+	<UserType>
+		<Type>HiddenDisplay</Type>
+		<Content>1</Content>
+	</UserType>
+</SignOnRetRq>

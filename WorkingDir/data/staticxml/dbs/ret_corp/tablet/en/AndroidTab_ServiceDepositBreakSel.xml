@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>AndroidTab_ServiceDepositBreakSelPage</pageName>
+        <Header>AndroidTab_ServiceDepositBreakSel</Header>
+	<Record>	
+		<Question>What is AndroidTab_ServiceDepositBreakSel</Question>
+		<Answer>AndroidTab_ServiceDepositBreakSel</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

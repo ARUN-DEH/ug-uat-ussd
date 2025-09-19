@@ -1,0 +1,17 @@
+<Help>
+
+<pageName>AtmArea</pageName>
+
+<Header>ATM Area</Header>
+
+<Record> 
+
+<Question>What is Area_es</Question>
+
+<Answer>ATM Area_es</Answer> 
+
+</Record>
+
+<Footer>this is help page</Footer>
+
+</Help>

@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>FPGenerateOtpPage</pageName>
+        <Header>FPGenerateOtp</Header>
+	<Record>	
+		<Question>What is FPGenerateOtp</Question>
+		<Answer>FPGenerateOtp</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Response>
+	<text>The transaction is successful</text>
+	<errCode />
+	<scenarioCode>01</scenarioCode>
+	<sessionDestroyFlag>True</sessionDestroyFlag>
+	<serviceResponse>
+		<WALLETCR>
+			<transactionId>12344566</transactionId>
+		</WALLETCR>
+	</serviceResponse>
+</Response>
+
+
+<!-- <?xml version="1.0" encoding="UTF-8" ?>
+<Response>
+	<text>Your Transaction was Successfully Completed! Notification has been sent. 
+	    Transaction ID # 239746563
+	</text>
+	<errCode />
+	<scenarioCode>01</scenarioCode>
+	<sessiondestroyflag>True</sessiondestroyflag>
+</Response>
+ -->
+<!--  
+ <?xml version="1.0" encoding="UTF-8" ?>
+<Response>
+<text>The transaction is successful</text>
+<errCode />
+<scenarioCode>01</scenarioCode>
+<sessionDestroyFlag>True</sessionDestroyFlag>
+<serviceResponse>
+<WALLETCR>
+<transactionId>12344566</transactionId>
+</WALLETCR>
+</serviceResponse>
+</Response> -->
+
+
+ 

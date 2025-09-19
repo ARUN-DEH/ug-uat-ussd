@@ -1,0 +1,38 @@
+<ServerError>
+	<MCon_Ads name="ContextBasedAd_1" height="height" width="width"
+		scalefactor="90">
+	</MCon_Ads>
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Server Error</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+		</ComboList>
+	</Combo1>
+	
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	
+	<message>
+		<Type>Display</Type>
+		<Content>Sorry for the inconvenience. Please try again</Content>
+		<Style>BodyText</Style>
+	</message>
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<Login>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Login</Content>
+		<URL>Thin_SignOnRetRq&amp;isFirstRequest=True&amp;MBLocale=en&amp;__AUTHENTICATE__=Authenticate&amp;USER_TYPE=1&amp;AUTHENTICATION_REQUEST=True</URL>
+		<Style>MainMenuStyle</Style>
+	</Login>
+	
+</ServerError>

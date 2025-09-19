@@ -1,0 +1,1577 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE formfield-validation SYSTEM "validator.dtd"> 
+<validation-config>
+<validation>
+	<action-set language="en" country="US" variant="-" default="true">
+		
+		<!-- Agent Login starts -->
+	  <action pagename="AB_AgentLogin" eventname="__AUTHENTICATE__" validateall="N">
+		 	<property name="AID" depends="mandatory,alphanumeric">
+		 		<arg name ="errors.mandatory" key="AgentLogin.AgentId" position="0"/>
+		 		<arg name ="errors.alphanumeric" key="AgentLogin.AgentId" position="0"/>
+		 	</property>
+		 	<property name="PIN" depends="otpMandatory,isOtp">
+		 		<arg name ="errors.mandatory" key="AgentLogin.AgentPassWord" position="0"/>
+		 		<arg name ="errors.isNumber" key="AgentLogin.AgentPassWord" position="0"/>
+		 	</property>
+		</action>
+		<action pagename="AB_AgentLogin_TB" eventname="__AUTHENTICATE__" validateall="N">
+		 	<property name="AID" depends="mandatory,alphanumeric">
+		 		<arg name ="errors.mandatory" key="AgentLogin.AgentId" position="0"/>
+		 		<arg name ="errors.alphanumeric" key="AgentLogin.AgentId" position="0"/>
+		 	</property>
+		 	<property name="PIN" depends="otpMandatory,isOtp">
+		 		<arg name ="errors.mandatory" key="AgentLogin.AgentPassWord" position="0"/>
+		 		<arg name ="errors.isNumber" key="AgentLogin.AgentPassWord" position="0"/>
+		 	</property>
+		</action>
+		<!-- Agent Login starts -->
+		<action pagename="AB_PasswordReset" eventname="Ok" validateall="N">
+			<property name="OldMPin" depends="mandatory">
+		 		<arg name ="errors.mandatory" key="MyProfile.Old.PIN" position="0"/>
+		 	</property>
+		 	<property name="NewMPin" depends="mandatory">             
+               <arg name ="errors.mandatory" key="MyProfile.New.PIN" position="0"/>
+           	</property>
+		 	<property name="ReEnterNewMPin" depends="mandatory">
+		 		<arg name ="errors.mandatory" key="MyProfile.Re.-.enter.new.PIN" position="0"/>
+		 	</property>
+		 	
+		 	<property name="NewMPin,ReEnterNewMPin" depends="samePin">              
+            	<arg name ="error.samePin" key="user.samePin" position="0"/>
+           </property> 
+		 	
+		 	
+		</action>
+		<!-- Customer Registration Starts -->
+		<action pagename="AB_CustomerRegistration_Auth" eventname="Authenticate" validateall="N">
+			<property name="UniqueIdentifierType" depends="required">
+		 		<arg name ="errors.required" key="Cust.Auth.UniqueIdentifierType" position="0"/>
+		 	</property>
+		 	<property name="UniqueIdentifier" depends="mandatory,alphanumeric,uid">              
+            	<arg name ="errors.mandatory" key="Cust.Auth.UniqueIdentifier" position="0"/>
+            	<arg name ="errors.alphanumeric" key="Cust.Auth.UniqueIdentifier" position="0"/>
+            	<arg name ="errors.isMobileNo" key="UniqueIdentifier.Mobile.No" position="0"/>
+           	</property>
+           	
+		</action>
+		<action pagename="AB_CustomerRegistration_TnC" eventname="Continue" validateall="N">
+			<property name="OTP" depends="otpMandatory,isOtp,fixedInt">
+		 		<arg name ="errors.mandatory" key="OTP" position="0"/>
+		 		<arg name ="errors.isNumber" key="OTP" position="0"/>
+		 		<arg name ="errors.fixedInt" key="OTP" position="0"/>
+		 	</property>
+		 	<property name="Email" depends="mandatory,emailCheck,splEmailCheck" if="EmailCheckBox=1">              
+            	<arg name ="errors.mandatory" key="EmailID" position="0"/>
+            	<arg name ="errors.emailDetails" key="EmailID" position="0"/>
+           	</property>
+           	<property name="EmailCheckBox,SmsCheckBox" depends="eitherEmailorSMS">              
+            	<arg name ="error.smsoremail" key="benifDetails.email" position="0"/>
+            	<arg name ="error.smsoremail" key="select.sms" position="1"/>
+           	</property>
+		</action>
+		<!-- Customer Registration Ends -->
+		<!--  Accounts starts -->
+		<!--   Balance Enquiry Starts-->
+ 		<action pagename="AB_AccountsBalanceEnquiry_Auth" eventname="Authenticate" validateall="N">
+			<property name="UniqueIdentifierType" depends="required">
+		 		<arg name ="errors.required" key="Cust.Auth.UniqueIdentifierType" position="0"/>
+		 	</property>
+		 	<property name="UniqueIdentifier" depends="mandatory,alphanumeric,uid">             
+               <arg name ="errors.mandatory" key="Cust.Auth.UniqueIdentifier" position="0"/>
+               <arg name ="errors.alphanumeric" key="Cust.Auth.UniqueIdentifier" position="0"/>
+               <arg name ="errors.isMobileNo" key="UniqueIdentifier.Mobile.No" position="0"/>
+		 	</property>
+		 
+		</action>
+		<action pagename="AB_AccountsBalanceEnquiry_Txn" eventname="Continue" validateall="N">
+			<property name="FromAccount" depends="required">
+		 		<arg name ="errors.required" key="Account.SelectAccount" position="0"/>
+		 	</property>
+		</action>
+		<action pagename="AB_AccountsBalanceEnquiry_Cnfm" eventname="Continue" validateall="N">
+			<property name="OTP" depends="otpMandatory,isOtp,fixedInt">              
+            	<arg name ="errors.mandatory" key="OTP" position="0"/>
+           	    <arg name ="errors.isNumber" key="OTP" position="0"/>
+           	  	<arg name ="errors.fixedInt" key="OTP" position="0"/> 
+           	</property>
+			<property name="Email" depends="mandatory,emailCheck,splEmailCheck" if="EmailCheckBox=1">              
+            	<arg name ="errors.mandatory" key="EmailID" position="0"/>
+            	<arg name ="errors.emailDetails" key="EmailID" position="0"/>
+           	</property>
+           	<property name="EmailCheckBox,SmsCheckBox" depends="eitherEmailorSMS">              
+            	<arg name ="error.smsoremail" key="benifDetails.email" position="0"/>
+            	<arg name ="error.smsoremail" key="select.sms" position="1"/>
+           	</property>	
+		</action>
+	<!--  Balance Enquiry Ends-->
+	<!--  Mini Statement Starts-->
+		<action pagename="AB_AccountsMiniStatement_Auth" eventname="Authenticate" validateall="N">
+			<property name="UniqueIdentifierType" depends="required">
+		 		<arg name ="errors.required" key="Cust.Auth.UniqueIdentifierType" position="0"/>
+		 	</property>
+		 	<property name="UniqueIdentifier" depends="mandatory,alphanumeric,uid">             
+               <arg name ="errors.mandatory" key="Cust.Auth.UniqueIdentifier" position="0"/>
+               <arg name ="errors.alphanumeric" key="Cust.Auth.UniqueIdentifier" position="0"/>
+               <arg name ="errors.isMobileNo" key="UniqueIdentifier.Mobile.No" position="0"/>
+		 	</property>
+		 	
+		</action>
+		<action pagename="AB_AccountsMiniStatement_Txn" eventname="Continue" validateall="N">
+			<property name="FromAccount" depends="required">
+		 		<arg name ="errors.required" key="CashWithdrawal.FromAccount" position="0"/>
+		 	</property>
+		</action>
+		<action pagename="AB_AccountsMiniStatement_Cnfm" eventname="Continue" validateall="N">
+			<property name="OTP" depends="otpMandatory,isOtp,fixedInt">              
+            	<arg name ="errors.mandatory" key="OTP" position="0"/>
+           	    <arg name ="errors.isNumber" key="OTP" position="0"/> 
+           	    <arg name ="errors.fixedInt" key="OTP" position="0"/>
+           	</property>
+         <property name="Email" depends="mandatory,emailCheck,splEmailCheck" if="EmailCheckBox=1">              
+            	<arg name ="errors.mandatory" key="EmailID" position="0"/>
+            	<arg name ="errors.emailDetails" key="EmailID" position="0"/>
+           	</property>
+           	<property name="EmailCheckBox,SmsCheckBox" depends="eitherEmailorSMS">              
+            	<arg name ="error.smsoremail" key="benifDetails.email" position="0"/>
+            	<arg name ="error.smsoremail" key="select.sms" position="1"/>
+           	</property>	
+		</action>
+		<!-- Mini Statement Ends-->
+		<!-- 30 Day Statement Starts-->
+		<action pagename="AB_Accounts30DayStatement_Auth" eventname="Authenticate" validateall="N">
+			<property name="UniqueIdentifierType" depends="required">
+		 		<arg name ="errors.required" key="Cust.Auth.UniqueIdentifierType" position="0"/>
+		 	</property>
+		 	<property name="UniqueIdentifier" depends="mandatory,alphanumeric,uid">             
+               <arg name ="errors.mandatory" key="Cust.Auth.UniqueIdentifier" position="0"/>
+               <arg name ="errors.alphanumeric" key="Cust.Auth.UniqueIdentifier" position="0"/>
+               <arg name ="errors.isMobileNo" key="UniqueIdentifier.Mobile.No" position="0"/>
+		 	</property>
+		 
+		</action>
+		<action pagename="AB_Accounts30DayStatement_Txn" eventname="Continue" validateall="N">
+			<property name="FromAccount" depends="required">
+		 		<arg name ="errors.required" key="CashWithdrawal.FromAccount" position="0"/>
+		 	</property>
+		</action>
+		<action pagename="AB_Accounts30DayStatement_Cnfm" eventname="Continue" validateall="N">
+			<property name="OTP" depends="otpMandatory,isOtp,fixedInt">              
+            	<arg name ="errors.mandatory" key="OTP" position="0"/>
+           	    <arg name ="errors.isNumber" key="OTP" position="0"/> 
+           	    <arg name ="errors.fixedInt" key="OTP" position="0"/>
+           	</property>
+          <property name="Email" depends="mandatory,emailCheck,splEmailCheck" if="EmailCheckBox=1">              
+            	<arg name ="errors.mandatory" key="EmailID" position="0"/>
+            	<arg name ="errors.emailDetails" key="EmailID" position="0"/>
+           	</property>
+           	<property name="EmailCheckBox,SmsCheckBox" depends="eitherEmailorSMS">              
+            	<arg name ="error.smsoremail" key="benifDetails.email" position="0"/>
+            	<arg name ="error.smsoremail" key="select.sms" position="1"/>
+           	</property>	
+		</action>  
+		<!--  30 Day Statement Ends -->
+		<!-- Accounts ends -->
+		
+		<!--cash deposit starts-->
+		<action pagename="AB_CashDeposit_Txn" eventname="Continue" validateall="N">
+		 	<property name="UniqueIdentifier" depends="mandatory,alphanumeric">
+		 		<arg name ="errors.mandatory" key="CashDeposit.BeneficiaryAccountNumber" position="0"/>
+		 			<arg name ="errors.alphanumeric" key="CashDeposit.BeneficiaryAccountNumber" position="0"/>
+		 	</property>
+		 	<property name="BeneficiaryReference" depends="mandatory,alphanumeric">
+		 		<arg name ="errors.mandatory" key="CashDeposit.BeneficiaryReference" position="0"/>
+		 		<arg name ="errors.alphanumeric" key="CashDeposit.BeneficiaryReference" position="0"/>
+		 	</property>
+			<property name="BeneficiaryMobileNo" depends="mandatory,isMobileNo,agentmob">
+		 		<arg name ="errors.mandatory" key="CashDeposit.BeneficiaryMobileNo" position="0"/>
+		 		  <arg name ="errors.isMobileNo" key="CashDeposit.BeneficiaryMobileNo" position="0"/> 
+		 		    <arg name ="errors.agentmob" key="CashDeposit.BeneficiaryMobileNo" position="0"/> 
+		 	</property>
+		 	<property name="Amount" depends="mandatory,amountspace,amountFormat,AB_amountDecimal,amountLength">
+				<arg name ="errors.mandatory" key="CashDeposit.Amount" position="0"/>
+				<arg name="errors.amountFormat" key="CashDeposit.Amount" position="0" />
+				<arg name="errors.AB_amountDecimal" key="CashDeposit.Amount" position="0" />
+				<arg name="errors.amountLength" key="CashDeposit.Amount" position="0" />
+				<arg name="errors.amountspace" key="CashDeposit.Amount" position="0" />
+		 	</property>
+		 	<property name="AmountCC" depends="mandatory">
+				<arg name ="errors.mandatory" key="AmountCC" position="0"/>
+		 	</property>
+		 	<property name="DepositorName" depends="mandatory,isUserName">
+  				<arg name ="errors.mandatory" key="CashDeposit.DepositorName" position="0"/>
+  				<arg name ="errors.isUserName" key="CashDeposit.DepositorName" position="0"/>
+		 	</property>
+			<property name="DepositorMobileNo" depends="mandatory,isMobileNo,agentmob">            
+				<arg name ="errors.mandatory" key="CashDeposit.DepositorMobileNo" position="0"/>
+			    <arg name ="errors.isMobileNo" key="CashDeposit.DepositorMobileNo" position="0"/>   
+			      <arg name ="errors.agentmob" key="CashDeposit.DepositorMobileNo" position="0"/>    
+		 	</property>
+		</action> 
+		<action pagename="AB_CashDeposit_Cnfm" eventname="Continue" validateall="N">
+			 <property name="Email" depends="mandatory,emailCheck,splEmailCheck" if="EmailCheckBox=1">              
+            	<arg name ="errors.mandatory" key="EmailID" position="0"/>
+            	<arg name ="errors.emailDetails" key="EmailID" position="0"/>
+           	</property>
+           	<property name="EmailCheckBox,SmsCheckBox" depends="eitherEmailorSMS">              
+            	<arg name ="error.smsoremail" key="benifDetails.email" position="0"/>
+            	<arg name ="error.smsoremail" key="select.sms" position="1"/>
+           	</property>	
+	 	</action>
+		<!--  cash deposit ends-->
+		
+		<!-- cash withdrawal Starts -->
+		 <action pagename="AB_CashWithdrawal_Auth" eventname="Authenticate" validateall="N">
+			<property name="UniqueIdentifierType" depends="required">
+		 		<arg name ="errors.required" key="Cust.Auth.UniqueIdentifierType" position="0"/>
+		 	</property>
+		 	<property name="UniqueIdentifier" depends="mandatory,alphanumeric,uid">             
+               <arg name ="errors.mandatory" key="Cust.Auth.UniqueIdentifier" position="0"/>
+               <arg name ="errors.alphanumeric" key="Cust.Auth.UniqueIdentifier" position="0"/>
+               <arg name ="errors.isMobileNo" key="UniqueIdentifier.Mobile.No" position="0"/>
+		 	</property>
+		 	
+		</action>
+		<action pagename="AB_CashWithdrawal_Txn" eventname="Continue" validateall="N">
+			<property name="FromAccount" depends="required">
+		 		<arg name ="errors.required" key="CashWithdrawal.FromAccount" position="0"/>
+		 	</property>
+		 	<property name="Amount" depends="mandatory,amountspace,amountFormat,AB_amountDecimal,amountLength">
+				<arg name ="errors.mandatory" key="CashWithdrawal.Amount" position="0"/>
+				<arg name="errors.amountFormat" key="CashWithdrawal.Amount" position="0" />
+				<arg name="errors.AB_amountDecimal" key="CashWithdrawal.Amount" position="0" />
+				<arg name="errors.amountLength" key="CashWithdrawal.Amount" position="0" />
+				<arg name="errors.amountspace" key="CashWithdrawal.Amount" position="0" />
+		 	</property>
+		 	<property name="AmountCC" depends="mandatory">
+				<arg name ="errors.mandatory" key="AmountCC" position="0"/>
+		 	</property>
+		</action>
+		<action pagename="AB_CashWithdrawal_Cnfm" eventname="Continue" validateall="N">
+			<property name="OTP" depends="otpMandatory,isOtp,fixedInt">
+		 		<arg name ="errors.mandatory" key="OTP" position="0"/>
+		 		<arg name ="errors.isNumber" key="OTP" position="0"/>
+		 		<arg name ="errors.fixedInt" key="OTP" position="0"/>
+		 	</property>
+		  <property name="Email" depends="mandatory,emailCheck,splEmailCheck" if="EmailCheckBox=1">              
+            	<arg name ="errors.mandatory" key="EmailID" position="0"/>
+            	<arg name ="errors.emailDetails" key="EmailID" position="0"/>
+           	</property>
+           	<property name="EmailCheckBox,SmsCheckBox" depends="eitherEmailorSMS">              
+            	<arg name ="error.smsoremail" key="benifDetails.email" position="0"/>
+            	<arg name ="error.smsoremail" key="select.sms" position="1"/>
+           	</property>	
+	 	</action>
+		<!--cash withdrawal ends-->
+		
+		<!-- Transfers Module starts -->
+        <!-- Self fund transfer -->
+        <action pagename="AB_SelfFundTransfer_Auth" eventname="Authenticate" validateall="N">
+			<property name="UniqueIdentifierType" depends="required">
+		 		<arg name ="errors.required" key="Cust.Auth.UniqueIdentifierType" position="0"/>
+		 	</property>
+		 	<property name="UniqueIdentifier" depends="mandatory,alphanumeric,uid">             
+               <arg name ="errors.mandatory" key="Cust.Auth.UniqueIdentifier" position="0"/>
+               <arg name ="errors.alphanumeric" key="Cust.Auth.UniqueIdentifier" position="0"/>
+               <arg name ="errors.isMobileNo" key="UniqueIdentifier.Mobile.No" position="0"/>
+		 	</property>
+		 	
+		</action>
+		<action pagename="AB_SelfFundTransfer_Txn" eventname="Continue" validateall="N">
+			<property name="FromAccount" depends="required">
+		 		<arg name ="errors.required" key="Transfers.FromAccount" position="0"/>
+		 	</property>
+		 	<property name="ToAccount" depends="required">
+		 		<arg name ="errors.required" key="Transfers.ToAccount" position="0"/>
+		 	</property>
+		 	<property name="FromAccount,ToAccount" depends="sameAccounts">
+		 		<arg name ="errors.sameAccounts" key="Transfers.FromAccount" position="0"/>
+		 		<arg name ="errors.sameAccounts" key="Transfers.ToAccount" position="1"/>
+		 	</property>
+		 	<property name="TransferAmount" depends="mandatory,amountspace,amountFormat,AB_amountDecimal,amountLength">
+		 		<arg name="errors.mandatory" key="Transfers.TransferAmount" position="0"/>
+		 		<arg name="errors.amountFormat" key="Transfers.TransferAmount" position="0" />
+				<arg name="errors.AB_amountDecimal" key="Transfers.TransferAmount" position="0" />
+				<arg name="errors.amountLength" key="Transfers.TransferAmount" position="0" />
+				<arg name="errors.amountspace" key="Transfers.TransferAmount" position="0" />
+		 	</property>
+		 	<property name="AmountCC" depends="mandatory">
+		 		<arg name="errors.mandatory" key="AmountCC" position="0"/>
+		 	</property>
+		 	<property name="Reference" depends="mandatory,alphanumeric">
+		 		<arg name ="errors.mandatory" key="SelfFundTransfersTxn.Reference" position="0"/>
+		 		<arg name ="errors.alphanumeric" key="SelfFundTransfersTxn.Reference" position="0"/>
+		 	</property>
+		</action>
+		<action pagename="AB_SelfFundTransfer_Cnfm" eventname="Confirm" validateall="N">
+			<property name="OTP" depends="otpMandatory,isOtp,fixedInt">              
+            	<arg name ="errors.mandatory" key="OTP" position="0"/>
+           	    <arg name ="errors.isNumber" key="OTP" position="0"/> 
+           	    <arg name ="errors.fixedInt" key="OTP" position="0"/>
+           	</property>
+           <property name="Email" depends="mandatory,emailCheck,splEmailCheck" if="EmailCheckBox=1">              
+            	<arg name ="errors.mandatory" key="EmailID" position="0"/>
+            	<arg name ="errors.emailDetails" key="EmailID" position="0"/>
+           	</property>
+           	<property name="EmailCheckBox,SmsCheckBox" depends="eitherEmailorSMS">              
+            	<arg name ="error.smsoremail" key="benifDetails.email" position="0"/>
+            	<arg name ="error.smsoremail" key="select.sms" position="1"/>
+           	</property>	
+		</action> 
+		<!-- Self fund ends -->
+		<!-- InterAccount transfer -->
+        <action pagename="AB_InterAccountTransfer_Auth" eventname="Authenticate" validateall="N">
+			<property name="UniqueIdentifierType" depends="required">
+		 		<arg name ="errors.required" key="Cust.Auth.UniqueIdentifierType" position="0"/>
+		 	</property>
+		 	<property name="UniqueIdentifier" depends="mandatory,alphanumeric,uid">             
+               <arg name ="errors.mandatory" key="Cust.Auth.UniqueIdentifier" position="0"/>
+               <arg name ="errors.alphanumeric" key="Cust.Auth.UniqueIdentifier" position="0"/>
+               <arg name ="errors.isMobileNo" key="UniqueIdentifier.Mobile.No" position="0"/>
+		 	</property>
+		 	
+		</action>
+		<action pagename="AB_InterAccountTransfer_Txn" eventname="Continue" validateall="N">
+			<property name="FromAccount" depends="required">
+		 		<arg name ="errors.required" key="Transfers.FromAccount" position="0"/>
+		 	</property>
+		 	<property name="ToAccount" depends="mandatory,alphanumeric">
+		 		<arg name ="errors.mandatory" key="Transfers.ToAccount" position="0"/>
+		 		<arg name ="errors.alphanumeric" key="Transfers.ToAccount" position="0"/>
+		 	</property>
+		 	<property name="FromAccount,ToAccount" depends="sameAccounts">
+		 		<arg name ="errors.sameAccounts" key="Transfers.FromAccount" position="0"/>
+		 		<arg name ="errors.sameAccounts" key="Transfers.ToAccount" position="1"/>
+		 	</property>
+		 	<property name="TransferAmount" depends="mandatory,amountspace,amountFormat,AB_amountDecimal,amountLength">
+		 		<arg name="errors.mandatory" key="Transfers.TransferAmount" position="0"/>
+		 		<arg name="errors.amountFormat" key="Transfers.TransferAmount" position="0" />
+				<arg name="errors.AB_amountDecimal" key="Transfers.TransferAmount" position="0" />
+				<arg name="errors.amountLength" key="Transfers.TransferAmount" position="0" />
+				<arg name="errors.amountspace" key="Transfers.TransferAmount" position="0" />
+				
+		 	</property>
+		 	 <property name="AmountCC" depends="mandatory">
+		 		<arg name="errors.mandatory" key="AmountCC" position="0"/>
+		 	</property>
+		 	<property name="FromAccountReference" depends="mandatory,alphanumeric">
+		 		<arg name ="errors.mandatory" key="Transfers.From.Account.Reference" position="0"/>
+		 		<arg name ="errors.alphanumeric" key="Transfers.From.Account.Reference" position="0"/>
+		 	</property>
+		 	<property name="ToAccountReference" depends="mandatory,alphanumeric">
+		 		<arg name ="errors.mandatory" key="Transfers.To.Account.Reference" position="0"/>
+		 		<arg name ="errors.alphanumeric" key="Transfers.To.Account.Reference" position="0"/>
+		 	</property>
+		</action>
+		<action pagename="AB_InterAccountTransfer_Cnfm" eventname="Confirm" validateall="N">
+			<property name="OTP" depends="otpMandatory,isOtp,fixedInt">              
+            	<arg name ="errors.mandatory" key="OTP" position="0"/>
+           	    <arg name ="errors.isNumber" key="OTP" position="0"/> 
+           	    <arg name ="errors.fixedInt" key="OTP" position="0"/>
+           	</property>
+           <property name="Email" depends="mandatory,emailCheck,splEmailCheck" if="EmailCheckBox=1">              
+            	<arg name ="errors.mandatory" key="EmailID" position="0"/>
+            	<arg name ="errors.emailDetails" key="EmailID" position="0"/>
+           	</property>
+           	<property name="EmailCheckBox,SmsCheckBox" depends="eitherEmailorSMS">              
+            	<arg name ="error.smsoremail" key="benifDetails.email" position="0"/>
+            	<arg name ="error.smsoremail" key="select.sms" position="1"/>
+           	</property>	
+		</action> 
+		<!-- Inter Account Transfer ends -->
+		<!-- Inter Bank transfer -->
+       <action pagename="AB_InterBankTransfer_Auth" eventname="Authenticate" validateall="N">
+			<property name="UniqueIdentifierType" depends="required">
+		 		<arg name ="errors.required" key="Cust.Auth.UniqueIdentifierType" position="0"/>
+		 	</property>
+		 	<property name="UniqueIdentifier" depends="mandatory,alphanumeric,uid">             
+               <arg name ="errors.mandatory" key="Cust.Auth.UniqueIdentifier" position="0"/>
+               <arg name ="errors.alphanumeric" key="Cust.Auth.UniqueIdentifier" position="0"/>
+               <arg name ="errors.isMobileNo" key="UniqueIdentifier.Mobile.No" position="0"/>
+		 	</property>
+		 
+		</action>
+		<action pagename="AB_InterBankTransfer_Txn" eventname="Continue" validateall="N">
+			<property name="FromAccount" depends="required">
+		 		<arg name ="errors.required" key="Transfers.FromAccount" position="0"/>
+		 	</property>
+		 	<property name="Bank" depends="required">
+		 		<arg name ="errors.required" key="Transfers.InBank" position="0"/>
+		 	</property>
+		 	<property name="ToAccount" depends="mandatory,alphanumeric">
+		 		<arg name ="errors.mandatory" key="Transfers.ToAccount" position="0"/>
+		 		<arg name ="errors.alphanumeric" key="Transfers.ToAccount" position="0"/>
+		 	</property>
+		 	<property name="FromAccount,ToAccount" depends="sameAccounts">
+		 		<arg name ="errors.sameAccounts" key="Transfers.FromAccount" position="0"/>
+		 		<arg name ="errors.sameAccounts" key="Transfers.ToAccount" position="1"/>
+		 	</property>
+		 	 <property name="BenificiaryName" depends="mandatory,isUserName">
+		           <arg name ="errors.mandatory" key="Transfer.BenificiaryName" position="0"/>
+		           <arg name ="errors.isUserName" key="Transfer.BenificiaryName" position="0"/>
+		     </property>
+		 	<property name="TransferAmount" depends="mandatory,amountspace,amountFormat,AB_amountDecimal,amountLength">
+		 		<arg name="errors.mandatory" key="Transfers.TransferAmount" position="0"/>
+		 		<arg name="errors.amountFormat" key="Transfers.TransferAmount" position="0" />
+				<arg name="errors.AB_amountDecimal" key="Transfers.TransferAmount" position="0" />
+				<arg name="errors.amountLength" key="Transfers.TransferAmount" position="0" />
+				<arg name="errors.amountspace" key="Transfers.TransferAmount" position="0" />
+				
+		 	</property>
+		 	 <property name="AmountCC" depends="mandatory">
+		 		<arg name="errors.mandatory" key="AmountCC" position="0"/>
+		 	</property>
+		 	<property name="BankBr" depends="required">
+		 		<arg name ="errors.required" key="Transfers.BankBranch" position="0"/>
+		 	</property>
+		 	<property name="Reference" depends="mandatory,alphanumeric">
+		 		<arg name ="errors.mandatory" key="SelfFundTransfersTxn.Reference" position="0"/>
+		 		<arg name ="errors.alphanumeric" key="SelfFundTransfersTxn.Reference" position="0"/>
+		 	</property>
+		 	<property name="DepositorReference" depends="mandatory,alphanumeric">
+		 		<arg name ="errors.mandatory" key="InterBankTransferTxn.DepositorReference" position="0"/>
+		 		<arg name ="errors.alphanumeric" key="InterBankTransferTxn.DepositorReference" position="0"/>
+		 	</property>
+		</action>
+		<action pagename="AB_InterBankTransfer_Cnfm" eventname="Confirm" validateall="N">
+			<property name="OTP" depends="otpMandatory,isOtp,fixedInt">              
+            	<arg name ="errors.mandatory" key="OTP" position="0"/>
+           	    <arg name ="errors.isNumber" key="OTP" position="0"/> 
+           	    <arg name ="errors.fixedInt" key="OTP" position="0"/>
+           	</property>
+           <property name="Email" depends="mandatory,emailCheck,splEmailCheck" if="EmailCheckBox=1">              
+            	<arg name ="errors.mandatory" key="EmailID" position="0"/>
+            	<arg name ="errors.emailDetails" key="EmailID" position="0"/>
+           	</property>
+           	<property name="EmailCheckBox,SmsCheckBox" depends="eitherEmailorSMS">              
+            	<arg name ="error.smsoremail" key="benifDetails.email" position="0"/>
+            	<arg name ="error.smsoremail" key="select.sms" position="1"/>
+           	</property>	
+		</action> 
+		<!-- Inter Bank Transfer ends -->
+		<!-- Transfers Module starts -->
+		
+		<!-- BlueCash/Vouchers Starts -->
+	    <!-- Cash To Voucher Starts -->
+		<action pagename="AB_BlueCash_CashToVoucher_Txn" eventname="Continue" validateall="N">
+		     <property name="IssuerName" depends="mandatory,isUserName">
+		           <arg name ="errors.mandatory" key="BlueCash.DepositorName" position="0"/>
+		           <arg name ="errors.isUserName" key="BlueCash.DepositorName" position="0"/>
+		     </property>
+		     <property name="IdentificationType" depends="required">
+		      	<arg name ="errors.required" key="BlueCash.DepositorIDType" position="0"/>
+		     </property>
+		     <property name="IssuerId" depends="mandatory,alphanumeric">
+		           <arg name ="errors.mandatory" key="BlueCash.IssuerID" position="0"/>
+		           <arg name ="errors.alphanumeric" key="BlueCash.IssuerID" position="0"/>
+		          
+		     </property>
+		    
+		     <property name="CUST_MSISDN" depends="mandatory,isMobileNo,agentmob">            
+		          <arg name ="errors.mandatory" key="BlueCash.DepositorMobile" position="0"/>
+		          <arg name ="errors.isMobileNo" key="BlueCash.DepositorMobile" position="0"/> 
+		          <arg name ="errors.agentmob" key="BlueCash.DepositorMobile" position="0"/>  
+		      </property>
+		     <property name="BeneficiaryMobileNo" depends="mandatory,isMobileNo,agentmob">            
+		          <arg name ="errors.mandatory" key="BlueCash.BeneficiaryMobile" position="0"/>
+		          <arg name ="errors.isMobileNo" key="BlueCash.BeneficiaryMobile" position="0"/>  
+		           <arg name ="errors.agentmob" key="BlueCash.BeneficiaryMobile" position="0"/> 
+		      </property>
+		      
+		      
+		      <property name="Amount" depends="mandatory,amountspace,amountFormat,AB_amountDecimal,amountLength">
+		            <arg name ="errors.mandatory" key="BlueCash.Amount" position="0"/>
+		            <arg name="errors.amountFormat" key="BlueCash.Amount" position="0" />
+		            <arg name="errors.AB_amountDecimal" key="BlueCash.Amount" position="0" />
+		            <arg name="errors.amountLength" key="BlueCash.Amount" position="0" />
+		             <arg name="errors.amountspace" key="BlueCash.Amount" position="0" />
+		            
+		     </property>
+		       <property name="AmountCC" depends="mandatory">
+		            <arg name ="errors.mandatory" key="AmountCC" position="0"/>
+		     </property>
+             <property name="IDProof" depends="idProof"> 
+                <arg name ="errors.idProof" key="BlueCash.IDProof" position="0"/>
+             </property>
+             <property name="Charges" depends="charges"> 
+                 <arg name ="errors.charges" key="BlueCash.Charges" position="0"/>
+             </property>
+		</action>
+	    <action pagename="AB_BlueCash_CashToVoucher_Cnfm" eventname="Continue" validateall="N">
+		  <property name="Email" depends="mandatory,emailCheck,splEmailCheck" if="EmailCheckBox=1">              
+           		<arg name ="errors.mandatory" key="BlueCash.BeneficiaryMail" position="0"/>
+           		<arg name ="errors.emailDetails" key="BlueCash.BeneficiaryMail" position="0"/>
+          	</property>
+          	<property name="IssuerEmail" depends="mandatory,emailCheck" if="EmailCheckBox=1">              
+           		<arg name ="errors.mandatory" key="BlueCash.IssuerMail" position="0"/>
+           		<arg name ="errors.emailDetails" key="BlueCash.IssuerMail" position="0"/>
+          	</property>
+		</action> 
+	    <!--  Cash To Voucher Ends -->
+	    <!-- Account To Voucher Starts -->
+	    <action pagename="AB_BlueCash_AccountToVoucher_Auth" eventname="Authenticate" validateall="N">
+			<property name="UniqueIdentifierType" depends="required">
+	           	<arg name ="errors.required" key="BlueCash.UniqueIdentifierType" position="0"/>
+	        </property>
+	        <property name="UniqueIdentifier" depends="mandatory,alphanumeric,uid">             
+	              <arg name ="errors.mandatory" key="BlueCash.UniqueIdentifier" position="0"/>
+	              <arg name ="errors.alphanumeric" key="BlueCash.UniqueIdentifier" position="0"/>
+	              <arg name ="errors.isMobileNo" key="UniqueIdentifier.Mobile.No" position="0"/>
+		 	</property>
+		 	
+	    </action>
+	    <action pagename="AB_BlueCash_AccountToVoucher_Txn" eventname="Continue" validateall="N">
+	         <property name="FromAccount" depends="required">
+	              <arg name ="errors.required" key="BlueCash.FromAccount" position="0"/>
+	         </property>
+	         <property name="BeneficiaryMobileNo" depends="mandatory,isMobileNo,agentmob">            
+	              <arg name ="errors.mandatory" key="BlueCash.BeneficiaryMobile" position="0"/>
+	              <arg name ="errors.isMobileNo" key="BlueCash.BeneficiaryMobile" position="0"/> 
+	              <arg name ="errors.agentmob" key="BlueCash.BeneficiaryMobile" position="0"/>  
+	         </property>
+	         <property name="Amount" depends="mandatory,amountspace,amountFormat,AB_amountDecimal,amountLength,vouamtchk">
+	              <arg name ="errors.mandatory" key="BlueCash.Amount" position="0"/>
+	              <arg name="errors.amountFormat" key="BlueCash.Amount" position="0" />
+	              <arg name="errors.AB_amountDecimal" key="BlueCash.Amount" position="0" />
+	              <arg name="errors.amountLength" key="BlueCash.Amount" position="0" />
+	              <arg name="errors.vouamtchk" key="BlueCash.Amount" position="0" />
+	             <arg name="errors.amountspace" key="BlueCash.Amount" position="0" />
+	             
+	         </property>
+	         <property name="AmountCC" depends="mandatory">
+		          <arg name ="errors.mandatory" key="AmountCC" position="0"/>
+		     </property>
+		      <property name="Charges" depends="mandatory"> 
+                 <arg name ="errors.mandatory" key="BlueCash.Charges" position="0"/>
+             </property>
+	     </action>
+	     <action pagename="AB_BlueCash_AccountToVoucher_Cnfm" eventname="Continue" validateall="N">
+			  <property name="OTP" depends="otpMandatory,isOtp,fixedInt">              
+	          		<arg name ="errors.mandatory" key="OTP" position="0"/>
+	          	    <arg name ="errors.isNumber" key="OTP" position="0"/> 
+	          	    <arg name ="errors.fixedInt" key="OTP" position="0"/>
+	          	</property>
+	         	<property name="Email" depends="mandatory,emailCheck,splEmailCheck" if="EmailCheckBox=1">              
+           			<arg name ="errors.mandatory" key="BlueCash.BeneficiaryMail" position="0"/>
+           			<arg name ="errors.emailDetails" key="BlueCash.BeneficiaryMail" position="0"/>
+          		</property>
+          		<property name="IssuerEmail" depends="mandatory,emailCheck" if="EmailCheckBox=1">              
+           			<arg name ="errors.mandatory" key="BlueCash.IssuerMail" position="0"/>
+           			<arg name ="errors.emailDetails" key="BlueCash.IssuerMail" position="0"/>
+          		</property>
+	       </action>
+	       <!-- Account To Voucher Ends -->
+		<!-- Voucher To Cash Starts -->
+		<action pagename="AB_BlueCash_VoucherToCash_Txn" eventname="Continue" validateall="N">
+                <property name="BeneficiaryName" depends="mandatory,isUserName">
+                     <arg name ="errors.mandatory" key="BlueCash.BeneficiaryName" position="0"/>
+                     <arg name ="errors.isUserName" key="BlueCash.BeneficiaryName" position="0"/>
+               </property>
+               <property name="BIDType" depends="required">
+                     <arg name ="errors.required" key="BlueCash.BeneficiaryIdType" position="0"/>
+               </property>
+               <property name="BeneficiaryID" depends="mandatory,alphanumeric">
+                     <arg name ="errors.mandatory" key="BlueCash.BeneficiaryID" position="0"/>
+                     <arg name ="errors.alphanumeric" key="BlueCash.BeneficiaryID" position="0"/>
+                
+               </property>
+               
+               <property name="BeneficiaryMobileNo" depends="mandatory,isMobileNo">            
+                      <arg name ="errors.mandatory" key="BlueCash.BeneficiaryMobile" position="0"/>
+                    <arg name ="errors.isMobileNo" key="BlueCash.BeneficiaryMobile" position="0"/>   
+                </property>
+                <property name="VoucherCode" depends="mandatory,isNumber">
+                      <arg name ="errors.mandatory" key="BlueCash.VoucherCode" position="0"/>
+                      <arg name="errors.isNumber" key="BlueCash.VoucherCode" position="0" />                     
+                </property>
+                <property name="IDProof" depends="redem"> 
+                <arg name ="errors.redem" key="BlueCash.IDProof" position="0"/>
+             </property>
+        </action>
+        <action pagename="AB_BlueCash_VoucherToCash_Cnfm" eventname="Continue" validateall="N">
+               <property name="VoucherPin" depends="mandatory,isNumber">
+                      <arg name ="errors.mandatory" key="BlueCash.VoucherPin" position="0"/>  
+                      <arg name="errors.isNumber" key="BlueCash.VoucherPin" position="0" />                       
+               </property>
+              	<property name="Email" depends="mandatory,emailCheck,splEmailCheck" if="EmailCheckBox=1">              
+           			<arg name ="errors.mandatory" key="BlueCash.BeneficiaryMail" position="0"/>
+           			<arg name ="errors.emailDetails" key="BlueCash.BeneficiaryMail" position="0"/>
+          		</property>
+          		<property name="IssuerEmail" depends="mandatory,emailCheck" if="EmailCheckBox=1">              
+           			<arg name ="errors.mandatory" key="BlueCash.IssuerMail" position="0"/>
+           			<arg name ="errors.emailDetails" key="BlueCash.IssuerMail" position="0"/>
+          		</property>
+         </action>            
+          <!-- Voucher To Cash Ends -->
+          <!-- Voucher To Account Starts -->
+          <action pagename="AB_BlueCash_VoucherToAccount_Txn" eventname="Continue" validateall="N">
+               <property name="BIDType" depends="required">
+                     <arg name ="errors.required" key="BlueCash.BeneficiaryIdType" position="0"/>
+               </property>
+               <property name="BeneficiaryID" depends="mandatory,alphanumeric">
+                     <arg name ="errors.mandatory" key="BlueCash.BeneficiaryID" position="0"/>
+                     <arg name ="errors.alphanumeric" key="BlueCash.BeneficiaryID" position="0"/>
+                    
+               </property>
+               
+               <property name="UniqueIdentifier" depends="mandatory,alphanumeric">
+                     <arg name ="errors.mandatory" key="BlueCash.BeneficiaryAccountNo" position="0"/>
+                     <arg name ="errors.alphanumeric" key="BlueCash.BeneficiaryAccountNo" position="0"/>
+               </property>
+               <property name="BeneficiaryMobileNo" depends="mandatory,isMobileNo">            
+                      <arg name ="errors.mandatory" key="BlueCash.BeneficiaryMobile" position="0"/>
+                    <arg name ="errors.isMobileNo" key="BlueCash.BeneficiaryMobile" position="0"/>   
+                </property>
+               <property name="VoucherCode" depends="mandatory,isNumber">
+                      <arg name ="errors.mandatory" key="BlueCash.VoucherCode" position="0"/>
+                      <arg name="errors.isNumber" key="BlueCash.VoucherCode" position="0" />                     
+               </property>
+              <property name="IDProof" depends="redem"> 
+                <arg name ="errors.redem" key="BlueCash.IDProof" position="0"/>
+             </property>
+          </action>
+          <action pagename="AB_BlueCash_VoucherToAccount_Cnfm" eventname="Continue" validateall="N">
+              <property name="VoucherPin" depends="mandatory,isNumber">
+                      <arg name ="errors.mandatory" key="BlueCash.VoucherPin" position="0"/>  
+                      <arg name="errors.isNumber" key="BlueCash.VoucherPin" position="0" />                   
+              </property>
+          		<property name="Email" depends="mandatory,emailCheck,splEmailCheck" if="EmailCheckBox=1">              
+           			<arg name ="errors.mandatory" key="BlueCash.BeneficiaryMail" position="0"/>
+           			<arg name ="errors.emailDetails" key="BlueCash.BeneficiaryMail" position="0"/>
+          		</property>
+          		<property name="IssuerEmail" depends="mandatory,emailCheck" if="EmailCheckBox=1">              
+           			<arg name ="errors.mandatory" key="BlueCash.IssuerMail" position="0"/>
+           			<arg name ="errors.emailDetails" key="BlueCash.IssuerMail" position="0"/>
+          		</property>
+          </action>
+         <!-- Voucher To Account Ends -->
+         <!-- Blue Cash Ends -->
+		
+		<!-- Pay biller starts -->
+		<!-- Account to account starts -->
+		<action pagename="AB_PayBillerAcc2Acc_Auth" eventname="Authenticate" validateall="N">
+			<property name="UniqueIdentifierType" depends="required">
+		 		<arg name ="errors.required" key="Cust.Auth.UniqueIdentifierType" position="0"/>
+		 	</property>
+		 	<property name="UniqueIdentifier" depends="mandatory,alphanumeric,uid">             
+               <arg name ="errors.mandatory" key="Cust.Auth.UniqueIdentifier" position="0"/>
+               <arg name ="errors.alphanumeric" key="Cust.Auth.UniqueIdentifier" position="0"/>
+               <arg name ="errors.isMobileNo" key="UniqueIdentifier.Mobile.No" position="0"/>
+		 	</property>
+		 	
+		</action>
+		<action pagename="AB_PayBillerAcc2Acc_Txn" eventname="Continue" validateall="N">
+			<property name="FromAccount" depends="required">
+		 		<arg name ="errors.required" key="PayBiller.FromAccount" position="0"/>
+		 	</property>
+		 	<property name="Billers" depends="required">             
+               <arg name ="errors.required" key="PayBiller.ListOfBillers" position="0"/>
+		 	</property>
+		 	<property name="BID" depends="mandatory,alphanumeric">
+		 		<arg name ="errors.mandatory" key="PayBiller.BillerReference" position="0"/>
+		 		<arg name ="errors.alphanumeric" key="PayBiller.BillerReference" position="0"/>
+		 	</property>
+		 	<property name="AmountCC" depends="mandatory">
+		 		<arg name="errors.mandatory" key="AmountCC" position="0"/>
+		 	</property>
+		 	<property name="Amount" depends="mandatory,amountspace,amountFormat,AB_amountDecimal,amountLength">              
+            	<arg name ="errors.mandatory" key="PayBiller.BillAmount" position="0"/>
+           	    <arg name="errors.amountFormat" key="PayBiller.BillAmount" position="0" />
+    		    <arg name="errors.AB_amountDecimal" key="BlueCash.Amount" position="0" />
+    		    <arg name="errors.amountLength" key="BlueCash.Amount" position="0" />
+    		    <arg name="errors.amountspace" key="BlueCash.Amount" position="0" />
+    		     
+		   	</property>    
+           	
+		</action>
+		<action pagename="AB_PayBillerAcc2Acc_Cnfm" eventname="Continue" validateall="N">
+			<property name="OTP" depends="otpMandatory,isOtp,fixedInt">              
+            	<arg name ="errors.mandatory" key="OTP" position="0"/>
+           	    <arg name ="errors.isNumber" key="OTP" position="0"/> 
+           	    <arg name ="errors.fixedInt" key="OTP" position="0"/>
+           	</property>
+   		<property name="Email" depends="mandatory,emailCheck,splEmailCheck" if="EmailCheckBox=1">              
+         		<arg name ="errors.mandatory" key="EmailID" position="0"/>
+         		<arg name ="errors.emailDetails" key="EmailID" position="0"/>
+        	</property>
+        	<property name="EmailCheckBox,SmsCheckBox" depends="eitherEmailorSMS">              
+        		<arg name ="error.smsoremail" key="benifDetails.email" position="0"/>
+        		<arg name ="error.smsoremail" key="select.sms" position="1"/>
+       		</property>	
+		</action> 
+		<!-- Account to account ends-->
+		<!-- Cash to account starts -->
+		<action pagename="AB_PayBillerCash2Acc_Txn" eventname="Continue" validateall="N">
+			<property name="BID" depends="required">             
+               <arg name ="errors.required" key="PayBiller.ListOfBillers" position="0"/>
+		 	</property>
+		 	 <property name="CONID" depends="mandatory,alphanumeric">
+		 		<arg name ="errors.mandatory" key="PayBiller.BillerReference" position="0"/>
+		 		<arg name ="errors.alphanumeric" key="PayBiller.BillerReference" position="0"/>
+		 	</property> 
+		 	<property name="DepositorMobileNo" depends="mandatory,isMobileNo,agentmob">
+		 		<arg name ="errors.mandatory" key="PayBiller.isMobileNo" position="0"/>
+		 		<arg name ="errors.isMobileNo" key="PayBiller.isMobileNo" position="0"/>
+		 		<arg name ="errors.agentmob" key="PayBiller.isMobileNo" position="0"/>  
+		 	</property>
+		 	<property name="AmountCC" depends="mandatory">
+		 		<arg name="errors.mandatory" key="AmountCC" position="0"/>
+		 	</property>
+		 	<property name="Amount" depends="mandatory,amountspace,amountFormat,AB_amountDecimal,amountLength">              
+            	<arg name ="errors.mandatory" key="PayBiller.BillAmount" position="0"/>
+           	    <arg name="errors.amountFormat" key="PayBiller.BillAmount" position="0" />
+				<arg name="errors.AB_amountDecimal" key="BlueCash.Amount" position="0" />
+				<arg name="errors.amountLength" key="BlueCash.Amount" position="0" />
+				<arg name="errors.amountspace" key="BlueCash.Amount" position="0" />
+				
+           	</property>    
+		</action> 
+		<action pagename="AB_PayBillerCash2Acc_Cnfm" eventname="Continue" validateall="N">
+			<property name="Email" depends="mandatory,emailCheck,splEmailCheck" if="EmailCheckBox=1">              
+         		<arg name ="errors.mandatory" key="EmailID" position="0"/>
+         		<arg name ="errors.emailDetails" key="EmailID" position="0"/>
+        	</property>
+        	<property name="EmailCheckBox,SmsCheckBox" depends="eitherEmailorSMS">              
+        		<arg name ="error.smsoremail" key="benifDetails.email" position="0"/>
+        		<arg name ="error.smsoremail" key="select.sms" position="1"/>
+       		</property>
+		</action> 
+		<!-- Cash to account ends -->
+		<!-- Pay biller ends -->
+
+		<!-- Airtime topUp Starts -->
+		<!-- account to direct mobile topup Starts -->
+		 <action pagename="AB_AirtimeAcc2MobDirectTopUp_Auth" eventname="Authenticate" validateall="N">
+			<property name="UniqueIdentifierType" depends="required">
+		 		<arg name ="errors.required" key="Cust.Auth.UniqueIdentifierType" position="0"/>
+		 	</property>
+		 	<property name="UniqueIdentifier" depends="mandatory,alphanumeric,uid">             
+               <arg name ="errors.mandatory" key="Cust.Auth.UniqueIdentifier" position="0"/>
+               <arg name ="errors.alphanumeric" key="Cust.Auth.UniqueIdentifier" position="0"/>
+               <arg name ="errors.isMobileNo" key="UniqueIdentifier.Mobile.No" position="0"/>
+		 	</property>
+		 	
+		</action>
+		<action pagename="AB_AirtimeAcc2MobDirectTopUp_Txn" eventname="Continue" validateall="N">
+		   <property name="FromAccount" depends="required">
+		 	     <arg name ="errors.required" key="Transfers.FromAccount" position="0"/>
+		 	</property>	
+		 	<property name="MNO" depends="required">
+		 	     <arg name ="errors.required" key="Airtime.MNO" position="0"/>
+		 	</property>   
+			<property name="BeneficiaryMobileNo" depends="mandatory,isMobileNo,agentmob">
+		 		<arg name ="errors.mandatory" key="PayBiller.isMobileNo" position="0"/>
+		 		<arg name ="errors.isMobileNo" key="PayBiller.isMobileNo" position="0"/>   
+		 		<arg name ="errors.agentmob" key="PayBiller.isMobileNo" position="0"/>   
+		 	</property>
+		 	<property name="Amount" depends="required">             
+               	<arg name ="errors.required" key="Airtime.AirtimeValue" position="0"/>
+            </property>	
+		 	 <property name="AmountCC" depends="mandatory">             
+               	<arg name ="errors.mandatory" key="AmountCC" position="0"/>
+		 	</property>
+		 </action>
+		 <action pagename="AB_AirtimeAcc2MobDirectTopUp_Cnfm" eventname="Continue" validateall="N">
+			<property name="OTP" depends="otpMandatory,isOtp,fixedInt">              
+            	<arg name ="errors.mandatory" key="OTP" position="0"/>
+           	    <arg name ="errors.isNumber" key="OTP" position="0"/> 
+           	    <arg name ="errors.fixedInt" key="OTP" position="0"/>
+           	</property>
+          <property name="Email" depends="mandatory,emailCheck,splEmailCheck" if="EmailCheckBox=1">              
+         		<arg name ="errors.mandatory" key="EmailID" position="0"/>
+         		<arg name ="errors.emailDetails" key="EmailID" position="0"/>
+        	</property>
+        	<property name="EmailCheckBox,SmsCheckBox" depends="eitherEmailorSMS">              
+        		<arg name ="error.smsoremail" key="benifDetails.email" position="0"/>
+        		<arg name ="error.smsoremail" key="select.sms" position="1"/>
+       		</property>
+		</action> 
+		 <!-- Account to direct mobile topup Ends -->
+		<!-- Cash to direct mobile topup Starts -->
+		<action pagename="AB_AirtimeCash2MobDirectTopUp_Txn" eventname="Continue" validateall="N">
+			<property name="MNO" depends="required">
+		 	     <arg name ="errors.required" key="Airtime.MNO" position="0"/>
+		 	</property>
+			<property name="BeneficiaryMobileNo" depends="mandatory,isMobileNo,agentmob">
+		 		<arg name ="errors.mandatory" key="PayBiller.isMobileNo" position="0"/>
+		 		<arg name ="errors.isMobileNo" key="PayBiller.isMobileNo" position="0"/>   
+		 		 <arg name ="errors.agentmob" key="PayBiller.isMobileNo" position="0"/>
+		 	</property>
+		 	<property name="Amount" depends="required">             
+               	<arg name ="errors.required" key="Airtime.AirtimeValue" position="0"/>
+           </property>
+		 	<property name="AmountCC" depends="mandatory">             
+               	<arg name ="errors.mandatory" key="AmountCC" position="0"/>
+		 	</property>
+		 </action>
+		 <action pagename="AB_AirtimeCash2MobDirectTopUp_Cnfm" eventname="Continue" validateall="N">
+         	    <property name="Email" depends="mandatory,emailCheck,splEmailCheck" if="EmailCheckBox=1">              
+         		<arg name ="errors.mandatory" key="EmailID" position="0"/>
+         		<arg name ="errors.emailDetails" key="EmailID" position="0"/>
+        	</property>
+        	<property name="EmailCheckBox,SmsCheckBox" depends="eitherEmailorSMS">              
+        		<arg name ="error.smsoremail" key="benifDetails.email" position="0"/>
+        		<arg name ="error.smsoremail" key="select.sms" position="1"/>
+       		</property>
+		</action> 
+	  	<!-- Cash to direct mobile topup Ends -->
+	  	<!--Account to mobile voucher starts -->
+		<action pagename="AB_AirtimeAcc2MobVoucherTopUp_Auth" eventname="Authenticate" validateall="N">
+			<property name="UniqueIdentifierType" depends="required">
+		 		<arg name ="errors.required" key="Cust.Auth.UniqueIdentifierType" position="0"/>
+		 	</property>
+		 	<property name="UniqueIdentifier" depends="mandatory,alphanumeric,uid">
+               	<arg name ="errors.mandatory" key="Cust.Auth.UniqueIdentifier" position="0"/>
+               	<arg name ="errors.alphanumeric" key="Cust.Auth.UniqueIdentifier" position="0"/>
+               	<arg name ="errors.isMobileNo" key="UniqueIdentifier.Mobile.No" position="0"/>
+		 	</property>
+		 	
+		</action>
+		<action pagename="AB_AirtimeAcc2MobVoucherTopUp_Txn" eventname="Continue" validateall="N">
+		   <property name="FromAccount" depends="required">
+		 	     <arg name ="errors.required" key="PayBiller.FromAccount" position="0"/>
+		 	</property>
+		 	<property name="MNO" depends="mandatory">
+		 	     <arg name ="errors.mandatory" key="Airtime.MNO" position="0"/>
+		 	</property>  
+			<property name="BeneficiaryMobileNo" depends="mandatory,isMobileNo,agentmob">
+		 		<arg name ="errors.mandatory" key="PayBiller.isMobileNo" position="0"/>
+		 		<arg name ="errors.isMobileNo" key="PayBiller.isMobileNo" position="0"/>   
+		 		<arg name ="errors.agentmob" key="PayBiller.isMobileNo" position="0"/>  
+		 	</property>
+		 	<property name="Amount" depends="mandatory,isNumber">             
+               	<arg name ="errors.mandatory" key="Airtime.AirtimeValue" position="0"/>
+               	<arg name ="errors.isNumber" key="Airtime.AirtimeValue" position="0"/>
+		 	</property>
+		 	<property name="AmountCC" depends="mandatory">             
+               	<arg name ="errors.mandatory" key="AmountCC" position="0"/>
+		 	</property>
+		 </action>
+		 <action pagename="AB_AirtimeAcc2MobVoucherTopUp_Cnfm" eventname="Continue" validateall="N">
+			<property name="OTP" depends="otpMandatory,isOtp,fixedInt">              
+            	<arg name ="errors.mandatory" key="OTP" position="0"/>
+           	    <arg name ="errors.isNumber" key="OTP" position="0"/> 
+           	    <arg name ="errors.fixedInt" key="OTP" position="0"/>
+           	</property>
+           	    <property name="Email" depends="mandatory,emailCheck,splEmailCheck" if="EmailCheckBox=1">              
+         		<arg name ="errors.mandatory" key="EmailID" position="0"/>
+         		<arg name ="errors.emailDetails" key="EmailID" position="0"/>
+        	</property>
+        	<property name="EmailCheckBox,SmsCheckBox" depends="eitherEmailorSMS">              
+        		<arg name ="error.smsoremail" key="benifDetails.email" position="0"/>
+        		<arg name ="error.smsoremail" key="select.sms" position="1"/>
+       		</property>
+		</action> 
+		 <!-- Account to mobile voucher ends -->
+		 <!-- Cash to mobile voucher starts -->
+		<action pagename="AB_AirtimeCash2MobVoucherTopUp_Txn" eventname="Continue" validateall="N">
+		     <property name="MNO" depends="mandatory">
+		 	     <arg name ="errors.mandatory" key="Airtime.MNO" position="0"/>
+		 	</property> 
+		 	<property name="BeneficiaryMobileNo" depends="mandatory,isMobileNo,agentmob">
+		 		<arg name ="errors.mandatory" key="PayBiller.isMobileNo" position="0"/>
+		 		<arg name ="errors.isMobileNo" key="PayBiller.isMobileNo" position="0"/>   
+		 		<arg name ="errors.agentmob" key="PayBiller.isMobileNo" position="0"/>     
+		 	</property>
+		 	<property name="Amount" depends="mandatory,isNumber">             
+               	<arg name ="errors.mandatory" key="Airtime.AirtimeValue" position="0"/>
+               	<arg name ="errors.isNumber" key="Airtime.AirtimeValue" position="0"/>
+		 	</property>
+		 	<property name="AmountCC" depends="mandatory">             
+               	<arg name ="errors.mandatory" key="AmountCC" position="0"/>
+		 	</property>
+		 </action> 
+		 <action pagename="AB_AirtimeCash2MobVoucherTopUp_Cnfm" eventname="Continue" validateall="N">
+  			  <property name="Email" depends="mandatory,emailCheck,splEmailCheck" if="EmailCheckBox=1">              
+         		<arg name ="errors.mandatory" key="EmailID" position="0"/>
+         		<arg name ="errors.emailDetails" key="EmailID" position="0"/>
+        	</property>
+        	<property name="EmailCheckBox,SmsCheckBox" depends="eitherEmailorSMS">              
+        		<arg name ="error.smsoremail" key="benifDetails.email" position="0"/>
+        		<arg name ="error.smsoremail" key="select.sms" position="1"/>
+       		</property>
+       	 </action> 
+		 <!-- Cash to mobile voucher ends -->
+		 <!-- Airtime TopUp Ends -->
+        				
+		<!--Loan Lead Starts -->
+		<action pagename="AB_LoanLead_Txn" eventname="Continue" validateall="N">
+			<property name="FirstName" depends="mandatory,isUserName">
+		 		<arg name ="errors.mandatory" key="OpenAccount.First.Name" position="0"/>
+		 		<arg name ="errors.isUserName" key="OpenAccount.First.Name" position="0"/>
+		 	</property>
+		 	<property name="LastName" depends="mandatory,isUserName">
+		 		<arg name ="errors.mandatory" key="OpenAccount.Last.Name" position="0"/>
+		 		<arg name ="errors.isUserName" key="OpenAccount.Last.Name" position="0"/>
+		 	</property>
+		 	<property name="CUST_MSISDN" depends="mandatory,isMobileNo">
+		 		<arg name ="errors.mandatory" key="CashDeposit.BeneficiaryMobileNo" position="0"/>
+		 		<arg name ="errors.isMobileNo" key="CashDeposit.DepositorMobileNo" position="0"/> 
+		 	</property>
+		 	<property name="IdentificationType" depends="required">
+		 		<arg name ="errors.required" key="LoanLead.IdentificationType" position="0"/>
+		 	</property>
+		 	<property name="IdentificationNo" depends="mandatory,alphanumeric">             
+               <arg name ="errors.mandatory" key="LoanLead.IdentificationNumber" position="0"/>
+               <arg name ="errors.alphanumeric" key="LoanLead.IdentificationNumber" position="0"/>
+		 	</property>	
+		 	<property name="AccountType" depends="required">
+		 		<arg name ="errors.required" key="LoanLead.AccountType" position="0"/>
+		 	</property>	 	
+		</action>
+		<action pagename="AB_LoanLead_Cnfm" eventname="Continue" validateall="N">
+		  <property name="Email" depends="mandatory,emailCheck,splEmailCheck" if="EmailCheckBox=1">              
+         		<arg name ="errors.mandatory" key="EmailID" position="0"/>
+         		<arg name ="errors.emailDetails" key="EmailID" position="0"/>
+        	</property>
+        	<property name="EmailCheckBox,SmsCheckBox" depends="eitherEmailorSMS">              
+        		<arg name ="error.smsoremail" key="benifDetails.email" position="0"/>
+        		<arg name ="error.smsoremail" key="select.sms" position="1"/>
+       		</property>
+		</action>
+		<!-- Loan Lead Ends-->
+				
+	
+	<!-- User management starts -->
+		<!-- Register starts -->
+		<action pagename="AB_UserMgmtRegister_BasicInfo" eventname="Continue" validateall="N">
+		 	<property name="FirstName" depends="mandatory,isUserName,namespace">
+  				<arg name ="errors.mandatory" key="User.Management.First.Name" position="0"/>
+		 		<arg name ="errors.isUserName" key="User.Management.First.Name" position="0"/>
+		 		 <arg name="errors.isUserName" key="User.Management.First.Name" position="0" />
+		 	</property>
+		 	<property name="LastName" depends="mandatory,isUserName,namespace">
+  				<arg name ="errors.mandatory" key="User.Management.Last.Name" position="0"/>
+  				<arg name ="errors.isUserName" key="User.Management.Last.Name" position="0"/>
+  				<arg name="errors.isUserName" key="User.Management.Last.Name" position="0" />
+		 	</property>
+			<property name="RoleOfUser" depends="required">
+		 		<arg name ="errors.required" key="User.Management.Role.User" position="0"/>
+		 	</property>
+		 	<property name="IdentityType" depends="required">
+		 		<arg name ="errors.required" key="User.Management.Identity.Type" position="0"/>
+		 	</property>
+		 	<property name="IdentityNumber" depends="mandatory,alphanumeric">
+               	<arg name ="errors.mandatory" key="User.Management.Identity.Number" position="0"/>
+                <arg name ="errors.alphanumeric" key="User.Management.Identity.Number" position="0"/>
+		 	</property>
+		 	<property name="EmailId" depends="emailCheck">
+		 		
+		 		<arg name ="errors.emailDetails" key="User.Management.Email.ID" position="0"/>		 		
+		 	</property>
+			<property name="MobileNo" depends="isMobileNo,mandatory">
+		 		<arg name ="errors.mandatory" key="User.Management.Mobile.Number" position="0"/>
+		 		<arg name ="errors.isMobileNo" key="User.Management.Mobile.Number" position="0"/>
+		 	</property>
+		</action>
+		<action pagename="AB_UserMgmtRegister_AllowedTrans" eventname="Continue" validateall="N">
+			<property name="AllowedTransactions" depends="mandatory">
+		 		<arg name ="errors.mandatory" key="User.Management.Allowed.Transactions" position="0"/>
+		 	</property>
+		</action>
+		<action pagename="AB_UserMgmtRegister_AllowedTrans" eventname="DeviceDisabled" validateall="N">
+			<property name="AllowedTransactions" depends="mandatory">
+		 		<arg name ="errors.mandatory" key="User.Management.Allowed.Transactions" position="0"/>
+		 	</property>
+		</action>
+		<action pagename="AB_UserMgmtRegister_AgentDevices" eventname="Continue" validateall="N">
+			<property name="EnablerDetails" depends="mandatory">
+		 		<arg name ="errors.mandatory" key="User.Management.Enabler.Details" position="0"/>
+		 	</property>
+		</action>
+		<!-- Register ends --> 
+		<!-- View user starts -->
+		<action pagename="AB_UserMgmtViewUser_Srch" eventname="Continue" validateall="N">
+			<property name="UserId_Search" depends="isNumber">
+               	<arg name ="errors.isNumber" key="User.Management.UserID" position="0"/>
+		 	</property>
+		 	<property name="FirstName_Search" depends="isUserName">
+  				<arg name ="errors.isUserName" key="User.Management.First.Name" position="0"/>
+  			</property>
+		 	<property name="MobileNo_Search" depends="isMobileNo">
+		 		<arg name ="errors.isMobileNo" key="User.Management.Mobile.Number" position="0"/>
+		 	</property>
+		 	<property name="LastName_Search" depends="isUserName">
+		 		<arg name ="errors.isUserName" key="User.Management.Last.Name" position="0"/>
+		 	</property>
+		 	<property name="Status" depends="required">
+		 		<arg name ="errors.required" key="User.Management.Status" position="0"/>
+		 	</property>
+		 	
+		 	<property name="UserId_Search,FirstName_Search,MobileNo_Search,LastName_Search" depends="pickAtleastOne">              
+            	<arg name ="error.pickone" key="user.pickone" position="0"/>
+           </property>
+		</action>
+		<action pagename="AB_ViewUser_Name" eventname="Default" validateall="N">
+			<property name="UserId" depends="mandatory">
+		 		<arg name ="errors.mandatory" key="User.Management.UserID" position="0"/>
+		 	</property>
+		</action>
+		<!-- View user ends -->
+		<!-- Modify starts -->
+		<action pagename="AB_UserMgmtModify_Search" eventname="Continue" validateall="N">
+			<property name="UserId_Search" depends="isNumber">
+               	<arg name ="errors.isNumber" key="User.Management.UserID" position="0"/>
+		 	</property>
+		 	<property name="FirstName_Search" depends="isUserName">
+  				<arg name ="errors.isUserName" key="User.Management.First.Name" position="0"/>
+		 	</property>
+		 	<property name="MobileNo_Search" depends="MobileMin">
+		 		<arg name ="errors.MobileMin" key="User.Management.Mobile.Number" position="0"/>
+		 	</property>
+		 	<property name="LastName_Search" depends="isUserName">
+  				<arg name ="errors.isUserName" key="User.Management.Last.Name" position="0"/>
+		 	</property>
+		 	<property name="UserId_Search,FirstName_Search,MobileNo_Search,LastName_Search" depends="pickAtleastOne">              
+            	<arg name ="error.pickone" key="user.pickone" position="0"/>
+           </property>
+		</action>
+		<action pagename="AB_UserMgmtModify_SearchResult" eventname="Default" validateall="N">
+			<property name="UserId" depends="mandatory">
+		 		<arg name ="errors.mandatory" key="User.Management.UserID" position="0"/>
+		 	</property>
+		</action>
+		<action pagename="AB_UserMgmtModify_BasicInfo" eventname="Continue" validateall="N">
+		 	<property name="FirstName" depends="mandatory,isUserName,namespace">
+  				<arg name ="errors.mandatory" key="User.Management.First.Name" position="0"/>
+  				<arg name ="errors.isUserName" key="User.Management.First.Name" position="0"/>
+  				<arg name ="errors.isUserName" key="User.Management.First.Name" position="0"/>
+		 	</property>
+		 	<property name="LastName" depends="mandatory,isUserName,amountspace">
+  				<arg name ="errors.mandatory" key="User.Management.Last.Name" position="0"/>
+  				<arg name ="errors.isUserName" key="User.Management.Last.Name" position="0"/>
+  				<arg name ="errors.isUserName" key="User.Management.Last.Name" position="0"/>
+			</property>
+			<property name="RoleOfUser" depends="required">
+		 		<arg name ="errors.required" key="User.Management.Role.User" position="0"/>
+		 	</property>
+		 	<property name="IdentityType" depends="mandatory">
+		 		<arg name ="errors.required" key="User.Management.Identity.Type" position="0"/>
+		 	</property>
+		 	<property name="IdentityNumber" depends="mandatory,alphanumeric">
+               	<arg name ="errors.mandatory" key="User.Management.Identity.Number" position="0"/>
+                <arg name ="errors.alphanumeric" key="User.Management.Identity.Number" position="0"/>
+		 	</property>
+		 	<property name="EmailId" depends="emailCheck">
+		 		<arg name ="errors.emailDetails" key="User.Management.Email.ID" position="0"/>		 		
+		 	</property>
+			<property name="MobileNo" depends="mandatory,MobileMin">
+			<arg name ="errors.mandatory" key="User.Management.Mobile.Number" position="0"/>
+		 		<arg name ="errors.MobileMin" key="User.Management.Mobile.Number" position="0"/>
+		 	</property>
+		</action>
+		<action pagename="AB_UserMgmtModify_AllowedTrans" eventname="Continue" validateall="N">
+			<property name="AllowedTransactions" depends="allowedtxn">
+		 		<arg name ="errors.allowedtxn" key="User.Management.Allowed.Transactions" position="0"/>
+		 	</property>
+		</action>
+		<action pagename="AB_UserMgmtModify_AllowedTrans" eventname="DeviceDisabled" validateall="N">
+			<property name="AllowedTransactions" depends="allowedtxn">
+		 		<arg name ="errors.allowedtxn" key="User.Management.Allowed.Transactions" position="0"/>
+		 	</property>
+		</action>
+		<action pagename="AB_UserMgmtRegister_AgentDevices" eventname="Continue" validateall="N">
+			<property name="EnablerDetails" depends="mandatory">
+		 		<arg name ="errors.mandatory" key="User.Management.Enabler.Details" position="0"/>
+		 	</property>
+		</action>
+		<!-- Modify ends -->
+		<!-- Suspend starts -->
+		<action pagename="AB_UserMgmtSuspend_Search" eventname="Continue" validateall="N">
+			<property name="UserId_Search" depends="isNumber">
+               	<arg name ="errors.isNumber" key="User.Management.UserID" position="0"/>
+		 	</property>
+		 	<property name="FirstName_Search" depends="isUserName">
+  				<arg name ="errors.isUserName" key="User.Management.First.Name" position="0"/>
+		 	</property>
+		 	<property name="MobileNo_Search" depends="MobileMin">
+		 		<arg name ="errors.MobileMin" key="User.Management.Mobile.Number" position="0"/>
+		 	</property>
+		 	<property name="LastName_Search" depends="isUserName">
+  				<arg name ="errors.isUserName" key="User.Management.Last.Name" position="0"/>
+		 	</property>
+		 	<property name="Status" depends="required">
+		 		<arg name ="errors.required" key="User.Management.Status" position="0"/>
+		 	</property>
+		 	<property name="UserId_Search,FirstName_Search,MobileNo_Search,LastName_Search" depends="pickAtleastOne">              
+            	<arg name ="error.pickone" key="user.pickone" position="0"/>
+           </property>
+		</action>
+		<action pagename="AB_Suspend_Name" eventname="Default" validateall="N">
+			<property name="UserId" depends="mandatory">
+		 		<arg name ="errors.mandatory" key="User.Management.UserID" position="0"/>
+		 	</property>
+		</action>
+		<action pagename="AB_UserMgmtSuspend_Reason" eventname="Continue" validateall="N">
+			<property name="Reasons" depends="required">
+		       	<arg name ="errors.required" key="User.Management.Reason" position="0"/>
+		 	</property>
+		 	<property name="Remarks" depends="mandatory,alphanumeric">
+  				<arg name ="errors.mandatory" key="User.Management.Remarks" position="0"/>
+  				 <arg name ="errors.alphanumeric" key="User.Management.Remarks" position="0"/>
+  		 	</property>
+		</action>
+		<!-- Suspend ends -->
+		<!-- Unlock starts -->
+		<action pagename="AB_UserMgmtUnlock_Srch" eventname="Continue" validateall="N">
+			<property name="UserId_Search" depends="isNumber">
+               	<arg name ="errors.isNumber" key="User.Management.UserID" position="0"/>
+		 	</property>
+		 	<property name="FirstName_Search" depends="isUserName">
+  				<arg name ="errors.isUserName" key="User.Management.First.Name" position="0"/>
+		 	</property>
+		 	<property name="MobileNo_Search" depends="MobileMin">
+		 		<arg name ="errors.MobileMin" key="User.Management.Mobile.Number" position="0"/>
+		 	</property>
+		 	<property name="LastName_Search" depends="isUserName">
+  				<arg name ="errors.isUserName" key="User.Management.Last.Name" position="0"/>
+		 	</property>
+		 	<property name="UserId_Search,FirstName_Search,MobileNo_Search,LastName_Search" depends="pickAtleastOne">              
+            	<arg name ="error.pickone" key="user.pickone" position="0"/>
+           </property>
+		</action>
+		<action pagename="AB_UnLock_Name" eventname="Default" validateall="N">
+			<property name="UserId" depends="mandatory">
+		 		<arg name ="errors.mandatory" key="User.Management.UserID" position="0"/>
+		 	</property>
+		</action>
+		<action pagename="AB_UserMgmtUnlock_Resn" eventname="Continue" validateall="N">
+			<property name="Reasons" depends="required">
+		       	<arg name ="errors.required" key="User.Management.Reason" position="0"/>
+		 	</property>
+		 	<property name="Remarks" depends="mandatory,alphanumeric">
+  				<arg name ="errors.mandatory" key="User.Management.Remarks" position="0"/>
+  				<arg name ="errors.alphanumeric" key="User.Management.Remarks" position="0"/>
+  		 	</property>
+		</action>
+		<!-- Unlock ends -->
+		<!-- unsuspend starts -->
+		<action pagename="AB_UserMgmtUnSusp_Srch" eventname="Continue" validateall="N">
+			<property name="UserId_Search" depends="isNumber">
+               	<arg name ="errors.isNumber" key="User.Management.UserID" position="0"/>
+		 	</property>
+		 	<property name="FirstName_Search" depends="isUserName">
+  				<arg name ="errors.isUserName" key="User.Management.First.Name" position="0"/>
+		 	</property>
+		 	<property name="MobileNo_Search" depends="MobileMin">
+		 		<arg name ="errors.MobileMin" key="User.Management.Mobile.Number" position="0"/>
+		 	</property>
+		 	<property name="LastName_Search" depends="isUserName">
+  				<arg name ="errors.isUserName" key="User.Management.Last.Name" position="0"/>
+		 	</property>
+		 	<property name="UserId_Search,FirstName_Search,MobileNo_Search,LastName_Search" depends="pickAtleastOne">              
+            	<arg name ="error.pickone" key="user.pickone" position="0"/>
+           </property>
+		</action>
+		<action pagename="AB_UnSuspend_Name" eventname="Default" validateall="N">
+			<property name="UserId" depends="mandatory">
+		 		<arg name ="errors.mandatory" key="User.Management.UserID" position="0"/>
+		 	</property>
+		</action>
+		<action pagename="AB_UserMgmtUnSusp_Resn" eventname="Continue" validateall="N">
+			<property name="Reasons" depends="required">
+		       	<arg name ="errors.required" key="User.Management.Reason" position="0"/>
+		 	</property>
+		 	<property name="Remarks" depends="mandatory,alphanumeric">
+  				<arg name ="errors.mandatory" key="User.Management.Remarks" position="0"/>
+  				<arg name ="errors.alphanumeric" key="User.Management.Remarks" position="0"/>
+  		 	</property>
+		</action>
+		<!-- unsuspend ends -->
+		<!-- deregister starts -->
+		<action pagename="AB_UserMgmtDeRegister_Search" eventname="Continue" validateall="N">
+			<property name="UserId_Search" depends="isNumber">
+               	<arg name ="errors.isNumber" key="User.Management.UserID" position="0"/>
+		 	</property>
+		 	<property name="FirstName_Search" depends="isUserName">
+  				<arg name ="errors.isUserName" key="User.Management.First.Name" position="0"/>
+		 	</property>
+		 	<property name="MobileNo_Search" depends="MobileMin">
+		 		<arg name ="errors.MobileMin" key="User.Management.Mobile.Number" position="0"/>
+		 	</property>
+		 	<property name="LastName_Search" depends="isUserName">
+  				<arg name ="errors.isUserName" key="User.Management.Last.Name" position="0"/>
+		 	</property>
+		 	<property name="UserId_Search,FirstName_Search,MobileNo_Search,LastName_Search" depends="pickAtleastOne">              
+            	<arg name ="error.pickone" key="user.pickone" position="0"/>
+           </property>
+		</action>
+		<action pagename="AB_Deregister_Name" eventname="Default" validateall="N">
+			<property name="UserId" depends="mandatory">
+		 		<arg name ="errors.mandatory" key="User.Management.UserID" position="0"/>
+		 	</property>
+		</action>
+		<action pagename="AB_UserMgmtDeRegister_Reason" eventname="Continue" validateall="N">
+			<property name="Reasons" depends="required">
+		       	<arg name ="errors.required" key="User.Management.Reason" position="0"/>
+		 	</property>
+		 	<property name="Remarks" depends="mandatory,alphanumeric">
+  				<arg name ="errors.mandatory" key="User.Management.Remarks" position="0"/>
+  				<arg name ="errors.alphanumeric" key="User.Management.Remarks" position="0"/>
+  		 	</property>
+		</action>
+		<!-- deregister ends -->
+		<!-- reset pin starts -->
+		<action pagename="AB_UserMgmtReset_Srch" eventname="Continue" validateall="N">
+			<property name="UserId_Search" depends="isNumber">
+               	<arg name ="errors.isNumber" key="User.Management.UserID" position="0"/>
+		 	</property>
+		 	<property name="FirstName_Search" depends="isUserName">
+  				<arg name ="errors.isUserName" key="User.Management.First.Name" position="0"/>
+		 	</property>
+		 	<property name="MobileNo_Search" depends="MobileMin">
+		 		<arg name ="errors.MobileMin" key="User.Management.Mobile.Number" position="0"/>
+		 	</property>
+		 	<property name="LastName_Search" depends="isUserName">
+  				<arg name ="errors.isUserName" key="User.Management.Last.Name" position="0"/>
+		 	</property>
+		 	<property name="UserId_Search,FirstName_Search,MobileNo_Search,LastName_Search" depends="pickAtleastOne">              
+            	<arg name ="error.pickone" key="user.pickone" position="0"/>
+           </property>
+		</action>
+		<action pagename="AB_Reset_Name" eventname="Default" validateall="N">
+			<property name="UserId" depends="mandatory">
+		 		<arg name ="errors.mandatory" key="User.Management.UserID" position="0"/>
+		 	</property>
+		</action>
+		<!-- reset pin ends -->
+    	<!--  USER MANAGEMENT  ENDS  -->
+    	
+    	<!-- My profile starts -->
+		<!-- Change My Pin Starts -->
+		<action pagename="AB_MyProfileChangeMPin_Start" eventname="Change" validateall="N">
+			<property name="OldMPin" depends="mandatory,isNumber">
+		 		<arg name ="errors.mandatory" key="MyProfile.Old.PIN" position="0"/>
+		 		 <arg name ="errors.isNumber" key="MyProfile.Old.PIN" position="0"/>
+		 	</property>
+		 	<property name="NewMPin" depends="mandatory,isNumber">             
+               <arg name ="errors.mandatory" key="MyProfile.New.PIN" position="0"/>
+                 <arg name ="errors.isNumber" key="MyProfile.New.PIN" position="0"/>
+               
+           	</property>
+		 	<property name="ReEnterNewMPin" depends="mandatory,isNumber">
+		 		<arg name ="errors.mandatory" key="MyProfile.Re.-.enter.new.PIN" position="0"/>
+		 		 <arg name ="errors.isNumber" key="MyProfile.Re.-.enter.new.PIN" position="0"/>
+		 	</property> 
+		 	<property name="NewMPin,ReEnterNewMPin" depends="samePin">              
+            	<arg name ="error.samePin" key="user.samePin" position="0"/>
+           </property>
+		 	
+		</action>
+		<!-- Change My Pin Ends-->
+		<!-- View My Profile Starts -->
+	 	<action pagename="AB_MyProfileEditMyProfile_BasicInfo" eventname="Continue" validateall="N">
+			<property name="MobileNo" depends="mandatory,isMobileNo">
+		 		<arg name ="errors.mandatory" key="MyProfile.isMobileNo" position="0"/>
+		 		<arg name ="errors.isMobileNo" key="MyProfile.isMobileNo" position="0"/>
+		 	</property>
+		 	<property name="EmailId" depends="mandatory,emailCheck">             
+               <arg name ="errors.mandatory" key="MyProfile.EmailId" position="0"/>
+               <arg name ="errors.emailCheck" key="MyProfile.EmailId" position="0"/> 
+           	</property>
+		</action>
+		<!-- View My Profile Ends-->
+		<!-- My Profile ends -->
+		
+       <!-- Wallet management starts -->
+       <!-- Account to wallet starts -->
+       	<action pagename="AB_AccountToWallet_Trans" eventname="Continue" validateall="N">
+      	 	<property name="FromAccount" depends="required">
+		 		<arg name ="errors.required" key="Wallet.FromAccount" position="0"/>
+		 	</property>
+		 	<property name="MyRemarks" depends="mandatory,alphanumeric">
+		 		<arg name ="errors.mandatory" key="Wallet.MyRemarks" position="0"/>
+  				<arg name ="errors.alphanumeric" key="Wallet.MyRemarks" position="0"/>
+		 	</property>
+		 	<property name="ToWallet" depends="required">
+		 		<arg name ="errors.required" key="Wallet.ToWallet" position="0"/>
+		 	</property>
+		 	<property name="WalletRemarks" depends="mandatory,alphanumeric">
+		 		<arg name ="errors.mandatory" key="Wallet.WalletRemarks" position="0"/>
+  				<arg name ="errors.alphanumeric" key="Wallet.WalletRemarks" position="0"/>
+		 	</property>
+			<property name="AmountToTransfer" depends="mandatory,amountspace,amountFormat,amountDecimal,amountLength">
+		 		<arg name ="errors.mandatory" key="Wallet.AmountToTransfer" position="0"/>
+		 		<arg name="errors.amountFormat" key="Wallet.AmountToTransfer" position="0" />
+                <arg name="errors.amountDecimal" key="Wallet.AmountToTransfer" position="0" />
+                <arg name="errors.amountLength" key="Wallet.AmountToTransfer" position="0" />
+                <arg name="errors.amountspace" key="Wallet.AmountToTransfer" position="0" />
+                
+		 	</property>
+		</action>
+		<action pagename="AB_AccountToWallet_Cnfm" eventname="Continue" validateall="N">
+			<property name="OTP" depends="otpMandatory,isOtp">
+		 		<arg name ="errors.mandatory" key="OTP" position="0"/>
+		 		<arg name ="errors.isNumber" key="OTP" position="0"/>
+		 	</property>
+		 	<property name="Email" depends="mandatory,emailCheck,splEmailCheck" if="EmailCheckBox=1">              
+         		<arg name ="errors.mandatory" key="EmailID" position="0"/>
+         		<arg name ="errors.emailDetails" key="EmailID" position="0"/>
+        	</property>
+        	<property name="SMS" depends="mandatory,mobileNo" if="SmsCheckBox=1">              
+         		<arg name ="errors.mandatory" key="mobileNo" position="0"/>
+         		<arg name ="errors.mobileNo" key="mobileNo" position="0"/>
+        	</property>
+        	<property name="EmailCheckBox,SmsCheckBox" depends="eitherEmailorSMS">              
+        		<arg name ="error.smsoremail" key="benifDetails.email" position="0"/>
+        		<arg name ="error.smsoremail" key="select.sms" position="1"/>
+       		</property>
+		</action>
+       <!-- Account to wallet ends-->	
+       <!-- Wallet To Wallet Starts -->
+       	<action pagename="AB_WalletToWallet_Txn" eventname="Continue" validateall="N">
+      	 	<property name="FromWallet" depends="mandatory">
+		 		<arg name ="errors.mandatory" key="Wallet.FromWallet" position="0"/>
+		 	</property>
+		 	<property name="WalletRemarks" depends="mandatory,alphanumeric">
+		 		<arg name ="errors.mandatory" key="Wallet.WalletRemarks" position="0"/>
+  				<arg name ="errors.alphanumeric" key="Wallet.WalletRemarks" position="0"/>
+		 	</property>
+		 	<property name="ToWallet" depends="required">
+		 		<arg name ="errors.required" key="Wallet.ToWallet" position="0"/>
+		 	</property>
+		 	<property name="FromWallet,ToWallet" depends="sameAccounts">
+		 		<arg name ="errors.sameAccounts" key="Wallet.FromWallet" position="0"/>
+		 		<arg name ="errors.sameAccounts" key="Wallet.ToWallet" position="1"/>
+		 	</property>
+		 	<property name="AmountToTransfer" depends="mandatory,amountspace,amountFormat,amountDecimal,amountLength">
+		 		<arg name ="errors.mandatory" key="Wallet.AmountToTransfer" position="0"/>
+		 		<arg name="errors.amountFormat" key="Wallet.AmountToTransfer" position="0" />
+                <arg name="errors.amountDecimal" key="Wallet.AmountToTransfer" position="0" />
+                <arg name="errors.amountLength" key="Wallet.AmountToTransfer" position="0" />
+                <arg name="errors.amountspace" key="Wallet.AmountToTransfer" position="0" />
+		 	</property>
+		</action>
+		<action pagename="AB_WalletToWallet_Cnfm" eventname="Continue" validateall="N">
+			<property name="OTP" depends="otpMandatory,isOtp">
+		 		<arg name ="errors.mandatory" key="OTP" position="0"/>
+		 		<arg name ="errors.isNumber" key="OTP" position="0"/>
+		 	</property>
+		 <property name="Email" depends="mandatory,emailCheck,splEmailCheck" if="EmailCheckBox=1">              
+         		<arg name ="errors.mandatory" key="EmailID" position="0"/>
+         		<arg name ="errors.emailDetails" key="EmailID" position="0"/>
+        	</property>
+        	<property name="EmailOne" depends="mandatory,emailCheck,splEmailCheck" if="EmailCheckBox=1">              
+         		<arg name ="errors.mandatory" key="EmailID" position="0"/>
+         		<arg name ="errors.emailDetails" key="EmailID" position="0"/>
+        	</property>
+        	<property name="SMS" depends="mandatory,mobileNo" if="SmsCheckBox=1">              
+         		<arg name ="errors.mandatory" key="mobileNo" position="0"/>
+         		<arg name ="errors.mobileNo" key="mobileNo" position="0"/>
+        	</property>
+        	<property name="SMSOne" depends="mandatory,mobileNo" if="SmsCheckBox=1">              
+         		<arg name ="errors.mandatory" key="mobileNo" position="0"/>
+         		<arg name ="errors.mobileNo" key="mobileNo" position="0"/>
+        	</property>
+        	<property name="EmailCheckBox,SmsCheckBox" depends="eitherEmailorSMS">              
+        		<arg name ="error.smsoremail" key="benifDetails.email" position="0"/>
+        		<arg name ="error.smsoremail" key="select.sms" position="1"/>
+       		</property>
+		</action>
+       	<!-- Wallet To Wallet Ends -->
+       	<!-- Wallet To Account Starts -->
+       		<action pagename="AB_WalletToAccount_Txn" eventname="Continue" validateall="N">
+      	 <!-- 	<property name="FromWallet" depends="mandatory">
+		 		<arg name ="errors.mandatory" key="Wallet.FromWallet" position="0"/>
+		 	</property>
+		 	<property name="WalletBalance" depends="mandatory">
+		 		<arg name ="errors.mandatory" key="WM.WalBal" position="0"/>
+		 	</property>
+		 	<property name="ToAccount" depends="mandatory,alphanumeric">
+		 		<arg name ="errors.mandatory" key="Wallet.ToAccount" position="0"/>
+		 		<arg name ="errors.alphanumeric" key="Wallet.ToAccount" position="0"/>
+		 	</property> -->
+		 	<property name="AmountToTransfer" depends="mandatory,amountspace,amountFormat,amountDecimal,amountLength">
+		 		<arg name ="errors.mandatory" key="Wallet.AmountToTransfer" position="0"/>
+		 		<arg name="errors.amountFormat" key="Wallet.AmountToTransfer" position="0" />
+                <arg name="errors.amountDecimal" key="Wallet.AmountToTransfer" position="0" />
+                <arg name="errors.amountLength" key="Wallet.AmountToTransfer" position="0" />
+                <arg name="errors.amountspace" key="Wallet.AmountToTransfer" position="0" />
+		 	</property>
+		<property name="WalletRemarks" depends="mandatory,alphanumeric">
+		 		<arg name ="errors.mandatory" key="Wallet.MyRemarks" position="0"/>
+  				<arg name ="errors.alphanumeric" key="Wallet.MyRemarks" position="0"/>
+		 	</property>
+		</action>
+		<action pagename="AB_WalletToAccount_Cnfm" eventname="Continue" validateall="N">
+			<property name="OTP" depends="otpMandatory,isOtp">
+		 		<arg name ="errors.mandatory" key="OTP" position="0"/>
+		 		<arg name ="errors.isNumber" key="OTP" position="0"/>
+		 	</property>
+		 	<property name="Email" depends="mandatory,emailCheck,splEmailCheck" if="EmailCheckBox=1">              
+         		<arg name ="errors.mandatory" key="EmailID" position="0"/>
+         		<arg name ="errors.emailDetails" key="EmailID" position="0"/>
+        	</property>
+        	<property name="SMS" depends="mandatory,mobileNo" if="SmsCheckBox=1">              
+         		<arg name ="errors.mandatory" key="mobileNo" position="0"/>
+         		<arg name ="errors.mobileNo" key="mobileNo" position="0"/>
+        	</property>
+        	<property name="EmailCheckBox,SmsCheckBox" depends="eitherEmailorSMS">              
+        		<arg name ="error.smsoremail" key="benifDetails.email" position="0"/>
+        		<arg name ="error.smsoremail" key="select.sms" position="1"/>
+       		</property>
+		</action>
+	 
+	 	<!-- ################################ Descoped starts #################################### -->
+ 		<!-- BLue Cash Voucher to Prepaid VAS Voucher starts -->
+            
+            <!--  <action pagename="AB_BlueCash_VoucherToPrepaidVASVoucher_Txn" eventname="Continue" validateall="N">
+                 <property name="BeneficiaryName" depends="mandatory,name">
+                       <arg name ="errors.mandatory" key="BlueCash.BeneficiaryName" position="0"/>
+                       <arg name ="errors.name" key="BlueCash.BeneficiaryName" position="0"/>
+                 </property>
+                 <property name="BeneficiaryID" depends="mandatory,alphanumeric">            
+                        <arg name ="errors.mandatory" key="BlueCash.BeneficiaryID" position="0"/>
+                         <arg name ="errors.alphanumeric" key="BlueCash.BeneficiaryID" position="0"/>
+                  </property>
+                 <property name="BeneficiaryMobile" depends="mandatory,isMobileNo">            
+                        <arg name ="errors.mandatory" key="BlueCash.BeneficiaryMobile" position="0"/>
+                      <arg name ="errors.isMobileNo" key="BlueCash.BeneficiaryMobile" position="0"/>   
+                  </property>
+                  <property name="Service" depends="mandatory">            
+                        <arg name ="errors.mandatory" key="BlueCash.VoucherToVASVoucher.Service" position="0"/>
+                  </property>
+                 <property name="VoucherAmount" depends="mandatory">
+                        <arg name ="errors.mandatory" key="BlueCash.VoucherAmount" position="0"/>
+                 </property>
+                  <property name="VoucherCode" depends="mandatory,isNumber">
+                        <arg name ="errors.mandatory" key="BlueCash.VoucherCode" position="0"/>
+                        <arg name ="errors.isNumber" key="BlueCash.VoucherCode" position="0"/>
+                 </property>
+            </action>
+            <action pagename="AB_BlueCash_VoucherToPrepaidVASVoucher_Cnfm" eventname="Continue" validateall="N">
+                 <property name="VoucherPin" depends="mandatory">
+                       <arg name ="errors.mandatory" key="BlueCash.VoucherPin" position="0"/>
+                       <arg name="errors.isNumber" key="BlueCash.VoucherPin" position="0" />     
+                 </property>
+                 
+            </action> -->
+            <!-- Blue Cash Prepaid VAS Voucher ends -->
+            
+            <!-- Blue Cash Voucher to MCG starts-->
+            
+            <!--    <action pagename="AB_BlueCash_VoucherToMCG_Txn" eventname="Continue" validateall="N">
+                 <property name="BeneficiaryName" depends="mandatory,name">
+                       <arg name ="errors.mandatory" key="BlueCash.BeneficiaryName" position="0"/>
+                       <arg name ="errors.name" key="BlueCash.BeneficiaryName" position="0"/>
+                 </property>
+                 <property name="BeneficiaryAccount" depends="mandatory,alphanumeric">            
+                        <arg name ="errors.mandatory" key="BlueCash.BeneficiaryAccount" position="0"/>
+                         <arg name ="errors.alphanumeric" key="BlueCash.BeneficiaryAccount" position="0"/>
+                  </property>
+                 <property name="BeneficiaryID" depends="mandatory,alphanumeric">            
+                        <arg name ="errors.mandatory" key="BlueCash.BeneficiaryID" position="0"/>
+                         <arg name ="errors.alphanumeric" key="BlueCash.BeneficiaryID" position="0"/>
+                  </property>
+                 <property name="BeneficiaryMobile" depends="mandatory,isMobileNo">            
+                        <arg name ="errors.mandatory" key="BlueCash.BeneficiaryMobile" position="0"/>
+                      <arg name ="errors.isMobileNo" key="BlueCash.BeneficiaryMobile" position="0"/>   
+                  </property>
+                  <property name="VoucherCode" depends="mandatory,isNumber">
+                        <arg name ="errors.mandatory" key="BlueCash.VoucherCode" position="0"/>
+                        <arg name ="errors.isNumber" key="BlueCash.VoucherCode" position="0"/>
+                 </property>
+                 <property name="Amount" depends="mandatory">
+                        <arg name ="errors.mandatory" key="BlueCash.Amount" position="0"/>
+                 </property>
+            </action>
+              <action pagename="AB_BlueCash_VoucherToMCG_Cnfm" eventname="Continue" validateall="N">
+                 <property name="VoucherPin" depends="mandatory">
+                       <arg name ="errors.mandatory" key="BlueCash.VoucherPin" position="0"/>
+                       <arg name="errors.isNumber" key="BlueCash.VoucherPin" position="0" />     
+                 </property>
+                 
+            </action> -->
+            <!-- Open Account Starts 
+		<action pagename="AB_OpenAccount_Txn" eventname="Continue" validateall="N">
+			<property name="FirstName" depends="mandatory,name">
+		 		<arg name ="errors.mandatory" key="OpenAccount.First.Name" position="0"/>
+		 		<arg name ="errors.name" key="OpenAccount.First.Name" position="0"/>
+		 	</property>
+		 	<property name="LastName" depends="mandatory,name">
+		 		<arg name ="errors.mandatory" key="OpenAccount.Last.Name" position="0"/>
+		 		<arg name ="errors.name" key="OpenAccount.Last.Name" position="0"/>
+		 	</property>
+           	<property name="Address1" depends="mandatory">             
+               <arg name ="errors.mandatory" key="OpenAccount.Address.1" position="0"/>
+           
+           	</property>
+           	<property name="Address2" depends="mandatory">             
+               <arg name ="errors.mandatory" key="OpenAccount.Address.2" position="0"/>
+              
+           	</property>
+           	<property name="City" depends="mandatory">             
+               <arg name ="errors.mandatory" key="OpenAccount.City" position="0"/>
+              
+           	</property>
+           	<property name="State" depends="mandatory">             
+               <arg name ="errors.mandatory" key="OpenAccount.State" position="0"/>
+                
+           	</property>
+           	<property name="Country" depends="mandatory">             
+               <arg name ="errors.mandatory" key="OpenAccount.Country" position="0"/>
+           	</property>
+           	<property name="AccountType" depends="mandatory">             
+               <arg name ="errors.mandatory" key="OpenAccount.Account.Type" position="0"/>
+                
+           	</property>
+           	<property name="MobileNumber" depends="mandatory,isNumber">             
+               <arg name ="errors.mandatory" key="OpenAccount.Mobile.No" position="0"/>
+               <arg name ="errors.isNumber" key="OpenAccount.Mobile.No" position="0"/> 
+           	</property>
+           	<property name="IdentificationNumber" depends="mandatory,alphanumeric">             
+               <arg name ="errors.mandatory" key="OpenAccount.Identification.Number" position="0"/>
+               <arg name ="errors.alphanumeric" key="OpenAccount.Identification.Number" position="0"/> 
+           	</property>
+		</action> 
+		
+		 Open Account Ends-->
+		<!-- Blue Cash Voucher to MCG ends-->
+		<!-- Prepaid services Starts
+		<action pagename="AB_PrepaidServicesAcc2Voucher_Auth" eventname="Authenticate" validateall="N">
+			<property name="ATYPE" depends="mandatory">
+		 		<arg name ="errors.mandatory" key="Cust.Auth.UniqueIdentifierType" position="0"/>
+		 	</property>
+		 	<property name="AID" depends="mandatory,alphanumeric">             
+               <arg name ="errors.mandatory" key="Cust.Auth.UniqueIdentifier" position="0"/>
+               <arg name ="errors.alphanumeric" key="Cust.Auth.UniqueIdentifier" position="0"/>
+		 	</property>
+		 	<property name="AUTYPE" depends="mandatory">
+		 		<arg name ="errors.mandatory" key="Cust.Auth.AuthenticationType" position="0"/>
+		 	</property>
+		 	<property name="PIN" depends="mandatory,isNumber">              
+            	<arg name ="errors.mandatory" key="OTP" position="0"/>
+           	    <arg name ="errors.isNumber" key="OTP" position="0"/> 
+           	</property>    
+		</action>
+		<action pagename="AB_PrepaidServicesAcc2Voucher_Txn" eventname="Continue" validateall="N">
+			<property name="FromAccount" depends="required">
+		 		<arg name ="errors.required" key="Prepaid.Services.FromAccount" position="0"/>
+		 	</property>
+		 	<property name="UNO" depends="mandatory">             
+               <arg name ="errors.mandatory" key="Prepaid.Services.ListOfService" position="0"/>
+		 	</property>
+		 	<property name="AMT" depends="mandatory,amountFormat,amountDecimal">              
+            	<arg name ="errors.mandatory" key="Prepaid.Services.Amount" position="0"/>
+           	    <arg name="errors.amountFormat" key="Prepaid.Services.Amount" position="0" />
+				<arg name="errors.amountDecimal" key="Prepaid.Services.Amount" position="0" /> 
+           	</property>    
+		</action>
+		<action pagename="AB_PrepaidServicesCash2Voucher_Txn" eventname="Continue" validateall="N">
+			<property name="MobileNo" depends="mandatory,isMobileNo">            
+		 		<arg name ="errors.mandatory" key="Prepaid.Services.isMobileNo" position="0"/>
+		 		<arg name ="errors.isMobileNo" key="Prepaid.Services.isMobileNo" position="0"/>
+		 	</property>
+		 	<property name="UNO" depends="mandatory">             
+               <arg name ="errors.mandatory" key="Prepaid.Services.ListOfService" position="0"/>
+		 	</property>
+		 	<property name="AMT" depends="mandatory,amountFormat,amountDecimal">              
+            	<arg name ="errors.mandatory" key="Prepaid.Services.Amount" position="0"/>
+           	    <arg name="errors.amountFormat" key="Prepaid.Services.Amount" position="0" />
+				<arg name="errors.amountDecimal" key="Prepaid.Services.Amount" position="0" /> 
+           	</property>    
+		</action>-->
+		    
+	</action-set>
+</validation>
+</validation-config>

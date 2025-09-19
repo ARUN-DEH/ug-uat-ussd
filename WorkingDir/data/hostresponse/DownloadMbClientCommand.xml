@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DNCLNT>
+    <Header>
+        <ERRORS>
+            <ERROR_CODE>0000</ERROR_CODE>
+            <ERROR_DESC>Sucess</ERROR_DESC>
+            <ERROR_TYPE>SU</ERROR_TYPE>
+        </ERRORS>        
+    </Header>
+    <RESPONSE>
+  <DownloadMobiClientSFG.DOWNLOAD_URL_DESC>RetailMbankingGPRS.Jad</DownloadMobiClientSFG.DOWNLOAD_URL_DESC>          
+  <DownloadMobiClientSFG.DOWNLOAD_URL_LINK>http://chnmct63109:9082/corp/web/L001/corporate/jsp/ota/temporary/MOHANMOHAN/Retail-mBankingGPRS.jad</DownloadMobiClientSFG.DOWNLOAD_URL_LINK>
+    </RESPONSE>
+</DNCLNT>

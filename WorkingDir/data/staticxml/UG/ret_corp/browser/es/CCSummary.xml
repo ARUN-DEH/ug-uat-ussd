@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Credit Card Details</pageName>
+        <Header>Credit Card Details</Header>
+	<Record>	
+		<Question>What is Credit Card Details_es</Question>
+		<Answer>Credit Card Details_es</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

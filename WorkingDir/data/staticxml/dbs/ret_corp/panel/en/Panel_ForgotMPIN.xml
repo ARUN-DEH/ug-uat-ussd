@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_ForgotMPINPage</pageName>
+        <Header>Panel_ForgotMPIN</Header>
+	<Record>	
+		<Question>What is Panel_ForgotMPIN</Question>
+		<Answer>Panel_ForgotMPIN</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

@@ -1,0 +1,44 @@
+<?xml version="1.0"?>
+<UIConfig>
+<!-- folderstructurepattern holds the folder structure that will be loaded. Current configuration is bankid/usertype/channelid
+This can be configured to be altered for any implementation  -->
+	<Params id = "folderstructurepattern">
+		<Param name = "defaultbase"	value = "/web/jsp" />
+		<!-- context Help changes for 10.2.5-start  -->
+		<Param name = "Helpdefaultbase"	value = "/staticxml" />
+		<!-- context Help changes for 10.2.5-end  -->
+		<Param name = "folder1"	value = "BANK_ID" />
+		<Param name = "folder2"	value = "USER_TYPE" />
+		<Param name = "folder3"	value = "DEVICE_TYPE|CHANNEL_ID" />
+	</Params>
+<!-- foldernamemap holds the folder name that will be referred to for each dynamic parameter  -->
+	<Params id = "foldernamemap">
+	<!-- BANK_ID configuration -->
+		<Param name = "UG"	value = "UG" />
+	<!--  Customization folder configuration -->
+	    <Param name = "customizationFolder" value = "customization" />
+	    	
+	<!-- USER_TYPE configuration -->
+		<Param name = "1"	value = "ret_corp" />
+		<Param name = "2"	value = "ret_corp" />
+
+	<!-- DEVICE_TYPE configuration -->
+		<!-- mconnect doesnt send the DEVICE_TYPE for browser channel - hence is NA -->
+		<Param name = "NA"	value = "common" />
+				<Param name = "J2ME|NR|NR"	value = "j2me" />
+				<Param name = "BB|NR|NR"	value = "j2me" />
+				<Param name = "Android|PHONE|NR"	value = "androidphone" />
+				<Param name = "iPhone|PHONE|NR"	value = "androidphone" />
+				<Param name = "iOS|PHONE|NR"	value = "androidphone" />
+				<Param name = "T" value="browser"/>
+				<Param name = "androidtab|TABLET|panel" value = "tablet" />
+				<Param name = "iostab|TABLET|panel" value = "tablet" />
+				<Param name = "androidtab|PHONE|panel" value = "panel" />
+				<Param name = "WP|PHONE|panel" value = "panel" />
+		<Param name = "iostab|PHONE|panel" value = "panel" />
+	</Params>
+
+	<Params id = "configurations">
+		<Param name = "jspchannellist"	value = "Android|iPhone|T|J2ME|BB|androidtab|iostab|WP|iOS" />
+	</Params>
+</UIConfig>

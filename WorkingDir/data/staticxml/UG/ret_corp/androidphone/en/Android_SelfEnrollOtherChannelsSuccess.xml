@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Android_SelfEnrollOtherChannelsSuccess</pageName>
+        <Header>Register for other channels</Header>
+	<Record>	
+		<Question>What is Register for other Channels?</Question>
+		<Answer>This is a success/failure screen of Register for other channels</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

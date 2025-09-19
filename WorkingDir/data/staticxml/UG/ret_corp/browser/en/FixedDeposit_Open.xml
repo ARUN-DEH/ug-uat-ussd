@@ -1,0 +1,10 @@
+<Help>
+    	<pageName>FixedDeposit_Open</pageName>
+        <Header>Open Fixed Deposit</Header>
+	<Record>	
+		<Question>What is FD Open</Question>
+		<Answer>You can Open Fixed Deposit Account at anytime</Answer>		
+	</Record>
+	
+        <Footer>this is help page</Footer>
+</Help>

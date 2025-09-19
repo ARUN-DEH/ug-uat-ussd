@@ -1,0 +1,10 @@
+<Help>
+    	<pageName>OperativeAccountOpening_Confirm</pageName>
+        <Header>Open Operative Account</Header>
+	<Record>	
+		<Question>What is Open Operative Account?</Question>
+		<Answer>Using this feature User will be able to open the Operative Account by sending a request to relationship manager in Offline mode.</Answer>		
+	</Record>
+	
+        <Footer>This is help page</Footer>
+</Help>

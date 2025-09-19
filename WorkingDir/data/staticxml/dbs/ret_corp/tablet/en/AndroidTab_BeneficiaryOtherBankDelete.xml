@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>AndroidTab_BeneficiaryOtherBankDeletePage</pageName>
+        <Header>AndroidTab_BeneficiaryOtherBankDelete</Header>
+	<Record>	
+		<Question>What is AndroidTab_BeneficiaryOtherBankDelete</Question>
+		<Answer>AndroidTab_BeneficiaryOtherBankDelete</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>DemandDraftConfirmPage</pageName>
+        <Header>DemandDraftConfirm</Header>
+	<Record>	
+		<Question>What is DemandDraftConfirm</Question>
+		<Answer>DemandDraftConfirm</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

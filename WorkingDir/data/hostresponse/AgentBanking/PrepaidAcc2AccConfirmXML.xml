@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Response>
+<text>The transaction is successful</text>
+<errCode />
+<scenarioCode>01</scenarioCode>
+<sessionDestroyFlag>True</sessionDestroyFlag>
+<serviceResponse>
+<PURVOU>
+<amount>500</amount>
+<currency>ZAR</currency>
+<transactionId>12344566</transactionId>
+</PURVOU>
+</serviceResponse>
+</Response>

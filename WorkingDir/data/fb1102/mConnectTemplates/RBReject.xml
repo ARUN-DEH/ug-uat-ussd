@@ -1,0 +1,156 @@
+<AfterBillerRejection>
+	<Header>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<WelcomeNote>
+					<Type>Display</Type>
+					<Content>%CURRENT_PROFILE_LABEL%</Content>
+					<Style>userNameStyle</Style>
+				</WelcomeNote>
+			</List>
+
+			<List>
+				<Space1>
+					<Type>Space</Type>
+					<Value>&amp;#32;</Value>
+				</Space1>
+			</List>
+
+			<List>
+				<CurrentProfileDisp>%USER_ALIAS_NAME%</CurrentProfileDisp>
+			</List>
+		</ComboList>
+	</Header>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>%Image%</Type>
+					<ImgSrc>backg20x20.png</ImgSrc>
+					<AltText/>
+					<Style>backSuccessIcon</Style>
+				</__BACK__>
+
+
+			</List>
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Approvals</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<Value>%LOGOUT%</Value>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnLogOut%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</LogOut>
+			</List>
+			<List>
+							
+			   <Help>
+      <Type>Button</Type>
+      <Value>%HELP%</Value>
+      <BtnValue>%HELP%</BtnValue>
+      <Style>%btnhelp%</Style>
+      <ScaleFactor>.2</ScaleFactor>
+      <ValidationEnabled>False</ValidationEnabled>
+      <DisplayType>Submit</DisplayType>
+    </Help>
+</List>
+			<List>
+				<__HOME__>
+					<Type>Button</Type>
+					<BtnValue>%HOME%</BtnValue>
+					<Value>%HOME%</Value>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnHome%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__HOME__>
+			</List>
+		</ComboList>
+	</Combo1>
+	<Line1>
+		<Type>LineBreak</Type>
+	</Line1>
+
+	<Message>
+		<Type>Display</Type>
+		<Content>%SUCCMSG%</Content>
+		<Style>BodyText</Style>
+	</Message>
+	
+	<Line1>
+		<Type>LineBreak</Type>
+	</Line1>
+	<SampleDivStart>
+		<Type>DIVStart</Type>
+		<Value>successLinkBar</Value>
+	</SampleDivStart>
+	<message>
+		<Type>Display</Type>
+		<Content>You may like to browse other related services</Content>
+	</message>
+	<SampleDivEnd>
+		<Type>DIVEnd</Type>
+	</SampleDivEnd>
+	<MENU_ID id='CAPPQ'>
+	<AppTxn>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Approve/Reject Txn.</Content>
+		<URL>ApproveTxnRq</URL>
+		<Style>TabStyle</Style>
+	</AppTxn>
+	</MENU_ID>
+
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<MENU_ID id='CAPPQ'>
+		<AppTxn>
+			<Type>HyperlinkDisplay</Type>
+			<Content>Approve/Reject Biller</Content>
+			<URL>ApproveBillerRq</URL>
+			<Style>TabStyle</Style>
+		</AppTxn>
+	</MENU_ID>
+
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<MENU_ID id='CAPPQ'>
+	<AppCpty>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Approve/Reject Counterparty</Content>
+		<URL>ApproveCptyRq</URL>
+		<Style>TabStyle</Style>
+	</AppCpty>
+	</MENU_ID>
+
+	<Line>
+		<Type>LineBreak</Type>
+	</Line>
+
+	<SessKey>%SESSKEY%</SessKey>
+
+
+    <helpPage>
+      <Type>HiddenDisplay</Type>
+      <Content>RBReject</Content>
+     </helpPage>
+</AfterBillerRejection>

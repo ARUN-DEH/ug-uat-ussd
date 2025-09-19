@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_OprBalancePage</pageName>
+        <Header>Panel_OprBalance</Header>
+	<Record>	
+		<Question>What is Panel_OprBalance</Question>
+		<Answer>Panel_OprBalance</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

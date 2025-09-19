@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>EStatementSuccessPage</pageName>
+        <Header>EStatementSuccess</Header>
+	<Record>	
+		<Question>What is EStatementSuccess</Question>
+		<Answer>EStatementSuccess</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

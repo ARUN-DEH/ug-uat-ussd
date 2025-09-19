@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>AndroidTab_TransfersAdhocConfirmPage</pageName>
+        <Header>AndroidTab_TransfersAdhocConfirm</Header>
+	<Record>	
+		<Question>What is AndroidTab_TransfersAdhocConfirm</Question>
+		<Answer>AndroidTab_TransfersAdhocConfirm</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

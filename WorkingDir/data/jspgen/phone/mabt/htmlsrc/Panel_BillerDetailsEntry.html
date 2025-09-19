@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+<title>Untitled</title>
+<!--Srikanth_Dyapa_Using google maps--><script type="text/javascript" src="http://maps.google.com/maps/api/js?v=3&amp;sensor=false"></script>
+<script type="text/javascript" data-dojo-config="'parseOnLoad':true,'async':true,'packages':[{'name':'gridx','location':'../gridx'},{'name':'clipart','location':'../../clipart'},{'name':'maqettaSamples','location':'../../../samples'},{'name':'maqettaTemplates','location':'../../../templates'},{'name':'maqetta','location':'../../maqetta'},{'name':'shapes','location':'../../shapes'},{'name':'widgets','location':'../../custom'}],'themeMap':[['Android','',['themes/android/android.css']],['BlackBerry','',['themes/blackberry/blackberry.css']],['iPad','',['themes/ipad/ipad.css']],['iPhone','',['themes/iphone/iphone.css']],['.*','',['themes/iphone/iphone.css']]],'mblThemeFiles':[],'mblLoadCompatPattern':''" src="dojo/dojo.js"></script>
+<script type="text/javascript">
+require([
+  "dijit/dijit",
+  "dojo/parser",
+  "maqetta/space",
+  "maqetta/AppStates",
+  "dojox/mobile",
+  "dojox/mobile/deviceTheme",
+  "dojox/mobile/compat",
+  "dojox/mobile/Viewcontainer",
+  "dojox/mobile/Panel"
+]);
+</script>
+<style>@import "themes/claro/claro.css";@import "app.css";
+</style>
+<script type="text/javascript" src="app.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no"></meta>
+</head>
+<body class="claro" data-maq-device="android_340x480" data-maq-flow-layout="true" data-maq-comptype="mobile" data-maq-ws="collapse" id="myapp" data-maq-appstates="{}">
+ <div data-dojo-type="dojox.mobile.Viewcontainer" id="Panel_AddNewBillerDetalsEntry" sepspacing="0" style="border-color: #000000; background-color: #FFFFFF; overflow: auto; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box; position: absolute; z-index: 900;" pagetype="New">
+   <div data-dojo-type="dojox.mobile.Panel" id="masterPanel" styleclass="clsFMBmasterpanelstyle" layout="vertical" sepspacing="0" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box;" showscrollbar="both">
+     <div data-dojo-type="dojox.mobile.Panel" id="headerPanel" styleclass="clsFMBHeaderPanel" layout="none" sepspacing="0" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box; width: 100%; height: 15%;" showscrollbar="both">
+       <Custom dvwidget="html.custom" id="customJSP" datatypename="IncludeJSP" name-valuepair="styleclass=sample" style="outline-width: 1px; outline-style: dotted; outline-color: #808080; width: 322px; height: 34px; left: 9px; top: 10px;" widget-id="IncludeJSPWidget_prathamesh_r"></Custom>
+     </div>
+     <div data-dojo-type="dojox.mobile.Panel" id="titlePanel" styleclass="clsFMBModuleHeaderPanel" layout="none" sepspacing="0" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box;" showscrollbar="both">
+       <div data-dojo-type="dojox.mobile.Panel" id="clsFMBModulecontentpnl" styleclass="moduleLabelPanel" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both">
+         <Label dvwidget="html.label" id="module_label" styleclass="clsFMBModuleLabel" style="color:#000000; white-space:normal; word-wrap:break-word; text-align:left; overflow:hidden;">
+           Add Biller</Label>
+       </div>
+       <div data-dojo-type="dojox.mobile.Panel" id="helpPanel" styleclass="clsFMBHelpPanel" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both">
+         <Custom dvwidget="html.custom" id="help" datatypename="HELP" name-valuepair="styleclass=clsFMBHelpPanel" style="outline-width: 1px; outline-style: dotted; outline-color: #808080; height: 103px; left: 28px; top: 27px; width: 343px;" widget-id="Help_divey_chandra"></Custom>
+       </div>
+       <div data-dojo-type="dojox.mobile.Panel" id="favPanel" styleclass="clsFMBFavPanel" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both"></div>
+     </div>
+     <div data-dojo-type="dojox.mobile.Panel" id="bodyPanel" styleclass="clsFMBBodyPanel" layout="vertical" sepspacing="0" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box; left: 2px; top: 96px;" showscrollbar="both">
+       <div data-dojo-type="dojox.mobile.Panel" id="firstRowPanel" styleclass="clsFMBRowStyle" layout="vertical" sepspacing="0" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box;" showscrollbar="both">
+         <div data-dojo-type="dojox.mobile.Panel" id="leftColumnPanel1" styleclass="clsFMBElementStyle1" layout="none" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box;" showscrollbar="both">
+           <Label dvwidget="html.label" id="billerNameLabel" styleclass="clsFMBLabel" style="color:#000000; white-space:normal; word-wrap:break-word; text-align:left; overflow:hidden;">
+             Biller Name</Label>
+         </div>
+         <div data-dojo-type="dojox.mobile.Panel" id="rightColumnPanel1" styleclass="clsFMBElementStyle2" layout="none" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box;" showscrollbar="both">
+           <Label dvwidget="html.label" id="billerNameValue" styleclass="clsFMBLabelMedium" style="color:#000000; white-space:normal; word-wrap:break-word; text-align:left; overflow:hidden;">
+             name</Label>
+         </div>
+       </div>
+       <div data-dojo-type="dojox.mobile.Panel" id="secondRowPanel" styleclass="clsFMBRowStyle" layout="vertical" sepspacing="0" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box; width: 100%;" showscrollbar="both">
+         <div data-dojo-type="dojox.mobile.Panel" id="leftColumnPanel2" styleclass="clsFMBElementStyle1" layout="none" halign="right" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box;" showscrollbar="both">
+           <Label dvwidget="html.label" id="billerTypeLabel" styleclass="clsFMBLabel" style="color:#000000; white-space:normal; word-wrap:break-word; text-align:left; overflow:hidden;">
+             Biller Type</Label>
+         </div>
+         <div data-dojo-type="dojox.mobile.Panel" id="rightColumnPanel2" styleclass="clsFMBElementStyle2" layout="none" halign="right" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box;" showscrollbar="both">
+           <Label dvwidget="html.label" id="billerTypeValue" styleclass="clsFMBLabelMedium" style="color: #000000; white-space: normal; word-wrap: break-word; text-align: left; overflow: hidden;">
+             payment type</Label>
+         </div>
+       </div>
+       <div data-dojo-type="dojox.mobile.Panel" id="thirdRowPanel" styleclass="clsFMBRowStyle" layout="vertical" sepspacing="0" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box;" showscrollbar="both">
+         <div data-dojo-type="dojox.mobile.Panel" id="leftColumnPanel3" styleclass="clsFMBElementStyle1" layout="none" halign="right" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box;" showscrollbar="both">
+           <Label dvwidget="html.label" id="nickNameLabel" styleclass="clsFMBLabel" style="color:#000000; white-space:normal; word-wrap:break-word; text-align:left; overflow:hidden;">
+             Nick Name</Label>
+         </div>
+         <div data-dojo-type="dojox.mobile.Panel" id="rightColumnPanel3" styleclass="clsFMBElementStyle2" layout="none" halign="right" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box;" showscrollbar="both">
+           <Input dvwidget="html.text" id="BILLER_NICK_NAME" styleclass="clsFMBTextbox" name="BILLER_NICK_NAME" style="border-width: 1px; font-size: 16px; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box;" type="text"></Input>
+         </div>
+       </div>
+       <div data-dojo-type="dojox.mobile.Panel" id="fourthRowPanel" styleclass="clsFMBRowStyle" layout="vertical" sepspacing="0" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box;" showscrollbar="both">
+         <div data-dojo-type="dojox.mobile.Panel" id="leftColumnPanel4" styleclass="clsFMBElementStyle1" layout="none" halign="right" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box; height: 25%;" showscrollbar="both">
+           <Label dvwidget="html.label" id="subDateLabel" styleclass="clsFMBLabel" style="color:#000000; white-space:normal; word-wrap:break-word; text-align:left; overflow:hidden;">
+             Subscription Date</Label>
+         </div>
+         <div data-dojo-type="dojox.mobile.Panel" id="rightColumnPanel4" styleclass="clsFMBElementStyle2" layout="none" halign="right" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box;" showscrollbar="both">
+          <Input dvwidget="html.date" id="TXN_DATE" styleclass="clsFMBDatePicker" format="dd-mm-yyyy" style="height:45px; width:300px; border-width:1px; box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" type="Date" value="Aug-23-2013" name-valuepair="name=TXN_DATE"></Input>
+        </div>
+       </div>
+       <div data-dojo-type="dojox.mobile.Panel" id="fifthRowPanel" styleclass="clsFMBRowStyle" layout="vertical" sepspacing="0" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box;" showscrollbar="both">
+         <Label dvwidget="html.label" id="consumerCodeLabel" styleclass="clsFMBLabel" style="color:#000000; white-space:normal; word-wrap:break-word; text-align:left; overflow:hidden;">
+           Consumer Code</Label>
+       </div>
+       <div data-dojo-type="dojox.mobile.Panel" id="sixthRowPanel" styleclass="clsFMBRowStyle" layout="vertical" sepspacing="0" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box;" showscrollbar="both">
+         <div data-dojo-type="dojox.mobile.Panel" id="leftColumnPanel6" styleclass="clsFMBElementStyle1" layout="none" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box;" showscrollbar="both">
+           <Label dvwidget="html.label" id="autpRequiredLabel" styleclass="clsFMBLabel" style="color:#000000; white-space:normal; word-wrap:break-word; text-align:left; overflow:hidden;">
+             Auto Pay Required?</Label>
+         </div>
+         <div data-dojo-type="dojox.mobile.Panel" id="rightColumnPanel6" styleclass="clsFMBElementStyle2" layout="none" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box;" showscrollbar="both">
+           <Select dvwidget="html.select" id="AUTO_PAY_REQ" styleclass="clsFMBFromAcctDropDown" name="AUTO_PAY_REQ">
+             <Option dvwidget="html.option" id="select1" selected="-1">
+               Select</Option>
+             <Option dvwidget="html.option" id="cocdOption" name-valuepair="list=cocd" value=".">
+               .</Option>
+           </Select>
+         </div>
+       </div>
+       <div data-dojo-type="dojox.mobile.Panel" id="autoPayModePanel" styleclass="clsFMBRowStyle" layout="vertical" sepspacing="0" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box;" showscrollbar="both">
+         <Label dvwidget="html.label" id="autoPayModeLabel" styleclass="clsFMBLabel" style="color:#000000; white-space:normal; word-wrap:break-word; text-align:left; overflow:hidden;">
+           Auto Pay Mode</Label>
+       </div>
+       <div data-dojo-type="dojox.mobile.Panel" id="limitAmountPanel" styleclass="clsFMBRowStyle" layout="vertical" sepspacing="0" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box;" showscrollbar="both">
+         <Label dvwidget="html.label" id="limitAmtLabel" styleclass="clsFMBLabel" style="color:#000000; white-space:normal; word-wrap:break-word; text-align:left; overflow:hidden;">
+           Limit Amount</Label>
+       </div>
+       <div data-dojo-type="dojox.mobile.Panel" id="debitAccountPanel" styleclass="clsFMBRowStyle" layout="vertical" sepspacing="0" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box;" showscrollbar="both">
+         <Label dvwidget="html.label" id="debitAcLabel" styleclass="clsFMBLabel" style="color:#000000; white-space:normal; word-wrap:break-word; text-align:left; overflow:hidden;">
+           Debit Account</Label>
+       </div>
+       <div data-dojo-type="dojox.mobile.Panel" id="hiddenInputPanel" styleclass="clsFMBRowStyle" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both">
+       <Input dvwidget="html.text" id="BILLER_NAME" styleclass="clsFMBTextbox" name-valuepair="name=BILLER_NAME" name="BILLER_NAME" style="font-size:16px; height:45px; width:300px; border-width:1px; box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" type="text" hide="1"></Input>
+       </div>
+       <div data-dojo-type="dojox.mobile.Panel" id="buttonPanel" styleclass="clsFMBButtonPanel" layout="horizontal" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box;" showscrollbar="both">
+         <Button dvwidget="html.button" id="ButtonCancel" styleclass="clsFMBButtonCancel" type="submit" name="ButtonCancel" style="background-size: 100% 100%; background-position: center; overflow: hidden;">
+           Cancel</Button>
+         <Button dvwidget="html.button" id="Continue" styleclass="clsFMBContinueButton" type="submit" name="Continue" style="background-size: 100% 100%; background-position: center; overflow: hidden;">
+           Continue</Button>
+       </div>
+     </div>
+   </div>
+ </div>
+</body>
+</html>

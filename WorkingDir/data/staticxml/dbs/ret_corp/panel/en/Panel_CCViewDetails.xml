@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_CCViewDetailsPage</pageName>
+        <Header>Panel_CCViewDetails</Header>
+	<Record>	
+		<Question>What is Panel_CCViewDetails</Question>
+		<Answer>Panel_CCViewDetails</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

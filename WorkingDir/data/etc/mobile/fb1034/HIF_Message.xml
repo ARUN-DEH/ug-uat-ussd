@@ -1,0 +1,2755 @@
+<HIFConfig>
+<implementationConfigList>
+<implementationConfig>
+<messageConfigList>
+
+<!-- ********************************LOGIN START*******************************************-->
+<messageConfig messageName="Authenticate">
+	<hostMessageConfigList>
+		<hostMessageConfig hostName="EBanking" channelName="XML/HTTP" >							
+			<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.AuthenticateTransformer</messageTransformerClassName>
+		</hostMessageConfig>
+	</hostMessageConfigList>
+	<messageRoutingConfig>
+		<messageDestinationConfigList>
+			<messageDestinationConfig hostName="EBanking" channelName="XML/HTTP" type="Primary" sessionMode="Create"/>
+		</messageDestinationConfigList>
+	</messageRoutingConfig>
+</messageConfig>	
+
+<messageConfig messageName="Thick_DisplayDashboard">
+	<hostMessageConfigList>
+		<hostMessageConfig hostName="EBanking" channelName="STATIC" >							
+			<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.Thick_DisplayDashboardTransformer</messageTransformerClassName>
+		</hostMessageConfig>
+	</hostMessageConfigList>
+	<messageRoutingConfig>
+		<messageDestinationConfigList>
+			<messageDestinationConfig hostName="EBanking" channelName="STATIC" type="Primary" sessionMode=""/>
+		</messageDestinationConfigList>
+	</messageRoutingConfig>
+</messageConfig>
+
+<messageConfig messageName="FetchAccounts">
+	<hostMessageConfigList>
+		<hostMessageConfig hostName="EBanking" channelName="XML/HTTP">							
+			<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.FetchAccountsTransformer</messageTransformerClassName>
+		</hostMessageConfig>
+	</hostMessageConfigList>
+	<messageRoutingConfig>
+		<messageDestinationConfigList>
+			<messageDestinationConfig hostName="EBanking" channelName="XML/HTTP" type="Primary" sessionMode=""/>
+		</messageDestinationConfigList>
+	</messageRoutingConfig>
+</messageConfig>	
+
+<messageConfig messageName="AccountListing">
+	<hostMessageConfigList>
+		<hostMessageConfig hostName="EBanking" channelName="XML/HTTP">							
+			<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.AccountListingTransformer</messageTransformerClassName>
+		</hostMessageConfig>
+	</hostMessageConfigList>
+	<messageRoutingConfig>
+		<messageDestinationConfigList>
+			<messageDestinationConfig hostName="EBanking" channelName="XML/HTTP" type="Primary" sessionMode=""/>
+		</messageDestinationConfigList>
+	</messageRoutingConfig>
+</messageConfig>
+
+<!-- ********************************LOGIN END*******************************************-->
+
+<!-- Added by Paritosh for application cache Start-->
+<messageConfig messageName="CommomCodeCacheFetch">
+	<hostMessageConfigList>
+		<hostMessageConfig hostName="EBanking" channelName="XML/HTTP">							
+			<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.CommomCodeCacheFetchTransformer</messageTransformerClassName>
+		</hostMessageConfig>
+	</hostMessageConfigList>
+	<messageRoutingConfig>
+		<messageDestinationConfigList>
+			<messageDestinationConfig hostName="EBanking" channelName="XML/HTTP" type="Primary"/>
+		</messageDestinationConfigList>
+	</messageRoutingConfig>
+</messageConfig>
+
+<messageConfig messageName="PropertyManagerCacheFetch">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="EBanking"
+							channelName="XML/HTTP">
+							<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.PropertyManagerCacheFetchTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="EBanking"
+								channelName="XML/HTTP" type="Primary" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+
+
+
+<!-- Added by Chinmayee Start-->
+
+<!-- Mini Statement entry-->
+
+<messageConfig messageName="MiniStatement">
+	<hostMessageConfigList>
+		<hostMessageConfig hostName="EBanking" channelName="XML/HTTP">
+			<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.MiniStatementTransformer</messageTransformerClassName>
+		</hostMessageConfig>
+	</hostMessageConfigList>
+	<messageRoutingConfig>
+		<messageDestinationConfigList>
+			<messageDestinationConfig hostName="EBanking" channelName="XML/HTTP" type="Primary" sessionMode="Validate"/>
+		</messageDestinationConfigList>
+	</messageRoutingConfig>
+</messageConfig>
+
+<messageConfig messageName="MiniStatement_TC">
+	<hostMessageConfigList>
+		<hostMessageConfig hostName="EBanking" channelName="XML/HTTP">
+			<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.MiniStatement_TCTransformer</messageTransformerClassName>
+		</hostMessageConfig>
+	</hostMessageConfigList>
+	<messageRoutingConfig>
+		<messageDestinationConfigList>
+			<messageDestinationConfig hostName="EBanking" channelName="XML/HTTP" type="Primary" sessionMode="Validate"/>
+		</messageDestinationConfigList>
+	</messageRoutingConfig>
+</messageConfig>
+<!-- edited by Nikhita_k for transaction history in Mini Statement -->
+<messageConfig messageName="FilteredTransactionHistory">
+	<hostMessageConfigList>
+		<hostMessageConfig hostName="EBanking" channelName="XML/HTTP">
+			<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.FilteredTransactionHistoryTransformer</messageTransformerClassName>
+		</hostMessageConfig>
+	</hostMessageConfigList>
+	<messageRoutingConfig>
+		<messageDestinationConfigList>
+			<messageDestinationConfig hostName="EBanking" channelName="XML/HTTP" type="Primary" sessionMode="Validate"/>
+		</messageDestinationConfigList>
+	</messageRoutingConfig>
+</messageConfig>
+
+<messageConfig messageName="FilteredTransactionHistory_TC">
+	<hostMessageConfigList>
+		<hostMessageConfig hostName="EBanking" channelName="XML/HTTP">
+			<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.FilteredTransactionHistory_TCTransformer</messageTransformerClassName>
+		</hostMessageConfig>
+	</hostMessageConfigList>
+	<messageRoutingConfig>
+		<messageDestinationConfigList>
+			<messageDestinationConfig hostName="EBanking" channelName="XML/HTTP" type="Primary" sessionMode="Validate"/>
+		</messageDestinationConfigList>
+	</messageRoutingConfig>
+</messageConfig>
+<!-- Change credit limit entry-->
+				
+<!--******************************************Vineetha Vijayan :accounts,credit cards,log Off*****************************-->
+	
+	<messageConfig messageName="FetchAccountMenu">
+		<hostMessageConfigList>
+			<hostMessageConfig hostName="EBanking" channelName="STATIC">
+				<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.AccountMenuTransformer</messageTransformerClassName>
+			</hostMessageConfig>
+		</hostMessageConfigList>
+		<messageRoutingConfig>
+			<messageDestinationConfigList>
+				<messageDestinationConfig hostName="EBanking" channelName="STATIC" type="Primary" sessionMode=""/>
+			</messageDestinationConfigList>
+		</messageRoutingConfig>
+	</messageConfig>
+
+
+				<messageConfig messageName="FetchAccountList">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="EBanking"
+							channelName="STATIC">
+							<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.AccountListTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="EBanking"
+								channelName="STATIC" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+
+
+				<messageConfig messageName="OperativeAccountsDisplay">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="EBanking"
+							channelName="STATIC">
+							<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.OperativeAccountsDisplayTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="EBanking"
+								channelName="STATIC" type="Primary" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+
+				<messageConfig messageName="DepositAccountsDisplay">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="EBanking"
+							channelName="STATIC">
+							<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.DepositAccountsDisplayTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="EBanking"
+								channelName="STATIC" type="Primary" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+
+
+				<messageConfig messageName="LoanAccountsDisplay">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="EBanking"
+							channelName="STATIC">
+							<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.LoanAccountsDisplayTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="EBanking"
+								channelName="STATIC" type="Primary" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+
+
+				<messageConfig messageName="TransactionHistoryDisplay">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="EBanking"
+							channelName="STATIC">
+							<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.TransactionCritTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="EBanking"
+								channelName="STATIC" type="Primary" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+
+
+				<messageConfig messageName="TransactionHistoryDetails">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="EBanking"
+							channelName="XML/HTTP">
+							<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.TransactionHistoryTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="EBanking"
+								channelName="XML/HTTP" type="Primary" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				
+				<messageConfig messageName="DepTransactionHistoryDetails">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="EBanking"
+							channelName="XML/HTTP">
+							<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.DepositTransactionHistoryTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="EBanking"
+								channelName="XML/HTTP" type="Primary" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				
+				<messageConfig messageName="LoanTransactionHistoryDetails">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="EBanking"
+							channelName="XML/HTTP">
+							<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.LoanTransactionHistoryTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="EBanking"
+								channelName="XML/HTTP" type="Primary" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+
+
+	<messageConfig messageName="chequeBookEnquiry">
+		<hostMessageConfigList>
+			<hostMessageConfig hostName="EBanking" channelName="STATIC">
+				<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.ChequeBookEnquiryTransformer</messageTransformerClassName>
+			</hostMessageConfig>
+		</hostMessageConfigList>
+		<messageRoutingConfig>
+			<messageDestinationConfigList>
+				<messageDestinationConfig hostName="EBanking" channelName="STATIC" type="Primary" sessionMode=""/>
+			</messageDestinationConfigList>
+		</messageRoutingConfig>
+	</messageConfig>
+	
+	<messageConfig messageName="ChequeBookDetails">
+		<hostMessageConfigList>
+			<hostMessageConfig hostName="EBanking" channelName="XML/HTTP">
+				<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.ChequeBookTransformer</messageTransformerClassName>
+			</hostMessageConfig>
+		</hostMessageConfigList>
+		<messageRoutingConfig>
+			<messageDestinationConfigList>
+				<messageDestinationConfig hostName="EBanking" channelName="XML/HTTP" type="Primary" sessionMode="Validate"/>
+			</messageDestinationConfigList>
+		</messageRoutingConfig>
+	</messageConfig>
+
+	<messageConfig messageName="CHBookInquiryGetLeaf">
+		<hostMessageConfigList>
+			<hostMessageConfig hostName="EBanking" channelName="XML/HTTP">
+				<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.CHBookInquiryGetLeafTransformer</messageTransformerClassName>
+			</hostMessageConfig>
+		</hostMessageConfigList>
+		<messageRoutingConfig>
+			<messageDestinationConfigList>
+				<messageDestinationConfig hostName="EBanking" channelName="XML/HTTP" type="Primary" sessionMode="Validate"/>
+			</messageDestinationConfigList>
+		</messageRoutingConfig>
+	</messageConfig>
+
+	<messageConfig messageName="CreditCardAccounts">
+		<hostMessageConfigList>
+			<hostMessageConfig hostName="EBanking" channelName="XML/HTTP">
+				<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.CCSummaryTransformer</messageTransformerClassName>
+			</hostMessageConfig>
+		</hostMessageConfigList>
+		<messageRoutingConfig>
+			<messageDestinationConfigList>
+				<messageDestinationConfig hostName="EBanking" channelName="XML/HTTP" type="Primary" sessionMode=""/>
+			</messageDestinationConfigList>
+		</messageRoutingConfig>
+	</messageConfig>
+
+	<messageConfig messageName="CreditCardDetails">
+		<hostMessageConfigList>
+			<hostMessageConfig hostName="EBanking" channelName="XML/HTTP">
+				<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.CCDetailsTransformer</messageTransformerClassName>
+			</hostMessageConfig>
+		</hostMessageConfigList>
+		<messageRoutingConfig>
+			<messageDestinationConfigList>
+				<messageDestinationConfig hostName="EBanking" channelName="XML/HTTP" type="Primary" sessionMode=""/>
+			</messageDestinationConfigList>
+		</messageRoutingConfig>
+	</messageConfig>
+
+	
+
+	<messageConfig messageName="TxnHistoryQueryDisplay">
+		<hostMessageConfigList>
+			<hostMessageConfig hostName="EBanking" channelName="STATIC">
+				<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.CCTXNLoadTransformer</messageTransformerClassName>
+			</hostMessageConfig>
+		</hostMessageConfigList>
+		<messageRoutingConfig>
+			<messageDestinationConfigList>
+				<messageDestinationConfig hostName="EBanking" channelName="STATIC" type="Primary" sessionMode=""/>
+			</messageDestinationConfigList>
+		</messageRoutingConfig>
+	</messageConfig>
+
+	<messageConfig messageName="CreditCardTxnHistoryDetails">
+		<hostMessageConfigList>
+			<hostMessageConfig hostName="EBanking" channelName="XML/HTTP">
+				<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.CCTXNSearchTransformer</messageTransformerClassName>
+			</hostMessageConfig>
+		</hostMessageConfigList>
+		<messageRoutingConfig>
+			<messageDestinationConfigList>
+				<messageDestinationConfig hostName="EBanking" channelName="XML/HTTP" type="Primary" sessionMode="Validate"/>
+			</messageDestinationConfigList>
+		</messageRoutingConfig>
+	</messageConfig>
+	<!--************************VINEETHA_VIJAYAN end ************************************************-->
+	
+	
+				
+	<messageConfig messageName="FDOpeningPrepareMsg">
+            <hostMessageConfigList>
+                  <hostMessageConfig hostName="EBanking" channelName="STATIC">
+                        <messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.FDOpeningPrepareTransformer</messageTransformerClassName>
+                  </hostMessageConfig>
+            </hostMessageConfigList>
+            <messageRoutingConfig>
+                  <messageDestinationConfigList>
+                        <messageDestinationConfig hostName="EBanking" channelName="STATIC" type="Primary" sessionMode=""/>
+                  </messageDestinationConfigList>
+            </messageRoutingConfig>
+      	</messageConfig>
+	
+      
+					<!-- TRANSACTION MENU START -->
+				<messageConfig messageName="TransactionMenu">
+							<hostMessageConfigList>
+								<hostMessageConfig hostName="EBanking" channelName="STATIC" >								
+								<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.TransactionMenuTransformer</messageTransformerClassName>
+								</hostMessageConfig>
+								</hostMessageConfigList>
+								<messageRoutingConfig>
+								<messageDestinationConfigList>
+		<messageDestinationConfig hostName="EBanking" channelName="STATIC" type="Primary" sessionMode="Validate"/>
+								</messageDestinationConfigList>
+							</messageRoutingConfig>
+						</messageConfig>
+				<!-- TRANSACTION MENU END -->
+			   <!-- OTA LOG OFF-->
+
+	
+	<!-- Browser Based Dashboard start -->
+	
+				 <messageConfig messageName="DisplayDashboard">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="EBanking"
+							channelName="STATIC">
+							<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.Thin_DisplayDashBoardTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="EBanking"
+								channelName="STATIC" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				
+				<messageConfig messageName="DashBoard_AccTypes">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="EBanking"
+							channelName="STATIC">
+							<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.Thin_DisplayDashBoardTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="EBanking"
+								channelName="STATIC" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				
+				<messageConfig messageName="DashBoard_MainMenu">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="EBanking"
+							channelName="STATIC">
+							<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.DashBoardMainMenuTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="EBanking"
+								channelName="STATIC" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				
+					<messageConfig messageName="DashBoard_Transaction">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="EBanking"
+							channelName="STATIC">
+							<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.DashBoardTransactionTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="EBanking"
+								channelName="STATIC" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				
+				<!-- Ayesha start -->
+				
+				
+				
+				<messageConfig messageName="LoadFDRenewalMsg">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="EBanking" channelName="STATIC">
+							<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.FDRLoadTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="EBanking" channelName="STATIC" type="Primary"/>
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+	  
+	<!-- UI ends -->
+	<!-- Rich Client Dashboard -->
+	<messageConfig messageName="AccDisplay">
+		<hostMessageConfigList>
+			<hostMessageConfig hostName="EBanking" channelName="STATIC">
+				<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.DBAccountsDisplayTransformer</messageTransformerClassName>
+			</hostMessageConfig>
+		</hostMessageConfigList>
+		<messageRoutingConfig>
+			<messageDestinationConfigList>
+				<messageDestinationConfig hostName="EBanking" channelName="STATIC" type="Primary" sessionMode=""/>
+			</messageDestinationConfigList>
+		</messageRoutingConfig>
+		</messageConfig>	
+		
+		<messageConfig messageName="AccTypes">
+		<hostMessageConfigList>
+			<hostMessageConfig hostName="EBanking" channelName="STATIC">
+				<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.DBAccountTypesDisplayTransformer</messageTransformerClassName>
+			</hostMessageConfig>
+		</hostMessageConfigList>
+		<messageRoutingConfig>
+			<messageDestinationConfigList>
+				<messageDestinationConfig hostName="EBanking" channelName="STATIC" type="Primary" sessionMode=""/>
+			</messageDestinationConfigList>
+		</messageRoutingConfig>
+		</messageConfig>	
+							
+				
+				<!-- Rich Client dashhboard -->
+				<messageConfig messageName="OperativeAccountsDetails">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="EBanking"
+							channelName="XML/HTTP">
+							<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.ViewAcctBalanceTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="EBanking"
+								channelName="XML/HTTP" type="Primary" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				
+				<messageConfig messageName="DepositAccountsDetails">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="EBanking"
+							channelName="XML/HTTP">
+							<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.ViewDepositAcctBalanceTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="EBanking"
+								channelName="XML/HTTP" type="Primary" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				
+				<messageConfig messageName="LoanAccountsDetails">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="EBanking"
+							channelName="XML/HTTP">
+							<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.ViewLoanAcctBalanceTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="EBanking"
+								channelName="XML/HTTP" type="Primary" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				
+				<messageConfig messageName="OperativeMiniAccountsDisplay">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="EBanking"
+							channelName="STATIC">
+							<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.OperativeMiniAccountsDisplayTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="EBanking"
+								channelName="STATIC" type="Primary" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+
+	<!-- Sand codes start-->
+
+	<!-- XFR and PMT AccountListings Start -->
+
+	<messageConfig messageName="XfrAccountsListing">
+		<hostMessageConfigList>
+			<hostMessageConfig hostName="EBanking" channelName="XML/HTTP">
+				<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.XfrAccountListingTransformer</messageTransformerClassName>
+			</hostMessageConfig>
+		</hostMessageConfigList>
+		<messageRoutingConfig>
+			<messageDestinationConfigList>
+				<messageDestinationConfig hostName="EBanking" channelName="XML/HTTP" type="Primary" sessionMode=""/>
+			</messageDestinationConfigList>
+		</messageRoutingConfig>
+	</messageConfig>
+
+	<messageConfig messageName="PmtAccountsListing">
+		<hostMessageConfigList>
+			<hostMessageConfig hostName="EBanking" channelName="XML/HTTP">
+				<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.PmtAccountListingTransformer</messageTransformerClassName>
+			</hostMessageConfig>
+		</hostMessageConfigList>
+		<messageRoutingConfig>
+			<messageDestinationConfigList>
+				<messageDestinationConfig hostName="EBanking" channelName="XML/HTTP" type="Primary" sessionMode=""/>
+			</messageDestinationConfigList>
+		</messageRoutingConfig>
+	</messageConfig>
+
+
+	<!-- XFR and PMT AccountListings End -->
+
+	<!-- Exchange Rate Self Start -->
+
+	<messageConfig messageName="ExchangeRateSelf">
+		<hostMessageConfigList>
+			<hostMessageConfig hostName="EBanking" channelName="XML/HTTP">
+				<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.SelfExchangeRateTransformer</messageTransformerClassName>
+			</hostMessageConfig>
+		</hostMessageConfigList>
+		<messageRoutingConfig>
+			<messageDestinationConfigList>
+				<messageDestinationConfig hostName="EBanking" channelName="XML/HTTP" type="Primary" sessionMode=""/>
+			</messageDestinationConfigList>
+		</messageRoutingConfig>
+	</messageConfig>
+
+	<!-- Exchange Rate Self End -->
+
+	<!-- AccountListing start -->
+
+	<messageConfig messageName="AccountsListing">
+		<hostMessageConfigList>
+			<hostMessageConfig hostName="EBanking" channelName="XML/HTTP">
+				<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.AccountListingTransformer</messageTransformerClassName>
+			</hostMessageConfig>
+		</hostMessageConfigList>
+		<messageRoutingConfig>
+			<messageDestinationConfigList>
+				<messageDestinationConfig hostName="EBanking" channelName="XML/HTTP" type="Primary" sessionMode=""/>
+			</messageDestinationConfigList>
+		</messageRoutingConfig>
+	</messageConfig>
+	<!-- AccountListing end -->
+
+	<!--  PAGE FOR initiate self funds transfer START  -->
+	<messageConfig messageName="InitiateSelfFundsTranfer">
+		<hostMessageConfigList>
+			<hostMessageConfig hostName="EBanking" channelName="STATIC">
+				<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.InitiateSelfFundsTransferTransformer</messageTransformerClassName>
+			</hostMessageConfig>
+		</hostMessageConfigList>
+		<messageRoutingConfig>
+			<messageDestinationConfigList>
+				<messageDestinationConfig hostName="EBanking" channelName="STATIC" type="Primary" />
+			</messageDestinationConfigList>
+		</messageRoutingConfig>
+	</messageConfig>
+
+	<!-- PAGE FOR initiate self funds transfer END-->
+
+	<!--  PAGE FOR submit initiate self funds transfer START  -->
+	<messageConfig messageName="SubmitSelfFundsTranfer">
+		<hostMessageConfigList>
+			<hostMessageConfig hostName="EBanking" channelName="XML/HTTP">
+				<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.SuccessSelfFundsTransferTransformer</messageTransformerClassName>
+			</hostMessageConfig>
+		</hostMessageConfigList>
+		<messageRoutingConfig>
+			<messageDestinationConfigList>
+				<messageDestinationConfig hostName="EBanking" channelName="XML/HTTP" type="Primary" />
+			</messageDestinationConfigList>
+		</messageRoutingConfig>
+	</messageConfig>
+
+	<!-- PAGE FOR submit initiate self funds transfer END-->
+
+
+	<!--  PAGE FOR initiate schedule self funds transfer START  -->
+	<messageConfig messageName="InitiateScheduleSelfFundsTranfer">
+		<hostMessageConfigList>
+			<hostMessageConfig hostName="EBanking" channelName="STATIC">
+				<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.InitiateFundsTransferTransformer</messageTransformerClassName>
+			</hostMessageConfig>
+		</hostMessageConfigList>
+		<messageRoutingConfig>
+			<messageDestinationConfigList>
+				<messageDestinationConfig hostName="EBanking" channelName="STATIC" type="Primary" />
+			</messageDestinationConfigList>
+		</messageRoutingConfig>
+	</messageConfig>
+
+	<!-- PAGE FOR initiate schedule self funds transfer END-->
+
+	<!-- Success Scheduling Transaction Start -->
+
+	<messageConfig messageName="SubmitScheduleFundsTranfer">
+		<hostMessageConfigList>
+			<hostMessageConfig hostName="EBanking" channelName="XML/HTTP">
+				<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.SubmitSelfFundsTransferTransformer</messageTransformerClassName>
+			</hostMessageConfig>
+		</hostMessageConfigList>
+		<messageRoutingConfig>
+			<messageDestinationConfigList>
+				<messageDestinationConfig hostName="EBanking" channelName="XML/HTTP" type="Primary" sessionMode=""/>
+			</messageDestinationConfigList>
+		</messageRoutingConfig>
+	</messageConfig>
+
+	<!-- Success Scheduling Transaction End -->
+
+	<!-- Initiate Recurring Transfer Start  -->
+
+	<messageConfig messageName="RecurringTxn">
+		<hostMessageConfigList>
+			<hostMessageConfig hostName="EBanking" channelName="STATIC">
+				<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.InitiateRecSelfFundsTranferTransformer</messageTransformerClassName>
+			</hostMessageConfig>
+		</hostMessageConfigList>
+		<messageRoutingConfig>
+			<messageDestinationConfigList>
+				<messageDestinationConfig hostName="EBanking" channelName="STATIC" type="Primary" sessionMode=""/>
+			</messageDestinationConfigList>
+		</messageRoutingConfig>
+	</messageConfig>
+
+	<!-- Initiate Recurring Transfer End  -->
+
+	<!--  PAGE FOR initiate third party funds transfer START  -->
+	<messageConfig messageName="InitiateTPFundsTranfer">
+		<hostMessageConfigList>
+			<hostMessageConfig hostName="EBanking" channelName="XML/HTTP">
+				<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.ThirdPartyTransferTransformer</messageTransformerClassName>
+			</hostMessageConfig>
+		</hostMessageConfigList>
+		<messageRoutingConfig>
+			<messageDestinationConfigList>
+				<messageDestinationConfig hostName="EBanking" channelName="XML/HTTP" type="Primary" />
+			</messageDestinationConfigList>
+		</messageRoutingConfig>
+	</messageConfig>
+	<messageConfig messageName="SearchBeneficiary">
+		<hostMessageConfigList>
+			<hostMessageConfig hostName="EBanking" channelName="STATIC">
+				<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.SearchBenificiaryTransformer</messageTransformerClassName>
+			</hostMessageConfig>
+		</hostMessageConfigList>
+		<messageRoutingConfig>
+			<messageDestinationConfigList>
+				<messageDestinationConfig hostName="EBanking" channelName="STATIC" type="Primary" />
+			</messageDestinationConfigList>
+		</messageRoutingConfig>
+	</messageConfig>
+
+	<!-- PAGE FOR initiate third party funds transfer END-->
+
+	<!--  PAGE FOR continue third party funds transfer START  -->
+	<messageConfig messageName="ContinueTPFundsTranfer">
+		<hostMessageConfigList>
+			<hostMessageConfig hostName="EBanking" channelName="STATIC">
+				<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.InitiateThirdPartyTransferTransformer</messageTransformerClassName>
+			</hostMessageConfig>
+		</hostMessageConfigList>
+		<messageRoutingConfig>
+			<messageDestinationConfigList>
+				<messageDestinationConfig hostName="EBanking" channelName="STATIC" type="Primary" />
+			</messageDestinationConfigList>
+		</messageRoutingConfig>
+	</messageConfig>
+
+	<!-- PAGE FOR continue third party funds transfer END-->
+
+	<!--  PAGE FOR submit third party funds transfer START  -->
+	<messageConfig messageName="SubmitTPFundsTranfer">
+		<hostMessageConfigList>
+			<hostMessageConfig hostName="EBanking" channelName="XML/HTTP">
+				<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.SuccessThirdPartyTransferTransformer</messageTransformerClassName>
+			</hostMessageConfig>
+		</hostMessageConfigList>
+		<messageRoutingConfig>
+			<messageDestinationConfigList>
+				<messageDestinationConfig hostName="EBanking" channelName="XML/HTTP" type="Primary" />
+			</messageDestinationConfigList>
+		</messageRoutingConfig>
+	</messageConfig>
+
+	<!-- PAGE FOR submit third party funds transfer END-->
+
+	<!-- Initiate sch Third Party Transfer Start -->
+
+	<messageConfig messageName="InitiateScheduleTPFundsTranfer">
+		<hostMessageConfigList>
+			<hostMessageConfig hostName="EBanking" channelName="XML/HTTP">
+				<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.ListThirdPartyTransferTransformer</messageTransformerClassName>
+			</hostMessageConfig>
+		</hostMessageConfigList>
+		<messageRoutingConfig>
+			<messageDestinationConfigList>
+				<messageDestinationConfig hostName="EBanking" channelName="XML/HTTP" type="Primary" sessionMode=""/>
+			</messageDestinationConfigList>
+		</messageRoutingConfig>
+	</messageConfig>
+
+	<!-- Initiate sch Third Party Transfer End -->
+
+	<!-- Initiate Third Party Transfer continue Start  -->
+
+	<messageConfig messageName="InputInitiateTPFundsTranfer">
+		<hostMessageConfigList>
+			<hostMessageConfig hostName="EBanking" channelName="STATIC">
+				<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.InitiateScheduleThirdPartyTransferTransformer</messageTransformerClassName>
+			</hostMessageConfig>
+		</hostMessageConfigList>
+		<messageRoutingConfig>
+			<messageDestinationConfigList>
+				<messageDestinationConfig hostName="EBanking" channelName="STATIC" type="Primary" sessionMode=""/>
+			</messageDestinationConfigList>
+		</messageRoutingConfig>
+	</messageConfig>
+	
+	<messageConfig messageName="SearchBeneficiaryList">
+		<hostMessageConfigList>
+			<hostMessageConfig hostName="EBanking" channelName="STATIC">
+				<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.SearchBenfTransformer</messageTransformerClassName>
+			</hostMessageConfig>
+		</hostMessageConfigList>
+		<messageRoutingConfig>
+			<messageDestinationConfigList>
+				<messageDestinationConfig hostName="EBanking" channelName="STATIC" type="Primary" />
+			</messageDestinationConfigList>
+		</messageRoutingConfig>
+	</messageConfig>
+
+	<!-- Initiate Third Party Transfer continue End  -->
+
+	<!-- Success TP Scheduling Transaction Start -->
+
+	<messageConfig messageName="SubmitTPScheduleFundsTranfer">
+		<hostMessageConfigList>
+			<hostMessageConfig hostName="EBanking" channelName="XML/HTTP">
+				<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.SubmitThirdPartyTransferTransformer</messageTransformerClassName>
+			</hostMessageConfig>
+		</hostMessageConfigList>
+		<messageRoutingConfig>
+			<messageDestinationConfigList>
+				<messageDestinationConfig hostName="EBanking" channelName="XML/HTTP" type="Primary" sessionMode=""/>
+			</messageDestinationConfigList>
+		</messageRoutingConfig>
+	</messageConfig>
+
+	<!-- Success TP Scheduling Transaction End -->
+
+	<!-- Initiate TP Recurring Transfer Start  -->
+
+	<messageConfig messageName="ThirdPartyRecurringTxn">
+		<hostMessageConfigList>
+			<hostMessageConfig hostName="EBanking" channelName="STATIC">
+				<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.InitiateRecTPTranferTransformer</messageTransformerClassName>
+			</hostMessageConfig>
+		</hostMessageConfigList>
+		<messageRoutingConfig>
+			<messageDestinationConfigList>
+				<messageDestinationConfig hostName="EBanking" channelName="STATIC" type="Primary" sessionMode=""/>
+			</messageDestinationConfigList>
+		</messageRoutingConfig>
+	</messageConfig>
+
+	<!-- Initiate TP Recurring Transfer End  -->
+
+
+
+
+
+
+	<!-- IMPS start-->
+	<messageConfig messageName="IMPSMenu">
+		<hostMessageConfigList>
+			<hostMessageConfig hostName="EBanking"	channelName="STATIC">
+				<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.IMPSMenuTransformer</messageTransformerClassName>
+			</hostMessageConfig>
+		</hostMessageConfigList>
+		<messageRoutingConfig>
+			<messageDestinationConfigList>
+				<messageDestinationConfig hostName="EBanking" channelName="STATIC" type="Primary" sessionMode="" />
+			</messageDestinationConfigList>
+		</messageRoutingConfig>
+	</messageConfig>
+
+
+	<messageConfig messageName="IMPSReg">
+		<hostMessageConfigList>
+			<hostMessageConfig hostName="EBanking"	channelName="STATIC">
+				<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.IMPSRegTransformer</messageTransformerClassName>
+			</hostMessageConfig>
+		</hostMessageConfigList>
+		<messageRoutingConfig>
+			<messageDestinationConfigList>
+				<messageDestinationConfig hostName="EBanking" channelName="STATIC" type="Primary" sessionMode="" />
+			</messageDestinationConfigList>
+		</messageRoutingConfig>
+	</messageConfig>
+
+
+	<messageConfig messageName="IMPSRegRq">
+		<hostMessageConfigList>
+			<hostMessageConfig hostName="EBanking"	channelName="STATIC">
+				<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.IMPSRegRqTransformer</messageTransformerClassName>
+			</hostMessageConfig>
+		</hostMessageConfigList>
+		<messageRoutingConfig>
+			<messageDestinationConfigList>
+				<messageDestinationConfig hostName="EBanking"	channelName="STATIC" type="Primary" sessionMode="" />
+			</messageDestinationConfigList>
+		</messageRoutingConfig>
+	</messageConfig>
+
+	<messageConfig messageName="IMPSView">
+		<hostMessageConfigList>
+			<hostMessageConfig hostName="EBanking"	channelName="STATIC">
+				<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.IMPSViewTransformer</messageTransformerClassName>
+			</hostMessageConfig>
+		</hostMessageConfigList>
+		<messageRoutingConfig>
+			<messageDestinationConfigList>
+				<messageDestinationConfig hostName="EBanking" channelName="STATIC" type="Primary" sessionMode="" />
+			</messageDestinationConfigList>
+		</messageRoutingConfig>
+	</messageConfig>
+
+
+	<messageConfig messageName="IMPSViewRq">
+		<hostMessageConfigList>
+			<hostMessageConfig hostName="EBanking" channelName="STATIC">
+				<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.IMPSViewRqTransformer</messageTransformerClassName>
+			</hostMessageConfig>
+		</hostMessageConfigList>
+		<messageRoutingConfig>
+			<messageDestinationConfigList>
+				<messageDestinationConfig hostName="EBanking"	channelName="STATIC" type="Primary" sessionMode="" />
+			</messageDestinationConfigList>
+		</messageRoutingConfig>
+	</messageConfig>
+
+
+	<messageConfig messageName="IMPSTransfer">
+		<hostMessageConfigList>
+			<hostMessageConfig hostName="EBanking"	channelName="STATIC">
+				<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.IMPSTransformer</messageTransformerClassName>
+			</hostMessageConfig>
+		</hostMessageConfigList>
+		<messageRoutingConfig>
+			<messageDestinationConfigList>
+				<messageDestinationConfig hostName="EBanking" channelName="STATIC" type="Primary" sessionMode="" />
+			</messageDestinationConfigList>
+		</messageRoutingConfig>
+	</messageConfig>
+
+	<messageConfig messageName="DO_IMPSTransfer">
+		<hostMessageConfigList>
+			<hostMessageConfig hostName="EBanking"	channelName="STATIC">
+				<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.IMPSTranTransformer</messageTransformerClassName>
+			</hostMessageConfig>
+		</hostMessageConfigList>
+		<messageRoutingConfig>
+			<messageDestinationConfigList>
+				<messageDestinationConfig hostName="EBanking" channelName="STATIC" type="Primary" sessionMode="" />
+			</messageDestinationConfigList>
+		</messageRoutingConfig>
+	</messageConfig>
+
+	<!-- IMPS end -->
+
+	<!---View Scheduled Transactions start-->
+
+	<messageConfig messageName="SelectTxnType">
+		<hostMessageConfigList>
+			<hostMessageConfig hostName="EBanking" channelName="STATIC">
+				<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.SelectTxnTypeTransformer</messageTransformerClassName>
+			</hostMessageConfig>
+		</hostMessageConfigList>
+		<messageRoutingConfig>
+			<messageDestinationConfigList>
+				<messageDestinationConfig hostName="EBanking" channelName="STATIC" type="Primary" sessionMode=""/>
+			</messageDestinationConfigList>
+		</messageRoutingConfig>
+	</messageConfig>
+
+
+	<messageConfig messageName="ViewScheduledTxn">
+		<hostMessageConfigList>
+			<hostMessageConfig hostName="EBanking" channelName="STATIC">
+				<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.ViewScheduledTxnTransformer</messageTransformerClassName>
+			</hostMessageConfig>
+		</hostMessageConfigList>
+		<messageRoutingConfig>
+			<messageDestinationConfigList>
+				<messageDestinationConfig hostName="EBanking" channelName="STATIC" type="Primary" sessionMode=""/>
+			</messageDestinationConfigList>
+		</messageRoutingConfig>
+	</messageConfig>
+
+	<messageConfig messageName="ListedScheduledTxn">
+		<hostMessageConfigList>
+			<hostMessageConfig hostName="EBanking" channelName="XML/HTTP">
+				<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.ScheduledTxnListTransformer</messageTransformerClassName>
+			</hostMessageConfig>
+		</hostMessageConfigList>
+		<messageRoutingConfig>
+			<messageDestinationConfigList>
+				<messageDestinationConfig hostName="EBanking" channelName="XML/HTTP" type="Primary" sessionMode=""/>
+			</messageDestinationConfigList>
+		</messageRoutingConfig>
+	</messageConfig>
+
+	<messageConfig messageName="DetailedScheduledTxn">
+		<hostMessageConfigList>
+			<hostMessageConfig hostName="EBanking" channelName="STATIC">
+				<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.ViewDetailedScheduledTxnTransformer</messageTransformerClassName>
+			</hostMessageConfig>
+		</hostMessageConfigList>
+		<messageRoutingConfig>
+			<messageDestinationConfigList>
+				<messageDestinationConfig hostName="EBanking" channelName="STATIC" type="Primary" sessionMode=""/>
+			</messageDestinationConfigList>
+		</messageRoutingConfig>
+	</messageConfig>
+
+	<messageConfig messageName="ModifysSelfScheduledTxn">
+		<hostMessageConfigList>
+			<hostMessageConfig hostName="EBanking" channelName="STATIC">
+				<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.ModifySelfScheduledTxnTransformer</messageTransformerClassName>
+			</hostMessageConfig>
+		</hostMessageConfigList>
+		<messageRoutingConfig>
+			<messageDestinationConfigList>
+				<messageDestinationConfig hostName="EBanking" channelName="STATIC" type="Primary" sessionMode=""/>
+			</messageDestinationConfigList>
+		</messageRoutingConfig>
+	</messageConfig>
+
+	<messageConfig messageName="SubmitModifySelfScheduledTxn">
+		<hostMessageConfigList>
+			<hostMessageConfig hostName="EBanking" channelName="XML/HTTP">
+				<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.SubmitModifySelfSchTxnTransformer</messageTransformerClassName>
+			</hostMessageConfig>
+		</hostMessageConfigList>
+		<messageRoutingConfig>
+			<messageDestinationConfigList>
+				<messageDestinationConfig hostName="EBanking" channelName="XML/HTTP" type="Primary" sessionMode=""/>
+			</messageDestinationConfigList>
+		</messageRoutingConfig>
+	</messageConfig>
+
+	<messageConfig messageName="SubmitModifyTPScheduledTxn">
+		<hostMessageConfigList>
+			<hostMessageConfig hostName="EBanking" channelName="XML/HTTP">
+				<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.SubmitModifyTPSchTxnTransformer</messageTransformerClassName>
+			</hostMessageConfig>
+		</hostMessageConfigList>
+		<messageRoutingConfig>
+			<messageDestinationConfigList>
+				<messageDestinationConfig hostName="EBanking" channelName="XML/HTTP" type="Primary" sessionMode=""/>
+			</messageDestinationConfigList>
+		</messageRoutingConfig>
+	</messageConfig>
+
+	<!---View Scheduled Transactions ends-->
+
+	<!-- Sand Code Ends -->
+			
+			<!-- Ayesha -->
+			
+			<messageConfig messageName="CreditLimitRequest">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="EBanking"
+							channelName="XML/HTTP">
+							<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.CCLLoadTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="EBanking"
+								channelName="XML/HTTP" type="Primary" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				
+				<messageConfig messageName="CreditLimitRequestSubmit">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="EBanking" channelName="XML/HTTP">
+							<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.CCLSubmitTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="EBanking"
+								channelName="XML/HTTP" type="Primary" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+
+<messageConfig messageName="LostCardRequest">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="EBanking"
+							channelName="XML/HTTP">
+							<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.LCRLoadTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="EBanking"
+								channelName="XML/HTTP" type="Primary" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+
+
+<messageConfig messageName="LostCardRequestSubmit">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="EBanking"
+							channelName="XML/HTTP">
+							<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.LCRSubmitTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="EBanking"
+								channelName="XML/HTTP" type="Primary" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+
+<!-- LoanAccountOpening entry-->
+
+				<messageConfig messageName="LoanAccountOpeningReq">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="EBanking"
+							channelName="STATIC">
+							<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.LORLoadTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="EBanking"
+								channelName="STATIC" type="Primary" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+
+<messageConfig messageName="CarLoanRequest">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="EBanking"
+							channelName="STUB">
+							<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.LORRequestTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="EBanking"
+								channelName="STUB" type="Primary" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+
+<messageConfig messageName="CarLoanRequestSubmit">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="EBanking"
+							channelName="STATIC">
+							<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.LORSubNxtTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="EBanking"
+								channelName="STATIC" type="Primary" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+
+<messageConfig messageName="TransactionSupportMenu"> 
+	<hostMessageConfigList>
+		<hostMessageConfig hostName="EBanking" channelName="STATIC" >							
+			<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.TransactionSupportMenuTransformer</messageTransformerClassName>
+		</hostMessageConfig>
+		</hostMessageConfigList>
+		<messageRoutingConfig>
+		<messageDestinationConfigList>
+			<messageDestinationConfig hostName="EBanking" channelName="STATIC" type="Primary" sessionMode="Validate"/>
+		</messageDestinationConfigList>
+	</messageRoutingConfig>
+</messageConfig>
+
+
+<messageConfig messageName="LogOutConfirm">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="EBanking" channelName="STATIC">
+							<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.LogOutConfirmTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="EBanking" channelName="STATIC" type="Primary" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+
+	<messageConfig messageName="LogOut">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="EBanking" channelName="XML/HTTP">
+							<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.LogOutTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="EBanking" channelName="XML/HTTP" type="Primary" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+
+<messageConfig messageName="NewAtmPinDisplay">
+  					<hostMessageConfigList>
+   						<hostMessageConfig hostName="EBanking" channelName="STATIC">
+   					 <messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.NewATMPinDisplayTransformer</messageTransformerClassName>
+  				 </hostMessageConfig>
+ 					 </hostMessageConfigList>
+  					<messageRoutingConfig>
+   					<messageDestinationConfigList>
+   					 <messageDestinationConfig hostName="EBanking" channelName="STATIC" type="Primary" sessionMode=""/>
+  					 </messageDestinationConfigList>
+  			</messageRoutingConfig>
+ 			</messageConfig>
+
+	<messageConfig messageName="NewAtmPinSubmit">
+  <hostMessageConfigList>
+   <hostMessageConfig hostName="EBanking" channelName="STUB">
+    <messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.NewATMPinSubmitTransformer</messageTransformerClassName>
+   </hostMessageConfig>
+  </hostMessageConfigList>
+  <messageRoutingConfig>
+   <messageDestinationConfigList>
+    <messageDestinationConfig hostName="EBanking" channelName="STUB" type="Primary" sessionMode=""/>
+   </messageDestinationConfigList>
+  </messageRoutingConfig>
+ </messageConfig>
+
+<messageConfig messageName="ChequeBookReqPrepareMsg">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="EBanking"
+							channelName="STATIC">
+							<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.CHKLoadTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="EBanking"
+								channelName="STATIC" type="Primary" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				
+				<messageConfig messageName="ChequeBookReqSubmitMsg">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="EBanking"
+							channelName="XML/HTTP">
+							<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.CHKSubmitTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="EBanking"
+								channelName="XML/HTTP" type="Primary" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				
+	
+	<messageConfig messageName="OpenOperativeAcPrepareMsg">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="EBanking"
+							channelName="STATIC">
+							<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.ACOLoadTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="EBanking"
+								channelName="STATIC" type="Primary" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				
+	<messageConfig messageName="OpenOperativeAcSubmitMsg">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="EBanking"
+							channelName="XML/HTTP">
+							<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.ACOSubmitTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="EBanking"
+								channelName="XML/HTTP" type="Primary" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				
+	
+	<messageConfig messageName="FDOpeningPrepareNextMsg">
+            <hostMessageConfigList>
+                  <hostMessageConfig hostName="EBanking" channelName="STATIC">
+                        <messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.FDOpeningPrepareNextTransformer</messageTransformerClassName>
+                  </hostMessageConfig>
+            </hostMessageConfigList>
+            <messageRoutingConfig>
+                  <messageDestinationConfigList>
+                        <messageDestinationConfig hostName="EBanking" channelName="STATIC" type="Primary" sessionMode=""/>
+                  </messageDestinationConfigList>
+            </messageRoutingConfig>
+      </messageConfig>
+      <messageConfig messageName="FDOpeningSubmitMsg">
+            <hostMessageConfigList>
+                  <hostMessageConfig hostName="EBanking" channelName="XML/HTTP">
+                        <messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.FDOpeningSubmitTransformer</messageTransformerClassName>
+                  </hostMessageConfig>
+            </hostMessageConfigList>
+            <messageRoutingConfig>
+                  <messageDestinationConfigList>
+                        <messageDestinationConfig hostName="EBanking" channelName="XML/HTTP" type="Primary" sessionMode=""/>
+                  </messageDestinationConfigList>
+            </messageRoutingConfig>
+      </messageConfig>
+
+
+<messageConfig messageName="ListServiceRequests">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="EBanking"
+							channelName="STATIC">
+							<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.GetRequestsTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="EBanking"
+								channelName="STATIC" type="Primary" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				
+				<messageConfig messageName="LoanSubmit">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="EBanking"
+							channelName="XML/HTTP">
+							<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.LORSubmitTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="EBanking"
+								channelName="XML/HTTP" type="Primary" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+			
+				
+				<messageConfig messageName="StopCheque">
+            <hostMessageConfigList>
+                  <hostMessageConfig hostName="EBanking" channelName="STATIC">
+                        <messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.StopChequeTransformer</messageTransformerClassName>
+                  </hostMessageConfig>
+            </hostMessageConfigList>
+            <messageRoutingConfig>
+                  <messageDestinationConfigList>
+                        <messageDestinationConfig hostName="EBanking" channelName="STATIC" type="Primary" sessionMode=""/>
+                  </messageDestinationConfigList>
+            </messageRoutingConfig>
+      </messageConfig>
+
+      <messageConfig messageName="ResponseStopCheque">
+            <hostMessageConfigList>
+                  <hostMessageConfig hostName="EBanking" channelName="XML/HTTP">
+                        <messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.ResponseStopChequeTransformer</messageTransformerClassName>
+                  </hostMessageConfig>
+            </hostMessageConfigList>
+            <messageRoutingConfig>
+                  <messageDestinationConfigList>
+                        <messageDestinationConfig hostName="EBanking" channelName="XML/HTTP" type="Primary" sessionMode="Validate"/>
+                  </messageDestinationConfigList>
+            </messageRoutingConfig>
+      </messageConfig>
+      
+      <messageConfig messageName="SubmitOfflineFDRenewalMsg">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="EBanking" channelName="STUB">
+							<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.FDRSubmitTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="EBanking" channelName="STUB" type="Primary"/>
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+	
+	<messageConfig messageName="StatusOfServiceRequest">
+            <hostMessageConfigList>
+                  <hostMessageConfig hostName="EBanking" channelName="STATIC">
+                        <messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.StatusOfServiceRequestTransformer</messageTransformerClassName>
+                  </hostMessageConfig>
+            </hostMessageConfigList>
+            <messageRoutingConfig>
+                  <messageDestinationConfigList>
+                        <messageDestinationConfig hostName="EBanking" channelName="STATIC" type="Primary" sessionMode=""/>
+                  </messageDestinationConfigList>
+            </messageRoutingConfig>
+      </messageConfig>
+
+      <messageConfig messageName="ResponseStatusOfServiceRequest">
+            <hostMessageConfigList>
+                  <hostMessageConfig hostName="EBanking" channelName="XML/HTTP">
+                        <messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.ResponseStatusOfServiceRequestTransformer</messageTransformerClassName>
+                  </hostMessageConfig>
+            </hostMessageConfigList>
+            <messageRoutingConfig>
+                  <messageDestinationConfigList>
+                        <messageDestinationConfig hostName="EBanking" channelName="XML/HTTP" type="Primary" sessionMode="Validate"/>
+                  </messageDestinationConfigList>
+            </messageRoutingConfig>
+      </messageConfig>
+      
+       <messageConfig messageName="SubmitSRS">
+            <hostMessageConfigList>
+                  <hostMessageConfig hostName="EBanking" channelName="STATIC">
+                        <messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.SRSTransformer</messageTransformerClassName>
+                  </hostMessageConfig>
+            </hostMessageConfigList>
+            <messageRoutingConfig>
+                  <messageDestinationConfigList>
+                        <messageDestinationConfig hostName="EBanking" channelName="STATIC" type="Primary" sessionMode="Validate"/>
+                  </messageDestinationConfigList>
+            </messageRoutingConfig>
+      </messageConfig>
+      
+      <messageConfig messageName="TransactionModeFetch">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="EBanking" channelName="XML/HTTP">							
+							<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.TransactionModeFetchTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="EBanking" channelName="XML/HTTP" type="Primary" />
+							</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				
+				<messageConfig messageName="TxnAuthDisplay">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="EBanking" channelName="STATIC">							
+							<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.TxnAuthDisplayTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="EBanking" channelName="STATIC" type="Primary" />
+							</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				
+				<messageConfig messageName="TxnAuthorization">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="EBanking" channelName="XML/HTTP">							
+							<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.TxnAuthorizationTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+		<messageDestinationConfig hostName="EBanking" channelName="XML/HTTP" type="Primary" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				
+				<messageConfig messageName="ViewRecTxn">
+		<hostMessageConfigList>
+			<hostMessageConfig hostName="EBanking" channelName="STATIC">
+				<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.ViewRecTxnTransformer</messageTransformerClassName>
+			</hostMessageConfig>
+		</hostMessageConfigList>
+		<messageRoutingConfig>
+			<messageDestinationConfigList>
+				<messageDestinationConfig hostName="EBanking" channelName="STATIC" type="Primary" sessionMode=""/>
+			</messageDestinationConfigList>
+		</messageRoutingConfig>
+		</messageConfig>
+		
+		<!-- View Rec Txns Cont End-->
+		
+		<messageConfig messageName="ViewRecTxnCont">
+		<hostMessageConfigList>
+			<hostMessageConfig hostName="EBanking" channelName="STATIC">
+				<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.ViewRecTxnContTransformer</messageTransformerClassName>
+			</hostMessageConfig>
+		</hostMessageConfigList>
+		<messageRoutingConfig>
+			<messageDestinationConfigList>
+				<messageDestinationConfig hostName="EBanking" channelName="STATIC" type="Primary" sessionMode=""/>
+			</messageDestinationConfigList>
+		</messageRoutingConfig>
+		</messageConfig>
+		<!-- View Rec Txns Cont End-->
+		
+		<!-- View Rec Txns list Start-->
+		<messageConfig messageName="ViewRecTxnList">
+		<hostMessageConfigList>
+			<hostMessageConfig hostName="EBanking" channelName="XML/HTTP">
+				<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.ViewRecTxnListTransformer</messageTransformerClassName>
+			</hostMessageConfig>
+		</hostMessageConfigList>
+		<messageRoutingConfig>
+			<messageDestinationConfigList>
+				<messageDestinationConfig hostName="EBanking" channelName="XML/HTTP" type="Primary" sessionMode=""/>
+			</messageDestinationConfigList>
+		</messageRoutingConfig>
+		</messageConfig>
+	<!-- View Rec Txns list End-->
+	
+	<!-- View Rec Txns Det Start-->
+	<messageConfig messageName="ViewRecTxnDet">
+		<hostMessageConfigList>
+			<hostMessageConfig hostName="EBanking" channelName="XML/HTTP">
+				<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.ViewRecTxnDetTransformer</messageTransformerClassName>
+			</hostMessageConfig>
+		</hostMessageConfigList>
+		<messageRoutingConfig>
+			<messageDestinationConfigList>
+				<messageDestinationConfig hostName="EBanking" channelName="XML/HTTP" type="Primary" sessionMode=""/>
+			</messageDestinationConfigList>
+		</messageRoutingConfig>
+		</messageConfig>
+	<!-- View Rec Txns Det End-->
+	
+	
+      
+      
+      <!-- Modify Rec Txns Start-->
+	<messageConfig messageName="ModifySelfRecTxn">
+		<hostMessageConfigList>
+			<hostMessageConfig hostName="EBanking" channelName="XML/HTTP">
+				<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.ModifySelfRecTxnTransformer</messageTransformerClassName>
+			</hostMessageConfig>
+		</hostMessageConfigList>
+		<messageRoutingConfig>
+			<messageDestinationConfigList>
+				<messageDestinationConfig hostName="EBanking" channelName="XML/HTTP" type="Primary" sessionMode=""/>
+			</messageDestinationConfigList>
+		</messageRoutingConfig>
+		</messageConfig>
+	<!-- Modify Rec Txns End-->
+	
+	<!-- Modify Rec Txns Start-->
+	<messageConfig messageName="ModifyTPRecTxn">
+		<hostMessageConfigList>
+			<hostMessageConfig hostName="EBanking" channelName="XML/HTTP">
+				<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.ModifyTPRecTxnTransformer</messageTransformerClassName>
+			</hostMessageConfig>
+		</hostMessageConfigList>
+		<messageRoutingConfig>
+			<messageDestinationConfigList>
+				<messageDestinationConfig hostName="EBanking" channelName="XML/HTTP" type="Primary" sessionMode=""/>
+			</messageDestinationConfigList>
+		</messageRoutingConfig>
+		</messageConfig>
+	<!-- Modify Rec Txns End-->
+	
+	<!-- Modify Rec Txns Third Party list Start-->
+	<messageConfig messageName="ThirdPartyList">
+		<hostMessageConfigList>
+			<hostMessageConfig hostName="EBanking" channelName="XML/HTTP">
+				<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.ThirdPartyListTransformer</messageTransformerClassName>
+			</hostMessageConfig>
+		</hostMessageConfigList>
+		<messageRoutingConfig>
+			<messageDestinationConfigList>
+				<messageDestinationConfig hostName="EBanking" channelName="XML/HTTP" type="Primary" sessionMode=""/>
+			</messageDestinationConfigList>
+		</messageRoutingConfig>
+		</messageConfig>
+	<!-- Modify Rec Txns Third Party list End-->
+	
+	<!-- Submit Modify Rec Txns Start-->
+	<messageConfig messageName="SubmitModifyRecTxn">
+		<hostMessageConfigList>
+			<hostMessageConfig hostName="EBanking" channelName="XML/HTTP">
+				<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.SubmitModifyRecTxnTransformer</messageTransformerClassName>
+			</hostMessageConfig>
+		</hostMessageConfigList>
+		<messageRoutingConfig>
+			<messageDestinationConfigList>
+				<messageDestinationConfig hostName="EBanking" channelName="XML/HTTP" type="Primary" sessionMode=""/>
+			</messageDestinationConfigList>
+		</messageRoutingConfig>
+		</messageConfig>		
+		<!-- Submit Modify Rec Txns Start-->
+      
+                 <messageConfig messageName="ViewCompIncomp_Static">
+            <hostMessageConfigList>
+                  <hostMessageConfig hostName="EBanking" channelName="STATIC">
+                        <messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.ViewCompIncompTxnsTransformer</messageTransformerClassName>
+                  </hostMessageConfig>
+            </hostMessageConfigList>
+            <messageRoutingConfig>
+                  <messageDestinationConfigList>
+                        <messageDestinationConfig hostName="EBanking" channelName="STATIC" type="Primary" sessionMode=""/>
+                  </messageDestinationConfigList>
+            </messageRoutingConfig>
+            </messageConfig>
+
+<messageConfig messageName="ViewCompletedTxnList">
+            <hostMessageConfigList>
+                  <hostMessageConfig hostName="EBanking" channelName="XML/HTTP">
+                        <messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.ViewCompletedTxnListTransformer</messageTransformerClassName>
+                  </hostMessageConfig>
+            </hostMessageConfigList>
+            <messageRoutingConfig>
+                  <messageDestinationConfigList>
+                        <messageDestinationConfig hostName="EBanking" channelName="XML/HTTP" type="Primary" sessionMode=""/>
+                  </messageDestinationConfigList>
+            </messageRoutingConfig>
+            </messageConfig>
+            
+            <messageConfig messageName="ViewInCompleteTxnList">
+            <hostMessageConfigList>
+                  <hostMessageConfig hostName="EBanking" channelName="XML/HTTP">
+                        <messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.ViewInCompleteTxnListTransformer</messageTransformerClassName>
+                  </hostMessageConfig>
+            </hostMessageConfigList>
+            <messageRoutingConfig>
+                  <messageDestinationConfigList>
+                        <messageDestinationConfig hostName="EBanking" channelName="XML/HTTP" type="Primary" sessionMode=""/>
+                  </messageDestinationConfigList>
+            </messageRoutingConfig>
+            </messageConfig>
+            
+            <messageConfig messageName="ViewCompleteTxn">
+            <hostMessageConfigList>
+                  <hostMessageConfig hostName="EBanking" channelName="STATIC">
+                        <messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.ViewCompleteTxnTransformer</messageTransformerClassName>
+                  </hostMessageConfig>
+            </hostMessageConfigList>
+            <messageRoutingConfig>
+                  <messageDestinationConfigList>
+                        <messageDestinationConfig hostName="EBanking" channelName="STATIC" type="Primary" sessionMode=""/>
+                  </messageDestinationConfigList>
+            </messageRoutingConfig>
+            </messageConfig>
+            
+            <messageConfig messageName="ViewInCompleteTxn">
+            <hostMessageConfigList>
+                  <hostMessageConfig hostName="EBanking" channelName="STATIC">
+                        <messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.ViewInCompleteTxnTransformer</messageTransformerClassName>
+                  </hostMessageConfig>
+            </hostMessageConfigList>
+            <messageRoutingConfig>
+                  <messageDestinationConfigList>
+                        <messageDestinationConfig hostName="EBanking" channelName="STATIC" type="Primary" sessionMode=""/>
+                  </messageDestinationConfigList>
+            </messageRoutingConfig>
+            </messageConfig>
+            
+            <messageConfig messageName="ViewCompletedTxnDetails">
+            <hostMessageConfigList>
+                  <hostMessageConfig hostName="EBanking" channelName="STATIC">
+                        <messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.ViewCompletedTxnDetailsTransformer</messageTransformerClassName>
+                  </hostMessageConfig>
+            </hostMessageConfigList>
+            <messageRoutingConfig>
+                  <messageDestinationConfigList>
+                        <messageDestinationConfig hostName="EBanking" channelName="STATIC" type="Primary" sessionMode=""/>
+                  </messageDestinationConfigList>
+            </messageRoutingConfig>
+            </messageConfig>
+            
+            <messageConfig messageName="ViewInCompletedTxnDetails">
+            <hostMessageConfigList>
+                  <hostMessageConfig hostName="EBanking" channelName="STATIC">
+                        <messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.ViewInCompletedTxnDetailsTransformer</messageTransformerClassName>
+                  </hostMessageConfig>
+            </hostMessageConfigList>
+            <messageRoutingConfig>
+                  <messageDestinationConfigList>
+                        <messageDestinationConfig hostName="EBanking" channelName="STATIC" type="Primary" sessionMode=""/>
+                  </messageDestinationConfigList>
+            </messageRoutingConfig>
+            </messageConfig>
+            
+            <messageConfig messageName="AccountsForTxns">
+            <hostMessageConfigList>
+                  <hostMessageConfig hostName="EBanking" channelName="XML/HTTP">
+                        <messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.AccountListingTransformer</messageTransformerClassName>
+                  </hostMessageConfig>
+            </hostMessageConfigList>
+            <messageRoutingConfig>
+                  <messageDestinationConfigList>
+                        <messageDestinationConfig hostName="EBanking" channelName="XML/HTTP" type="Primary" sessionMode=""/>
+                  </messageDestinationConfigList>
+            </messageRoutingConfig>
+            </messageConfig>
+
+			<messageConfig messageName="DisplayUserDetailedActivity">
+		<hostMessageConfigList>
+			<hostMessageConfig hostName="EBanking" channelName="STATIC">
+				<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.DisplayUserDetailedActivityTransformer</messageTransformerClassName>
+			</hostMessageConfig>
+		</hostMessageConfigList>
+		<messageRoutingConfig>
+			<messageDestinationConfigList>
+				<messageDestinationConfig hostName="EBanking" channelName="STATIC" type="Primary" sessionMode=""/>
+			</messageDestinationConfigList>
+		</messageRoutingConfig>
+		</messageConfig>
+		
+		<messageConfig messageName="SubmitUserDetailedActivity">
+		<hostMessageConfigList>
+					<hostMessageConfig hostName="EBanking" channelName="XML/HTTP">
+				<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.SubmitUserDetailedActivityTransformer</messageTransformerClassName>
+			</hostMessageConfig>
+		</hostMessageConfigList>
+		<messageRoutingConfig>
+			<messageDestinationConfigList>
+				<messageDestinationConfig hostName="EBanking" channelName="XML/HTTP" type="Primary" sessionMode=""/>
+			</messageDestinationConfigList>
+		</messageRoutingConfig>
+		</messageConfig>
+		
+		<messageConfig messageName="SubmitNxtFDR">
+		<hostMessageConfigList>
+					<hostMessageConfig hostName="EBanking" channelName="STATIC">
+				<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.FDRLoadContTransformer</messageTransformerClassName>
+			</hostMessageConfig>
+		</hostMessageConfigList>
+		<messageRoutingConfig>
+			<messageDestinationConfigList>
+				<messageDestinationConfig hostName="EBanking" channelName="STATIC" type="Primary" sessionMode=""/>
+			</messageDestinationConfigList>
+		</messageRoutingConfig>
+		</messageConfig>
+		
+		<messageConfig messageName="ChequeStatus">
+		<hostMessageConfigList>
+					<hostMessageConfig hostName="EBanking" channelName="XML/HTTP">
+				<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.ChequeStatusTransformer</messageTransformerClassName>
+			</hostMessageConfig>
+		</hostMessageConfigList>
+		<messageRoutingConfig>
+			<messageDestinationConfigList>
+				<messageDestinationConfig hostName="EBanking" channelName="XML/HTTP" type="Primary" sessionMode=""/>
+			</messageDestinationConfigList>
+		</messageRoutingConfig>
+		</messageConfig>
+			<!--  Ayesha End -->
+			
+			<!--  ***************************************Dency Start************************************************ -->
+		<messageConfig messageName="ListTxnType">
+		<hostMessageConfigList>
+			<hostMessageConfig hostName="EBanking" channelName="STATIC" >							
+				<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.ListTxnTypeTransformer</messageTransformerClassName>
+			</hostMessageConfig>
+		</hostMessageConfigList>
+		<messageRoutingConfig>
+			<messageDestinationConfigList>
+				<messageDestinationConfig hostName="EBanking" channelName="STATIC" type="Primary" sessionMode=""/>
+			</messageDestinationConfigList>
+		</messageRoutingConfig>
+	</messageConfig>
+	
+	<messageConfig messageName="CritFinTxn">
+			<hostMessageConfigList>
+				<hostMessageConfig hostName="EBanking" channelName="STATIC" >							
+					<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.CritFinancialTxnTransformer</messageTransformerClassName>
+				</hostMessageConfig>
+			</hostMessageConfigList>
+			<messageRoutingConfig>
+				<messageDestinationConfigList>
+					<messageDestinationConfig hostName="EBanking" channelName="STATIC" type="Primary" sessionMode=""/>
+				</messageDestinationConfigList>
+			</messageRoutingConfig>
+	</messageConfig>
+	
+	<messageConfig messageName="RetrieveFinTxn">
+			<hostMessageConfigList>
+				<hostMessageConfig hostName="EBanking" channelName="XML/HTTP" >							
+					<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.RetrieveFinancialTxnTransformer</messageTransformerClassName>
+				</hostMessageConfig>
+			</hostMessageConfigList>
+			<messageRoutingConfig>
+				<messageDestinationConfigList>
+					<messageDestinationConfig hostName="EBanking" channelName="XML/HTTP" type="Primary" sessionMode=""/>
+				</messageDestinationConfigList>
+			</messageRoutingConfig>
+	</messageConfig>
+	
+	<messageConfig messageName="ApproveFinTxnCnf">
+			<hostMessageConfigList>
+				<hostMessageConfig hostName="EBanking" channelName="XML/HTTP" >							
+					<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.ApproveFinTxnCnfTransformer</messageTransformerClassName>
+				</hostMessageConfig>
+			</hostMessageConfigList>
+			<messageRoutingConfig>
+				<messageDestinationConfigList>
+					<messageDestinationConfig hostName="EBanking" channelName="XML/HTTP" type="Primary" sessionMode=""/>
+				</messageDestinationConfigList>
+			</messageRoutingConfig>
+	</messageConfig>
+	
+	<messageConfig messageName="RetrieveRegdBiller">
+			<hostMessageConfigList>
+				<hostMessageConfig hostName="EBanking" channelName="XML/HTTP" >							
+					<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.RetrieveRegdBillerTransformer</messageTransformerClassName>
+				</hostMessageConfig>
+			</hostMessageConfigList>
+			<messageRoutingConfig>
+				<messageDestinationConfigList>
+					<messageDestinationConfig hostName="EBanking" channelName="XML/HTTP" type="Primary" sessionMode=""/>
+				</messageDestinationConfigList>
+			</messageRoutingConfig>
+	</messageConfig>
+	
+	<messageConfig messageName="ApproveRegdBillerCnf">
+			<hostMessageConfigList>
+				<hostMessageConfig hostName="EBanking" channelName="XML/HTTP" >							
+					<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.ApproveRegdBillerCnfTransformer</messageTransformerClassName>
+				</hostMessageConfig>
+			</hostMessageConfigList>
+			<messageRoutingConfig>
+				<messageDestinationConfigList>
+					<messageDestinationConfig hostName="EBanking" channelName="XML/HTTP" type="Primary" sessionMode=""/>
+				</messageDestinationConfigList>
+			</messageRoutingConfig>
+	</messageConfig>
+	
+	<messageConfig messageName="RetrieveCounterparty">
+			<hostMessageConfigList>
+				<hostMessageConfig hostName="EBanking" channelName="XML/HTTP" >							
+					<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.RetrieveCounterpartyTransformer</messageTransformerClassName>
+				</hostMessageConfig>
+			</hostMessageConfigList>
+			<messageRoutingConfig>
+				<messageDestinationConfigList>
+					<messageDestinationConfig hostName="EBanking" channelName="XML/HTTP" type="Primary" sessionMode=""/>
+				</messageDestinationConfigList>
+			</messageRoutingConfig>
+	</messageConfig>
+	
+	<messageConfig messageName="ApproveCounterpartyCnf">
+			<hostMessageConfigList>
+				<hostMessageConfig hostName="EBanking" channelName="XML/HTTP" >							
+					<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.ApproveCounterpartyCnfTransformer</messageTransformerClassName>
+				</hostMessageConfig>
+			</hostMessageConfigList>
+			<messageRoutingConfig>
+				<messageDestinationConfigList>
+					<messageDestinationConfig hostName="EBanking" channelName="XML/HTTP" type="Primary" sessionMode=""/>
+				</messageDestinationConfigList>
+			</messageRoutingConfig>
+	</messageConfig>
+	
+	<messageConfig messageName="TxnAuthDisplayCorp">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="EBanking" channelName="STATIC">							
+							<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.TxnAuthDisplayCorpTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="EBanking" channelName="STATIC" type="Primary" />
+							</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				<!-- ********************************Workflow End by Dency Augustine *******************************************-->
+					<!-- ********************************Workflow Start by Shilpa Thomas *******************************************-->
+					
+				                                
+				                                <messageConfig messageName="FtRejection">
+				                                <hostMessageConfigList>
+				                                                                 <hostMessageConfig hostName="EBanking" channelName="XML/HTTP">
+				                                                                <messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.FTRejectionTransformer</messageTransformerClassName>
+				                                                </hostMessageConfig>
+				                                </hostMessageConfigList>
+				                                <messageRoutingConfig>
+				                                                <messageDestinationConfigList>
+				                                                                <messageDestinationConfig hostName="EBanking" channelName="XML/HTTP" type="Primary" sessionMode=""/>
+				                                                </messageDestinationConfigList>
+				                                </messageRoutingConfig>
+				                                </messageConfig>
+				                                
+				                        
+				                                
+				                             
+				                                
+				                                <messageConfig messageName="RbReject">
+				                                <hostMessageConfigList>
+				                                                                                <hostMessageConfig hostName="EBanking" channelName="XML/HTTP">
+				                                                                <messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.RBRejectTransformer</messageTransformerClassName>
+				                                                </hostMessageConfig>
+				                                </hostMessageConfigList>
+				                                <messageRoutingConfig>
+				                                                <messageDestinationConfigList>
+				                                                                <messageDestinationConfig hostName="EBanking" channelName="XML/HTTP" type="Primary" sessionMode=""/>
+				                                                </messageDestinationConfigList>
+				                                </messageRoutingConfig>
+				                                </messageConfig>
+				                                
+				                         
+				                                
+				                           
+				                                
+				                               
+				                                
+				                                <messageConfig messageName="CPReject">
+				                                <hostMessageConfigList>
+				                                                                                <hostMessageConfig hostName="EBanking" channelName="XML/HTTP">
+				                                                                <messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.CPRejectTransformer</messageTransformerClassName>
+				                                                </hostMessageConfig>
+				                                </hostMessageConfigList>
+				                                <messageRoutingConfig>
+				                                                <messageDestinationConfigList>
+				                                                                <messageDestinationConfig hostName="EBanking" channelName="XML/HTTP" type="Primary" sessionMode=""/>
+				                                                </messageDestinationConfigList>
+				                                </messageRoutingConfig>
+				                                </messageConfig>
+    <!-- ********************************Workflow End by Shilpa Thomas *******************************************-->
+	    <!-- ********************************Bills Start by Shilpa Thomas *******************************************-->
+		
+		<messageConfig messageName="ListBillMenu">
+		<hostMessageConfigList>
+			<hostMessageConfig hostName="EBanking"
+				  channelName="STATIC">
+				<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.ListBillsMenuTransformer</messageTransformerClassName>
+			</hostMessageConfig>
+		</hostMessageConfigList>
+		<messageRoutingConfig>
+			<messageDestinationConfigList>
+				<messageDestinationConfig
+					  hostName="EBanking" channelName="STATIC" type="Primary" sessionMode=""/>
+			</messageDestinationConfigList>
+		</messageRoutingConfig>
+	</messageConfig>
+	
+	<messageConfig messageName="ListBillerId">
+	<hostMessageConfigList>
+			<hostMessageConfig hostName="EBanking" channelName="XML/HTTP">
+				<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.ListBillersTransformer</messageTransformerClassName>
+			</hostMessageConfig>
+	</hostMessageConfigList>
+	<messageRoutingConfig>
+		<messageDestinationConfigList>
+			<messageDestinationConfig hostName="EBanking" channelName="XML/HTTP" type="Primary" />
+		</messageDestinationConfigList>
+	</messageRoutingConfig>
+	</messageConfig>
+		
+		
+		<messageConfig messageName="SubmitBillPayment">
+	<hostMessageConfigList>
+			<hostMessageConfig hostName="EBanking" channelName="XML/HTTP">
+				<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.SubmitBillPaymentTransformer</messageTransformerClassName>
+			</hostMessageConfig>
+	</hostMessageConfigList>
+	<messageRoutingConfig>
+		<messageDestinationConfigList>
+			<messageDestinationConfig hostName="EBanking" channelName="XML/HTTP" type="Primary" />
+		</messageDestinationConfigList>
+	</messageRoutingConfig>
+	</messageConfig>
+	
+	<messageConfig messageName="LoadScheduleBillPay">
+		<hostMessageConfigList>
+			<hostMessageConfig hostName="EBanking" channelName="STATIC">
+				<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.ScheduleBillPayTransformer</messageTransformerClassName>
+			</hostMessageConfig>
+		</hostMessageConfigList>
+		<messageRoutingConfig>
+			<messageDestinationConfigList>
+				<messageDestinationConfig hostName="EBanking" channelName="STATIC" type="Primary" sessionMode=""/>
+			</messageDestinationConfigList>
+		</messageRoutingConfig>
+		</messageConfig>
+		
+		<messageConfig messageName="LoadRecBillPay">
+		<hostMessageConfigList>
+			<hostMessageConfig hostName="EBanking" channelName="STATIC">
+				<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.RecBillPayTransformer</messageTransformerClassName>
+			</hostMessageConfig>
+		</hostMessageConfigList>
+		<messageRoutingConfig>
+			<messageDestinationConfigList>
+				<messageDestinationConfig hostName="EBanking" channelName="STATIC" type="Primary" sessionMode=""/>
+			</messageDestinationConfigList>
+		</messageRoutingConfig>
+		</messageConfig>
+		
+		<messageConfig messageName="LoadRecBillPaydetails">
+		<hostMessageConfigList>
+			<hostMessageConfig hostName="EBanking" channelName="STATIC">
+				<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.recdetailsTransformer</messageTransformerClassName>
+			</hostMessageConfig>
+		</hostMessageConfigList>
+		<messageRoutingConfig>
+			<messageDestinationConfigList>
+				<messageDestinationConfig hostName="EBanking" channelName="STATIC" type="Primary" sessionMode=""/>
+			</messageDestinationConfigList>
+		</messageRoutingConfig>
+		</messageConfig>
+		
+		<messageConfig messageName="SubmitBillPay">
+		<hostMessageConfigList>
+			<hostMessageConfig hostName="EBanking" channelName="XML/HTTP">
+				<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.SubmitBillPayTransformer</messageTransformerClassName>
+			</hostMessageConfig>
+		</hostMessageConfigList>
+		<messageRoutingConfig>
+			<messageDestinationConfigList>
+				<messageDestinationConfig hostName="EBanking" channelName="XML/HTTP" type="Primary" sessionMode=""/>
+			</messageDestinationConfigList>
+		</messageRoutingConfig>
+		</messageConfig>
+		
+		 <messageConfig messageName="LoadBillersList">
+	<hostMessageConfigList>
+		<hostMessageConfig hostName="EBanking" channelName="XML/HTTP">
+			<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.ListSchBillersTransformer</messageTransformerClassName>
+		</hostMessageConfig>
+	</hostMessageConfigList>
+	
+	<messageRoutingConfig>
+		<messageDestinationConfigList>
+			<messageDestinationConfig hostName="EBanking" channelName="XML/HTTP" type="Primary" sessionMode="Validate"/>
+		</messageDestinationConfigList>
+	</messageRoutingConfig>
+</messageConfig> 
+
+<messageConfig messageName="ListRejectedBills">
+      <hostMessageConfigList>
+	    <hostMessageConfig hostName="EBanking"
+		  channelName="XML/HTTP">
+		  <messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.ListRejectedBillsTransformer</messageTransformerClassName>
+	    </hostMessageConfig>
+      </hostMessageConfigList>
+      <messageRoutingConfig>
+	    <messageDestinationConfigList>
+		  <messageDestinationConfig
+			hostName="EBanking" channelName="XML/HTTP" type="Primary" sessionMode=""/>
+	    </messageDestinationConfigList>
+      </messageRoutingConfig>
+</messageConfig>
+
+<messageConfig messageName="RejectedBillDetails">
+      <hostMessageConfigList>
+	    <hostMessageConfig hostName="EBanking"
+		  channelName="STATIC">
+		  <messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.RejectedBillsDetailsTransformer</messageTransformerClassName>
+	    </hostMessageConfig>
+      </hostMessageConfigList>
+      <messageRoutingConfig>
+	    <messageDestinationConfigList>
+		  <messageDestinationConfig
+			hostName="EBanking" channelName="STATIC" type="Primary" sessionMode=""/>
+	    </messageDestinationConfigList>
+      </messageRoutingConfig>
+</messageConfig>
+
+
+<messageConfig messageName="GetStdBnfList">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="EBanking"
+							channelName="XML/HTTP">
+							<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.RegisterBillerRetrieveTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="EBanking"
+								channelName="XML/HTTP" type="Primary" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				
+				<messageConfig messageName="SubmitBiller">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="EBanking"
+							channelName="STUB">
+							<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.RegisterBillerSubmitTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="EBanking"
+								channelName="STUB" type="Primary" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				
+				<messageConfig messageName="RegisterBiller">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="EBanking"
+							channelName="XML/HTTP">
+							<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.RegisterBillerRegisterTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="EBanking"
+								channelName="XML/HTTP" type="Primary" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				
+				<messageConfig messageName="ListPresentmentBills">
+		<hostMessageConfigList>
+			<hostMessageConfig hostName="EBanking"
+				  channelName="XML/HTTP">
+				<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.ListPresentmentBillsTransformer</messageTransformerClassName>
+			</hostMessageConfig>
+		</hostMessageConfigList>
+		<messageRoutingConfig>
+			<messageDestinationConfigList>
+				<messageDestinationConfig
+					  hostName="EBanking" channelName="XML/HTTP" type="Primary" sessionMode=""/>
+			</messageDestinationConfigList>
+		</messageRoutingConfig>
+	</messageConfig>
+	
+	<messageConfig messageName="DetailsPresentmentBills">
+		<hostMessageConfigList>
+			<hostMessageConfig hostName="EBanking"
+				  channelName="XML/HTTP">
+				<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.DetailsPresentmentBillsTransformer</messageTransformerClassName>
+			</hostMessageConfig>
+		</hostMessageConfigList>
+		<messageRoutingConfig>
+			<messageDestinationConfigList>
+				<messageDestinationConfig
+					  hostName="EBanking" channelName="XML/HTTP" type="Primary" sessionMode=""/>
+			</messageDestinationConfigList>
+		</messageRoutingConfig>
+	</messageConfig>
+	
+	
+		<messageConfig messageName="DetailsAcceptPresentment">
+			<hostMessageConfigList>
+				<hostMessageConfig hostName="EBanking" channelName="STATIC">
+					<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.DetailsAcceptPresentmentTransformer</messageTransformerClassName>
+				</hostMessageConfig>
+			</hostMessageConfigList>
+			<messageRoutingConfig>
+				<messageDestinationConfigList>
+					<messageDestinationConfig hostName="EBanking" channelName="STATIC" type="Primary" sessionMode=""/>
+				</messageDestinationConfigList>
+			</messageRoutingConfig>
+		</messageConfig>
+
+	<messageConfig messageName="DetailsRejectPresentment">
+		<hostMessageConfigList>
+			<hostMessageConfig hostName="EBanking"
+				  channelName="STATIC">
+				<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.DetailsRejectPresentmentTransformer</messageTransformerClassName>
+			</hostMessageConfig>
+		</hostMessageConfigList>
+		<messageRoutingConfig>
+			<messageDestinationConfigList>
+				<messageDestinationConfig
+					  hostName="EBanking" channelName="STATIC" type="Primary" sessionMode=""/>
+			</messageDestinationConfigList>
+		</messageRoutingConfig>
+	</messageConfig>
+
+	<messageConfig messageName="RejectPresentmentBills">
+		<hostMessageConfigList>
+			<hostMessageConfig hostName="EBanking"
+				  channelName="XML/HTTP">
+				<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.RejectPresentmentBillsTransformer</messageTransformerClassName>
+			</hostMessageConfig>
+		</hostMessageConfigList>
+		<messageRoutingConfig>
+			<messageDestinationConfigList>
+				<messageDestinationConfig
+					  hostName="EBanking" channelName="XML/HTTP" type="Primary" sessionMode="Validate"/>
+			</messageDestinationConfigList>
+		</messageRoutingConfig>
+	</messageConfig>
+
+<messageConfig messageName="PayPresentmentBills">
+		<hostMessageConfigList>
+			<hostMessageConfig hostName="EBanking" channelName="XML/HTTP">
+				<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.PayPresentmentBillsTransformer</messageTransformerClassName>
+			</hostMessageConfig>
+		</hostMessageConfigList>
+		<messageRoutingConfig>
+			<messageDestinationConfigList>
+				<messageDestinationConfig hostName="EBanking" channelName="XML/HTTP" type="Primary" sessionMode=""/>
+			</messageDestinationConfigList>
+		</messageRoutingConfig>
+	</messageConfig>
+		  <!-- ********************************Bills End by Shilpa Thomas *******************************************-->
+      
+      <!---Add counterparty start -->
+      <messageConfig messageName="AddBeneficiary">
+      		<hostMessageConfigList>
+      			<hostMessageConfig hostName="EBanking" channelName="STATIC" >							
+      				<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.AddBeneficiaryTransformer</messageTransformerClassName>
+      			</hostMessageConfig>
+      		</hostMessageConfigList>
+      		<messageRoutingConfig>
+      			<messageDestinationConfigList>
+      				<messageDestinationConfig hostName="EBanking" channelName="STATIC" type="Primary" />
+      			</messageDestinationConfigList>
+      		</messageRoutingConfig>
+      	</messageConfig>
+      	
+      	<messageConfig messageName="AddHomeBankBnfConfirm">
+      		<hostMessageConfigList>
+      			<hostMessageConfig hostName="EBanking" channelName="XML/HTTP" >							
+      				<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.AddHomeBankBnfConfirmTransformer</messageTransformerClassName>
+      			</hostMessageConfig>
+      		</hostMessageConfigList>
+      		<messageRoutingConfig>
+      			<messageDestinationConfigList>
+      				<messageDestinationConfig hostName="EBanking" channelName="XML/HTTP" type="Primary" sessionMode="Validate"/>
+      			</messageDestinationConfigList>
+      		</messageRoutingConfig>
+      </messageConfig>
+      <messageConfig messageName="AddOtherBankBnfConfirm">
+      	<hostMessageConfigList>
+      		<hostMessageConfig hostName="EBanking" channelName="XML/HTTP" >							
+      			<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.AddOtherBankBnfConfirmTransformer</messageTransformerClassName>
+      		</hostMessageConfig>
+      	</hostMessageConfigList>
+      	<messageRoutingConfig>
+      		<messageDestinationConfigList>
+      			<messageDestinationConfig hostName="EBanking" channelName="XML/HTTP" type="Primary" sessionMode="Validate"/>
+      		</messageDestinationConfigList>
+      	</messageRoutingConfig>
+</messageConfig>
+      <!---Add counterparty end -->
+      
+     <!---Added for User Registration by Sahana start -->
+
+				<messageConfig messageName="OTAAuthenticate">
+	 <hostMessageConfigList>
+	 <hostMessageConfig hostName="EBanking" channelName="XML/HTTP">                                       
+		<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.OTAAuthenticateTransformer</messageTransformerClassName>
+	 </hostMessageConfig>
+	 </hostMessageConfigList>
+	 <messageRoutingConfig>
+	 <messageDestinationConfigList>
+	     
+			  <messageDestinationConfig hostName="EBanking" channelName="XML/HTTP" type="Primary"/>
+		 </messageDestinationConfigList>
+	 </messageRoutingConfig>
+</messageConfig>
+
+ <messageConfig messageName="OTARegistration">
+       <hostMessageConfigList>
+	     <hostMessageConfig hostName="EBanking" channelName="XML/HTTP">                                       
+		   <messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.FetchChannelListTransformer</messageTransformerClassName>
+	     </hostMessageConfig>
+       </hostMessageConfigList>
+       <messageRoutingConfig>
+	     <messageDestinationConfigList>
+		   <messageDestinationConfig hostName="EBanking" channelName="XML/HTTP" type="Primary"/>
+	     </messageDestinationConfigList>
+       </messageRoutingConfig>
+ </messageConfig>
+
+
+<messageConfig messageName="OTARegistrationUpdateCheck">
+       <hostMessageConfigList>
+	     <hostMessageConfig hostName="EBanking" channelName="STATIC">                                       
+		   <messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.OTARegistrationUpdateCheckTransformer</messageTransformerClassName>
+	     </hostMessageConfig>
+       </hostMessageConfigList>
+       <messageRoutingConfig>
+	     <messageDestinationConfigList>
+		   <messageDestinationConfig hostName="EBanking" channelName="STATIC" type="Primary"/>
+	     </messageDestinationConfigList>
+       </messageRoutingConfig>
+ </messageConfig>
+
+<messageConfig messageName="OTARegistrationAdd">
+       <hostMessageConfigList>
+	     <hostMessageConfig hostName="EBanking" channelName="XML/HTTP">                                       
+		   <messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.OTAAddFlavorTransformer</messageTransformerClassName>
+	     </hostMessageConfig>
+       </hostMessageConfigList>
+       <messageRoutingConfig>
+	     <messageDestinationConfigList>
+		   <messageDestinationConfig hostName="EBanking" channelName="XML/HTTP" type="Primary"/>
+	     </messageDestinationConfigList>
+       </messageRoutingConfig>
+ </messageConfig>
+    <messageConfig messageName="OTARegistrationDel">
+       <hostMessageConfigList>
+	     <hostMessageConfig hostName="EBanking" channelName="XML/HTTP">                                       
+		   <messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.OTADelFlavorTransformer</messageTransformerClassName>
+	     </hostMessageConfig>
+       </hostMessageConfigList>
+       <messageRoutingConfig>
+	     <messageDestinationConfigList>
+		   <messageDestinationConfig hostName="EBanking" channelName="XML/HTTP" type="Primary"/>
+	     </messageDestinationConfigList>
+       </messageRoutingConfig>
+ </messageConfig>
+     <messageConfig messageName="OTARegistrationResponse">
+       <hostMessageConfigList>
+	     <hostMessageConfig hostName="EBanking" channelName="STATIC">                                       
+		   <messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.OTAResponseTransformer</messageTransformerClassName>
+	     </hostMessageConfig>
+       </hostMessageConfigList>
+       <messageRoutingConfig>
+	     <messageDestinationConfigList>
+		   <messageDestinationConfig hostName="EBanking" channelName="STATIC" type="Primary"/>
+	     </messageDestinationConfigList>
+       </messageRoutingConfig>
+ </messageConfig>
+                     
+
+				<!---Added for User Registration by Sahana end -->
+				<!-- Mapping for Rich SMS START-->			
+	
+					
+	<messageConfig messageName="SMSBalanceEnquiry">
+		<hostMessageConfigList>
+			<hostMessageConfig hostName="EBanking" channelName="XML/HTTP">
+				<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.SMSBalanceEnquiryTransformer</messageTransformerClassName>
+			</hostMessageConfig>
+		</hostMessageConfigList>
+		<messageRoutingConfig>
+			<messageDestinationConfigList>
+				<messageDestinationConfig hostName="EBanking" channelName="XML/HTTP" type="Primary" sessionMode=""/>
+			</messageDestinationConfigList>
+		</messageRoutingConfig>
+	</messageConfig>
+		
+				
+	
+	<!-- Added by Nikhita_K for fetching account no's depending upon account type for USSD -->
+	<messageConfig messageName="SMSAccountsList">
+		<hostMessageConfigList>
+			<hostMessageConfig hostName="EBanking" channelName="XML/HTTP">
+				<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.SMSAccountsListTransformer</messageTransformerClassName>
+			</hostMessageConfig>
+		</hostMessageConfigList>
+		<messageRoutingConfig>
+			<messageDestinationConfigList>
+				<messageDestinationConfig hostName="EBanking" channelName="XML/HTTP" type="Primary" sessionMode=""/>
+			</messageDestinationConfigList>
+		</messageRoutingConfig>
+	</messageConfig>
+	
+	<messageConfig messageName="SMSFundsTransferAccountsList">
+		<hostMessageConfigList>
+			<hostMessageConfig hostName="EBanking" channelName="XML/HTTP">
+				<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.SMSFundsTransferAccountsListTransformer</messageTransformerClassName>
+			</hostMessageConfig>
+		</hostMessageConfigList>
+		<messageRoutingConfig>
+			<messageDestinationConfigList>
+				<messageDestinationConfig hostName="EBanking" channelName="XML/HTTP" type="Primary" sessionMode=""/>
+			</messageDestinationConfigList>
+		</messageRoutingConfig>
+	</messageConfig>
+	
+	<messageConfig messageName="SMSSuspend">
+	      <hostMessageConfigList>
+	            <hostMessageConfig hostName="EBanking" channelName="XML/HTTP">
+	                  <messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.SMSSuspendTransformer</messageTransformerClassName>
+	            </hostMessageConfig>
+	      </hostMessageConfigList>
+	      <messageRoutingConfig>
+	            <messageDestinationConfigList>
+	                  <messageDestinationConfig hostName="EBanking" channelName="XML/HTTP" type="Primary" sessionMode=""/>
+	            </messageDestinationConfigList>
+	      </messageRoutingConfig>
+	</messageConfig>        
+	
+	<messageConfig messageName="SMSActivate">
+	      <hostMessageConfigList>
+	            <hostMessageConfig hostName="EBanking" channelName="XML/HTTP">
+	                  <messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.SMSActivateTransformer</messageTransformerClassName>
+	            </hostMessageConfig>
+	      </hostMessageConfigList>
+	      <messageRoutingConfig>
+	            <messageDestinationConfigList>
+	                  <messageDestinationConfig hostName="EBanking" channelName="XML/HTTP" type="Primary" sessionMode=""/>
+	            </messageDestinationConfigList>
+	      </messageRoutingConfig>
+	</messageConfig>
+	
+	<messageConfig messageName="SMSGetFilteredAccountList">
+	      <hostMessageConfigList>
+	            <hostMessageConfig hostName="EBanking" channelName="XML/HTTP">
+	                  <messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.SMSFilteredAccountListTransformer</messageTransformerClassName>
+	            </hostMessageConfig>
+	      </hostMessageConfigList>
+	      <messageRoutingConfig>
+	            <messageDestinationConfigList>
+	                  <messageDestinationConfig hostName="EBanking" channelName="XML/HTTP" type="Primary" sessionMode=""/>
+	            </messageDestinationConfigList>
+	      </messageRoutingConfig>
+	</messageConfig>
+					
+	<messageConfig messageName="SMSSelfFundsTransfer">
+	      <hostMessageConfigList>
+	            <hostMessageConfig hostName="EBanking" channelName="XML/HTTP">
+	                  <messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.SMSSelfFundsTransferTransformer</messageTransformerClassName>
+	            </hostMessageConfig>
+	      </hostMessageConfigList>
+	      <messageRoutingConfig>
+	            <messageDestinationConfigList>
+	                  <messageDestinationConfig hostName="EBanking" channelName="XML/HTTP" type="Primary" sessionMode=""/>
+	            </messageDestinationConfigList>
+	      </messageRoutingConfig>
+	      </messageConfig>
+	      
+	
+
+				<!-- Added for SMS Transaction authorization, Chinmayee -->
+				<messageConfig messageName="SMSTransactionAuthorization">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="EBanking" channelName="XML/HTTP">							
+							<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.SMSTxnAuthorizationTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+		<messageDestinationConfig hostName="EBanking" channelName="XML/HTTP" type="Primary" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				
+					
+	
+	<messageConfig messageName="SMSMiniStatement">
+	      <hostMessageConfigList>
+	            <hostMessageConfig hostName="EBanking" channelName="XML/HTTP">
+	                  <messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.SMSMiniStatementTransformer</messageTransformerClassName>
+	            </hostMessageConfig>
+	      </hostMessageConfigList>
+	      <messageRoutingConfig>
+	            <messageDestinationConfigList>
+	                  <messageDestinationConfig hostName="EBanking" channelName="XML/HTTP" type="Primary" sessionMode=""/>
+	            </messageDestinationConfigList>
+	      </messageRoutingConfig>
+	</messageConfig>
+					
+	<messageConfig messageName="SMSBeneficiaryList">
+	      <hostMessageConfigList>
+	            <hostMessageConfig hostName="EBanking" channelName="XML/HTTP">
+	<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.SMSBeneficiaryListTransformer</messageTransformerClassName>
+	            </hostMessageConfig>
+	      </hostMessageConfigList>
+	      <messageRoutingConfig>
+	            <messageDestinationConfigList>
+	                  <messageDestinationConfig hostName="EBanking" channelName="XML/HTTP" type="Primary" sessionMode=""/>
+	            </messageDestinationConfigList>
+	      </messageRoutingConfig>
+	</messageConfig>
+					
+	<messageConfig messageName="SMSBillPay">
+	      <hostMessageConfigList>
+	            <hostMessageConfig hostName="EBanking" channelName="XML/HTTP">
+	                  <messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.SMSBillPayTransformer</messageTransformerClassName>
+	            </hostMessageConfig>
+	      </hostMessageConfigList>
+	      <messageRoutingConfig>
+	            <messageDestinationConfigList>
+	                  <messageDestinationConfig hostName="EBanking" channelName="XML/HTTP" type="Primary" sessionMode=""/>
+	            </messageDestinationConfigList>
+	      </messageRoutingConfig>
+	</messageConfig>
+	
+	<messageConfig messageName="SMSGetChequeStatus">
+	
+	<hostMessageConfigList>
+	
+	<hostMessageConfig hostName="EBanking" channelName="XML/HTTP">
+	 
+	 <messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.SMSChequeStatusTransformer</messageTransformerClassName> 
+	 
+	 </hostMessageConfig>
+	 
+	 </hostMessageConfigList>
+	
+	<messageRoutingConfig>
+	
+	<messageDestinationConfigList>
+	 
+	 <messageDestinationConfig hostName="EBanking" channelName="XML/HTTP" type="Primary" sessionMode="" /> 
+	 
+	 </messageDestinationConfigList>
+	 
+	 </messageRoutingConfig>
+	
+	</messageConfig>
+	
+	
+	<messageConfig messageName="SMSStopCheque">
+	      <hostMessageConfigList>
+	            <hostMessageConfig hostName="EBanking" channelName="XML/HTTP">
+	                  <messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.SMSStopChequeTransformer</messageTransformerClassName>
+	            </hostMessageConfig>
+	      </hostMessageConfigList>
+	      <messageRoutingConfig>
+	            <messageDestinationConfigList>
+	                  <messageDestinationConfig hostName="EBanking" channelName="XML/HTTP" type="Primary" sessionMode=""/>
+	            </messageDestinationConfigList>
+	      </messageRoutingConfig>
+	</messageConfig>   
+	
+	<messageConfig messageName="SMSThirdPartyTransfer">
+	
+	<hostMessageConfigList>
+	
+	<hostMessageConfig hostName="EBanking" channelName="XML/HTTP">
+	
+	  <messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.SMSThirdPartyTransferTransformer</messageTransformerClassName> 
+	  
+	  </hostMessageConfig>
+	  
+	  </hostMessageConfigList>
+	<messageRoutingConfig>
+	
+	<messageDestinationConfigList>
+	
+	  <messageDestinationConfig hostName="EBanking" channelName="XML/HTTP" type="Primary" sessionMode="" /> 
+	 
+	 </messageDestinationConfigList>
+	 
+	 </messageRoutingConfig>
+	 
+	 </messageConfig>
+	           
+	
+	<messageConfig messageName="SMSGetApprovedBnfList">
+	<hostMessageConfigList>
+	<hostMessageConfig hostName="EBanking" channelName="XML/HTTP">
+	  <messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.SMSGetApprovedBeneficiaryListTransformer</messageTransformerClassName> 
+	  </hostMessageConfig>
+	 </hostMessageConfigList>
+	<messageRoutingConfig>
+	<messageDestinationConfigList>
+	 <messageDestinationConfig hostName="EBanking" channelName="XML/HTTP" type="Primary" sessionMode="" /> 
+	  </messageDestinationConfigList>
+	 </messageRoutingConfig>
+	 </messageConfig>
+	 
+	 <messageConfig messageName="SMSLogIn">
+                              <hostMessageConfigList>
+                                    <hostMessageConfig hostName="EBanking" channelName="STUB">
+                                          <messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.SMSLogInTransformer</messageTransformerClassName>
+                                    </hostMessageConfig>
+                              </hostMessageConfigList>
+                              <messageRoutingConfig>
+                                    <messageDestinationConfigList>
+                                          <messageDestinationConfig hostName="EBanking" channelName="STUB" type="Primary" sessionMode="" />
+                                    </messageDestinationConfigList>
+                              </messageRoutingConfig>
+                        </messageConfig>
+                        
+                        <messageConfig messageName="SMSLogOff">
+                              <hostMessageConfigList>
+                                    <hostMessageConfig hostName="EBanking" channelName="STUB">
+                                          <messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.SMSLogOffTransformer</messageTransformerClassName>
+                                    </hostMessageConfig>
+                              </hostMessageConfigList>
+                              <messageRoutingConfig>
+                                    <messageDestinationConfigList>
+                                          <messageDestinationConfig hostName="EBanking" channelName="STUB" type="Primary" sessionMode="" />
+                                    </messageDestinationConfigList>
+                              </messageRoutingConfig>
+                        </messageConfig>
+
+	
+					<!-- Mapping for Rich SMS ENDS-->
+      
+     <!-- ********************************View CounterParty Start  *******************************************-->
+     	<messageConfig messageName="ListBenefeciaries">
+     		<hostMessageConfigList>
+     			<hostMessageConfig hostName="EBanking" channelName="XML/HTTP" >							
+     				<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.ListBenefeciariesTransformer</messageTransformerClassName>
+     			</hostMessageConfig>
+     		</hostMessageConfigList>
+     		<messageRoutingConfig>
+     			<messageDestinationConfigList>
+     				<messageDestinationConfig hostName="EBanking" channelName="XML/HTTP" type="Primary" sessionMode="Validate"/>
+     			</messageDestinationConfigList>
+     		</messageRoutingConfig>
+     	</messageConfig>
+     	
+     	<messageConfig messageName="EditBeneficiaryDetails">
+     		<hostMessageConfigList>
+     			<hostMessageConfig hostName="EBanking" channelName="XML/HTTP" >							
+     				<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.EditBeneficiaryDetailsTransformer</messageTransformerClassName>
+     			</hostMessageConfig>
+     		</hostMessageConfigList>
+     		<messageRoutingConfig>
+     			<messageDestinationConfigList>
+     				<messageDestinationConfig hostName="EBanking" channelName="XML/HTTP" type="Primary" sessionMode="Validate"/>
+     			</messageDestinationConfigList>
+     		</messageRoutingConfig>
+     	</messageConfig>
+     	
+     	<messageConfig messageName="UpdateBeneficiary">
+     		<hostMessageConfigList>
+     			<hostMessageConfig hostName="EBanking" channelName="XML/HTTP" >							
+     				<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.UpdateBeneficiaryTransformer</messageTransformerClassName>
+     			</hostMessageConfig>
+     		</hostMessageConfigList>
+     		<messageRoutingConfig>
+     			<messageDestinationConfigList>
+     				<messageDestinationConfig hostName="EBanking" channelName="XML/HTTP" type="Primary" sessionMode=""/>
+     			</messageDestinationConfigList>
+     		</messageRoutingConfig>
+     	</messageConfig>
+	<!-- ********************************View CounterParty end  *******************************************-->
+	
+	<!-- OTA START -->
+	<messageConfig messageName="DisplayMBThick">
+	   <hostMessageConfigList>
+	        <hostMessageConfig hostName="EBanking" channelName="STATIC">		
+		     <messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.DisplayMBThickTransformer</messageTransformerClassName>
+		</hostMessageConfig>
+	   </hostMessageConfigList>
+	   <messageRoutingConfig>
+	        <messageDestinationConfigList>
+		     <messageDestinationConfig hostName="EBanking" channelName="STATIC" type="Primary" sessionMode=""/>
+		</messageDestinationConfigList>
+	    </messageRoutingConfig>
+	</messageConfig>	
+					
+	<messageConfig messageName="DisplayCredDetails">
+	   <hostMessageConfigList>
+		<hostMessageConfig hostName="EBanking" channelName="STATIC">		
+		     <messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.DisplayCredDetailsTransformer</messageTransformerClassName>
+		</hostMessageConfig>
+	    </hostMessageConfigList>
+	    <messageRoutingConfig>
+		 <messageDestinationConfigList>
+		      <messageDestinationConfig hostName="EBanking" channelName="STATIC" type="Primary" sessionMode=""/>
+		 </messageDestinationConfigList>
+	    </messageRoutingConfig>
+	</messageConfig>	
+					
+	<messageConfig messageName="ValidateOTACredentials">
+	   <hostMessageConfigList>
+		<hostMessageConfig hostName="EBanking" channelName="XML/HTTP">		
+		     <messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.MBDownloadCredentialsTransformer</messageTransformerClassName>
+		</hostMessageConfig>
+	   </hostMessageConfigList>
+	   <messageRoutingConfig>
+		<messageDestinationConfigList>
+		     <messageDestinationConfig hostName="EBanking" channelName="XML/HTTP" type="Primary" sessionMode=""/>
+		</messageDestinationConfigList>
+	   </messageRoutingConfig>
+	</messageConfig>
+					
+	<messageConfig messageName="store_MPIN">
+	   <hostMessageConfigList>
+		<hostMessageConfig hostName="EBanking" channelName="XML/HTTP">		
+	             <messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.StoreMPINTransformer</messageTransformerClassName>
+		</hostMessageConfig>
+	   </hostMessageConfigList>
+	   <messageRoutingConfig>
+		<messageDestinationConfigList>
+		     <messageDestinationConfig hostName="EBanking" channelName="XML/HTTP" type="Primary" sessionMode=""/>
+		</messageDestinationConfigList>
+	   </messageRoutingConfig>
+	</messageConfig>
+						
+	<!--OTA End-->
+	
+	<messageConfig messageName="MyFavourite">
+	            <hostMessageConfigList>
+	                  <hostMessageConfig hostName="EBanking" channelName="STATIC">
+	                        <messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.MyFavouritesTransformer</messageTransformerClassName>
+	                  </hostMessageConfig>
+	            </hostMessageConfigList>
+	            <messageRoutingConfig>
+	                  <messageDestinationConfigList>
+	                        <messageDestinationConfig hostName="EBanking" channelName="STATIC" type="Primary" sessionMode=""/>
+	                  </messageDestinationConfigList>
+	            </messageRoutingConfig>
+      </messageConfig>
+  <!-- Biller Search -->
+  <messageConfig messageName="BillerDetails">
+	            <hostMessageConfigList>
+	                  <hostMessageConfig hostName="EBanking" channelName="STATIC">
+	                        <messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.BillersListTransformer</messageTransformerClassName>
+	                  </hostMessageConfig>
+	            </hostMessageConfigList>
+	            <messageRoutingConfig>
+	                  <messageDestinationConfigList>
+	                        <messageDestinationConfig hostName="EBanking" channelName="STATIC" type="Primary" sessionMode=""/>
+	                  </messageDestinationConfigList>
+	            </messageRoutingConfig>
+      </messageConfig>
+    
+    <messageConfig messageName="ContinueSchBill">
+	            <hostMessageConfigList>
+	                  <hostMessageConfig hostName="EBanking" channelName="STATIC">
+	                        <messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.LoadBillerListTransformer</messageTransformerClassName>
+	                  </hostMessageConfig>
+	            </hostMessageConfigList>
+	            <messageRoutingConfig>
+	                  <messageDestinationConfigList>
+	                        <messageDestinationConfig hostName="EBanking" channelName="STATIC" type="Primary" sessionMode=""/>
+	                  </messageDestinationConfigList>
+	            </messageRoutingConfig>
+      </messageConfig>
+      
+      <messageConfig messageName="SearchBillerlist">
+	            <hostMessageConfigList>
+	                  <hostMessageConfig hostName="EBanking" channelName="STATIC">
+	                        <messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.SearchSchBillersTransformer</messageTransformerClassName>
+	                  </hostMessageConfig>
+	            </hostMessageConfigList>
+	            <messageRoutingConfig>
+	                  <messageDestinationConfigList>
+	                        <messageDestinationConfig hostName="EBanking" channelName="STATIC" type="Primary" sessionMode=""/>
+	                  </messageDestinationConfigList>
+	            </messageRoutingConfig>
+      </messageConfig>
+      
+    <messageConfig messageName="SearchBiller">
+		<hostMessageConfigList>
+			<hostMessageConfig hostName="EBanking" channelName="STATIC">
+				<messageTransformerClassName>com.infosys.hif.host.fb1034.transformer.SearchBillersTransformer</messageTransformerClassName>
+			</hostMessageConfig>
+		</hostMessageConfigList>
+		<messageRoutingConfig>
+			<messageDestinationConfigList>
+				<messageDestinationConfig hostName="EBanking" channelName="STATIC" type="Primary" />
+			</messageDestinationConfigList>
+		</messageRoutingConfig>
+	</messageConfig>
+</messageConfigList>
+
+</implementationConfig>
+</implementationConfigList>
+</HIFConfig>

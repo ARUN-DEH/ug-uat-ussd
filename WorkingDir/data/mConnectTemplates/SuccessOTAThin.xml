@@ -1,0 +1,54 @@
+<OTAThinSignoffRq>
+ <title>
+  <Type>Display</Type> 
+  <NameAnchor /> 
+  <Content>Mobile Banking Registration</Content> 
+  </title>
+  
+  <Header>
+      	<Type>Display</Type>
+     <Content>%errMSG%</Content>
+  </Header>
+  
+    <Header>
+      	<Type>Display</Type>
+     <Content>Please click on exit to log off from the application</Content>
+  </Header>
+  
+<line2>
+
+		<Type>LineBreak</Type>
+
+ </line2>
+  <OTARegExitRq>
+
+
+		<Type>
+		Button
+
+		</Type>
+
+
+		<DisplayType>
+		Submit
+
+		</DisplayType>
+
+
+		<BtnValue>
+		Exit
+
+		</BtnValue>
+					
+					
+		<Style>
+		CancelButton
+		
+		</Style>
+
+
+		
+		</OTARegExitRq>
+  
+  <SessKey>%SESSKEY%</SessKey>
+</OTAThinSignoffRq>

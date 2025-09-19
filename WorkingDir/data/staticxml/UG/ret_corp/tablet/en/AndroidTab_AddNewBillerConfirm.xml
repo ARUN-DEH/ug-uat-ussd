@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>AndroidTab_AddNewBillerConfirmPage</pageName>
+        <Header>AndroidTab_AddNewBillerConfirm</Header>
+	<Record>	
+		<Question>What is AndroidTab_AddNewBillerConfirm</Question>
+		<Answer>AndroidTab_AddNewBillerConfirm</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

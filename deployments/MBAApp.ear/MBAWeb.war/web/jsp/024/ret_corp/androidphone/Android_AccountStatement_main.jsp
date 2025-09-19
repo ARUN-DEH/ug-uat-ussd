@@ -1,0 +1,349 @@
+
+<%@ include file="CommonInclude.jsp" %>
+<Android_AccountStatement_main>
+
+	<HeaderCustom>
+		<Type>Custom</Type>
+		<DataTypeName>PageHead</DataTypeName>
+		<Data>
+			<Style1>FBHeadingLeft</Style1>
+			<Name>Account Statement</Name>
+			<HeadIndicator>NotHead</HeadIndicator>
+			<Dummy1>NA</Dummy1>
+			<Dummy2>NA</Dummy2>
+			<Dummy3>NA</Dummy3>
+			<Dummy4>NA</Dummy4>
+			<Dummy5>NA</Dummy5>
+
+			<Icon1>alertson_normal.png</Icon1>
+			<Link1>NoPageLink</Link1>
+
+			<Icon2>statistics_normal.png</Icon2>
+			<Link2>NoPageLink </Link2>
+
+			<Icon3>sale_normal.png</Icon3>
+			<Link3>NoPageLink </Link3>
+
+			<Icon4>favourite_normal.png</Icon4>
+			<Link4>NoPageLink</Link4>
+
+			<Icon5>preferences_normal.png</Icon5>
+			<Link5>NoPageLink</Link5>
+
+			<!--<Himg1>More_icon.png</Himg1>
+			<Hlink1>NoPageLink</Hlink1>
+
+
+			<Himg3>faq_btn.png</Himg3>
+			<Hlink3>NoPageLink</Hlink3>
+
+			--><Endflg>EndHere</Endflg>
+			<Flg>Y</Flg>
+
+		</Data>
+	</HeaderCustom>
+
+
+
+	<DivDataType>
+		<Type>DIVStart</Type>
+		<Style>fbSearchTransactiondiv2</Style>
+		<Value>DivDataType</Value>
+	</DivDataType>
+
+<AccountID>
+
+					<Type>Custom</Type>
+					<DataTypeName>SimpleAccordian</DataTypeName>
+					<Data>
+						<Style1>FBHeadingLeft</Style1>
+						<Style2>Dashboard</Style2>
+						<Name>Account Details</Name>
+
+						<Headerinfo>Headerinfo</Headerinfo>
+						<Content1>fbDateText_Layout</Content1>
+						<Content2>FBheadlogout</Content2>
+						<Content3>FBmainheader</Content3>
+						<Content4>fbfinacleogo</Content4>
+
+						<Icon1>alertson_normal.png</Icon1>
+						<Link1>NA_DepChq</Link1>
+						<Icon2>statistics_normal.png</Icon2>
+						<Link2>NA_DepChq </Link2>
+						<Icon3>sale_normal.png</Icon3>
+						<Link3>NA_DepChq </Link3>
+						<Icon4>favourite_normal.png</Icon4>
+						<Link4>NA_DepChq</Link4>
+						<Icon5>preferences_normal.png</Icon5>
+						<Link5>NA_DepChq</Link5>
+
+						<Himg1>More_icon.png</Himg1>
+						<Hlink1>NA_DepChq</Hlink1>
+
+						<Himg3>faq_btn.png</Himg3>
+						<Hlink3>NA_DepChq</Hlink3>
+						<EndFlag>EndHere</EndFlag>
+
+						<asd></asd>
+						<TextView>From :</TextView>
+						<Style>Display_Act</Style>
+						<Hint>Select Account</Hint>
+						<Style>Actext3</Style>
+
+						<Title>Accounts</Title>
+						<Style>titleLeftDisplay_Expand12</Style>
+						<DataPerRow>1</DataPerRow>
+ 
+			<mba:forEach items="${ValueObject1}" var="accounts" varStatus="position">
+			<AccountNo><mba:out value="${accounts.accountNumber}"/></AccountNo>
+			<Style>titleLeftDisplay_Expands</Style>
+			<Value><mba:out value="${accounts.accountNumber}"/>|<mba:out value="${accounts.accountType}"/>|<mba:out value="${accounts.bankCode}"/>|<mba:out value="${accounts.branchCode}"/>|<mba:out value="${accounts.currencyCode}"/>|<mba:out value="${accounts.accountNickName}"/></Value>
+			</mba:forEach>
+						
+					</Data>
+				</AccountID>
+
+
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	
+	
+   <Combo1>
+		<Type>Combo</Type>
+		<Style>combo1Style_Act</Style>
+		<ComboList>
+			<List>
+				<xxxx>
+					<Display>
+						<Type>Display</Type>
+						<Content>Frequency:</Content>
+						<Style>Display_Act</Style>
+					</Display>
+				</xxxx>
+			</List>
+
+			<List>
+				<StatementFreq>
+					<Type>Options</Type>
+					<TSize>100</TSize>
+					<Rqd>True</Rqd>
+					<Style>FBOptionDisplay3</Style>
+					<Options>
+						<Option>
+							<Content>Select</Content>
+							<Value>-1</Value>
+							<Selected>1</Selected>
+						</Option>
+						<mba:out name="statementfrequency" object="cache"/>
+					</Options>
+				</StatementFreq>
+			</List>
+		</ComboList>
+	</Combo1>
+
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+
+<Combo1>
+					<Type>Combo</Type>
+					<Style>combo1Style_Act</Style>
+					<ComboList>
+
+						<List>
+							<xxxx>
+								<Display>
+									<Type>Display</Type>
+									<Content>Statement Date:</Content>
+									<Style>Display_Act</Style>
+								</Display>
+							</xxxx>
+						</List>
+						<List>
+
+							<xxxx>
+								<TXN_DATE>
+									<Type>Date</Type>
+									<Placeholder></Placeholder>
+									<Style>Actext2</Style>									
+								</TXN_DATE>
+							</xxxx>
+						</List>
+
+						<List>
+							<xxxx>
+								<End_DateImage>
+
+									<Type>Display</Type>
+									<Placeholder></Placeholder>
+									<Size></Size>
+									<Style>Actext2txt</Style>
+								</End_DateImage>
+							</xxxx>
+						</List>
+
+
+					</ComboList>
+				</Combo1>
+
+
+
+	 
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+
+
+
+
+
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>combo1Style_Act</Style>
+		<ComboList>
+			<List>
+				<xxxx>
+					<Display>
+						<Type>Display</Type>
+						<Content>Dispatch Mode:</Content>
+						<Style>Display_Act</Style>
+					</Display>
+				</xxxx>
+			</List>
+
+			<List>
+				<Dispatch>
+					<Type>Options</Type>
+					<TSize>100</TSize>
+					<Rqd>True</Rqd>
+					<Style>FBOptionDisplay3</Style>
+					<Options>
+						<Option>
+							<Content>Select</Content>
+							<Value>-1</Value>
+							<Selected>1</Selected>
+						</Option>
+						<mba:out name="dispatchmode" object="cache"/>
+					</Options>
+				</Dispatch>
+			</List>
+		</ComboList>
+	</Combo1> 
+
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>combo1Style_Act</Style>
+		<ComboList>
+			<List>
+				<xxxx>
+					<Display>
+						<Type>Display</Type>
+						<Content>Email:</Content>
+						<Style>Display_Act</Style>
+					</Display>
+				</xxxx>
+			</List>
+			<List>
+
+				<Combo1>
+					<Type>Combo</Type>
+					<Style>Display_Act_Date</Style>
+					<ComboList>
+						<List>
+							<Email>
+								
+									<Type>Text</Type>
+									<Placeholder></Placeholder>
+									<Style>Actext2</Style>
+								
+							</Email>
+						</List>
+						
+						
+					</ComboList>
+				</Combo1>
+			</List>
+
+		</ComboList>
+	</Combo1>
+
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+
+
+	<DivDataType>
+		<Type>DIVEnd</Type>
+		<Value>DivDataType</Value>
+	</DivDataType>  
+	
+	<ButtonCombo>
+			<Type>Combo</Type>
+			<Style>FBretbuttonCombostyle</Style>
+			<ComboList>
+			<List>
+					<Button>
+						<Type>Button</Type>
+						<DisplayType>Button</DisplayType>
+						<Value>Cancel</Value>
+						<Style>FBcancel_button</Style>	
+						<OnClick>Android_ServiceRqs</OnClick>				
+					</Button>
+				</List>
+				<List>
+					<SubmitOfflineRq>
+						<Type>Button</Type>
+						<DisplayType>Submit</DisplayType>
+						<Value>Continue</Value>
+						<Style>FBsubmit_button</Style>
+					</SubmitOfflineRq>
+
+				</List>
+			</ComboList>
+		</ButtonCombo>
+	
+	
+	<!-- <ButtonCombo>
+		<Type>Combo</Type>
+		<Style>FBRetailComboStyle</Style>
+		<ComboList>
+
+			<List>
+			<mba:menuAccess menuid="RSREQ,CSREQ">
+				<Button>
+					<Type>Button</Type>
+					<DisplayType>Button</DisplayType>
+					<Value>Cancel</Value>
+					<Style>FBcancel_button</Style>
+					<OnClick>FB_ServiceRequest_NewList</OnClick>
+				</Button>
+				</mba:menuAccess>
+			</List>
+			<List>
+			<mba:menuAccess menuid="RSREQ,CSREQ">
+				<ButtonConfirm>
+					<Type>Button</Type>
+					<DisplayType>Button</DisplayType>
+					<Value>Continue</Value>
+					<Style>FB_myFBSubmit</Style>
+					<OnClick>FBSerRq_AcStatementConf</OnClick>
+				</ButtonConfirm>
+				</mba:menuAccess>
+			</List>
+
+		</ComboList>
+	</ButtonCombo>-->
+
+	
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+			<SessKey><mba:out name="SESSION_KEY" object="cache"/></SessKey>
+		<mba:mbparam/>
+
+</Android_AccountStatement_main>

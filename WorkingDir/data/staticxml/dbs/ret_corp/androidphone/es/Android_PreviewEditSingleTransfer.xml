@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Android_PreviewEditSingleTransfer</pageName>
+        <Header>Preview Transfer Details</Header>
+	<Record>	
+		<Question>What is Preview Transfer Details_es</Question>
+		<Answer>Gives the preview of the recurring transfer_es</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

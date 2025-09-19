@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>EditRecCCTransferPage</pageName>
+        <Header>EditRecCCTransfer</Header>
+	<Record>	
+		<Question>What is EditRecCCTransfer</Question>
+		<Answer>EditRecCCTransfer</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

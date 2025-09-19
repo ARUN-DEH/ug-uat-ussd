@@ -1,0 +1,154 @@
+<TransModeCorp>
+<JavaScriptFile>Njquery-5.js</JavaScriptFile>
+<JavaScriptFile>Njquery-jcryption.js</JavaScriptFile>
+<JavaScriptFile>Nencrypt.js</JavaScriptFile>
+<Header>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<WelcomeNote>
+					<Type>Display</Type>
+					<Content>%CURRENT_PROFILE_LABEL%</Content>
+					<Style>userNameStyle</Style>
+				</WelcomeNote>
+			</List>
+
+			<List>
+				<Space1>
+					<Type>Space</Type>
+					<Value>&amp;#32;</Value>
+				</Space1>
+			</List>
+
+			<List>
+				<CurrentProfileDisp>%USER_ALIAS_NAME%</CurrentProfileDisp>
+			</List>
+		</ComboList>
+	</Header>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<BtnValue>%BACK%</BtnValue>
+					<Value>%BACK%</Value>
+					<Style>btnBack</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__BACK__>
+			</List>
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>%HEADER%</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<Value>%LOGOUT%</Value>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>btnLogOut</Style>
+					<ValidationEnabled>False</ValidationEnabled>
+				</LogOut>
+			</List>
+			<List>
+							
+			   <Help>
+      <Type>Button</Type>
+      <Value>%HELP%</Value>
+      <BtnValue>%HELP%</BtnValue>
+      <Style>%btnhelp%</Style>
+      <ScaleFactor>.2</ScaleFactor>
+      <ValidationEnabled>False</ValidationEnabled>
+      <DisplayType>Submit</DisplayType>
+    </Help>
+</List>
+			<List>
+				<__HOME__>
+					<Type>Button</Type>
+					<BtnValue>%HOME%</BtnValue>
+					<Value>%HOME%</Value>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>btnHome</Style>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__HOME__>
+			</List>
+
+		</ComboList>
+	</Combo1>
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+	%REPLACE%
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+	<REMARKS>
+		<Type>Text</Type>
+		<Title>Remarks</Title>
+		<Value/>
+		<Size>25</Size>
+		<Rqd>%REM%</Rqd>
+		<Style>BodyText</Style>
+	</REMARKS>
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+	<Mode>
+		<Type>Password</Type>
+		<Title>%MODE%</Title>
+		<Value/>
+		<Size>21</Size>
+		<Rqd>True</Rqd>
+		<Style>BodyText</Style>
+	</Mode>
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+
+	<TransRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Submit</BtnValue>
+		<Value>Submit</Value>
+		<ValidationEnabled>True</ValidationEnabled>
+		<OnClick>return encrypt('TransRq',JavaScriptEnabled)</OnClick>
+		<Style>selectButton</Style>
+	</TransRq>
+
+
+	<MB_TXN_TYPE>
+		<Type>HiddenDisplay</Type>
+		<Content>%TYPE%</Content>
+	</MB_TXN_TYPE>
+
+	<__JS_ENCRYPT_KEY__>
+		<Type>HiddenDisplay</Type>
+		<Content/>
+	</__JS_ENCRYPT_KEY__>
+	<JavaScriptEnabled>
+		<Type>HiddenDisplay</Type>
+		<Content>N</Content>
+	</JavaScriptEnabled>
+
+	<SessKey>%SESSKEY%</SessKey>
+
+    <helpPage>
+      <Type>HiddenDisplay</Type>
+      <Content>TxnAuthModeDisplayCorp</Content>
+     </helpPage>
+</TransModeCorp>

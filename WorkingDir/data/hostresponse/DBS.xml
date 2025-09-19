@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<APPCACHE>
+	<Header>
+		<ERRORS>
+			<ERROR_CODE>0000</ERROR_CODE>
+			<ERROR_DESC>SUCCESS</ERROR_DESC> 
+			<ERROR_TYPE>SU</ERROR_TYPE>
+		</ERRORS>
+	</Header>
+	<RESPONSE>
+		<CacheServiceSFG.REFRESH_TIME>2011-07-31 05:35:54</CacheServiceSFG.REFRESH_TIME>
+		<LANGCACHES>
+			<LANGCACHE index="0">
+				<CacheServiceSFG.LANG_ID>001</CacheServiceSFG.LANG_ID>
+				<CacheServiceSFG.LANG_CODE>en</CacheServiceSFG.LANG_CODE>
+				<CacheServiceSFG.LANG_COUNTRY_CODE>US</CacheServiceSFG.LANG_COUNTRY_CODE>
+				<CacheServiceSFG.LANG_VARIENT_CODE></CacheServiceSFG.LANG_VARIENT_CODE>
+				<CacheServiceSFG.CHAR_SET>UTF-8</CacheServiceSFG.CHAR_SET>
+				<CacheServiceSFG.LANG_DESC>US English</CacheServiceSFG.LANG_DESC>
+			</LANGCACHE>
+			<LANGCACHE index="1">
+				<CacheServiceSFG.LANG_ID>002</CacheServiceSFG.LANG_ID>
+				<CacheServiceSFG.LANG_CODE>ro</CacheServiceSFG.LANG_CODE>
+				<CacheServiceSFG.LANG_COUNTRY_CODE>RO</CacheServiceSFG.LANG_COUNTRY_CODE>
+				<CacheServiceSFG.LANG_VARIENT_CODE></CacheServiceSFG.LANG_VARIENT_CODE>
+				<CacheServiceSFG.CHAR_SET>UTF-8</CacheServiceSFG.CHAR_SET>
+				<CacheServiceSFG.LANG_DESC>Romanian</CacheServiceSFG.LANG_DESC>
+			</LANGCACHE>
+		</LANGCACHES>
+	</RESPONSE>
+</APPCACHE>

@@ -1,0 +1,205 @@
+<TransMode>
+	<JavaScriptFile>Njquery-5.js</JavaScriptFile>
+	<JavaScriptFile>Njquery-jcryption.js</JavaScriptFile>
+	<JavaScriptFile>Nencrypt.js</JavaScriptFile>
+<Header>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<WelcomeNote>
+					<Type>Display</Type>
+					<Content>%CURRENT_PROFILE_LABEL%</Content>
+					<Style>userNameStyle</Style>
+				</WelcomeNote>
+			</List>
+
+			<List>
+				<Space1>
+					<Type>Space</Type>
+					<Value>&amp;#32;</Value>
+				</Space1>
+			</List>
+
+			<List>
+				<CurrentProfileDisp>
+					%USER_ALIAS_NAME%
+				</CurrentProfileDisp>
+			</List>
+		</ComboList>
+	</Header>
+	
+	
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<Value>%BACK%</Value>
+					<BtnValue>%BACK%</BtnValue>
+					<Style>%btnBack%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__BACK__>
+			</List>
+
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>%HEADER%</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<Value>%LOGOUT%</Value>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnLogOut%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</LogOut>
+
+			</List>
+			
+			
+			<List>
+				
+			   <Help>
+      <Type>Button</Type>
+      <Value>%HELP%</Value>
+      <BtnValue>%HELP%</BtnValue>
+      <Style>%btnhelp%</Style>
+      <ScaleFactor>.2</ScaleFactor>
+      <ValidationEnabled>False</ValidationEnabled>
+      <DisplayType>Submit</DisplayType>
+    </Help>
+</List>
+			
+			<List>
+				<HOMETAG>
+					<Type>Button</Type>
+					<Value>%HOME%</Value>
+					<BtnValue>%HOME%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%HOMESTYLE%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</HOMETAG>
+			</List>
+
+		</ComboList>
+	</Combo1>
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+	%REPLACE%
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+	<!-- recon : 1024SUP ; Ticket 685998 : Styling Issue Fixes -->
+
+	<AUTH_FIELD>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<Text>
+					<Type>Display</Type>
+					<Content>%MODE%</Content>
+					<Style>clsPwdText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+				</Text>
+			</List>
+			<List>
+				<Mode>
+					<Type>Password</Type>
+					<Rqd>True</Rqd>
+					<Size>21</Size>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+					<Value></Value>
+					<InputFieldStyle>txt_large</InputFieldStyle>
+				</Mode>
+			</List>
+			%SMSOTPMODE%
+		</ComboList>
+	</AUTH_FIELD>
+	<AUTH_SEC_FIELD>
+			<Type>Combo</Type>
+			<ComboList>
+				<List>
+					<Text>
+						<Type>Display</Type>
+						<Content>%SECMODE%</Content>
+						<Style>clsPwdText</Style>
+						<BlockStyle>SCBodytextCol1</BlockStyle>
+					</Text>
+				</List>
+				<List>
+					<SecMode>
+						<Type>Password</Type>
+						<Rqd>True</Rqd>
+						<Size>21</Size>
+						<Style>clsBodyText</Style>
+						<BlockStyle>SCBodytextCol2</BlockStyle>
+						<Value></Value>
+						<InputFieldStyle>txt_large</InputFieldStyle>
+					</SecMode>
+				</List>
+				%SMSOTPSECMODE%
+			</ComboList>
+	</AUTH_SEC_FIELD>
+
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+	<OTPText>
+		<Type>Display</Type>
+		<Content>%OTPTEXT%</Content>
+		<Style>Bodytext</Style>
+	</OTPText>
+	<!-- Suhas- 1026 -->
+
+	<TransRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<Value>Submit</Value>
+		<BtnValue>Submit</BtnValue>
+		<OnClick>return encrypt('TransRq',JavaScriptEnabled)</OnClick>
+		<ValidationEnabled>True</ValidationEnabled>
+		<Style>SelectButton</Style>
+	</TransRq>
+
+
+	<MB_TXN_TYPE>
+		<Type>HiddenDisplay</Type>
+		<Content>%TYPE%</Content>
+	</MB_TXN_TYPE>
+	<__JS_ENCRYPT_KEY__>
+		<Type>HiddenDisplay</Type>
+		<Content/>
+	</__JS_ENCRYPT_KEY__>
+	<JavaScriptEnabled>
+		<Type>HiddenDisplay</Type>
+		<Content>N</Content>
+	</JavaScriptEnabled>
+
+	<SessKey>%SESSKEY%</SessKey>
+
+    <helpPage>
+      <Type>HiddenDisplay</Type>
+      <Content>TxnAuthModeDisplay%TYPE%</Content>
+     </helpPage>
+</TransMode>

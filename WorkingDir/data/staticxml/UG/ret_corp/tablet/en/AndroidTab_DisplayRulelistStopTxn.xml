@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>AndroidTab_DisplayRulelistStopTxnPage</pageName>
+        <Header>AndroidTab_DisplayRulelistStopTxn</Header>
+	<Record>	
+		<Question>What is AndroidTab_DisplayRulelistStopTxn</Question>
+		<Answer>AndroidTab_DisplayRulelistStopTxn</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

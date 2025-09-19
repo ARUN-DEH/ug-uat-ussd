@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>ViewSingleCCTransferList</pageName>
+        <Header>List of single credit card transfers</Header>
+	<Record>	
+		<Question>_es</Question>
+		<Answer>_es</Answer>		
+	</Record>
+        <Footer>this is help page of List of single credit card transfers</Footer>
+</Help>

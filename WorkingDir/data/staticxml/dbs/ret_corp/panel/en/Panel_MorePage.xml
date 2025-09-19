@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_MorePagePage</pageName>
+        <Header>Panel_MorePage</Header>
+	<Record>	
+		<Question>What is Panel_MorePage</Question>
+		<Answer>Panel_MorePage</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

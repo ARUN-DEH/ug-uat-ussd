@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>iPhone_CorpLoginRq</pageName>
+        <Header>iPhone_CorpLoginRq</Header>
+	<Record>	
+		<Question>What is iPhone_CorpLoginRq_es</Question>
+		<Answer>iPhone_CorpLoginRq_es</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

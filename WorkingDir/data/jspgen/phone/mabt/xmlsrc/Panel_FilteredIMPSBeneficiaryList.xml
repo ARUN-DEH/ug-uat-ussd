@@ -1,0 +1,36 @@
+
+
+<Viewcontainer id="Panel_FilteredIMPSBeneficiaryList" styleclass="clsFMBViewcontainer" pagetype="New" bgcolor="#FFFFFF" bordercolor="#000000" sepspacing="0" left="2" top="2">
+   <Panel id="masterPanel" styleclass="clsFMBmasterpanelstyle" layout="vertical" vscrollable="true" showscrollbar="both">
+     <Panel id="header_panel" styleclass="clsFMBHeaderPanel" showscrollbar="both" sepspacing="0">
+       <IncludeJSP styleclass="sample" id="headerJSP"></IncludeJSP>
+       </Panel>
+     <Panel id="module_header" styleclass="clsFMBModuleHeaderPanel" showscrollbar="both">
+       <Panel id="moduleLabelPanel" styleclass="clsFMBModulecontentpnl" showscrollbar="both" height="20%" left="119" top="147" width="208">
+         <Label id="module_label" styleclass="clsFMBModuleLabel" fontcolor="#000000">
+           Manage Beneficiary</Label>
+       </Panel>
+       <Panel id="helpPanel" styleclass="clsFMBHelpPanel" showscrollbar="both" height="20%" left="52" top="28" width="156">
+        <HELP styleclass="clsFMBHelpPanel" id="help"></HELP>
+         </Panel>
+      <Panel id="favPanel" styleclass="clsFMBFavPanel" showscrollbar="both" height="20%" width="50%"><FAVORITE styleclass="clsFMBFavPanel" id="favorite"></FAVORITE></Panel>
+     </Panel>
+     <Panel id="body_panel" styleclass="clsFMBBodyPanel" layout="vertical" showscrollbar="both" height="80%" sepspacing="0">
+       <Panel id="pnl_impsBenfList" styleclass="clsFMBMainList" layout="vertical" valign="top" showscrollbar="both">
+         <Panel id="impsBenfPanel" styleclass="clsFMBList" layout="horizontal" showscrollbar="both" sepspacing="0" list="benf">
+           <Panel id="impsTextPanel" styleclass="clsFMBListLabelPanel" showscrollbar="both" width="80%" height="100%">
+             <Label id="nickName1" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+               Nick Name</Label>
+           </Panel>
+           <Events>
+     			<Event type="click" action="anchor" pageid="ViewIMPSBeneficiaryDetails&amp;menuId=MODIMDT&amp;ValueObject10=${position.index}"/>               
+    		</Events>
+         </Panel>
+       </Panel>
+       <Panel id="errorMessagePanel" styleclass="clsFMBVerticalPanel" showscrollbar="both" height="20%" left="179" top="55" width="148">
+         <Label id="errorMessageLabel" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000" left="186" top="70">
+           error msg</Label>
+       </Panel>
+     </Panel>
+   </Panel>
+ </Viewcontainer>

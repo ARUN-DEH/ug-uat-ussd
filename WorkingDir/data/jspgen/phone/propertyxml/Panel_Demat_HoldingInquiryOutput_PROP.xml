@@ -1,0 +1,134 @@
+<PANEL_DEMAT_HOLDINGINQUIRYOUTPUT>
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Demat_HoldingInquiryOutput.master_panel.body_panel.holdingenqdtlspanel.tRow.dataisinlblpnl.isinval|HOLDINGOUTPUT</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>HOLDING_DETAILS|isin</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST>Holdingoutput</LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Demat_HoldingInquiryOutput.master_panel.body_panel.holdingenqdtlspanel.tRow.datacompanylblpnl.companynameval|HOLDINGOUTPUT</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>HOLDING_DETAILS|description</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST>Holdingoutput</LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Demat_HoldingInquiryOutput.master_panel.body_panel.holdingenqdtlspanel.header.headerisinlblpnl.isinlbl</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>dematholdinginquiryoutput.label.isin</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Demat_HoldingInquiryOutput.master_panel.body_panel.holdingenqdtlspanel.tRow.dataqtylblpnl.qtyval|HOLDINGOUTPUT</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>HOLDING_DETAILS|qty</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST>Holdingoutput</LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Demat_HoldingInquiryOutput.master_panel.Moduleheaderpanel.moduleheaderlabel</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>dematholdinginquiryoutput.label.moduleheader</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>EVENT|#document.Panel_Demat_HoldingInquiryOutput.master_panel.body_panel.holdingenqdtlspanel.tRow_click_anchor|HOLDINGOUTPUT</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Event</TYPE>
+	<LIST>Holdingoutput</LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR>Panel_Demat_CompanyOutput$HOLDING_DETAILS|isin</ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Demat_HoldingInquiryOutput.master_panel.body_panel.holdingenqdtlspanel.header.headerquantitypnl.qntylbl</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>dematholdinginquiryoutput.label.quantity</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Demat_HoldingInquiryOutput.master_panel.body_panel.PageHeaderlbl_panel.pageheader_label</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>dematholdinginquiryoutput.label.pageheader</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>BUTTON|#document.Panel_Demat_HoldingInquiryOutput.master_panel.body_panel.buttons_panel.Button</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>dematisinoutput.button.ok</VALUE>
+	<TYPE>Button</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR>Panel_AccountHome</ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INCLUDEJSP|#document.Panel_Demat_HoldingInquiryOutput.master_panel.header_panel.include_jsp</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Panel_Header.jsp</VALUE>
+	<TYPE>IncludeJSP</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Demat_HoldingInquiryOutput.master_panel.body_panel.holdingenqdtlspanel.header.headercompnamelpnl.companynamelbl</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>dematholdinginquiryoutput.label.companyname</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+</PANEL_DEMAT_HOLDINGINQUIRYOUTPUT>

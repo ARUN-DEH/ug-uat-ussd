@@ -1,0 +1,194 @@
+<PANEL_DEMAT_COMPANYOUTPUT>
+<PROPFILERECORD>
+	<KEY>EVENT|#document.Panel_Demat_CompanyOutput.master_panel.body_panel.companyoutputtable.tRow_click_anchor|COMPANYOUTPUT</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Event</TYPE>
+	<LIST>companyoutput</LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR>Panel_Demat_CompanyOutput$HOLDING_DETAILS|isin</ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INCLUDEJSP|#document.Panel_Demat_CompanyOutput.master_panel.header_panel.include_jsp</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Panel_Header.jsp</VALUE>
+	<TYPE>IncludeJSP</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Demat_CompanyOutput.master_panel.body_panel.companyoutputtable.tRow.datacompanynamelblpnl.companyname_val|COMPANYOUTPUT</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>ValueObject7|compName</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST>companyoutput</LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Demat_CompanyOutput.master_panel.body_panel.companyoutputtable.header.headercompanynamelblpnl.companynamelbl</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>dematcompanyoutput.label.companyname</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Demat_CompanyOutput.master_panel.body_panel.companyoutputtable.header.headerstatuslblpnl.statuslbl</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>dematcompanyoutput.label.status</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Demat_CompanyOutput.master_panel.body_panel.companyoutputtable.header.headerisinlblpnl.isinlbl</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>dematcompanyoutput.label.isin</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Demat_CompanyOutput.master_panel.body_panel.companyoutputtable.tRow.datafacelblpnl.faceval|COMPANYOUTPUT</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>ValueObject7|faceVal</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST>companyoutput</LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Demat_CompanyOutput.master_panel.body_panel.searchisinheaderlbl_panel.searchisinlbl</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>dematcompanyoutput.label.searchisin</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Demat_CompanyOutput.master_panel.body_panel.companyoutputtable.tRow.datastatuslblpnl.statusval|COMPANYOUTPUT</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>ValueObject7|isinStatus</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST>companyoutput</LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Demat_CompanyOutput.master_panel.Moduleheaderpanel.module_panel.moduleheaderlabel</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>dematcompanyoutput.label.moduleheader</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>HELP|#document.Panel_Demat_CompanyOutput.master_panel.Moduleheaderpanel.module_help_panel.help</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>HELP</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Demat_CompanyOutput.master_panel.body_panel.companyoutputtable.header.headerscripnamelblpnl.scriptnamelbl</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>dematcompanyoutput.label.scripname</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Demat_CompanyOutput.master_panel.body_panel.isindetailslbl_panel.isindetailslbl</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>dematcompanyoutput.label.isindetail</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Demat_CompanyOutput.master_panel.body_panel.companyoutputtable.tRow.dataisinlblpnl.isinval|COMPANYOUTPUT</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>ValueObject7|isinNo</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST>companyoutput</LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Demat_CompanyOutput.master_panel.body_panel.companyoutputtable.header.headerfacevallblpnl.facevaluelbl</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>dematcompanyoutput.label.facevalue</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Demat_CompanyOutput.master_panel.body_panel.companyoutputtable.tRow.datascriplblpnl.scripval|COMPANYOUTPUT</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>ValueObject7|scripName</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST>companyoutput</LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+</PANEL_DEMAT_COMPANYOUTPUT>

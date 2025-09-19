@@ -1,0 +1,146 @@
+<VIEWRECCCTRANSFERLIST>
+<PROPFILERECORD>
+	<KEY>INCLUDEJSP|#document.ViewRecCCTransferList.pnl_master.header_panel.INC_HEADER</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Panel_Header.jsp</VALUE>
+	<TYPE>IncludeJSP</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.ViewRecCCTransferList.pnl_master.body_panel.ministmnttbl.header.headerstatuspnl.statuslbl</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Payment.ViewPaymentDetail.StatusLabel</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>EVENT|#document.ViewRecCCTransferList.pnl_master.body_panel.ministmnttbl.tRow_click_ViewRecCCTransferDetails&amp;position=${position.index}|REC_LIST</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Event</TYPE>
+	<LIST>REC_LIST</LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.ViewRecCCTransferList.pnl_master.body_panel.ministmnttbl.tRow.bodyamtpnl.amtlblval|REC_LIST</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>REC_LIST|totalAmount</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST>REC_LIST</LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.ViewRecCCTransferList.pnl_master.body_panel.ministmnttbl.tRow.bodydatepnl.datelblval|REC_LIST</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>REC_LIST|transactionDate</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST>REC_LIST</LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.ViewRecCCTransferList.pnl_master.body_panel.ministmnttbl.tRow.bodystatuspnl.statuslblval|REC_LIST</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>REC_LIST|transactionStatusDescription</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST>REC_LIST</LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.ViewRecCCTransferList.pnl_master.body_panel.ministmnttbl.header.headerrefpnl.refidlbl</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Payment.ViewPayment.ReferenceIdLabel</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.ViewRecCCTransferList.pnl_master.body_panel.ministmnttbl.header.headerdatepnl.datelbl</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Payment.BillPayment.DateLabel</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.ViewRecCCTransferList.pnl_master.module_header.pnl_modullabel.module_label</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Transfer.ViewTransferDetailsLabel</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>PANEL|#document.ViewRecCCTransferList.pnl_master.module_header.module_help_panel</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Panel</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.ViewRecCCTransferList.pnl_master.body_panel.ministmnttbl.tRow.bodyrefidpnl.refidlblval|REC_LIST</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>REC_LIST|referenceId</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST>REC_LIST</LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.ViewRecCCTransferList.pnl_master.body_panel.ministmnttbl.header.headeramtpnl.amtlbl</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Payment.BillPayment.AmountLabel</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+</VIEWRECCCTRANSFERLIST>

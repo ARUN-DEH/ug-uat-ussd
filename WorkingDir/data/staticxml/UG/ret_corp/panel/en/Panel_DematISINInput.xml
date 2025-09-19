@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_DematISINInputPage</pageName>
+        <Header>Panel_DematISINInput</Header>
+	<Record>	
+		<Question>What is Panel_DematISINInput</Question>
+		<Answer>Panel_DematISINInput</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

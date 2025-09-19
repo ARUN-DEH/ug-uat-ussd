@@ -1,0 +1,33 @@
+
+
+<Viewcontainer id="RDCChequeImage" styleclass="clsFMBViewcontainer" presentmodally="false" pagetype="New" bgcolor="#FFFFFF" bordercolor="#000000" sepspacing="0">
+   <Panel id="masterPanel" styleclass="clsFMBmasterpanelstyle" layout="vertical" showscrollbar="both" sepspacing="0">
+     <Panel id="headerPanel" styleclass="clsFMBHeaderPanel" showscrollbar="both" width="100%" height="15%" sepspacing="0">
+       <IncludeJSP styleclass="sample" id="customJSP"></IncludeJSP>
+       </Panel>
+     <Panel id="titlePanel" styleclass="clsFMBModuleHeaderPanel" showscrollbar="both" sepspacing="0">
+       <Panel id="moduleLabelPanel" styleclass="clsFMBModulecontentpnl" showscrollbar="both" height="20%" width="50%">
+         <Label id="module_label" styleclass="clsFMBModuleLabel" textalignment="left" fontcolor="#000000">
+           Cheque Image</Label>
+       </Panel>
+       <Panel id="helpPanel" styleclass="clsFMBHelpPanel" showscrollbar="both" height="20%" width="50%">
+         <HELP styleclass="clsFMBHelpPanel" id="help"></HELP>
+         </Panel>
+       <Panel id="favPanel" styleclass="clsFMBFavPanel" showscrollbar="both" height="20%" width="50%"></Panel>
+     </Panel>
+     <Panel id="bodyPanel" styleclass="clsFMBBodyPanel" layout="vertical" showscrollbar="both" sepspacing="0" left="2" top="96">
+       <Panel id="image_panel" styleclass="clsFMBChequeImagePanel_Full" showscrollbar="both" height="20%" width="50%">
+         <Image id="cheq_image" styleclass="clsFMBImage_RDC" umeenabled="false" imagesrc="${IMG_URL};jsessionid=${SESSION_KEY}?CMS_DOC_NAME=${CMSDOC_NAME}"></Image>
+       </Panel>
+       <Panel id="btn_pnl" styleclass="clsFMBSingleButtonPanel" showscrollbar="both" height="20%" width="50%">
+         <Panel id="button_panel" styleclass="clsFMBBackEventPanel" showscrollbar="both" height="20%" width="50%">
+           <Label id="OkSingle" styleclass="clsFMBBackLabel" textalignment="left" fontcolor="#000000">
+             Label</Label>
+           <Events>
+             <Event type="click" action="onbackkeypressed"></Event>
+           </Events>
+         </Panel>
+       </Panel>
+     </Panel>
+   </Panel>
+ </Viewcontainer>

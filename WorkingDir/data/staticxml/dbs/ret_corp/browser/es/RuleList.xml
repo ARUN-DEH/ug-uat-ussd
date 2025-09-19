@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>DashboardPage</pageName>
+        <Header>Rule List</Header>
+	<Record>	
+		<Question>What is Rule List_es</Question>
+		<Answer>Rule List_es</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

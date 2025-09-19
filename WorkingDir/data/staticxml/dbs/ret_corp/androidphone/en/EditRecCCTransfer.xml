@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>EditRecCCTransfer</pageName>
+        <Header>Edit recurring txns</Header>
+	<Record>	
+		<Question></Question>
+		<Answer></Answer>		
+	</Record>
+        <Footer>this is help page of Edit recurring txns</Footer>
+</Help>

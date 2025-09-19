@@ -1,0 +1,25 @@
+<AppError>
+
+	<tag16>
+		<Type>Display</Type>
+		<Content>Server error</Content>
+		<Style>ErrorText</Style>
+	</tag16>
+	<tag17>
+		<Type>Display</Type>
+		<Content>An error occurred in the application.</Content>
+		<Style>ErrorText</Style>
+	</tag17>
+	<tag18>
+		<Type>Display</Type>
+		<Content>Please contact System support.</Content>
+		<Style>ErrorText</Style>
+	</tag18>	
+	<Exit>
+			<Type>Button</Type>
+			<DisplayType>Submit</DisplayType>
+			<BtnValue>Exit</BtnValue>
+			<MethodOnClick></MethodOnClick>
+			<AccessKey>2</AccessKey>
+	</Exit>
+</AppError>

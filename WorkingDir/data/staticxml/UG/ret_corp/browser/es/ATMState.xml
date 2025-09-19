@@ -1,0 +1,17 @@
+<Help>
+
+<pageName>ATMState</pageName>
+
+<Header>ATMState</Header>
+
+<Record> 
+
+<Question>What is ATM  State_es</Question>
+
+<Answer>ATM Map State_es</Answer> 
+
+</Record>
+
+<Footer>this is help page</Footer>
+
+</Help>

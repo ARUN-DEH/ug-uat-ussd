@@ -1,0 +1,5 @@
+/*To avoid auto adjust of text size in landscape*/
+body {
+    -webkit-user-select: none;
+    -webkit-text-size-adjust: none;
+}

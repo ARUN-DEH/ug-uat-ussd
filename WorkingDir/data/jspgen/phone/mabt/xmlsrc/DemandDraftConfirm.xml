@@ -1,0 +1,77 @@
+
+
+<Viewcontainer id="DemandDraftConfirm" styleclass="clsFMBViewcontainer" pagetype="New">
+  <Panel id="master_panel" styleclass="clsFMBmasterpanelstyle" showscrollbar="both" sepspacing="0">
+    <Panel id="header_panel" styleclass="clsFMBHeaderPanel" showscrollbar="both">
+     <IncludeJSP styleclass="sample" id="header_jsp"></IncludeJSP>
+     </Panel>
+    <Panel id="module_header_panel" styleclass="clsFMBModuleHeaderPanel" showscrollbar="both">
+	<Panel id="module_panel" styleclass="clsFMBModulecontentpnl" >
+   <Label id="module_label" styleclass="clsFMBModuleLabel" textalignment="left" fontcolor="#000000">
+       Operative Accounts</Label>
+	   </Panel>
+  <Panel id="help_panel" styleclass="clsFMBHelpPanel" >
+       <HELP styleclass="clsFMBHelpPanel" id="help"></HELP>
+      </Panel>  
+
+   </Panel>
+    <Panel id="body_panel" styleclass="clsFMBBodyPanel" showscrollbar="both">
+      <Panel id="acountno_panel" styleclass="clsFMBRowStyle" showscrollbar="both" widget-id="FMBDATE_sumalatha_kotturu">
+        <Panel id="account_label_panel" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+       <Label id="acc_label" styleclass="clsFMBLabel">
+           Account No.</Label>
+       </Panel>
+        <Panel id="acc_value" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+         <Label id="ACCNO" styleclass="clsFMBLabelMedium" name="ACCNO">
+           Account No.</Label>
+       </Panel>
+      </Panel>
+      <Panel id="benifname_panel" styleclass="clsFMBRowStyle" showscrollbar="both" widget-id="FMBAMOUNT_sumalatha_kotturu" width="270">
+        <Panel id="benif_label" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+       <Label id="beneficiaryname" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+           Beneficiary Name</Label>
+       </Panel>
+        <Panel id="benif_value" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+         <Label id="BNAME" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000" name="BNAME">
+           Beneficiary Name</Label>
+       </Panel>
+      </Panel>
+      <Panel id="city_panel" styleclass="clsFMBRowStyle" showscrollbar="both" widget-id="FMBSELECTCURRENCYDROPDOWN_sumalatha_kotturu" height="20%" width="303">
+        <Panel id="payableatpanel" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+         <Label id="city" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+           Payable at</Label>
+       </Panel>
+        <Panel id="city_value" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+         <Label id="CITY" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000" name="CITY">
+           City</Label>
+       </Panel>
+      </Panel>
+      <Panel id="amount_panel" styleclass="clsFMBRowStyle" showscrollbar="both" widget-id="FMBACCOUNTNO_sumalatha_kotturu" width="303" height="321" left="17" top="12">
+        <Panel id="amount_label_panel" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+       <Label id="amount" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+           Amount</Label>
+       </Panel>
+        <Panel id="amount_value" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+         <Label id="AMOUNT" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000" name="AMOUNT">
+           Amount</Label>
+       </Panel>
+      </Panel>
+      <Panel id="branch_panel" styleclass="clsFMBRowStyle" showscrollbar="both" widget-id="FMBSELECTCURRENCYDROPDOWN_sumalatha_kotturu" height="20%" width="303">
+      <Panel id="branch_label" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+       <Label id="branch" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+           Branch</Label>
+       </Panel>
+        <Panel id="branch_value" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+         <Label id="BRANCH" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000" name="BRANCH">
+           Branch</Label>
+       </Panel>
+      </Panel>
+      <Panel id="auth_panel" styleclass="clsFMBAuthPanel" showscrollbar="both" height="20%" width="50%">
+        <AUTHORIZATION styleclass="clsFMBAuthPanel" id="auth"></AUTHORIZATION>
+        </Panel>
+      <Panel id="button_panel" styleclass="clsFMBFormTwoButton" showscrollbar="both" widget-id="FMBFormTwoButton_sivanagaraju_k">
+        <Label id="button_label" styleclass="clsFMBLabel" name="button_label"></Label>
+      </Panel>
+    </Panel>
+  </Panel>
+</Viewcontainer>

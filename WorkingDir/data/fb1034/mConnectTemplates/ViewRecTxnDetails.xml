@@ -1,0 +1,193 @@
+<ViewRecTxnDet>
+
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<BtnValue>%BACK%</BtnValue>
+					<Style>%btnBack%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__BACK__>
+			</List>
+
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>View Recurring Txns</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnLogOut%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</LogOut>
+
+			</List>
+
+			<List>
+				<__HOME__>
+					<Type>Button</Type>
+					<BtnValue>%HOME%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnHome%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__HOME__>
+			</List>
+
+		</ComboList>
+	</Combo1>
+
+	<Line1>
+		<Type>LineBreak</Type>
+	</Line1>
+
+	<DetailsCombo1>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<REC_FREQ_HDR>
+					<Type>Display</Type>
+					<Style>BodytextCol1</Style>
+					<Content>Frequency</Content>
+				</REC_FREQ_HDR>
+			</List>
+			
+			<List>
+				<REC_FREQ>
+					<Type>Display</Type>
+					<Style>BodytextCol2</Style>
+					<Content>%REC_FREQ%</Content>
+				</REC_FREQ>
+			</List>
+
+		</ComboList>
+	</DetailsCombo1>
+
+	<DetailsCombo2>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<TOT_NO_INST_HDR>
+					<Type>Display</Type>
+					<Style>BodytextCol1</Style>
+					<Content>No. of Installments</Content>
+				</TOT_NO_INST_HDR>
+			</List>
+			
+			<List>
+				<TOT_NO_INST>
+					<Type>Display</Type>
+					<Style>BodytextCol2</Style>
+					<Content>%TOT_NO_INST%</Content>
+				</TOT_NO_INST>
+			</List>
+
+		</ComboList>
+	</DetailsCombo2>
+
+	<DetailsCombo3>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<TXN_CRN_HDR>
+					<Type>Display</Type>
+					<Style>BodytextCol1</Style>
+					<Content>Currency</Content>
+				</TXN_CRN_HDR>
+			</List>
+			
+			<List>
+				<TXN_CRN>
+					<Type>Display</Type>
+					<Style>BodytextCol2</Style>
+					<Content>%TXN_CRN%</Content>
+				</TXN_CRN>
+			</List>
+
+		</ComboList>
+	</DetailsCombo3>
+
+	<DetailsCombo4>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<TOTAL_AMT_HDR>
+					<Type>Display</Type>
+					<Style>BodytextCol1</Style>
+					<Content>Amount</Content>
+				</TOTAL_AMT_HDR>
+			</List>
+			
+			<List>
+				<TOTAL_AMT>
+					<Type>Display</Type>
+					<Style>BodytextCol2</Style>
+					<Content>%TOTAL_AMT%</Content>
+				</TOTAL_AMT>
+			</List>
+
+		</ComboList>
+	</DetailsCombo4>
+	<DetailsCombo5>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<FREQ_IN_DAYS_HDR>
+					<Type>%No_Display%</Type>
+					<Style>BodytextCol1</Style>
+					<Content>No. of Days</Content>
+				</FREQ_IN_DAYS_HDR>
+			</List>
+			
+			<List>
+				<FREQ_IN_DAYS>
+					<Type>%No_Display%</Type>
+					<Style>BodytextCol2</Style>
+					<Content>%FREQ_IN_DAYS%</Content>
+				</FREQ_IN_DAYS>
+			</List>
+
+		</ComboList>
+	</DetailsCombo5>
+
+
+	<Line5>
+		<Type>LineBreak</Type>
+	</Line5>
+
+
+	<ModifyRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Modify</BtnValue>
+		<Style>SelectButton</Style>
+	</ModifyRq>
+
+	<Line75>
+		<Type>LineBreak</Type>
+	</Line75>
+
+	<Hidden>
+		<Type>HiddenDisplay</Type>
+		<Content>%TXNTYPE%</Content>
+	</Hidden>
+
+	<SessKey>%SESSKEY%</SessKey>
+</ViewRecTxnDet>

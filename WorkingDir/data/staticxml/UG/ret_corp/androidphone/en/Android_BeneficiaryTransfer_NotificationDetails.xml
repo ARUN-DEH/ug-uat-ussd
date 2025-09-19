@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Android_BeneficiaryTransfer_NotificationDetails</pageName>
+        <Header>Beneficiary Transfer</Header>
+	<Record>	
+		<Question>What is Android_BeneficiaryTransfer_NotificationDetails</Question>
+		<Answer>Android_BeneficiaryTransfer_NotificationDetails</Answer>		
+	</Record>
+        <Footer>this is help page list the billers</Footer>
+</Help>

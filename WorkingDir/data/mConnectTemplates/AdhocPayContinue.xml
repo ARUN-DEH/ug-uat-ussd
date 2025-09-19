@@ -1,0 +1,622 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AdhocPayContinue>
+	<Header>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<WelcomeNote>
+					<Type>Display</Type>
+					<Content>%CURRENT_PROFILE_LABEL%</Content>
+					<Style>userNameStyle</Style>
+				</WelcomeNote>
+			</List>
+
+			<List>
+				<Space1>
+					<Type>Space</Type>
+					<Value>&amp;#32;</Value>
+				</Space1>
+			</List>
+
+			<List>
+				<CurrentProfileDisp>%USER_ALIAS_NAME%</CurrentProfileDisp>
+			</List>
+		</ComboList>
+	</Header>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<BtnValue>%BACK%</BtnValue>
+					<Value>%BACK%</Value>
+					<Style>btnBack</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__BACK__>
+			</List>
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Adhoc Beneficiary Payment</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<Value>%LOGOUT%</Value>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>btnLogOut</Style>
+					<ValidationEnabled>False</ValidationEnabled>
+				</LogOut>
+			</List>
+			<List>
+				%ButtonDisplay% </List>
+		</ComboList>
+	</Combo1>
+
+	<line7>
+		<Type>LineBreak</Type>
+	</line7>
+
+	%BREADCRUMB_DISPLAY%
+
+	<line8>
+		<Type>LineBreak</Type>
+	</line8>
+	<DispAcc>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<Header>
+					<Type>Display</Type>
+					<Content>From Account</Content>
+					<Style>BodytextCol1</Style>
+				</Header>
+			</List>
+			<List>
+				<CP>
+					<Type>Display</Type>
+					<Content>%ACCNO%</Content>
+					<Style>BodytextCol2</Style>
+				</CP>
+			</List>
+		</ComboList>
+	</DispAcc>
+
+
+	<line8>
+		<Type>LineBreak</Type>
+	</line8>
+
+	<DispBenf>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<Header>
+					<Type>Display</Type>
+					<Content>Pay to</Content>
+					<Style>BodytextCol1</Style>
+				</Header>
+			</List>
+			<List>
+				<CP>
+					<Type>Display</Type>
+					<Content>%BENFNAME%</Content>
+					<Style>BodytextCol2</Style>
+				</CP>
+			</List>
+		</ComboList>
+	</DispBenf>
+
+
+	<line8>
+		<Type>LineBreak</Type>
+	</line8>
+
+	<DispToAcc>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<Header>
+					<Type>Display</Type>
+					<Content>To Account</Content>
+					<Style>BodytextCol1</Style>
+				</Header>
+			</List>
+			<List>
+				<CP>
+					<Type>Display</Type>
+					<Content>%TOACCNO%</Content>
+					<Style>BodytextCol2</Style>
+				</CP>
+			</List>
+		</ComboList>
+	</DispToAcc>
+
+	<line8>
+		<Type>LineBreak</Type>
+	</line8>
+
+	<DispNetworkId>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<Header>
+					<Type>Display</Type>
+					<Content>Network</Content>
+					<Style>BodytextCol1</Style>
+				</Header>
+			</List>
+			<List>
+				<CP>
+					<Type>Display</Type>
+					<Content>%NETWORKID%</Content>
+					<Style>BodytextCol2</Style>
+				</CP>
+			</List>
+		</ComboList>
+	</DispNetworkId>
+	<line8>
+		<Type>LineBreak</Type>
+	</line8>
+
+	<BankNameCombo>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+	<BankName>
+		<Type>Options</Type>
+		<Title>Bank Name</Title>
+		<Rqd>True</Rqd>
+		<Style>Bodytext</Style>
+		<Options>
+			<Option>
+				<Content>Select</Content>
+				<Value>Select</Value>
+				<Selected>1</Selected>
+			</Option>
+			<TEST>
+				<Option>
+					<Content>%BANKNAME%</Content>
+					<Value>%VALUE%</Value>
+					<Selected>0</Selected>
+				</Option>
+			</TEST>
+		</Options>
+	</BankName>
+			</List>			
+		</ComboList>
+	</BankNameCombo>
+	<!-- Added By Swagath for CR34 [Ticket ID: 656195] [Routing Number Text Box] Starts -->
+	<Line30>
+		<Type>LineBreak</Type>
+	</Line30>
+	<RoutingNumberCombo>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+	<Routing_Num>
+		<Type>Text</Type>
+		<Title>Routing Number</Title>
+		<Size>32</Size>
+		<Rqd>True</Rqd>
+		<Style>Bodytext</Style>
+	</Routing_Num>
+			</List>
+		</ComboList>
+	</RoutingNumberCombo>
+	<!-- Added By Swagath for CR34 [Ticket ID: 656195] [Routing Number Text Box] Ends -->
+	<line8>
+		<Type>LineBreak</Type>
+	</line8>
+	<TxnCrnCombo>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+	<TXN_CRN>
+		<Type>Options</Type>
+		<Title>Currency</Title>
+		<Rqd>True</Rqd>
+		<Style>Bodytext</Style>
+		<Options>
+			<Option>
+				<Content>Select</Content>
+				<Value>-1</Value>
+			</Option>
+			%CURRENCYLIST%
+		</Options>
+	</TXN_CRN>
+			</List>			
+		</ComboList>
+	</TxnCrnCombo>
+
+	<Line30>
+		<Type>LineBreak</Type>
+	</Line30>
+
+	<EntryAmntCombo>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+	<ENTRY_AMT>
+		<Type>Number</Type>
+		<Title>Amount</Title>
+		<Size>16</Size>
+		<Rqd>True</Rqd>
+		<Style>DecimalField</Style>
+	</ENTRY_AMT>
+			</List>			
+		</ComboList>
+	</EntryAmntCombo>
+
+	<Line30>
+		<Type>LineBreak</Type>
+	</Line30>
+
+	<TxnDateCombo>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+	<TXN_DATE>
+		<Type>Text</Type>
+		<Title>Txn. Date</Title>
+		<Value>%CURR_DATE%</Value>
+		<Rqd>True</Rqd>
+		<Style>Bodytext</Style>
+	</TXN_DATE>
+			</List>			
+		</ComboList>
+	</TxnDateCombo>
+	<Disp>
+		<Type>Display</Type>
+		<Content>%FORMAT%</Content>
+		<Style>Bodytext</Style>
+	</Disp>
+	<Line30>
+		<Type>LineBreak</Type>
+	</Line30>
+
+	<RemarksCombo>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+	<REMARKS>
+		<Type>Text</Type>
+		<Title>Remarks</Title>
+		<Size>25</Size>
+		<Rqd>False</Rqd>
+		<Value>%REMARKS%</Value>
+		<Style>Bodytext</Style>
+	</REMARKS>
+			</List>			
+		</ComboList>
+	</RemarksCombo>
+
+	<Line24>
+		<Type>LineBreak</Type>
+	</Line24>
+
+	<ADD_BENEFICIARY>
+		<Type>CheckBox</Type>
+		<Options>
+			<Option>
+				<Content>Add to Beneficiary List</Content>
+				<Value>Y</Value>
+				<Checked>0</Checked>
+			</Option>
+		</Options>
+	</ADD_BENEFICIARY>
+
+	<Line25>
+		<Type>LineBreak</Type>
+	</Line25>
+
+	<BenifDetails>
+		<Type>Display</Type>
+		<Content>Send payment confirmation via</Content>
+		<Style>BodytextCol1</Style>
+	</BenifDetails>
+
+	<Line26>
+		<Type>LineBreak</Type>
+	</Line26>
+
+	<BenfDetails>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<NOTIFICATION_CHANNEL>
+					<Type>Display</Type>
+					<Content>Channel</Content>
+					<Style>BodyText</Style>
+				</NOTIFICATION_CHANNEL>
+			</List>
+			<List>
+				<Space1>
+					<Type>Space</Type>
+					<Value>&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;
+					</Value>
+				</Space1>
+			</List>
+			<List>
+				<NOTIFICATION_ADDRESS>
+					<Type>Display</Type>
+					<Content>Address</Content>
+					<Style>BodyText</Style>
+				</NOTIFICATION_ADDRESS>
+			</List>
+		</ComboList>
+	</BenfDetails>
+
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+	<BenfDetails1>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<NOTIFICATION_CHANNEL1>
+					<Type>Options</Type>
+					<Options>
+						<Option>
+							<Content>Select</Content>
+							<Value>Select</Value>
+						</Option>
+						%NOTIFICATION_CHANNELS%
+					</Options>
+					<Style>BodytextCol1</Style>
+				</NOTIFICATION_CHANNEL1>
+			</List>
+			<List>
+				<Space1>
+					<Type>Space</Type>
+					<Value>&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;
+					</Value>
+				</Space1>
+			</List>
+
+			<List>
+				<NOTIFICATION_ADDRESS1>
+					<Type>Text</Type>
+					<Size>30</Size>
+					<Value></Value>
+					<Rqd>False</Rqd>
+					<Style>BodytextCol2</Style>
+				</NOTIFICATION_ADDRESS1>
+			</List>
+		</ComboList>
+	</BenfDetails1>
+
+
+	<BenfDetails2>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<NOTIFICATION_CHANNEL2>
+					<Type>Options</Type>
+					<Options>
+						<Option>
+							<Content>Select</Content>
+							<Value>Select</Value>
+						</Option>
+						%NOTIFICATION_CHANNELS%
+					</Options>
+					<Style>BodytextCol1</Style>
+				</NOTIFICATION_CHANNEL2>
+			</List>
+			<List>
+				<Space1>
+					<Type>Space</Type>
+					<Value>&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;
+					</Value>
+				</Space1>
+			</List>
+
+			<List>
+				<NOTIFICATION_ADDRESS2>
+					<Type>Text</Type>
+					<Size>30</Size>
+					<Value></Value>
+					<Rqd>False</Rqd>
+					<Style>BodytextCol2</Style>
+				</NOTIFICATION_ADDRESS2>
+			</List>
+		</ComboList>
+	</BenfDetails2>
+
+
+	<BenfDetails3>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<NOTIFICATION_CHANNEL3>
+					<Type>Options</Type>
+					<Options>
+						<Option>
+							<Content>Select</Content>
+							<Value>Select</Value>
+						</Option>
+						%NOTIFICATION_CHANNELS%
+					</Options>
+					<Style>BodytextCol1</Style>
+				</NOTIFICATION_CHANNEL3>
+			</List>
+			<List>
+				<Space1>
+					<Type>Space</Type>
+					<Value>&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;
+					</Value>
+				</Space1>
+			</List>
+
+			<List>
+				<NOTIFICATION_ADDRESS3>
+					<Type>Text</Type>
+					<Size>30</Size>
+					<Value></Value>
+					<Rqd>False</Rqd>
+					<Style>BodytextCol2</Style>
+				</NOTIFICATION_ADDRESS3>
+			</List>
+		</ComboList>
+	</BenfDetails3>
+
+	<BenfDetails4>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<NOTIFICATION_CHANNEL4>
+					<Type>Options</Type>
+					<Options>
+						<Option>
+							<Content>Select</Content>
+							<Value>Select</Value>
+						</Option>
+						%NOTIFICATION_CHANNELS%
+					</Options>
+					<Style>BodytextCol1</Style>
+				</NOTIFICATION_CHANNEL4>
+			</List>
+			<List>
+				<Space1>
+					<Type>Space</Type>
+					<Value>&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;
+					</Value>
+				</Space1>
+			</List>
+
+			<List>
+				<NOTIFICATION_ADDRESS4>
+					<Type>Text</Type>
+					<Size>30</Size>
+					<Value></Value>
+					<Rqd>False</Rqd>
+					<Style>BodytextCol2</Style>
+				</NOTIFICATION_ADDRESS4>
+			</List>
+		</ComboList>
+	</BenfDetails4>
+
+	<BenfDetails5>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<NOTIFICATION_CHANNEL5>
+					<Type>Options</Type>
+					<Options>
+						<Option>
+							<Content>Select</Content>
+							<Value>Select</Value>
+						</Option>
+						%NOTIFICATION_CHANNELS%
+					</Options>
+					<Style>BodytextCol1</Style>
+				</NOTIFICATION_CHANNEL5>
+			</List>
+			<List>
+				<Space1>
+					<Type>Space</Type>
+					<Value>&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;
+					</Value>
+				</Space1>
+			</List>
+
+			<List>
+				<NOTIFICATION_ADDRESS5>
+					<Type>Text</Type>
+					<Size>30</Size>
+					<Value></Value>
+					<Rqd>False</Rqd>
+					<Style>BodytextCol2</Style>
+				</NOTIFICATION_ADDRESS5>
+			</List>
+		</ComboList>
+	</BenfDetails5>
+
+	<BenfDetails6>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<NOTIFICATION_CHANNEL6>
+					<Type>Options</Type>
+					<Options>
+						<Option>
+							<Content>Select</Content>
+							<Value>Select</Value>
+						</Option>
+						%NOTIFICATION_CHANNELS%
+					</Options>
+					<Style>BodytextCol1</Style>
+				</NOTIFICATION_CHANNEL6>
+			</List>
+			<List>
+				<Space1>
+					<Type>Space</Type>
+					<Value>&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;
+					</Value>
+				</Space1>
+			</List>
+
+			<List>
+				<NOTIFICATION_ADDRESS6>
+					<Type>Text</Type>
+					<Size>30</Size>
+					<Value></Value>
+					<Rqd>False</Rqd>
+					<Style>BodytextCol2</Style>
+				</NOTIFICATION_ADDRESS6>
+			</List>
+		</ComboList>
+	</BenfDetails6>
+
+
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+	<Combo1>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<TransferRq>
+					<Type>Button</Type>
+					<DisplayType>Submit</DisplayType>
+					<BtnValue>Next</BtnValue>
+					<Value>Next</Value>
+					<Style>selectButton</Style>
+				</TransferRq>
+			</List>
+			<List>
+				<Space>
+					<Type>Space</Type>
+					<Value>&amp;amp;#160;&amp;amp;#160;&amp;amp;#160;&amp;amp;#160;&amp;amp;#160;&amp;amp;#160;
+					</Value>
+				</Space>
+			</List>
+		</ComboList>
+	</Combo1>
+	<Line20>
+		<Type>LineBreak</Type>
+	</Line20>
+	<HiddenHead>
+		<Type>HiddenDisplay</Type>
+		<Content>Adhoc Beneficiary Payment</Content>
+	</HiddenHead>
+
+	<UserType>
+		<Type>HiddenDisplay</Type>
+		<Content>%USER_TYPE%</Content>
+	</UserType>
+
+	<SessKey>%SESSKEY%</SessKey>
+</AdhocPayContinue>

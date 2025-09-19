@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>iPhone_SelfEnrollmentOfflineConfirmation</pageName>
+        <Header>iPhone_SelfEnrollmentOfflineConfirmation</Header>
+	<Record>	
+		<Question>What is iPhone_SelfEnrollmentOfflineConfirmation</Question>
+		<Answer>iPhone_SelfEnrollmentOfflineConfirmation</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_Activation_SecurityQuestionRqPage</pageName>
+        <Header>Panel_Activation_SecurityQuestionRq</Header>
+	<Record>	
+		<Question>What is Panel_Activation_SecurityQuestionRq</Question>
+		<Answer>Panel_Activation_SecurityQuestionRq</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

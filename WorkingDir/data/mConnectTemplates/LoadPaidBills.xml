@@ -1,0 +1,37 @@
+<DetailBillPmtMadeRq>
+<BILL_REFERNCE_ID>
+	<Type>Options</Type>
+	<Rqd>True</Rqd>
+	<Title>Payments Made List</Title>
+	<Options>
+		<Option>
+			<Content>Select</Content>
+			<Value>-1</Value>
+		</Option>
+		<REF_ID>
+		<Option>
+			<Content>%REFID%</Content>
+			<Value>%REFID%</Value>
+			
+		</Option>
+		</REF_ID>
+	</Options>
+</BILL_REFERNCE_ID>
+<LineBreak><Type>LineBreak</Type></LineBreak>
+<PmtDetailsRq>
+	<Type>Button</Type>
+	<DisplayType>Submit</DisplayType>
+	<BtnValue>Details</BtnValue>
+	<Style>CancelButton</Style>	
+</PmtDetailsRq>
+<LineBreak><Type>LineBreak</Type></LineBreak>
+<DetailBillPmtMadeBackRq>
+	<Type>Button</Type>
+	<DisplayType>Submit</DisplayType>
+	<BtnValue>Back</BtnValue>
+	<ValidationEnabled>False</ValidationEnabled>
+	<Style>CancelButton</Style>
+</DetailBillPmtMadeBackRq>
+
+<SessKey>%SESSKEY%</SessKey>
+</DetailBillPmtMadeRq>

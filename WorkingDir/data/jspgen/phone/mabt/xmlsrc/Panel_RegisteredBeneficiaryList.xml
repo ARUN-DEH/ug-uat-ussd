@@ -1,0 +1,110 @@
+
+
+<Viewcontainer id="Panel_RegisteredBeneficiaryList" pagetype="New" styleclass="clsFMBViewcontainer" bgcolor="#FFFFFF" bordercolor="#000000" sepspacing="0" left="2" top="2">
+   <Panel id="masterPanel" styleclass="clsFMBmasterpanelstyle" layout="vertical" vscrollable="true" showscrollbar="both">
+     <Panel id="header_panel" styleclass="clsFMBHeaderPanel" showscrollbar="both" sepspacing="0">
+       <IncludeJSP styleclass="sample" id="headerJSP"></IncludeJSP>
+       </Panel>
+     <Panel id="module_header" styleclass="clsFMBModuleHeaderPanel" showscrollbar="both">
+       <Panel id="moduleLabelPanel" showscrollbar="both" styleclass="clsFMBModulecontentpnl" height="20%" left="119" top="147" width="208">
+         <Label id="module_label" styleclass="clsFMBModuleLabel" fontcolor="#000000">
+           Manage Beneficiary</Label>
+       </Panel>
+       <Panel id="FavPanel" showscrollbar="both" styleclass="clsFMBFavPanel" height="20%" left="86" top="63" width="122"><FAVORITE styleclass="clsFMBFavPanel" id="favorite"></FAVORITE></Panel>
+       <Panel id="helpPanel" showscrollbar="both" styleclass="clsFMBHelpPanel" height="20%" left="52" top="28" width="156">
+      <HELP styleclass="clsFMBHelpPanel" id="help"></HELP>
+       </Panel>
+       
+     </Panel>
+     <Panel id="body_panel" styleclass="clsFMBBodyPanel" layout="vertical" showscrollbar="both" height="80%" sepspacing="0">
+       <Pivot detailsheight="90%" id="PivotId" selectedpivot="0"
+                styleclass="abc" summaryheight="10%" type="pivotsegment">
+<Pivotview id="Seg1" styleclass="abc">
+<Summary id="SummaryId1" itemwidth="354px" styleclass="abc">
+                <Label id="Seg1" name="Seg1" styleclass="clsFMBPivotTransfersSummaryLabel">Home/Other Banks</Label>
+</Summary>
+<Details id="Seg1_Details" styleclass="abc">
+    
+       
+       <Panel id="pnl_searchPanel" styleclass="clsFMBSearch" layout="horizontal" showscrollbar="both" sepspacing="0">
+           <Input id="NickName" styleclass="clsFMBSearchTextBox" name="NickName" placeholder="NickName" type="text" fontsize="16" border="1"></Input>
+           <Panel id="Button_Panel" styleclass="clsFMBButtonSearchPanel">
+           <Button id="ButtonSearch" styleclass="clsFMBSearchImgButton" bgimagesrc="ic_search.png" type="submit" name="ButtonSearch"></Button>
+           </Panel>
+         </Panel>
+         
+           <Label id="errorMsg" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000" left="58" top="37">
+             error msg</Label>
+         
+         <Panel id="pnl_benfList" styleclass="clsFMBMainList_BenfBil" layout="vertical" showscrollbar="both" sepspacing="0">
+          <Panel id="pnl_benfItem" styleclass="clsFMBList_BenfBil" layout="horizontal" showscrollbar="both" sepspacing="0" list="benfList">
+            <Panel id="benfTxtPanel" styleclass="clsFMBListLabelPanel" layout="vertical" showscrollbar="both" width="85%" height="100%">
+              <Panel id="topPanel" styleclass="clsFMBElementStyle1" showscrollbar="both">
+                <Label id="nickName" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+                  nickName</Label>
+              </Panel>
+              <Panel id="bottomPanel" styleclass="clsFMBElementStyle2" showscrollbar="both">
+                <Label id="accountNumber" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000">
+                  xxxx1234 USD</Label>
+              </Panel>
+            </Panel>
+            <Events>
+     				<Event type="click" action="anchor" pageid="Panel_RegisteredBeneficiaryDetails&amp;menuId=MODRDT&amp;position=${position.index}"/>               
+    		</Events>
+    	</Panel>
+        </Panel>
+         <Panel id="hiddenInputPanel" styleclass="clsFMBHiddenPanel" showscrollbar="both" height="20%" left="179" top="180" width="148">
+           <Input id="menuId" styleclass="clsFMBTextbox" name="menuId" value="ADDCP" type="text" hidden="1" height="45" width="300" left="12" top="24" fontsize="16" border="1"></Input>
+         </Panel>
+         <Panel id="pnl_buttons" styleclass="clsFMBButtonPanel" layout="horizontal" showscrollbar="none" width="100%" sepspacing="0">
+        <Button id="AddBeneficiaryRq" styleclass="clsFMBSingleButton" type="submit" name="AddBeneficiaryRq">
+            Add Beneficiary</Button>
+        </Panel>
+         
+         
+</Details></Pivotview>
+<Pivotview id="Seg2" styleclass="abc">
+<Summary id="SummaryId2" itemwidth="150px" styleclass="abc">
+                <Label id="Seg2" name="Seg2" styleclass="clsFMBPivotTransfersSummaryLabel">IMPS</Label>
+</Summary>
+<Details id="Seg2_Details" styleclass="abc">
+    
+      
+         <Panel id="pnl_impsSearchTxtPanel" styleclass="clsFMBSearch" layout="horizontal" showscrollbar="both" width="100%" sepspacing="0">
+           <Input id="impsNickName" styleclass="clsFMBSearchTextBox" name="NickName" placeholder="Nick Name" type="text" fontsize="16" border="1"></Input>
+            <Panel id="Button_Panel" styleclass="clsFMBButtonSearchPanel">
+           <Button id="Search" styleclass="clsFMBSearchImgButton" name="Search" bgimagesrc="ic_search.png" type="submit"></Button>
+           </Panel>
+         </Panel>
+         
+          <Label id="errorMessageLabel" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000" left="186" top="70">
+            error msg</Label>
+        
+         <Panel id="pnl_impsBenfList" styleclass="clsFMBMainList_BenfBil" layout="vertical" valign="top" showscrollbar="both">
+          <Panel id="impsBenfPanel" styleclass="clsFMBList_BenfBil" layout="horizontal" showscrollbar="both" sepspacing="0" list="benf">
+            <Panel id="impsTextPanel" styleclass="clsFMBListLabelPanel" showscrollbar="both" width="80%" height="100%">
+              <Label id="nickName1" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+                Nick Name</Label>
+            </Panel>
+            <Events>
+     				<Event type="click" action="anchor" pageid="ViewIMPSBeneficiaryDetails&amp;menuId=MODIMDT&amp;ValueObject10=${position.index}"/>               
+    		</Events>
+          </Panel>
+        </Panel>
+         <Panel id="hiddenInputPanel1" styleclass="clsFMBHiddenPanel" showscrollbar="both" height="20%" left="179" top="198" width="148">
+           <Input id="menuID" styleclass="clsFMBTextbox" name="menuId" value="ADDCP" type="text" hidden="1" height="45" width="300" left="39" top="41" fontsize="16" border="1"></Input>
+         </Panel>
+         <Panel id="pnl_buttons1" styleclass="clsFMBButtonPanel" layout="horizontal" showscrollbar="none">
+      <Button id="AddIMPSBeneficiaryRq" styleclass="clsFMBSingleButton" name="AddIMPSBeneficiaryRq" type="submit" width="45%" left="3%" height="45">
+            Add Beneficiary</Button>
+        </Panel>
+         
+       
+       
+</Details></Pivotview></Pivot>
+
+       
+       
+     </Panel>
+   </Panel>
+ </Viewcontainer>

@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>ChangeCreditCardlimit_ConfirmPage</pageName>
+        <Header>ChangeCreditCardlimit_Confirm</Header>
+	<Record>	
+		<Question>What is ChangeCreditCardlimit_Confirm</Question>
+		<Answer>ChangeCreditCardlimit_Confirm</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

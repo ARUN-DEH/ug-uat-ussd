@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>DeLinkCreditCardConfirmPage</pageName>
+        <Header>DeLinkCreditCardConfirm</Header>
+	<Record>	
+		<Question>What is DeLinkCreditCardConfirm</Question>
+		<Answer>DeLinkCreditCardConfirm</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

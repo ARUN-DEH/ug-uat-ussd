@@ -1,0 +1,49 @@
+<REGISTERBILLERMAINURLRQ>
+
+	  <Type>Display</Type> 
+	  <NameAnchor /> 
+	  <Content>Select Biller</Content> 
+		<BILLER_NAME>
+					<Type>Options</Type> 
+					<Title>Biller</Title> 
+					<Options>
+					<Option>
+				<Content>Select</Content>
+				<Value>-1</Value>
+			     </Option>
+				<STD_BNNIFICIARYS>
+						<Option>
+							<Content>%BNF_NAME%</Content> 
+							<Value>%BNF_NAME%</Value> 
+						</Option>
+				</STD_BNNIFICIARYS>
+					</Options>
+		</BILLER_NAME>
+	<SessKey>%SESSKEY%</SessKey>
+	<Combo1>
+		<Type>Combo</Type> 
+		<ComboList>
+			<List>
+				<BillerRegisterRq>
+					<Type>Button</Type> 
+					<DisplayType>Submit</DisplayType> 
+					<BtnValue>Register</BtnValue> 
+				</BillerRegisterRq>
+			</List>
+			<List>
+				<Space>
+					<Type>Space</Type> 
+					<Value>&#160;&#160;&#160;&#160;&#160;&#160;</Value> 
+				</Space>
+			</List>
+			<List>
+				<CancelRq>
+					<Type>Button</Type> 
+					<DisplayType>Submit</DisplayType> 
+					<BtnValue>Back</BtnValue> 
+					<ValidationEnabled>False</ValidationEnabled> 
+				</CancelRq>			
+			</List>
+		</ComboList>
+	</Combo1>
+</REGISTERBILLERMAINURLRQ>

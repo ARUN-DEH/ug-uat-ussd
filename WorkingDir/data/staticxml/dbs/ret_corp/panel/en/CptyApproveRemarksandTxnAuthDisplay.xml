@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>CptyApproveRemarksandTxnAuthDisplayPage</pageName>
+        <Header>CptyApproveRemarksandTxnAuthDisplay</Header>
+	<Record>	
+		<Question>What is CptyApproveRemarksandTxnAuthDisplay</Question>
+		<Answer>CptyApproveRemarksandTxnAuthDisplay</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

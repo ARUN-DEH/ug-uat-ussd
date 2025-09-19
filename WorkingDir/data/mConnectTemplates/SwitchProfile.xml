@@ -1,0 +1,76 @@
+<InitiateSwitchProfile>
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<BtnValue>%BACK%</BtnValue>
+					<Value>%BACK%</Value>
+					<Style>%btnBack%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__BACK__>
+			</List>
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Switch Profile</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<Value>%LOGOUT%</Value>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnLogOut%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</LogOut>
+			</List>
+		</ComboList>
+	</Combo1>
+
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+	<USER_PROFILES>
+		<Type>Options</Type>
+		<Rqd>True</Rqd>
+		<Title>User Profile Name</Title>
+		<Style>Bodytext</Style>
+		<Options>
+			<Option>
+				<Content>Select</Content>
+				<Value>-1</Value>
+			</Option>
+			<!--<USR_PRF_REP>
+				<Option>
+					<Content>%CONTENT%</Content>
+					<Value>%VALUE%</Value>
+				</Option>
+			</USR_PRF_REP>
+		-->
+		%USER_PRF%
+		</Options>
+	</USER_PROFILES>
+	
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+	
+	<SwitchBtn>
+		<Type>Button</Type>
+		<BtnValue>Switch Profile</BtnValue>
+		<Value>Switch Profile</Value>
+		<Style>selectButton</Style>
+		<DisplayType>Submit</DisplayType>
+		<ValidationEnabled>True</ValidationEnabled>
+	</SwitchBtn>
+	<SessKey>%SESSKEY%</SessKey>
+</InitiateSwitchProfile>

@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Android_EditSingleTransfer</pageName>
+        <Header>Edit Transfer Details</Header>
+	<Record>	
+		<Question>What is Edit Transfer Details</Question>
+		<Answer>Edits the details of the recurring transfer</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

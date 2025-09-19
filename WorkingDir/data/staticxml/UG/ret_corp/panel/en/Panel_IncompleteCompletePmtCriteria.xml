@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_IncompleteCompletePmtCriteriaPage</pageName>
+        <Header>Panel_IncompleteCompletePmtCriteria</Header>
+	<Record>	
+		<Question>What is Panel_IncompleteCompletePmtCriteria</Question>
+		<Answer>Panel_IncompleteCompletePmtCriteria</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

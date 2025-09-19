@@ -1,0 +1,58 @@
+<LoginRs>
+
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Main Menu</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnLogOut%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</LogOut>
+			</List>
+			<List>
+				<dashBoard>
+					<Type>Button</Type>
+					<BtnValue>%DASHBOARD%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnDashboard%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</dashBoard>
+			</List>
+		</ComboList>
+	</Combo1>
+	
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+	
+
+	<MAIN_MENU_TAB>
+		<MBMenuList>
+			<Type>HyperlinkDisplay</Type>
+			<Content>%Tab%</Content>
+			<Style>MainMenuStyle</Style>
+			<URL>%Link%</URL>
+		</MBMenuList>
+	</MAIN_MENU_TAB>
+
+	<!--Added an extra line break for thick client bug fix-->
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+	<SessKey>%SESSKEY%</SessKey>
+
+</LoginRs>

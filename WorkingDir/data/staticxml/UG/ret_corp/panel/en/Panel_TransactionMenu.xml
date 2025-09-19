@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_TransactionMenuPage</pageName>
+        <Header>Panel_TransactionMenu</Header>
+	<Record>	
+		<Question>What is Panel_TransactionMenu</Question>
+		<Answer>Panel_TransactionMenu</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

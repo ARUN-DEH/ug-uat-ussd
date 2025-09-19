@@ -1,0 +1,131 @@
+
+<UpdateRq>
+	<title>
+		<Type>Display</Type>
+		<NameAnchor />
+		<Content>Mobile Banking Registration</Content>
+	</title>
+
+	<Header>
+		<Type>Display</Type>
+		<Content>
+			Kindly select the flavours you want to register and click on
+			update
+		</Content>
+		<Style>BodyText</Style>
+	</Header>
+
+
+
+	<FlavorsText>
+		<Type>Display</Type>
+		<NameAnchor />
+		<Content>Mobile Banking Flavors</Content>
+	</FlavorsText>
+	<MyData>
+		<Type>Combo</Type>
+		<ComboList>
+			<ManualSMS>
+				<Type>CheckBox</Type>
+				<DisplayStyle />
+				<Title />
+				<Options>
+					<Option>
+						<Content>Manual SMS</Content>
+						<Value>1</Value>
+
+						<Checked>%checkedM%</Checked>
+
+					</Option>
+				</Options>
+			</ManualSMS>
+			<New_Header>
+				<Type>Display</Type>
+				<Content>Mobile Number:=%MobileNumberM%</Content>
+				<Style>BodyText</Style>
+			</New_Header>
+		</ComboList>
+	</MyData>
+
+
+
+	<J2MEGPRS>
+		<Type>CheckBox</Type>
+		<DisplayStyle />
+		<Title />
+		<Options>
+			<Option>
+				<Content>J2ME Rich Client(GPRS)</Content>
+				<Value>1</Value>
+
+				<Checked>%checkedG%</Checked>
+
+			</Option>
+		</Options>
+	</J2MEGPRS>
+	<BROWSERGPRS>
+		<Type>CheckBox</Type>
+		<DisplayStyle />
+		<Title />
+		<Options>
+			<Option>
+				<Content>Browser based (GPRS)</Content>
+				<Value>1</Value>
+
+				<Checked>%checkedT%</Checked>
+
+			</Option>
+		</Options>
+	</BROWSERGPRS>
+<line2>
+
+		<Type>LineBreak</Type>
+
+</line2>
+	<Combo1>
+
+		<Type>Combo</Type>
+
+		<ComboList>
+
+			<List>
+
+				<UpdateRq>
+						<Type>Button</Type>
+						<DisplayType>Submit</DisplayType>
+						<BtnValue>Update</BtnValue>
+						<Style>CancelButton</Style>
+	                        </UpdateRq>
+			</List>
+
+			<List>
+
+				<Space>
+
+					<Type>Space</Type>
+
+					<Value>
+
+						&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;
+
+					</Value>
+
+				</Space>
+
+			</List>
+
+			<List>
+
+				<CancelRq>
+						<Type>Button</Type>
+						<DisplayType>Button</DisplayType>
+						<BtnValue>Cancel</BtnValue>
+						<Style>CancelButton</Style>
+	                        </CancelRq>
+			</List>
+
+		</ComboList>
+
+	</Combo1>
+	<SessKey>%SESSKEY%</SessKey>
+</UpdateRq>

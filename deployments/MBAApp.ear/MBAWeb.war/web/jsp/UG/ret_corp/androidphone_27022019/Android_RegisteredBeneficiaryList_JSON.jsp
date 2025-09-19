@@ -1,0 +1,70 @@
+<%@ include file="CommonInclude.jsp" %>
+
+{
+		"beneficiaryList" : [
+	<mba:if test="${ValueObject10==false}">
+	<mba:forEach items="${ValueObject2}" var="benfList" varStatus="position">
+	<mba:choose>
+			<mba:when test='${position.last}'>
+			{                           
+	"beneficiaryNickname":"<mba:out value="${benfList.beneficiaryNickName}" />",
+	"beneficiaryAccountNumber":"<mba:out value="${benfList.beneficiaryAccountNumber}" entity="ACCOUNTID" />", 
+	"beneficiaryAccountCurrency":"<mba:out value="${benfList.beneficiaryAccountCurrency}" />",
+	"beneficiaryName":"<mba:out value="${benfList.beneficiaryName}" />",
+	"flag":"Beneficiary",
+	"beneficiaryIndex":"<mba:out value="${position.index}" />",
+	"bankType":"<mba:out value="${benfList.bankType}" />"
+}
+			</mba:when>
+				<mba:otherwise>
+      {                           
+	"beneficiaryNickname":"<mba:out value="${benfList.beneficiaryNickName}" />",
+	"beneficiaryAccountNumber":"<mba:out value="${benfList.beneficiaryAccountNumber}" entity="ACCOUNTID" />", 
+	"beneficiaryAccountCurrency":"<mba:out value="${benfList.beneficiaryAccountCurrency}" />",
+	"beneficiaryName":"<mba:out value="${benfList.beneficiaryName}" />",
+	"flag":"Beneficiary",
+	"beneficiaryIndex":"<mba:out value="${position.index}" />",
+	"bankType":"<mba:out value="${benfList.bankType}" />"
+},
+</mba:otherwise>
+</mba:choose>
+</mba:forEach>
+</mba:if>
+
+ ],
+
+ 
+ <mba:if test= "${isIMPSRequired eq 'Y'}">
+      <mba:choose>
+      <mba:when test="${empty(ValueObject3)}">
+			</mba:when>
+		<mba:otherwise>
+		"impsBeneficiaryList" : [
+	 <mba:forEach items="${ValueObject3}" var="benf" varStatus="position">
+	 <mba:choose>
+			<mba:when test='${position.last}'>
+			{                           
+	   "beneficiaryNickname":"<mba:out value="${benf.benNickName}" />",
+	   "benfType":"IMPS",
+	   "IMPSBenfIndex":"<mba:out value="${position.index}" />"
+			}
+			</mba:when>
+			<mba:otherwise>
+ 		 	{
+ 			"beneficiaryNickname":"<mba:out value="${benf.benNickName}" />",
+ 			 "benfType":"IMPS",
+ 			 "IMPSBenfIndex":"<mba:out value="${position.index}"/>"
+ 			},
+ 			</mba:otherwise>
+</mba:choose>
+	</mba:forEach>
+	],
+      </mba:otherwise>
+      </mba:choose>
+      </mba:if>
+      	
+"sessKey": "<mba:out name="SESSION_KEY" object="cache" />", 
+"mbParam": "<mba:mbparam />"
+	
+
+}

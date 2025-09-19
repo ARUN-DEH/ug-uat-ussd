@@ -1,0 +1,111 @@
+
+
+<Viewcontainer id="Panel_OprBalance" styleclass="clsFMBViewContainer" pagetype="update" bgcolor="#FFFFFF" bordercolor="#000000" left="0" top="0">
+   <Panel id="master_panel" styleclass="clsFMBmasterpanelstyle" showscrollbar="both" width="347" height="1" left="2" top="724">
+<Panel id="header_panel" styleclass="clsFMBHeaderPanel" showscrollbar="both" width="460" height="71">
+       <IncludeJSP styleclass="sample" id="header_jsp">
+       Panel_header.jsp
+</IncludeJSP>
+       </Panel>
+     <Panel id="Moduleheaderpanel" styleclass="clsFMBModuleHeaderPanel" showscrollbar="both" width="451" height="65">
+       <Panel id="module_panel" styleclass="clsFMBModulecontentpnl" showscrollbar="both" height="20%" width="50%">
+         <Label id="moduleheaderlabel" styleclass="clsFMBModuleLabel" textalignment="left" fontcolor="#000000" left="2" top="2" width="141" height="26">
+           Account Details</Label>
+       </Panel>
+       <Panel id="module_help_panel" styleclass="clsFMBHelpPanel" showscrollbar="both" height="20%" width="50%">
+         <HELP styleclass="clsFMBHelpPanel" id="help"></HELP>
+         </Panel>
+       <Panel id="module_fav_panel" styleclass="clsFMBFavPanel" showscrollbar="both" height="20%" width="50%">
+         <FAVORITE styleclass="clsFMBFavPanel" id="favorite"></FAVORITE>
+         </Panel>
+     </Panel>
+     <Panel id="body_panel" styleclass="clsFMBBodyPanel" vscrollable="true" showscrollbar="both" width="457" height="698">
+       <Panel id="containerPanel" styleclass="clsFMBHorizontalPanel_Nav" showscrollbar="both" height="20%" width="50%">
+         <Label id="leftNav" styleclass="sample" textalignment="left" fontcolor="#000000">
+           leftNav</Label>
+         <Panel id="mainContentPanel" styleclass="clsFMBPanel_Middle" showscrollbar="both" height="20%" width="50%">
+           <Panel id="Account_no_panel" styleclass="clsFMBRowStyle" showscrollbar="both" left="2" top="77" width="451" height="84">
+             <Panel id="accountnumlabl_panel" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+               <Label id="Account_label" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+                 Account No.</Label>
+             </Panel>
+             <Panel id="accountnumval_panel" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+               <Label id="Account_value" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000" left="2" top="30" width="152" height="24">
+                 xxxxx1202</Label>
+             </Panel>
+           </Panel>
+           <Panel id="Nick_name_panel" styleclass="clsFMBRowStyle" showscrollbar="both" left="4" top="176" width="439" height="131">
+             <Panel id="nicknamelbl_panel" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+               <Label id="Nick_name_label" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000" width="118" height="28">
+                 Nick Name</Label>
+             </Panel>
+             <Panel id="nicknamevalue_panel" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+               <Label id="Nick_name_value" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000" left="10" top="34" width="71" height="23">
+                 Tom</Label>
+             </Panel>
+           </Panel>
+           <Panel id="Status_panel" styleclass="clsFMBRowStyle" showscrollbar="both" width="437" height="74" left="6" top="263">
+             <Panel id="statuslbl_panel" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+               <Label id="Status_label" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000" left="6" top="15" width="105" height="26">
+                 Status</Label>
+             </Panel>
+             <Panel id="statusvalue_panel" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+               <Label id="Status_value" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000" left="12" top="50" width="76">
+                 Active</Label>
+             </Panel>
+           </Panel>
+           <Panel id="acctype_panel" showscrollbar="both" styleclass="clsFMBRowStyle" height="20%" width="50%">
+             <Panel id="acctype_lbl_panel" showscrollbar="both" styleclass="clsFMBElementStyle1" height="20%" width="50%">
+              <Label id="acctype_lbl" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+                Label</Label>
+            </Panel>
+             <Panel id="acctype_val_panel" showscrollbar="both" styleclass="clsFMBElementStyle2" height="20%" width="50%">
+              <Label id="acctype_val" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000">
+                Label</Label>
+            </Panel>
+           </Panel>
+           <Panel id="Avlbal_panel" styleclass="clsFMBRowStyle" showscrollbar="both" width="433" height="70" left="9" top="362">
+             <Panel id="availableballabel_panel" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+               <Label id="Avlbal_label" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000" width="136" height="24" left="5" top="10">
+                 Available Balance</Label>
+             </Panel>
+             <Panel id="availablebalvalue_panel" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+               <Label id="Avlbal_value" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000" left="5" top="41">
+                 INR 2,00000.00</Label>
+             </Panel>
+           </Panel>
+           <Panel id="Ledgerbal_panel" styleclass="clsFMBRowStyle" showscrollbar="both" width="424" height="71" left="9" top="459">
+             <Panel id="ledgerballbl_panel" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+               <Label id="Ledgerbal_label" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+                 Ledger Balance</Label>
+             </Panel>
+             <Panel id="ledgerbalvalue_panel" styleclass="clsFMBElementStyle2" showscrollbar="both" width="237" height="58">
+               <Label id="Ledgerbal_value" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000" left="2" top="31">
+                 INR 2,00000.00</Label>
+             </Panel>
+           </Panel>
+           <Panel id="Amttype_panel" styleclass="clsFMBRowStyle" showscrollbar="both" left="2" top="551" width="429" height="72">
+             <Panel id="amounttypelbl_panel" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+               <Label id="Amttype_label" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+                 Amount Type</Label>
+             </Panel>
+             <Panel id="amounttypeval_panel" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+               <Label id="Amttype_value" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000" left="7" top="27" width="71" height="26">
+                 CR</Label>
+             </Panel>
+           </Panel>
+          </Panel>
+        
+         <Label id="rightNav" styleclass="sample" textalignment="left" fontcolor="#000000">
+     RightNav</Label>
+      
+         </Panel>
+          <Panel id="button_panel" styleclass="clsFMBButtonPanel_middle" showscrollbar="both" left="18" top="641" width="413" height="49">
+             <Button id="MiniStmt" styleclass="clsFMBContinueButton_oprbalance" type="submit" name="MiniStmt" height="45" width="300" anchor="Panel_Ministatement">
+               Mini Statement</Button>
+             <Button id="Search_Transactions" styleclass="clsFMBContinueButton_oprbalance" type="submit" name="Search_Transactions" width="139" height="20" left="207" top="18" anchor="Panel_TransactionHistory_Criteria">
+               Transaction History</Button>
+           </Panel>
+     </Panel>
+   </Panel>
+   </Viewcontainer>

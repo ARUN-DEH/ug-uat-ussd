@@ -1,0 +1,124 @@
+<BillPresRejectRq>
+  <REFERENCE_NO >
+    <Type>Combo</Type>
+	<Style>BodyText</Style>
+    <ComboList>
+      <Style>Combo</Style>
+      <List>
+        <REFERENCE_NO_VALUE>
+          <Type>Display</Type>
+          <Content>Reference Number =</Content>
+        </REFERENCE_NO_VALUE>
+        <REFERENCE_NO_VALUE >
+          <Type>Display</Type>
+          <Content>%REFERENCE_NO%</Content>
+        </REFERENCE_NO_VALUE>
+      </List>
+    </ComboList>
+  </REFERENCE_NO>
+  <LineBreak><Type>LineBreak</Type></LineBreak>
+  <PAYEE_NICKNAME >
+    <Type>Combo</Type>
+    <ComboList>
+      <Style>Combo</Style>
+      <List>
+        <PAYEE_NICKNAME_VALUE>
+          <Type>Display</Type>
+          <Content>Payee Nickname =</Content>
+          <Style>BodyText</Style>
+        </PAYEE_NICKNAME_VALUE>
+        <PAYEE_NICKNAME_VALUE >
+          <Type>Display</Type>
+          <Content>%PAYEE_NICKNAME%</Content>
+          <Style>BodyText</Style>
+        </PAYEE_NICKNAME_VALUE>
+      </List>
+    </ComboList>
+  </PAYEE_NICKNAME>
+  <LineBreak><Type>LineBreak</Type></LineBreak>
+  <BILL_AMOUNT >
+    <Type>Combo</Type>
+    <ComboList>
+      <Style>Combo</Style>
+      <List>
+        <BILL_AMOUNT_VALUE>
+          <Type>Display</Type>
+          <Content>Bill Amount =</Content>
+          <Style>BodyText</Style>
+        </BILL_AMOUNT_VALUE>
+        <BILL_AMOUNT_VALUE >
+          <Type>Display</Type>
+          <Content>%BILL_AMOUNT%</Content>
+          <Style>BodyText</Style>
+        </BILL_AMOUNT_VALUE>
+    </List>
+    </ComboList>
+  </BILL_AMOUNT>
+  <LineBreak><Type>LineBreak</Type></LineBreak>
+  <ENTRY_REMARKS>
+    <Type>Text</Type>
+    <Title>Remarks:</Title>
+    <Size>64</Size>
+    <Rqd>False</Rqd>
+    <Style>BodyText</Style>
+  </ENTRY_REMARKS>
+  <LineBreak><Type>LineBreak</Type></LineBreak>
+  <USER_ID>
+    <Type>Text</Type>
+    <Title>User Id :</Title>
+    <Size>25</Size>
+    <Rqd>True</Rqd>
+    <Style>BodyText</Style>
+  </USER_ID>
+  <LineBreak><Type>LineBreak</Type></LineBreak>
+  <TRANSACTION_PASSWORD>
+    <Type>Password</Type>
+    <Title>Transaction Password :</Title>
+    <Size>25</Size>
+    <Rqd>True</Rqd>
+    <Style>BodyText</Style>
+  </TRANSACTION_PASSWORD>
+  <LineBreak><Type>LineBreak</Type></LineBreak>
+  <BilRefNoRq>
+    <Type>HiddenDisplay</Type>
+    <Content>%REFERENCE_NO%</Content>
+  </BilRefNoRq>
+  <BnfNameRq>
+    <Type>HiddenDisplay</Type>
+    <Content>%PAYEE_NICKNAME%</Content>
+  </BnfNameRq>
+  <BilAmtRq>
+    <Type>HiddenDisplay</Type>
+    <Content>%BILL_AMOUNT%</Content>
+  </BilAmtRq>
+  <Combo1>
+	<Type>Combo</Type>
+		<ComboList>
+			<List>
+			  <RejBillTxnValRq>
+			    <Type>Button</Type>
+			    <DisplayType>Submit</DisplayType>
+			    <Style>CancelButton</Style>
+			    <BtnValue>Submit</BtnValue>
+			  </RejBillTxnValRq>
+			</List>
+			<List>
+				<Space>
+					<Type>Space</Type>
+					<Value>&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;</Value>
+				</Space>
+	  		</List>
+			<List>
+			  <RejBillTxnValCancelRq>
+			    <Type>Button</Type>
+			    <DisplayType>Submit</DisplayType>
+			    <BtnValue>Cancel</BtnValue>
+			    <Style>CancelButton</Style>
+			    <ValidationEnabled>False</ValidationEnabled>
+			  </RejBillTxnValCancelRq>
+			</List>
+		</ComboList>
+	</Combo1>
+  <SessKey>%SESSKEY%</SessKey>
+</BillPresRejectRq>
+

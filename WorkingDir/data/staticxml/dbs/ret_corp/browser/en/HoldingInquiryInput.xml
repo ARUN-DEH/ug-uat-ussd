@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Holding Inquiry</pageName>
+        <Header>Holding Inquiry</Header>
+	<Record>	
+		<Question>What is Holding Inquiry</Question>
+		<Answer>Holding Inquiry</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

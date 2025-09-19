@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Report lost card</pageName>
+        <Header>Report lost card</Header>
+	<Record>	
+		<Question>What is Report lost card</Question>
+		<Answer>Report lost card</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

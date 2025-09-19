@@ -1,0 +1,71 @@
+<Viewcontainer id="Panel_Initiate_RDC_Transfer" styleclass="clsFMBViewcontainer" pagetype="New" bgcolor="#FFFFFF" bordercolor="#000000" sepspacing="0">
+   <Panel id="masterPanel" styleclass="clsFMBmasterpanelstyle" layout="vertical" showscrollbar="both" sepspacing="0">
+     <Panel id="headerPanel" styleclass="clsFMBHeaderPanel" showscrollbar="both" width="100%" height="15%" sepspacing="0">
+       <IncludeJSP styleclass="sample" id="customJSP"></IncludeJSP>
+       </Panel>
+     <Panel id="titlePanel" styleclass="clsFMBModuleHeaderPanel" showscrollbar="both" sepspacing="0">
+       <Panel id="moduleLabelPanel" styleclass="clsFMBModulecontentpnl" showscrollbar="both" height="20%" width="50%">
+         <Label id="module_label" styleclass="clsFMBModuleLabel" textalignment="left" fontcolor="#000000">
+           Deposit Cheque</Label>
+       </Panel>
+          <Panel id="favPanel" styleclass="clsFMBFavPanel" showscrollbar="both" height="20%" width="50%">
+         <FAVORITE styleclass="clsFMBFavPanel" id="favorite"></FAVORITE>
+         </Panel>
+       <Panel id="helpPanel" styleclass="clsFMBHelpPanel" showscrollbar="both" height="20%" width="50%">
+         <HELP styleclass="clsFMBHelpPanel" id="help"></HELP>
+         </Panel>
+    
+     </Panel>
+     <Panel id="bodyPanel" styleclass="clsFMBBodyPanel" layout="vertical" showscrollbar="both" sepspacing="0" left="2" top="96">
+       <Panel id="acc_pnl" styleclass="clsFMBRowStyle" showscrollbar="both" height="20%" width="50%">
+         <Panel id="acc_lbl_pnl" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+           <Label id="acc_lbl" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+             Deposit To</Label>
+         </Panel>
+         <Panel id="acc_val_pnl" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+           <Select id="CREDIT_ACCOUNT" styleclass="clsFMBFromAcctDropDown" name="CREDIT_ACCOUNT" viewmode="picker"></Select>
+         </Panel>
+       </Panel>
+       <Panel id="amount_cur_pnl" styleclass="clsFMBRowStyle" showscrollbar="both" height="20%" width="50%">
+         <Panel id="cur_amt_lbl_pnl" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+           <Label id="cur_lbl" styleclass="clsFMBTwoLabels_Left" textalignment="left" fontcolor="#000000">
+             Currency</Label>
+           <Label id="amount_lbl" styleclass="clsFMBTwoLabels_Right" textalignment="left" fontcolor="#000000">
+             Amount</Label>
+         </Panel>
+         <Panel id="cur_amt_val_pnl" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+           <Select id="TXN_CRN" styleclass="clsFMBDropDownLeft_RDC" name="TXN_CRN" viewmode="picker"></Select>
+           <Input id="ENTRY_AMT" styleclass="clsFMBTextboxRight_RDC" name="ENTRY_AMT" placeholder="0.0" maxlength="16" type="number" fontsize="16"></Input>
+         </Panel>
+       </Panel>
+       <Panel id="cheq_img_header_pnl" styleclass="clsFMBTwoLabelsPanel" showscrollbar="both" height="20%" width="50%">
+         <Label id="cheq_img_header_lbl" styleclass="clsFMBLabelSectionHeader" textalignment="left" fontcolor="#000000">
+           Capture Cheque Image</Label>
+       </Panel>
+       <Panel id="line_panel" styleclass="clsFMBLinePanelStyle" showscrollbar="both" height="20%" width="50%">
+         <Line id="hor_line" styleclass="clsFMBLineStyle"></Line>
+       </Panel>
+     <Panel id="cheq_btn_pnl" styleclass="clsFMBButtonPanel_middle" showscrollbar="both" height="20%" width="50%">
+        <Button id="TransferRq1" name="TransferRq1" styleclass="clsFMBContinueButton_oprbalance" type="button" height="45" width="300">
+        Button</Button>
+        <Button id="TransferRq2" styleclass="clsFMBContinueButton_oprbalance" name="TransferRq2" type="button" height="45" width="300">
+          Button</Button>
+      </Panel>
+       
+       <Panel id="cheq_image_pnl" styleclass="clsFMBChequeImageMainPanel" showscrollbar="both" height="20%" width="50%">
+         <Panel id="front_img_pnl" styleclass="clsFMBChequePanel" showscrollbar="both" height="20%" width="50%">
+           <Image id="Front_Image" styleclass="clsFMBImage" umeenabled="true" imagesrc="bg2x.png" name="Front_Image"></Image>
+         </Panel>
+         <Panel id="back_img_pnl" styleclass="clsFMBChequePanel" showscrollbar="both" height="20%" width="50%">
+           <Image id="Back_Image" styleclass="clsFMBImage" umeenabled="true"  imagesrc="bg2x.png" name="Back_Image"></Image>
+         </Panel>
+       </Panel>
+       <Panel id="btn_pnl" styleclass="clsFMBButtonPanel" showscrollbar="both" height="20%" width="50%">
+         <Button id="BtnCancel" styleclass="clsFMBButtonCancel" name="BtnCancel">
+           Cancel</Button>
+         <Button id="BtnContinue" styleclass="clsFMBContinueButton" type="submit" name="BtnContinue">
+           Continue</Button>
+       </Panel>
+     </Panel>
+   </Panel>
+ </Viewcontainer>

@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Forgot MPIN</pageName>
+        <Header>Forgot MPIN</Header>
+	<Record>	
+		<Question>What is Forgot MPIN_es</Question>
+		<Answer>Forgot MPIN_es</Answer>		
+	</Record>
+        <Footer>this is help page Change Transaction Password</Footer>
+</Help>

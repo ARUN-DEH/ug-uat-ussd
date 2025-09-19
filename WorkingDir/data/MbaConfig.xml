@@ -1,0 +1,43 @@
+<?xml version="1.0"?>
+<FEBAConfig>
+	<Params id="FebaSetUp">
+		<Param name="DBPropertyManager" value="com.infosys.mbanking.common.DBPropertyManager" />
+	</Params>
+	<Params id="PropertyType">
+		<Param name="XmlPropertyRegistry"
+			value="com.infosys.mba.framework.common.util.resource.XmlPropertyLoader" />
+		<Param name="FilePropertyRegistry"
+			value="com.infosys.mba.framework.common.util.resource.FilePropertyLoader" />		<Param name="FormFieldRegistry"			value="com.infosys.mba.framework.common.util.resource.FormFieldLoader" />
+	</Params>
+	<Params id="XmlProperties">
+		<Param name="AppConfigFile" value="AppConfig.xml" />
+		<Param name="MbaConfigFile" value="MbaConfig.xml" />
+		<Param name="DynaCacheConfig" value="DynaCacheConfig.xml" />
+		<Param name="UIConfig" value="UIConfig.xml" />
+	</Params>
+	<Params id="FileProperties">
+		<Param name="BankAway" value="BankAway.properties" />
+		<Param name="Sequence" value="SequenceGenerator.properties" />
+		<Param name="AppIncidence" value="app_incidence.properties" />
+		<Param name="FebaProperties" value="feba.properties" />
+		<Param name="DAL" value="DAL.properties" />
+		<Param name="DevLogin" value="DevLogin.properties" />
+		<Param name="JspLiterals" value="JSPLiterals_001.properties" />
+		<Param name="Placeholder" value="Placehldr_file.properties" />
+		<Param name="Report" value="Report.properties" />
+		<Param name="cssClass" value="cssclasses.properties" />
+		<Param name="ProfileBasedJsp" value="ProfileBasedJsp.properties" />
+		<Param name="ServiceRequest" value="ServiceRequest.properties" />
+		<Param name="DBUser" value="DBUserCreation.properties" />
+		<Param name="DBData" value="DBContext.properties" />
+		<Param name="orUserCreation" value="ORUserCreation.properties" />
+		<Param name="dbProduct" value="DBProductInfo.properties" />
+		<Param name="interest" value="InterestSlab.properties" />
+		<Param name="Encryption" value="algorithmCipher.properties" />
+	</Params>
+	<Params id="SequenceGenerator">
+		<Param name="SequenceGeneratorImpl"
+			value="com.infosys.ebanking.common.util.SequenceGeneratorImpl" />
+	</Params>	<Params id="XmlConfig">		<Param name="MBRequestConfig" value="MB_Request_Config.xml" />		<Param name="MBEventConfig" value="MB_Event_Config.xml" />	</Params>
+</FEBAConfig>
+

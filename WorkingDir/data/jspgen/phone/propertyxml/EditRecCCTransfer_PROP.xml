@@ -1,0 +1,270 @@
+<EDITRECCCTRANSFER>
+<PROPFILERECORD>
+	<KEY>BUTTON|#document.EditRecCCTransfer.pnl_master.body_panel.pnl_buttons.PanelContinueRq</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Payment.BillPayment.ContinueButton</VALUE>
+	<TYPE>Button</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.EditRecCCTransfer.pnl_master.body_panel.pnl_Remarks.pnllbl_remarks.lbl_remarks</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Payment.BillPayment.RemarkLabel</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.EditRecCCTransfer.pnl_master.module_header.pnl_modullabel.module_label</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Transfer.ViewTransferDetailsLabel</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>SELECT|#document.EditRecCCTransfer.pnl_master.body_panel.pnl_currency.pnl_currvalue.TXN_CRN</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>CRN$#code$#description</VALUE>
+	<TYPE>Select</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+	<EDIT_VAL>code$#SELECTED_SCH_TRANSFER|transactionCurrency</EDIT_VAL>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.EditRecCCTransfer.pnl_master.body_panel.pnl_Date.pnllbl_date.lbl_date</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Payment.BillPayment.DateLabel</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>HELP|#document.EditRecCCTransfer.pnl_master.module_header.module_help_panel.help</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>HELP</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.EditRecCCTransfer.pnl_master.body_panel.lbl_days</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION>Y</CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.EditRecCCTransfer.pnl_master.body_panel.pnl_Amount.pnllbl_amt.lbl_amount1</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Payment.BillPayment.AmountLabel</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INPUT|#document.EditRecCCTransfer.pnl_master.body_panel.pnl_installments.pnllbl_installmentsvalue.REC_INSTLMNT</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Input</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE>SELECTED_SCH_TRANSFER|noOfInstallments</ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INPUT|#document.EditRecCCTransfer.pnl_master.body_panel.pnl_Remarks.pnllbl_remarksvalue.REMARKS</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Input</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.EditRecCCTransfer.pnl_master.body_panel.pbl_FromDetails.pnllbl_from.lbl_from</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Payment.BillPayment.FromLabel</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>DATE|#document.EditRecCCTransfer.pnl_master.body_panel.pnl_Date.pnllbl_datevalue.TXN_DATE</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>${TXNDATE}</VALUE>
+	<TYPE>Date</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>SELECT|#document.EditRecCCTransfer.pnl_master.body_panel.pbl_FromDetails.pnlselect_from.EDIT_PAYMENT</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>ValueObject1$#index$#accountNumber</VALUE>
+	<TYPE>Select</TYPE>
+	<LIST></LIST>
+	<MASK>ACCOUNTID</MASK>
+	<CONDITION>Y</CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+	<EDIT_VAL></EDIT_VAL>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.EditRecCCTransfer.pnl_master.body_panel.pnl_Frequency.pnllbl_freq.lbl_frequency</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Payment.FrequencyLabel</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.EditRecCCTransfer.pnl_master.body_panel.pnl_currency.pnl_curr.lbl_currency</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Payment.CurrencyLabel</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.EditRecCCTransfer.pnl_master.body_panel.pnl_installments.pnllbl_installments.lbl_Installments</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Payment.BillPayment.InstallmentLabel</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INPUT|#document.EditRecCCTransfer.pnl_master.body_panel.pnl_Amount.pnllbl_amtvalue.ENTRY_AMT</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Input</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE>SELECTED_SCH_TRANSFER|totalAmount</ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>SELECT|#document.EditRecCCTransfer.pnl_master.body_panel.pnl_Frequency.pnl_freqvalue.REC_FREQ</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>REC_FREQ$#code$#description</VALUE>
+	<TYPE>Select</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION>Y</CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE>code$#SELECTED_SCH_TRANSFER|recurringFrequency</ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+	<EDIT_VAL></EDIT_VAL>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>BUTTON|#document.EditRecCCTransfer.pnl_master.body_panel.pnl_buttons.CancelRq</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Payment.BillPayment.CancelButton</VALUE>
+	<TYPE>Button</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INCLUDEJSP|#document.EditRecCCTransfer.pnl_master.header_panel.INC_HEADER</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Panel_Header.jsp</VALUE>
+	<TYPE>IncludeJSP</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.EditRecCCTransfer.pnl_master.body_panel.pnl_To.pnl_to.lbl_To</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Payment.BillPayment.ToLabel</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>SELECT|#document.EditRecCCTransfer.pnl_master.body_panel.pnl_To.pnl_tovalue.BENEFICIARY_ID</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>ValueObject4$#index$#cardNo</VALUE>
+	<TYPE>Select</TYPE>
+	<LIST></LIST>
+	<MASK>CREDITCARDNO</MASK>
+	<CONDITION>Y</CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+	<EDIT_VAL></EDIT_VAL>
+</PROPFILERECORD>		
+</EDITRECCCTRANSFER>

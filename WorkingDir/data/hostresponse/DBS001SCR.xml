@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8" ?> 
+<XService xmlns="http://www.infosys.org/xservice" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.infosys.org/xservice GETAPPResponse.xsd">
+	<response>
+		<header>
+			<ERRORS>
+				<ERROR>
+					<ERROR_CODE>0000</ERROR_CODE> 
+					<ERROR_DESC>SUCCESS</ERROR_DESC>  
+					<ERROR_TYPE>SU</ERROR_TYPE>
+			 	</ERROR>
+			</ERRORS>
+	  	</header>
+		<body>
+			<ApplicationDataSFG.REFRESH_TIME>31-10-2110 20:26:59</ApplicationDataSFG.REFRESH_TIME> 
+			<PRPMCODE /> 
+			<LANGCODE /> 
+			<COMMONCODE>
+				<COMMONCODE_REC>
+					<ApplicationDataSFG.CM_CODE_ARRAY>CHAM-Wrong amount spelt</ApplicationDataSFG.CM_CODE_ARRAY> 
+					<ApplicationDataSFG.CD_DESC_ARRAY>Wrong amount spelt</ApplicationDataSFG.CD_DESC_ARRAY> 
+				</COMMONCODE_REC>
+				<COMMONCODE_REC>
+					<ApplicationDataSFG.CM_CODE_ARRAY>CHBNR-Cheque book not received</ApplicationDataSFG.CM_CODE_ARRAY> 
+					<ApplicationDataSFG.CD_DESC_ARRAY>Cheque book not received</ApplicationDataSFG.CD_DESC_ARRAY> 
+				</COMMONCODE_REC>
+				<COMMONCODE_REC>
+					<ApplicationDataSFG.CM_CODE_ARRAY>CHQBL-Cheque book lost</ApplicationDataSFG.CM_CODE_ARRAY> 
+					<ApplicationDataSFG.CD_DESC_ARRAY>Cheque book lost</ApplicationDataSFG.CD_DESC_ARRAY> 
+				</COMMONCODE_REC>
+				<COMMONCODE_REC>
+					<ApplicationDataSFG.CM_CODE_ARRAY>CHQBM-Cheque book mutilated</ApplicationDataSFG.CM_CODE_ARRAY> 
+					<ApplicationDataSFG.CD_DESC_ARRAY>Cheque book mutilated</ApplicationDataSFG.CD_DESC_ARRAY> 
+				</COMMONCODE_REC>
+				<COMMONCODE_REC>
+					<ApplicationDataSFG.CM_CODE_ARRAY>OTH-Others</ApplicationDataSFG.CM_CODE_ARRAY> 
+					<ApplicationDataSFG.CD_DESC_ARRAY>Others</ApplicationDataSFG.CD_DESC_ARRAY> 
+				</COMMONCODE_REC>
+				<COMMONCODE_REC>
+					<ApplicationDataSFG.CM_CODE_ARRAY>CHQFG-Cheque forged</ApplicationDataSFG.CM_CODE_ARRAY> 
+					<ApplicationDataSFG.CD_DESC_ARRAY>Cheque forged</ApplicationDataSFG.CD_DESC_ARRAY> 
+				</COMMONCODE_REC>
+				<COMMONCODE_REC>
+					<ApplicationDataSFG.CM_CODE_ARRAY>CHQL-Cheque lost</ApplicationDataSFG.CM_CODE_ARRAY> 
+					<ApplicationDataSFG.CD_DESC_ARRAY>Cheque lost</ApplicationDataSFG.CD_DESC_ARRAY> 
+				</COMMONCODE_REC>
+				<COMMONCODE_REC>
+					<ApplicationDataSFG.CM_CODE_ARRAY>CHQBS-Cheque book stolen</ApplicationDataSFG.CM_CODE_ARRAY> 
+					<ApplicationDataSFG.CD_DESC_ARRAY>Cheque book stolen</ApplicationDataSFG.CD_DESC_ARRAY> 
+				</COMMONCODE_REC>
+				<COMMONCODE_REC>
+					<ApplicationDataSFG.CM_CODE_ARRAY>003-Insufficient balance</ApplicationDataSFG.CM_CODE_ARRAY> 
+					<ApplicationDataSFG.CD_DESC_ARRAY>Insufficient balance</ApplicationDataSFG.CD_DESC_ARRAY> 
+				</COMMONCODE_REC>
+				<COMMONCODE_REC>
+					<ApplicationDataSFG.CM_CODE_ARRAY>STPPY-Stop payment of cheque</ApplicationDataSFG.CM_CODE_ARRAY> 
+					<ApplicationDataSFG.CD_DESC_ARRAY>Stop payment of cheque</ApplicationDataSFG.CD_DESC_ARRAY> 
+				</COMMONCODE_REC>
+				<COMMONCODE_REC>
+					<ApplicationDataSFG.CM_CODE_ARRAY>001-Stopped due to cheque expired</ApplicationDataSFG.CM_CODE_ARRAY> 
+					<ApplicationDataSFG.CD_DESC_ARRAY>Stopped due to cheque expired</ApplicationDataSFG.CD_DESC_ARRAY> 
+				</COMMONCODE_REC>
+				
+			</COMMONCODE>
+		</body>
+		<footer>
+			<CODEDESCRIPTION /> 
+		</footer>
+	</response>
+</XService>

@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Recharge Mobile</pageName>
+        <Header>Recharge Mobile</Header>
+	<Record>	
+		<Question>What is Recharge Mobile</Question>
+		<Answer>Recharge Mobile</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

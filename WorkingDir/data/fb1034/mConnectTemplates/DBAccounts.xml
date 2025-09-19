@@ -1,0 +1,40 @@
+<AccDisp>
+	<HeaderDisplay>
+		<Type>Display</Type>
+		<Content>Accounts Dashboard</Content>
+		<Style>headerText</Style>
+	</HeaderDisplay>
+
+	<AcctsCheckBox>
+		<Type>CheckBox</Type>
+		<DisplayStyle>OBO</DisplayStyle>
+		<Title>Select/De-Select Accounts</Title>
+		<Options>
+			<ACC>
+				<Option>
+					<Content>%ACCOUNT_NO%</Content>
+					<Value>%ACCOUNT_TYPE%-%TYPE%#%ACCOUNT_NO%</Value>
+					<Checked>%CHECK%</Checked>
+				</Option>
+			</ACC>
+		</Options>
+	</AcctsCheckBox>
+
+	<SaveRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Save</BtnValue>
+		<Style>SelectButton</Style>
+		<ValidationEnabled>False</ValidationEnabled>
+	</SaveRq>
+
+	<__BACK__>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Back</BtnValue>
+		<ValidationEnabled>False</ValidationEnabled>
+	</__BACK__>
+	
+	<SessKey>%SESSKEY%</SessKey>
+
+</AccDisp>

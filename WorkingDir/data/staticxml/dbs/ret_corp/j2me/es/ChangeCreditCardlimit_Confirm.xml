@@ -1,0 +1,10 @@
+<Help>
+    	<pageName>ChangeCreditCardlimit_Confirm</pageName>
+        <Header>Change Credit Card Limit</Header>
+
+	<Record>	
+				<Question>What is RM submit_es</Question>
+				<Answer>Request will be submitted to Relationship manager._es</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

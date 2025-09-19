@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Modify Recurring Txn</pageName>
+        <Header>Modify Recurring Txn</Header>
+	<Record>	
+		<Question>What is Modify Recurring Txn</Question>
+		<Answer>Modify Recurring Txn</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

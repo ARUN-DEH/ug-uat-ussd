@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>FDRenewal_ConfirmPage</pageName>
+        <Header>FDRenewal_Confirm</Header>
+	<Record>	
+		<Question>What is FDRenewal_Confirm</Question>
+		<Answer>FDRenewal_Confirm</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

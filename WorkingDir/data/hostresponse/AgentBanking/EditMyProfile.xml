@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Response>
+<text>View My Profile</text>
+<errCode />
+<scenarioCode>01</scenarioCode>
+<sessionDestroyFlag>true</sessionDestroyFlag>
+<serviceResponse>
+<VIEWMYPROFILE>
+<firstName>George</firstName>
+<lastName>Mathew</lastName>
+<mobile>9966558877</mobile>
+<email>abc@za.com</email>
+<identityType>SSN</identityType>
+<identityNo>112-333-2332</identityNo>
+<role>Cashier</role>
+<allocatedTxns>
+<optionId>CD</optionId>
+<description>Cash Deposit</description>
+</allocatedTxns>
+<allocatedTxns>
+<optionId>CW</optionId>
+<description>Cash Withdrawal</description>
+</allocatedTxns>
+</VIEWMYPROFILE>
+</serviceResponse>
+</Response>

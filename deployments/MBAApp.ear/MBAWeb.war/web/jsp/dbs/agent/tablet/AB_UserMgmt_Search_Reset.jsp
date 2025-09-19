@@ -1,0 +1,59 @@
+			<Panel styleclass="Migration_U20" layout="horizontal" sepspacing="5" >
+				<Label id="HeaderSearchUser" styleclass="Migration_U33"  >
+					<fmt:message key="User.Management.Search.Users"/>
+				</Label>
+			</Panel>
+
+			<Panel halign="center" id="SearchPanel"  sepspacing="0" styleclass="form_details_useragentsearch" >
+				
+				<Panel  id="SearchLeftPanel" layout="vertical" sepspacing="0"  styleclass="Migration_U22"  halign="left">
+					<Panel styleclass="Migration_Acc12" layout="horizontal" sepspacing="7">
+						<Label id="UserIdLabel" styleclass="Migration_U23"  >
+							<fmt:message key="User.Management.UserID"/>
+						</Label>
+						<Input id="UserId_Search" value="<mbaParams:value key="UserId_Search"/>" type="text"  styleclass="Migration_U24" maxlength="10"  ></Input>				
+					</Panel>
+					<Panel styleclass="Migration_Acc12" layout="horizontal" sepspacing="7">				
+						<Label id="FirstNameLabel" styleclass="Migration_U23"  >
+							<fmt:message key="User.Management.First.Name"/>
+						</Label>
+						<Input id="FirstName_Search" type="text" value="<mbaParams:value key="FirstName_Search"/>"  styleclass="Migration_U24" maxlength="56"  ></Input>
+					</Panel>
+					<Panel styleclass="Migration_U25" layout="horizontal" sepspacing="7">				
+						<Label id="FirstNameLabel2" styleclass="Migration_U23"  >
+							<fmt:message key="User.Management.Status"/>
+						</Label>
+					    <Label id="FirstNameLabel2" styleclass="Migration_U23"  >
+							<fmt:message key="User.Management.Active"/>
+						</Label>
+						 <Input type="text" id="Status" value="ACTIVE" hidden="1" />
+						<%-- <Input id="Status" type="text" name="input" value="<fmt:message key="User.Management.Active"/>" styleclass="Input_Style" maxlength="56" width="40%" readonly="1"></Input> --%>
+					</Panel>
+				</Panel>
+				
+				
+
+				<Panel  id="SearchRightPanel" layout="vertical"  sepspacing="0" styleclass="Migration_U27"  halign="right">
+					<Panel styleclass="Migration_Acc12" layout="horizontal" sepspacing="7" >
+						<Label id="MobileNoLabel" styleclass="Migration_U23"  >
+							<fmt:message key="User.Management.Mobile.Number"/>
+						</Label>
+						<Input id="MobileNo_Search" type="number" value="<mbaParams:value key="MobileNo_Search"/>"  styleclass="Migration_U24" maxlength="10"  ></Input>
+					</Panel>
+
+					<Panel styleclass="Migration_Acc12" layout="horizontal" sepspacing="7" >				
+						<Label id="LastNameLabel" styleclass="Migration_U23"  >
+							<fmt:message key="User.Management.Last.Name"/>
+						</Label>
+						<Input id="LastName_Search" type="text" value="<mbaParams:value key="LastName_Search"/>"  styleclass="Migration_U24" maxlength="56" ></Input>
+					</Panel>
+				</Panel>
+
+				<Panel sepspacing="5"  styleclass="Migration_U31" >
+					<Panel  sepspacing="10" halign="center" styleclass="Migration_U32">
+                        <Button value="Continue"  id="SearchButton" styleclass="Migration_U30" type="submit">
+                              <fmt:message key="Button.Search"/>
+                        </Button>
+                  </Panel>
+				</Panel>
+			</Panel>

@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>SMS OTP</pageName>
+        <Header>SMS OTP</Header>
+	<Record>	
+		<Question>What is SMS OTP</Question>
+		<Answer>SMS OTP</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

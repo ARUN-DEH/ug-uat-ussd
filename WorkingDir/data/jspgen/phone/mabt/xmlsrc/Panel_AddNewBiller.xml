@@ -1,0 +1,45 @@
+
+
+<Viewcontainer id="Panel_AddNewBillerInit" styleclass="clsFMBViewcontainer" pagetype="New" bgcolor="#FFFFFF" bordercolor="#000000" sepspacing="0">
+   <Panel id="masterPanel" styleclass="clsFMBmasterpanelstyle" layout="vertical" showscrollbar="both">
+     <Panel id="headerPanel" styleclass="clsFMBHeaderPanel" showscrollbar="both" height="15%" sepspacing="0">
+       <IncludeJSP styleclass="sample" id="customJSP"></IncludeJSP>
+       </Panel>
+     <Panel id="titlePanel" styleclass="clsFMBModuleHeaderPanel" showscrollbar="both" sepspacing="0">
+       <Panel id="moduleLabelPanel" styleclass="clsFMBModulecontentpnl" showscrollbar="both" height="20%" width="50%">
+         <Label id="module_label" styleclass="clsFMBModuleLabel" textalignment="left" fontcolor="#000000">
+           Biller List</Label>
+       </Panel>
+       <Panel id="favPanel" styleclass="clsFMBFavPanel" showscrollbar="both" height="20%" width="50%"><FAVORITE styleclass="clsFMBFavPanel" id="favorite"></FAVORITE></Panel>
+       <Panel id="helpPanel" styleclass="clsFMBHelpPanel" showscrollbar="both" height="20%" width="50%">
+        <HELP styleclass="clsFMBHelpPanel" id="help"></HELP>
+         </Panel>
+       
+     </Panel>
+     <Panel id="bodyPanel" styleclass="clsFMBBodyPanel" layout="vertical" showscrollbar="both" sepspacing="0" left="2" top="108">
+       <Panel id="searchPanel" styleclass="clsFMBSearch" layout="horizontal" showscrollbar="both" width="100%" height="20%" sepspacing="0">
+         <Input id="searchName" styleclass="clsFMBSearchTextBox" valign="top" name="searchName" placeholder="Name" type="text" width="100%" height="90%" fontsize="16" border="1"></Input>
+         <Panel id="Button_Panel" styleclass="clsFMBButtonSearchPanel">	
+         <Button id="Search" styleclass="clsFMBSearchImgButton" type="submit" name="Search" height="90%" bgimagerepeat="0" bgimagesrc="ic_search.png"></Button>
+         </Panel>
+       </Panel>
+       <Panel id="listPanel" styleclass="clsFMBMainList" layout="vertical" showscrollbar="both" hidden="0" sepspacing="0">
+         <Panel id="billerPanel" styleclass="clsFMBList" layout="horizontal" showscrollbar="both" height="15%" sepspacing="0" list="billerList">
+           <Panel id="billerTextMainPanel" showscrollbar="both" styleclass="clsFMBListLabelPanel" height="20%" width="50%">
+           <Panel id="billerNamePanel" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+               <Label id="billName" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+                 BillerName</Label>
+             </Panel>
+             <Panel id="billerDescPanel" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+               <Label id="billDesc" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000">
+                 billerDesc</Label>
+             </Panel>
+           </Panel>
+           <Events>
+     		<Event type="click" action="anchor" pageid="Panel_AddNewBillerInit&amp;DetailsEntry=DetailsEntry&amp;BILLER_INDEX=${position.index}"/>               
+    	   </Events>
+         </Panel>
+       </Panel>
+     </Panel>
+   </Panel>
+ </Viewcontainer>

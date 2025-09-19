@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>AndroidTab_TransfersBeneficiaryRecurringNotificationDetailsPage</pageName>
+        <Header>AndroidTab_TransfersBeneficiaryRecurringNotificationDetails</Header>
+	<Record>	
+		<Question>What is AndroidTab_TransfersBeneficiaryRecurringNotificationDetails</Question>
+		<Answer>AndroidTab_TransfersBeneficiaryRecurringNotificationDetails</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

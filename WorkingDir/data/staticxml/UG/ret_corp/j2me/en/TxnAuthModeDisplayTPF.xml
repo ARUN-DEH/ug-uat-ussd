@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>TxnAuthModeDisplayThird Party Transfer</pageName>
+        <Header>Third Party  Fund transfer</Header>
+	<Record>	
+		<Question>What is Third Party Fund Transfer</Question>
+		<Answer>Third Party Fund Transfer</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

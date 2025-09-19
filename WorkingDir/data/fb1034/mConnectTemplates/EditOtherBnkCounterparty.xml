@@ -1,0 +1,240 @@
+<EditCounterpartyRq>
+<LineBreak1>
+            <Type>Line</Type>
+            <Style>clsLine</Style>
+      </LineBreak1>
+      <Combo1>
+            <Type>Combo</Type>
+            <Style>headerBarText</Style>
+
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<BtnValue>%BACK%</BtnValue>
+					<Style>%btnBack%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<ValidationEnabled>False</ValidationEnabled>
+					<DisplayType>Submit</DisplayType>
+				</__BACK__>
+			</List>
+			
+
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Modify Counterparty</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+		
+
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<Style>%btnLogOut%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<ValidationEnabled>False</ValidationEnabled>
+					<DisplayType>Submit</DisplayType>
+				</LogOut>
+			</List>
+
+			<List>
+				<__HOME__>
+					<Type>Button</Type>
+					<BtnValue>%HOME%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnHome%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__HOME__>
+			</List>
+
+
+		</ComboList>
+	</Combo1>
+	<BNF_ID>
+		<Type>HiddenDisplay</Type>
+		<Content>%BNF_ID%</Content>
+	</BNF_ID>
+<Header><Type>Display</Type><Content>Beneficiary ID:%BNF_ID%</Content></Header>
+<Line1>
+    	<Type>LineBreak</Type>
+    </Line1>
+	<BNF_NAME>
+		<Type>Text</Type>
+		<Title>Name :</Title>
+		<Size>25</Size>
+		<Value>%BNF_NAME%</Value>
+		<Rqd>True</Rqd>
+		<Style>BodyText</Style>
+	</BNF_NAME>				
+	<Line2>
+    	<Type>LineBreak</Type>
+    </Line2>
+
+	<BNF_NICK_NAME>
+		<Type>Text</Type>
+		<Title>Nick Name :</Title>
+		<Size>25</Size>
+		<Value>%BNF_NICKNAME%</Value>
+		<Rqd>True</Rqd>
+		<Style>BodyText</Style>
+	</BNF_NICK_NAME>
+	<Line3>
+    	<Type>LineBreak</Type>
+   </Line3>
+
+	<BNF_ENTITY_TYPE> 
+	 <Type>Options</Type> 
+	 <Style>BodyText</Style> 
+	 <Title>Entity Type :</Title> 
+	 <Rqd>True</Rqd> 
+	 <Options> 
+		 <Option> 
+		 <Content>Select</Content> 
+		 <Value>-1</Value> 
+		 </Option> 
+		 %ENTITY_TYPE%
+	 </Options> 
+	 </BNF_ENTITY_TYPE> 
+	<Line4>
+    	<Type>LineBreak</Type>
+   </Line4>
+
+	<BNF_ACCT_NUMBER>
+		<Type>Text</Type>
+		<Title>A/c. No. :</Title>
+		<Size>25</Size>
+		<Value>%BNF_ACCT_NO%</Value>
+		<Rqd>True</Rqd>
+		<Style>BodyText</Style>
+	</BNF_ACCT_NUMBER>
+	<Line5>
+    	<Type>LineBreak</Type>
+   </Line5>
+
+	<BNF_ACCT_CRN>
+		<Type>Options</Type>
+		<Style>BodyText</Style>
+		<Rqd>True</Rqd>
+		<Title>Select Currency :</Title>
+		<Options>
+		<Option>
+			<Content>Select</Content>
+			<Value>-1</Value>
+		</Option>
+		%CURRENCYLIST%
+		</Options>
+	</BNF_ACCT_CRN>
+	<Line6>
+    	<Type>LineBreak</Type>
+   </Line6>
+	<BNF_ACCOUNT_TYPE>
+	<Type>Options</Type>
+		<Style>BodyText</Style>
+		<Title>AccountType :</Title> 
+		<Rqd>True</Rqd>
+		<Options> 
+			<Option> 
+			<Content>Select</Content> 
+			<Value>-1</Value> 
+			</Option> 
+			%ACCOUNT_TYPE%
+		</Options> 	
+   </BNF_ACCOUNT_TYPE>
+	<Line7>
+		<Type>LineBreak</Type>
+	</Line7>
+	
+	<BNF_BANK_NAME> 
+		 <Type>Text</Type> 
+		 <Title>BankName :</Title> 
+		 <Size>25</Size> 
+		 <Value>%BNF_BANK_NAME%</Value> 
+		 <Rqd>True</Rqd> 
+		 <Style>BodyText</Style> 
+	</BNF_BANK_NAME> 
+	<Line8>
+		<Type>LineBreak</Type>
+	</Line8>
+	<BNF_OTHERBANK_BRANCH> 
+		 <Type>Text</Type> 
+		 <Title>Branch :</Title> 
+		 <Size>25</Size> 
+		 <Value>%OTHERBANK_BRANCH%</Value> 
+		 <Rqd>True</Rqd> 
+		 <Style>BodyText</Style> 
+	</BNF_OTHERBANK_BRANCH> 
+	<Line9>
+		<Type>LineBreak</Type>
+	</Line9>
+	<BNF_BANK_ADDRESS> 
+		 <Type>Text</Type> 
+		 <Title>BankAddress :</Title> 
+		 <Size>25</Size> 
+		 <Value>%BANK_ADDRESS%</Value> 
+		 <Rqd>True</Rqd> 
+		 <Style>BodyText</Style> 
+	</BNF_BANK_ADDRESS> 
+	<Line10>
+		<Type>LineBreak</Type>
+	</Line10>
+	<BNF_BANK_CITY> 
+		 <Type>Text</Type> 
+		 <Title>BankCity :</Title> 
+		 <Size>25</Size> 
+		 <Value>%BANK_CITY%</Value> 
+		 <Rqd>True</Rqd> 
+		 <Style>BodyText</Style> 
+	</BNF_BANK_CITY> 
+	<Line11>
+		<Type>LineBreak</Type>
+	</Line11>
+	<BNF_BANK_ZIP> 
+		 <Type>Text</Type> 
+		 <Title>BankZip :</Title> 
+		 <Size>25</Size> 
+		 <Value>%BANK_ZIP%</Value> 
+		 <Rqd>True</Rqd> 
+		 <Style>BodyText</Style> 
+	</BNF_BANK_ZIP>
+	<Line12>
+		<Type>LineBreak</Type>
+	</Line12>
+	<BNF_BANK_COUNTRY>
+		<Type>Options</Type>
+		<Style>BodyText</Style>
+		 <Title>BankCountry :</Title> 
+		<Rqd>True</Rqd>
+		<Options> 
+			<Option> 
+			<Content>Select</Content> 
+			<Value>-1</Value> 
+			</Option> 
+			%BANK_COUNTRYCODE%
+		</Options> 		
+	</BNF_BANK_COUNTRY>
+	<Line13>
+		<Type>LineBreak</Type>
+	</Line13>
+
+		<SessKey>%SESSKEY%</SessKey>
+	
+	<UpdateOther>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Update</BtnValue>
+		<Style>selectButton</Style>
+	</UpdateOther>
+	<Counterparty_Type>
+		<Type>HiddenDisplay</Type>
+		<Content>%CounterpartyType%</Content>
+	</Counterparty_Type>
+	<HiddenHead>
+		<Type>HiddenDisplay</Type>
+		<Content>Modify Counterparty</Content>
+	</HiddenHead>
+			
+</EditCounterpartyRq>

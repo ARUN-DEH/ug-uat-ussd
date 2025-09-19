@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Schedule Bill Payment</pageName>
+        <Header>Schedule Bill Payment</Header>
+	<Record>	
+		<Question>What is Schedule Bill Payment</Question>
+		<Answer>Schedule Bill Payment</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

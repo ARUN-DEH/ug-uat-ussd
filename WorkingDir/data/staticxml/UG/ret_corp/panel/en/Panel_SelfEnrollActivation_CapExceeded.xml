@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_SelfEnrollActivation_CapExceeded</pageName>
+        <Header>Panel_SelfEnrollActivation_CapExceeded</Header>
+	<Record>	
+		<Question>What is Panel_SelfEnrollActivation_CapExceeded</Question>
+		<Answer>this is  Panel_SelfEnrollActivation_CapExceeded page. </Answer>		
+	</Record>
+        <Footer>this is help page Panel_SelfEnrollActivation_CapExceeded</Footer>
+</Help>

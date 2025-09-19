@@ -1,0 +1,195 @@
+<Response>
+	<text>Login successful</text>
+	<errCode />
+	<scenarioCode>01</scenarioCode>
+	<sessionDestroyFlag>True</sessionDestroyFlag>
+	<serviceResponse>
+		<AUTHENTICATE>
+			<lastLoginDate>2013-04-20 14:46:48.0</lastLoginDate>
+			<lastLoginIp>10.66.120.21</lastLoginIp>
+			<sessionId>55EADC0CE14260DA7FFA0F4A23E621DE</sessionId>
+			<pwdExpiryDays>25</pwdExpiryDays>
+			<firstName>Ashutosh</firstName>
+			<lastName>Chandra</lastName>
+			<role>Owner</role>
+			<parentId>104881</parentId>
+			<MSISDN>9840394945</MSISDN>
+			<SMSEnabled>Yes</SMSEnabled>
+			<currencyCode>UGX</currencyCode>
+			<walletBalance>UGX 0.0</walletBalance>
+			<overallAvailableLimit>UGX 0.0</overallAvailableLimit>
+			<date>2013-04-20 14:47:00.05</date>
+			<shiftNo />
+			<shiftOpenTime />
+			<shiftCloseTime />
+			<shiftStatus />
+			<MenuOption>
+				<optionId>30DAYST</optionId>
+				<description>30 Days Statement</description>
+			</MenuOption>
+			<MenuOption>
+				<optionId>AC</optionId>
+				<description>Allocate Commission</description>
+			</MenuOption>
+			<MenuOption>
+				<optionId>BALINQ</optionId>
+				<description>Balance Enquiry</description>
+			</MenuOption>
+			<MenuOption>
+				<optionId>CD</optionId>
+				<description>Cash Deposit</description>
+			</MenuOption>
+			<MenuOption>
+				<optionId>CUSTREG</optionId>
+				<description>Customer Registration</description>
+			</MenuOption>
+			<MenuOption>
+				<optionId>CW</optionId>
+				<description>Cash Withdrawal</description>
+			</MenuOption>
+			<MenuOption>
+				<optionId>FT-BPA</optionId>
+				<description>Bill Payment by Account</description>
+			</MenuOption>
+			<MenuOption>
+				<optionId>FT-BPC</optionId>
+				<description>Bill Payment by Cash</description>
+			</MenuOption>
+			<MenuOption>
+				<optionId>FT-IA</optionId>
+				<description>Intra Bank Transfer</description>
+			</MenuOption>
+			<MenuOption>
+				<optionId>FT-IB</optionId>
+				<description>Intra Bank Transfer</description>
+			</MenuOption>
+			<MenuOption>
+				<optionId>FT-S</optionId>
+				<description>Self Fund Transfer</description>
+			</MenuOption>
+			<MenuOption>
+				<optionId>MINIST</optionId>
+				<description>Mini Statement</description>
+			</MenuOption>
+			<MenuOption>
+				<optionId>PA-AMOB</optionId>
+				<description>Mobile Top Up [Account]</description>
+			</MenuOption>
+			<MenuOption>
+				<optionId>PA-AMOBVOU</optionId>
+				<description>Airtime Voucher Purchase - Account</description>
+			</MenuOption>
+			<MenuOption>
+				<optionId>PA-CMOB</optionId>
+				<description>Mobile Top Up [Cash]</description>
+			</MenuOption>
+			<MenuOption>
+				<optionId>PA-CMOBVOU</optionId>
+				<description>Airtime Voucher Purchase - Cash</description>
+			</MenuOption>
+			<MenuOption>
+				<optionId>R-LOAN</optionId>
+				<description>Initiate Lead</description>
+			</MenuOption>
+			<MenuOption>
+				<optionId>UM - View</optionId>
+				<description>View User</description>
+			</MenuOption>
+			<MenuOption>
+				<optionId>UM-DEREG</optionId>
+				<description>Deregister User</description>
+			</MenuOption>
+			<MenuOption>
+				<optionId>UM-EDIT</optionId>
+				<description>Modify User</description>
+			</MenuOption>
+			<MenuOption>
+				<optionId>UM-REG</optionId>
+				<description>Register User</description>
+			</MenuOption>
+			<MenuOption>
+				<optionId>UM-RESPASS</optionId>
+				<description>User Management - Reset Password for others
+				</description>
+			</MenuOption>
+			<MenuOption>
+				<optionId>UM-RESPIN</optionId>
+				<description>Reset PIN</description>
+			</MenuOption>
+			<MenuOption>
+				<optionId>UM-SUSP</optionId>
+				<description>Suspend User</description>
+			</MenuOption>
+			<MenuOption>
+				<optionId>UM-UNLOCK</optionId>
+				<description>Unlock User</description>
+			</MenuOption>
+			<MenuOption>
+				<optionId>UM-UNSUSP</optionId>
+				<description>Unsuspend User</description>
+			</MenuOption>
+			<MenuOption>
+				<optionId>UM-VH</optionId>
+				<description>View Hierarchy</description>
+			</MenuOption>
+			<MenuOption>
+				<optionId>UM-View</optionId>
+				<description>View User</description>
+			</MenuOption>
+			<MenuOption>
+				<optionId>VI-A3</optionId>
+				<description>Account to BCV</description>
+			</MenuOption>
+			<MenuOption>
+				<optionId>VI-C3</optionId>
+				<description>Cash to BCV</description>
+			</MenuOption>
+			<MenuOption>
+				<optionId>VR-VA</optionId>
+				<description>BCV to Account</description>
+			</MenuOption>
+			<MenuOption>
+				<optionId>VR-VC</optionId>
+				<description>BCV to Cash</description>
+			</MenuOption>
+			<MenuOption>
+				<optionId>VR-VMNO</optionId>
+				<description>
+					Redeem and Purchase airtime (Voucher to Mobile) - Direct Top Up
+				</description>
+			</MenuOption>
+			<MenuOption>
+				<optionId>WI-BAL</optionId>
+				<description>Wallet Balance</description>
+			</MenuOption>
+			<MenuOption>
+				<optionId>WT-A2W</optionId>
+				<description>Account to Wallet</description>
+			</MenuOption>
+			<MenuOption>
+				<optionId>WT-W2A</optionId>
+				<description>Wallet to Account</description>
+			</MenuOption>
+			<MenuOption>
+				<optionId>WT-W2W</optionId>
+				<description>Wallet to Wallet</description>
+			</MenuOption>
+			<MenuOption>
+				<optionId>PROFILE-VIEW</optionId>
+				<description>Wallet to Wallet</description>
+			</MenuOption>
+			<MenuOption>
+				<optionId>UM-PINCHGE</optionId>
+				<description>Wallet to Wallet</description>
+			</MenuOption>
+			<MenuOption>
+				<optionId>CONTACTUS</optionId>
+				<description>Wallet to Wallet</description>
+			</MenuOption>
+			<MenuOption>
+				<optionId>UM-VIEW</optionId>
+				<description>Wallet to Wallet</description>
+			</MenuOption>
+		</AUTHENTICATE>
+	</serviceResponse>
+</Response>

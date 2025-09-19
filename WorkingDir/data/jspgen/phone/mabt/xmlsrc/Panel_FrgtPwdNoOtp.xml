@@ -1,0 +1,28 @@
+
+
+<Viewcontainer id="Panel_FrgtPwdNoOtp" styleclass="clsFMBViewcontainer" pagetype="New" bgcolor="#FFFFFF" bordercolor="#000000" left="0" top="0">
+  <Panel id="master_panel" styleclass="clsFMBmasterpanelstyle" showscrollbar="none">
+   <Panel id="header_panel" styleclass="clsFMBHeaderPanel" showscrollbar="both">
+     <IncludeJSP styleclass="sample" id="includejsp"></IncludeJSP>
+     </Panel>
+   <Panel id="module_header_panel" styleclass="clsFMBModuleHeaderPanel" showscrollbar="both">
+       <Panel id="module_panel" styleclass="clsFMBModulecontentpnl" >
+    <Label id="module_label" styleclass="clsFMBModuleLabel" textalignment="left" fontcolor="#000000">
+      Forgot Password</Label>
+  </Panel>
+  <Panel id="help_panel" styleclass="clsFMBHelpPanel" >
+       <HELP styleclass="clsFMBHelpPanel" id="help"></HELP>
+      </Panel>  
+  </Panel>
+   <Panel id="body_panel" styleclass="clsFMBBodyPanel" showscrollbar="both">
+    <Panel id="module_subheader_panel" showscrollbar="both" styleclass="clsFMBMailsDetailsPanel">
+ <Label id="submodule_label" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+     OTP has been sent to your mobile number registered with Bank ${ValueObject7}</Label>
+     </Panel>
+    <Panel id="button_panel" showscrollbar="both" styleclass="clsFMBSingleButtonPanel">
+     <Button id="ok_button" styleclass="clsFMBSingleButton" type="button" name="ok_button" height="45" width="300" anchor="Panel_LoginRq_UserPwd">
+       OK</Button>
+   </Panel>
+  </Panel>
+ </Panel>
+</Viewcontainer>

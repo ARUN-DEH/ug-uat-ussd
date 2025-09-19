@@ -1,0 +1,203 @@
+<PmtHistMiniStatement>
+	<Header>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<WelcomeNote>
+					<Type>Display</Type>
+					<Content>%CURRENT_PROFILE_LABEL%</Content>
+					<Style>userNameStyle</Style>
+				</WelcomeNote>
+			</List>
+
+			<List>
+				<Space1>
+					<Type>Space</Type>
+					<Value>&amp;#32;</Value>
+				</Space1>
+			</List>
+
+			<List>
+				<CurrentProfileDisp>
+					%USER_ALIAS_NAME%
+				</CurrentProfileDisp>
+			</List>
+		</ComboList>
+	</Header>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<BtnValue>%BACK%</BtnValue>
+					<Value>%BACK%</Value>
+					<Style>%btnBack%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__BACK__>
+			</List>
+
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>%Display_Header%</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<Value>%LOGOUT%</Value>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnLogOut%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</LogOut>
+			</List>
+<List>
+				
+			   <Help>
+      <Type>Button</Type>
+      <Value>%HELP%</Value>
+      <BtnValue>%HELP%</BtnValue>
+      <Style>%btnhelp%</Style>
+      <ScaleFactor>.2</ScaleFactor>
+      <ValidationEnabled>False</ValidationEnabled>
+      <DisplayType>Submit</DisplayType>
+    </Help>
+</List>
+			<List>
+				<__HOME__>
+					<Type>Button</Type>
+					<BtnValue>%HOME%</BtnValue>
+					<Value>%HOME%</Value>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnHome%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__HOME__>
+
+			</List>
+
+		</ComboList>
+	</Combo1>
+
+	<Line2>
+		<Type>LineBreak</Type>
+	</Line2>
+
+	<!--  Ticket id : 685998 
+		Fix	   : 1.	Modified Style for the UI element seen below the header.
+	-->
+	<Benf_Disp>
+		<Type>Display</Type>
+		<Content>%CP_LABEL% : %ACCT%</Content>
+		<Style>clsBodyText</Style>
+	</Benf_Disp>
+
+	<Line2>
+		<Type>LineBreak</Type>
+	</Line2>
+
+	<AccountsDisplayTable border='0'>
+		<Type>Table</Type>
+		<Style>AccountsDisplayTableStyle</Style>
+		<PmtTxnHistHeader>
+
+			<Column1>
+
+				<acc1>
+					<Type>Display</Type>
+					<Content>From A/c No.</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+				</acc1>
+			</Column1>
+			<Column2>
+
+				<acc2>
+					<Type>Display</Type>
+					<Content>Txn Date</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+				</acc2>
+			</Column2>
+			<Column3>
+
+				<acc2>
+					<Type>Display</Type>
+					<Content>Amount</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+				</acc2>
+			</Column3>
+			<Column4>
+
+				<acc2>
+					<Type>Display</Type>
+					<Content>Status</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+				</acc2>
+			</Column4>
+		</PmtTxnHistHeader>
+
+		<REC_LIST>
+			<PmtTxnHist>
+				<Column1>
+
+					<REF_ID>
+						<Type>Display</Type>
+						<Content>%INITOR_ACCT%</Content>
+						<Style>clsBodyText</Style>
+						<BlockStyle>SCBodytextCol2</BlockStyle>
+					</REF_ID>
+				</Column1>
+				<Column2>
+
+					<acc2>
+						<Type>Display</Type>
+						<Content>%recDate%</Content>
+						<Style>clsBodyText</Style>
+						<BlockStyle>SCBodytextCol2</BlockStyle>
+					</acc2>
+				</Column2>
+				<Column3>
+
+					<acc2>
+						<Type>Display</Type>
+						<Content>%amt%</Content>
+						<Style>clsBodyText</Style>
+						<BlockStyle>SCBodytextCol2</BlockStyle>
+					</acc2>
+				</Column3>
+				<Column4>
+
+					<acc2>
+						<Type>Display</Type>
+						<Content>%STATUS%</Content>
+						<Style>clsBodyText</Style>
+						<BlockStyle>SCBodytextCol2</BlockStyle>
+					</acc2>
+				</Column4>
+			</PmtTxnHist>
+		</REC_LIST>
+	</AccountsDisplayTable>
+
+
+	<SessKey>%SESSKEY%</SessKey>
+
+    <helpPage>
+      <Type>HiddenDisplay</Type>
+      <Content>PmtHistMiniStatement</Content>
+     </helpPage>
+</PmtHistMiniStatement>

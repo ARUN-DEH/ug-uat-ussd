@@ -1,0 +1,9 @@
+<Help>
+	<pageName>RegisterSuccess</pageName>
+	<Header>User Registration</Header>
+	<Record>
+		<Question>What is User Registration?</Question>
+		<Answer>The screen displays when user succeeded for Register for other channel process!</Answer>
+	</Record>
+	<Footer>This is help page</Footer>
+</Help>

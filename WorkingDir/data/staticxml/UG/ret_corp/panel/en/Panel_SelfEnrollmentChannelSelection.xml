@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_SelfEnrollmentChannelSelection</pageName>
+        <Header>Panel_SelfEnrollmentChannelSelection</Header>
+	<Record>	
+		<Question>What is Panel_SelfEnrollmentChannelSelection</Question>
+		<Answer>this is  Panel_SelfEnrollmentChannelSelection page. </Answer>		
+	</Record>
+        <Footer>this is help page Panel_SelfEnrollmentChannelSelection</Footer>
+</Help>

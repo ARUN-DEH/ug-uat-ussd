@@ -1,0 +1,166 @@
+<RecTransferUrlRq>
+	<Header>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<WelcomeNote>
+					<Type>Display</Type>
+					<Content>%CURRENT_PROFILE_LABEL%</Content>
+					<Style>userNameStyle</Style>
+				</WelcomeNote>
+			</List>
+
+			<List>
+				<Space1>
+					<Type>Space</Type>
+					<Value>&amp;#32;</Value>
+				</Space1>
+			</List>
+
+			<List>
+				<CurrentProfileDisp>%USER_ALIAS_NAME%</CurrentProfileDisp>
+			</List>
+		</ComboList>
+	</Header>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<BtnValue>%BACK%</BtnValue>
+					<Value>%BACK%</Value>
+					<Style>%btnBack%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<ValidationEnabled>False</ValidationEnabled>
+					<DisplayType>Submit</DisplayType>
+				</__BACK__>
+			</List>
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Schedule Self Fund Transfer</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<Value>%LOGOUT%</Value>
+					<Style>%btnLogOut%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<ValidationEnabled>False</ValidationEnabled>
+					<DisplayType>Submit</DisplayType>
+				</LogOut>
+			</List>
+			<List>
+							
+			   <Help>
+      <Type>Button</Type>
+      <Value>%HELP%</Value>
+      <BtnValue>%HELP%</BtnValue>
+      <Style>%btnhelp%</Style>
+      <ScaleFactor>.2</ScaleFactor>
+      <ValidationEnabled>False</ValidationEnabled>
+      <DisplayType>Submit</DisplayType>
+    </Help>
+</List>
+			<List>
+				%ButtonDisplay% </List>
+		</ComboList>
+	</Combo1>
+
+	<line7>
+		<Type>LineBreak</Type>
+	</line7>
+
+	%BREADCRUMB_DISPLAY%
+
+	<line7>
+		<Type>LineBreak</Type>
+	</line7>
+
+	<REC_FREQ>
+		<Type>Options</Type>
+		<Rqd>True</Rqd>
+		<Title>Frequency</Title>
+		<Style>Bodytext</Style>
+		<Options>
+			<Option>
+				<Content>Select</Content>
+				<Value>-1</Value>
+			</Option>
+			%FREQUENCY_TYPE%
+		</Options>
+	</REC_FREQ>
+
+	<Line3>
+		<Type>LineBreak</Type>
+	</Line3>
+
+	<REC_NDAYS>
+		<Type>Number</Type>
+		<Title>Number of Days</Title>
+		<Value>%DAYS%</Value>
+		<Size>5</Size>
+		<Rqd>False</Rqd>
+		<Style>Bodytext</Style>
+	</REC_NDAYS>
+	<New_Header1>
+		<Type>Display</Type>
+		<Content>(Please enter if the Frequency is Every 'N' Days)</Content>
+		<Style>Bodytext</Style>
+	</New_Header1>
+
+	<Line4>
+		<Type>LineBreak</Type>
+	</Line4>
+
+	<REC_INSTLMNT>
+		<Type>Number</Type>
+		<Title>Number of Installments</Title>
+		<Value>%INSTALLMENTS%</Value>
+		<Size>5</Size>
+		<Rqd>True</Rqd>
+		<Style>Bodytext</Style>
+	</REC_INSTLMNT>
+
+	<Line6>
+		<Type>LineBreak</Type>
+	</Line6>
+	<SubmitTransferRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Proceed</BtnValue>
+		<Value>Proceed</Value>
+		<Style>selectButton</Style>
+	</SubmitTransferRq>
+
+	<Line20>
+		<Type>LineBreak</Type>
+	</Line20>
+
+	<HiddenHead>
+		<Type>HiddenDisplay</Type>
+		<Content>Schedule Self Fund Transfer</Content>
+	</HiddenHead>
+
+	<UserType>
+		<Type>HiddenDisplay</Type>
+		<Content>%USER_TYPE%</Content>
+	</UserType>
+
+	<SessKey>%SESSKEY%</SessKey>
+
+    <helpPage>
+      <Type>HiddenDisplay</Type>
+      <Content>InitiateRecFundsTransfer</Content>
+     </helpPage>
+</RecTransferUrlRq>
+

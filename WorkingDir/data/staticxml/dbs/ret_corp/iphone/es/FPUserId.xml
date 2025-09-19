@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>ForgotTxnPwd</pageName>
+        	<Header>Forgot Transaction Password</Header>
+	<Record>
+		<Question>What is Forgot Transaction Password_es</Question>
+		<Answer>Forgot Transaction Password_es</Answer>		
+	</Record>
+        <Footer>Forgot Transaction Password</Footer>
+</Help>

@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>iPhone_AlreadyEbankChanConfirm</pageName>
+        <Header>Channel Selection Confirmation</Header>
+	<Record>	
+		<Question>What is Channel Selection Confirmation?</Question>
+		<Answer>This screen takes the user's confirmation for the selected channels to proceed registration</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

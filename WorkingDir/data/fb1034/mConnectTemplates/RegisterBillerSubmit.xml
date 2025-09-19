@@ -1,0 +1,258 @@
+<REGISTERBILLERRQ>
+
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<BtnValue>%BACK%</BtnValue>
+					<Style>%btnBack%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__BACK__>
+			</List>
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Register Biller</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnLogOut%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</LogOut>
+			</List>
+			<List>
+				<__HOME__>
+					<Type>Button</Type>
+					<BtnValue>%HOME%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnHome%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__HOME__>
+			</List>
+		</ComboList>
+	</Combo1>
+	<line8>
+		<Type>LineBreak</Type>
+	</line8>
+<Page>
+		<Combo1>
+			<Type>Combo</Type>
+			<Style>breadcrumbBar</Style>
+			<ComboList>
+				<List>
+					<Step1>
+						<Type>HyperlinkDisplay</Type>
+						<Content>Step1</Content>
+						<URL>Step_1</URL>
+						<Style>breadcrumbTextLink</Style>
+					</Step1>
+				</List>
+				<List>
+					<Image1>
+						<Type>Image</Type>
+						<ImgSrc>default_iNav_INAVIcon.png</ImgSrc>
+						<AltText>>></AltText>
+						<Style>breadcrumbActiveText</Style>
+					</Image1>
+				</List>
+				<List>
+					<Step2>
+						<Type>Display</Type>
+						<Content>Step2</Content>
+						<Style>breadcrumbActiveText</Style>
+					</Step2>
+				</List>
+
+				<List>
+					<Image1>
+						<Type>Image</Type>
+						<ImgSrc>default_iNav_INAVIcon.png</ImgSrc>
+						<AltText>>></AltText>
+						<Style>breadcrumbActiveText</Style>
+					</Image1>
+				</List>
+
+				<List>
+					<Step3>
+						<Type>Display</Type>
+						<Content>Step3</Content>
+						<Style>breadcrumbText</Style>
+					</Step3>
+				</List>
+				
+			</ComboList>
+		</Combo1>
+
+	</Page>
+
+
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+	<Header>
+		<Type>Text</Type>
+		<Title>Biller Name:</Title>
+		<Size>25</Size>
+		<TSize>20</TSize>
+		<Rqd>True</Rqd>
+		<Style>Bodytext</Style>
+		<Value>%NAME%</Value>
+	</Header>
+
+	<L5>
+		<Type>LineBreak</Type>
+	</L5>
+
+	<BILLER_NICK_NAME>
+		<Type>Text</Type>
+		<Title>Nickname:</Title>
+		<Value></Value>
+		<Size>25</Size>
+		<Rqd>True</Rqd>
+		<Style>Bodytext</Style>
+	</BILLER_NICK_NAME>
+
+	<L6>
+		<Type>LineBreak</Type>
+	</L6>
+
+	<s1>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<Header>
+					<Type>Display</Type>
+					<Content>Biller Type</Content>
+					<Style>BodytextCol1</Style>
+				</Header>
+			</List>
+
+			<List>
+				<H>
+					<Type>Display</Type>
+					<Content>%TYPE%</Content>
+					<Style>BodytextCol2</Style>
+				</H>
+			</List>
+		</ComboList>
+	</s1>
+
+	<s2>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<Header>
+					<Type>Display</Type>
+					<Content>Subscription Start Date</Content>
+					<Style>BodytextCol1</Style>
+				</Header>
+			</List>
+
+			<List>
+				<H>
+					<Type>Display</Type>
+					<Content>%DATE%</Content>
+					<Style>BodytextCol2</Style>
+				</H>
+			</List>
+		</ComboList>
+	</s2>
+
+	<s3>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<Header>
+					<Type>Display</Type>
+					<Content>Auto Pay Required</Content>
+					<Style>BodytextCol1</Style>
+				</Header>
+			</List>
+
+			<List>
+				<H>
+					<Type>Display</Type>
+					<Content>%AUTOPAY%</Content>
+					<Style>BodytextCol2</Style>
+				</H>
+			</List>
+		</ComboList>
+	</s3>
+
+	<L7>
+		<Type>LineBreak</Type>
+	</L7>
+
+
+	<BillerDetailsSubmitRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Submit</BtnValue>
+		<Style>selectButton</Style>
+	</BillerDetailsSubmitRq>
+
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+
+	<BILLER_TYPE>
+		<Type>HiddenDisplay</Type>
+		<Content>%TYPE%</Content>
+	</BILLER_TYPE>
+
+	<SUBSCRIPTION_START_DATE>
+		<Type>HiddenDisplay</Type>
+		<Content>%DATE%</Content>
+	</SUBSCRIPTION_START_DATE>
+
+	<AUTO_PAY_REQUIRED>
+		<Type>HiddenDisplay</Type>
+		<Content>%AUTOPAY%</Content>
+	</AUTO_PAY_REQUIRED>
+
+	<BILLER_NAME>
+		<Type>HiddenDisplay</Type>
+		<Content>%NAME%</Content>
+	</BILLER_NAME>
+
+	<CONSUMER_CODE>
+		<Type>HiddenDisplay</Type>
+		<Content>%CODE%</Content>
+	</CONSUMER_CODE>
+
+	<BILLER_ID>
+		<Type>HiddenDisplay</Type>
+		<Content>%ID%</Content>
+	</BILLER_ID>
+
+	<MB_TXN_TYPE>
+		<Type>HiddenDisplay</Type>
+		<Content>BNF</Content>
+	</MB_TXN_TYPE>
+
+	<SessKey>%SESSKEY%</SessKey>
+
+	<HiddenHead>
+		<Type>HiddenDisplay</Type>
+		<Content>Register Biller</Content>
+	</HiddenHead>
+	
+</REGISTERBILLERRQ>

@@ -1,0 +1,29 @@
+
+
+<Viewcontainer id="Panel_ForgotMPINSuccess" styleclass="clsFMBViewcontainer" pagetype="New" bgcolor="#FFFFFF">
+  <Panel id="master_panel" styleclass="clsFMBmasterpanelstyle" showscrollbar="none">
+    <Panel id="header_panel" styleclass="clsFMBHeaderPanel" showscrollbar="both">
+     <IncludeJSP styleclass="sample" id="header_jsp"></IncludeJSP>
+     </Panel>
+    <Panel id="module_header" styleclass="clsFMBModuleHeaderPanel" showscrollbar="both">
+	 <Panel id="module_panel" styleclass="clsFMBModulecontentpnl" >
+   <Label id="module_label" styleclass="clsFMBModuleLabel" textalignment="left" fontcolor="#000000">
+       Forgot MPIN</Label>
+	   </Panel>
+  <Panel id="help_panel" styleclass="clsFMBHelpPanel" >
+       <HELP styleclass="clsFMBHelpPanel" id="help"></HELP>
+      </Panel>  
+
+   </Panel>
+    <Panel id="body_panel" styleclass="clsFMBBodyPanel" showscrollbar="both">
+      <Panel id="success_mesg_panel" styleclass="clsFMBVerticalPanel" showscrollbar="both">
+     <Label id="success_mesg" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+         You will be receiving SMS containing OTP shortly.</Label>
+     </Panel>
+      <Panel id="button_panel" styleclass="clsFMBButtonPanel" showscrollbar="both">
+       <Button id="ok_button" styleclass="clsFMBSingleButton" type="button" name="ok_button" height="45" width="300" anchor="Panel_LoginRq">
+         Login</Button>
+     </Panel>
+    </Panel>
+  </Panel>
+</Viewcontainer>

@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>AddIMPSBeneficiaryPreview</pageName>
+        <Header>IMPSBeneficiaryPreview</Header>
+	<Record>	
+		<Question>What is AddIMPSBeneficiaryPreview?</Question>
+		<Answer>The screen where you can view the details of newly added Beneficiary!</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

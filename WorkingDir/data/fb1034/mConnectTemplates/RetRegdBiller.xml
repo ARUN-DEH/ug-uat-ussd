@@ -1,0 +1,170 @@
+<BillApproveRq>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<BtnValue>%BACK%</BtnValue>
+					<Style>%btnBack%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__BACK__>
+
+			</List>
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Approvals</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnLogOut%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</LogOut>
+
+			</List>
+			<List>
+				<__HOME__>
+					<Type>Button</Type>
+					<BtnValue>%HOME%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnHome%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__HOME__>
+
+			</List>
+		</ComboList>
+	</Combo1>
+	<ApprovalsDisplayTable border="0">
+		<Type>Table</Type>
+		<Style>AccountsDisplayTableStyle</Style>
+		<ApprovalsHeader>
+			<Type>THeader</Type>
+			<Column1>
+				<app1>
+					<Type>Display</Type>
+					<Content></Content>
+				</app1>
+			</Column1>
+			<Column2>
+				<app2>
+					<Type>Display</Type>
+					<Content>Subscription ID</Content>
+				</app2>
+			</Column2>
+			<Column3>
+				<app3>
+					<Type>Display</Type>
+					<Content>Biller Name</Content>
+				</app3>
+			</Column3>
+			<Column4>
+				<app4>
+					<Type>Display</Type>
+					<Content>Approval Status</Content>
+				</app4>
+			</Column4>
+			<Column5>
+				<app5>
+					<Type>Display</Type>
+					<Content>Requested Date</Content>
+				</app5>
+			</Column5>
+		</ApprovalsHeader>
+
+		<APPROVAL_DATA>
+
+			<APPROVALS>
+				<Column1>
+					<app1>
+						<Type>RadioButton</Type>
+						<Options>
+							<Option>
+								<Value>%SUBID%</Value>
+
+							</Option>
+						</Options>
+						<Rqd>True</Rqd>
+					</app1>
+				</Column1>
+				<Column2>
+					<app2>
+						<Type>Display</Type>
+						<Content>%SUBID%</Content>
+					</app2>
+				</Column2>
+				<Column3>
+					<app3>
+						<Type>Display</Type>
+						<Content>%BILLER_NAME%</Content>
+					</app3>
+				</Column3>
+				<Column4>
+					<app4>
+						<Type>Display</Type>
+						<Content>%APP_STATUS%</Content>
+					</app4>
+				</Column4>
+				<Column5>
+					<app5>
+						<Type>Display</Type>
+						<Content>%REQ_DATE%</Content>
+					</app5>
+				</Column5>
+			</APPROVALS>
+
+		</APPROVAL_DATA>
+
+	</ApprovalsDisplayTable>
+	<SessKey>%SESSKEY%</SessKey>
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+	<Combo2>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<Reject2>
+					<Type>Button</Type>
+					<DisplayType>Submit</DisplayType>
+					<BtnValue>Reject</BtnValue>
+					<Style>selectButton</Style>
+				</Reject2>
+			</List>
+			<List>
+				<Space>
+					<Type>Space</Type>
+					<Value>&#160;&#160;&#160;&#160;&#160;&#160;</Value>
+				</Space>
+			</List>
+			<List>
+
+				<ApproveBtnRq2>
+					<Type>Button</Type>
+					<DisplayType>Submit</DisplayType>
+					<BtnValue>Approve</BtnValue>
+					<Style>selectButton</Style>
+				</ApproveBtnRq2>
+			</List>
+		</ComboList>
+	</Combo2>
+	<HiddenHead>
+		<Type>HiddenDisplay</Type>
+		<Content>Approvals</Content>
+	</HiddenHead>
+
+</BillApproveRq>

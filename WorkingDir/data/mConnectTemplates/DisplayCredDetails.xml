@@ -1,0 +1,137 @@
+<ThickGPRSUrlRq>
+
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<Value/>
+					<Style>btnBack</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__BACK__>
+			</List>
+
+
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Credentials Verification</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+
+
+
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<Value/>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>btnLogOut</Style>
+					<ValidationEnabled>False</ValidationEnabled>
+				</LogOut>
+			</List>
+			<List>
+							
+			   <Help>
+      <Type>Button</Type>
+      <Value>%HELP%</Value>
+      <BtnValue>%HELP%</BtnValue>
+      <Style>%btnhelp%</Style>
+      <ScaleFactor>.2</ScaleFactor>
+      <ValidationEnabled>False</ValidationEnabled>
+      <DisplayType>Submit</DisplayType>
+    </Help>
+</List>
+
+			<List>
+				<__HOME__>
+					<Type>Button</Type>
+					<Value/>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>btnHome</Style>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__HOME__>
+
+			</List>
+
+		</ComboList>
+	</Combo1>
+
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+
+	<New_Header>
+		<Type>Display</Type>
+		<Content>
+			Kindly enter the following information to download the Rich
+			Client(GPRS) mobile application
+		</Content>
+		<Style>BodyText</Style>
+	</New_Header>
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<DATE_OF_BIRTH>
+		<Type>Text</Type>
+		<Title>Enter Date of Birth :</Title>
+		<Value/>
+		<Size>10</Size>
+		<Rqd>True</Rqd>
+		<Style>BodyText</Style>
+	</DATE_OF_BIRTH>
+	<New_Header>
+		<Type>Display</Type>
+		<Content>(%DATEFORMAT%)</Content>
+		<Style>BodyText</Style>
+	</New_Header>
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<ZIP_CODE>
+		<Type>Number</Type>
+		<Title>Enter Zip code :</Title>
+		<Value/>
+		<Size>9</Size>
+		<Rqd>True</Rqd>
+		<Style>BodyText</Style>
+	</ZIP_CODE>
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<MOBILE_NO>
+		<Type>Number</Type>
+		<Title>Enter Mobile No :</Title>
+		<Value/>
+		<Size>10</Size>
+		<Rqd>True</Rqd>
+		<Style>BodyText</Style>
+	</MOBILE_NO>
+
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+
+	<SubmitRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<Value>Submit</Value>
+		<Style>selectButton</Style>
+	</SubmitRq>
+
+	<SessKey>%SESSKEY%</SessKey>
+
+    <helpPage>
+      <Type>HiddenDisplay</Type>
+      <Content>DisplayCredDetails</Content>
+     </helpPage>
+</ThickGPRSUrlRq>

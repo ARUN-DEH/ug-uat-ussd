@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_SelfEnrollSmsAndUssdPwd</pageName>
+        <Header>Panel_SelfEnrollSmsAndUssdPwd</Header>
+	<Record>	
+		<Question>What is Panel_SelfEnrollSmsAndUssdPwd</Question>
+		<Answer>this is  Panel_SelfEnrollSmsAndUssdPwd page. </Answer>		
+	</Record>
+        <Footer>this is help page Panel_SelfEnrollSmsAndUssdPwd</Footer>
+</Help>

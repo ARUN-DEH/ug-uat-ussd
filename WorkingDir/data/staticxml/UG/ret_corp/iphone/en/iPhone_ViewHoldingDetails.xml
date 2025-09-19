@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>iPhone_ViewHoldingDetails</pageName>
+        <Header>View Holding</Header>
+	<Record>	
+		<Question>What is iPhone_ViewHoldingDetails</Question>
+		<Answer>iPhone_ViewHoldingDetails</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

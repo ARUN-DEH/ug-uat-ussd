@@ -1,0 +1,21 @@
+
+
+<Viewcontainer id="Panel_Central_LoginMenu" styleclass="clsFMBViewcontainer" pagetype="New" left="0" top="0">
+  <Panel id="master_panel" styleclass="clsFMBmasterpanel_Menu" showscrollbar="both" sepspacing="0">
+   <Panel id="main_header_panel" styleclass="clsFMBHeaderPanel" showscrollbar="both">
+    <IncludeJSP styleclass="sample" id="header_jsp"></IncludeJSP>
+    </Panel>
+   <Panel id="body_panel" styleclass="clsFMBBodyPanel_CentralMenu" > 
+   <Panel id="header_panel" styleclass="clsFMBHeaderPanel_Menu" showscrollbar="both">
+<Panel id="close" styleclass="clsCentralMenuPanel" showscrollbar="both" height="20%" width="50%">
+     
+       <Label id="close_label" styleclass="clsFMBLabel_CentralMenu" textalignment="left" fontcolor="#000000">
+         Close</Label>
+       
+     </Panel>
+   </Panel>
+   <Panel id="line1" styleclass="clsFMBMenuLineStylePanel"></Panel>
+   <PANELMENUDISPLAY styleclass="abc" id="PANELMENUDISPLAY"></PANELMENUDISPLAY>
+   </Panel>
+   </Panel>
+</Viewcontainer>

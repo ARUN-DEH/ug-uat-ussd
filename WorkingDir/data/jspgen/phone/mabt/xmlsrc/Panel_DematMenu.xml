@@ -1,0 +1,45 @@
+
+
+<Viewcontainer id="Panel_DematMenu" pagetype="New" styleclass="clsFMBViewcontainer" bgcolor="#FFFFFF" bordercolor="#000000" left="0" top="0">
+   <Panel id="master_panel" showscrollbar="both" styleclass="clsFMBmasterpanelstyle" height="20%" width="50%">
+<Panel id="header_panel" styleclass="clsFMBHeaderPanel" showscrollbar="both" left="14" top="10" width="455" height="164">
+       <IncludeJSP styleclass="sample" id="include_jsp"></IncludeJSP>
+       </Panel>
+   <Panel id="Moduleheaderpanel" showscrollbar="both" styleclass="clsFMBModuleHeaderPanel" width="398" height="210">
+    <Panel id="module_panel" showscrollbar="both" styleclass="clsFMBModulecontentpnl" height="20%" width="50%">
+      <Label id="moduleheaderlabel" styleclass="clsFMBModuleLabel" textalignment="left" fontcolor="#000000">
+        Label</Label>
+    </Panel>
+    <Panel id="module_help_panel" showscrollbar="both" styleclass="clsFMBHelpPanel" height="20%" width="50%">
+ <HELP styleclass="clsFMBHelpPanel" id="help"></HELP>
+ </Panel>
+  
+  </Panel>
+   <Panel id="body_panel" styleclass="clsFMBBodyPanel" hscrollable="true" vscrollable="true" showscrollbar="both" width="458" height="377">
+    <Panel id="dematval_panel" showscrollbar="both" styleclass="clsFMBTwoLabelsPanel" width="470" height="449">
+  <Label id="dematacct_lbl" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+    Accounts</Label>
+  </Panel>
+    <Panel id="billenquirydetails_panel" showscrollbar="both" styleclass="clsFMBVerticalPanel_buttons" left="21" top="183" width="388" height="241">
+     <Button id="BillEnquiry" styleclass="clsFMBListButtons" type="submit" name="BillEnquiry" height="45" width="300">
+       Button</Button>
+   </Panel>
+    <Panel id="transactionstatus_panel" showscrollbar="both" styleclass="clsFMBVerticalPanel_buttons" height="20%" width="50%">
+     <Button id="TransactionStatus" styleclass="clsFMBListButtons" type="submit" name="TransactionStatus" height="45" width="300">
+       Button</Button>
+   </Panel>
+    <Panel id="holdingenquiry_panel" showscrollbar="both" styleclass="clsFMBVerticalPanel_buttons" height="20%" width="50%">
+     <Button id="HoldingEnquiry" styleclass="clsFMBListButtons" type="submit" name="HoldingEnquiry" height="45" width="300">
+       Button</Button>
+   </Panel>
+    <Panel id="viewholdingenquiry_panel" showscrollbar="both" styleclass="clsFMBVerticalPanel_buttons" height="20%" width="50%">
+     <Button id="ViewHolding" styleclass="clsFMBListButtons" type="submit" name="ViewHolding" height="45" width="300">
+       Button</Button>
+   </Panel>
+    <Panel id="isinenquiry_panel" showscrollbar="both" styleclass="clsFMBVerticalPanel_buttons" height="20%" width="50%">
+     <Button id="ISINEnquiry" styleclass="clsFMBListButtons" type="submit" name="ISINEnquiry" height="45" width="300">
+       Button</Button>
+   </Panel>
+    </Panel>
+   </Panel>
+   </Viewcontainer>

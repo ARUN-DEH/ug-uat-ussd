@@ -1,0 +1,148 @@
+<RoleDetails>
+	<Header>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<WelcomeNote>
+					<Type>Display</Type>
+					<Content>%CURRENT_PROFILE_LABEL%</Content>
+					<Style>userNameStyle</Style>
+				</WelcomeNote>
+			</List>
+
+			<List>
+				<Space1>
+					<Type>Space</Type>
+					<Value>&amp;#32;</Value>
+				</Space1>
+			</List>
+
+			<List>
+				<CurrentProfileDisp>%USER_ALIAS_NAME%</CurrentProfileDisp>
+			</List>
+		</ComboList>
+	</Header>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<BtnValue>%BACK%</BtnValue>
+					<Value>%BACK%</Value>
+					<Style>%btnBack%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__BACK__>
+
+			</List>
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>%HEADER%</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<Value>%LOGOUT%</Value>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnLogOut%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</LogOut>
+
+			</List>
+			<List>
+							
+			   <Help>
+      <Type>Button</Type>
+      <Value>%HELP%</Value>
+      <BtnValue>%HELP%</BtnValue>
+      <Style>%btnhelp%</Style>
+      <ScaleFactor>.2</ScaleFactor>
+      <ValidationEnabled>False</ValidationEnabled>
+      <DisplayType>Submit</DisplayType>
+    </Help>
+</List>
+			<List>
+				<__HOME__>
+					<Type>Button</Type>
+					<BtnValue>%HOME%</BtnValue>
+					<Value>%HOME%</Value>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnHome%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__HOME__>
+
+			</List>
+		</ComboList>
+	</Combo1>
+
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+	%BREADCRUMB_CONTENT%
+
+	<line7>
+		<Type>LineBreak</Type>
+	</line7>
+
+	%SELECTED_RULE%
+
+	%RULE_HIERARCHY%
+
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+	<LOOK_UP>
+		<ROLEDETAIL_ARRAY>
+			<Type>Options</Type>
+			<Title>%ROLE_DESC%</Title>
+			<Style>Bodytext</Style>
+			<Options>
+				<Option>
+					<Content>Select</Content>
+					<Value>-1</Value>
+				</Option>
+				<APPROVAL_DATA>
+					<Option>
+						<Content>%USER_ID%</Content>
+						<Value>%USER_ID%</Value>
+					</Option>
+				</APPROVAL_DATA>
+			</Options>
+		</ROLEDETAIL_ARRAY>
+
+		<linebreak>
+			<Type>LineBreak</Type>
+		</linebreak>
+	</LOOK_UP>
+
+	<SubmitRoleDetails>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Transfer Now</BtnValue>
+		<Value>Transfer Now</Value>
+		<Style>selectButton</Style>
+	</SubmitRoleDetails>
+
+	<SessKey>%SESSKEY%</SessKey>
+
+
+    <helpPage>
+      <Type>HiddenDisplay</Type>
+      <Content>RoleDetails</Content>
+     </helpPage>
+</RoleDetails>

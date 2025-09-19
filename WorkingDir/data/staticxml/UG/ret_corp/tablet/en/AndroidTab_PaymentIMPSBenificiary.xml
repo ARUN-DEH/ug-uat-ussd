@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>AndroidTab_PaymentIMPSBenificiaryPage</pageName>
+        <Header>AndroidTab_PaymentIMPSBenificiary</Header>
+	<Record>	
+		<Question>What is AndroidTab_PaymentIMPSBenificiary</Question>
+		<Answer>AndroidTab_PaymentIMPSBenificiary</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

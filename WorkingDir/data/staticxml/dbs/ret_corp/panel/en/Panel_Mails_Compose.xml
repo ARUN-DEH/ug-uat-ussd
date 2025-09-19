@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_Mails_ComposePage</pageName>
+        <Header>Panel_Mails_Compose</Header>
+	<Record>	
+		<Question>What is Panel_Mails_Compose</Question>
+		<Answer>Panel_Mails_Compose</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>ViewRecCCTransferList</pageName>
+        <Header>Recurring Txn list</Header>
+	<Record>	
+		<Question></Question>
+		<Answer></Answer>		
+	</Record>
+        <Footer>this is help page of Recurring Txn list</Footer>
+</Help>

@@ -1,0 +1,234 @@
+<PANEL_MVAS>
+<PROPFILERECORD>
+	<KEY>BUTTON|#document.Panel_MVAS.master_panel.body_panel.SegmentPanel.Seg2</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Panel.Label.MTB</VALUE>
+	<TYPE>Button</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_MVAS.master_panel.body_panel.Seg1_Panel.rechargemode_panel.rechargemode_display.rechargemode_label</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Panel.Label.Rechargemode</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INPUT|#document.Panel_MVAS.master_panel.body_panel.Seg1_Panel.mobileno_panel.mobileno_value.Mobno</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Input</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>BUTTON|#document.Panel_MVAS.master_panel.body_panel.Seg1_Panel.button_panel.Reset</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Panel.Button.Cancel</VALUE>
+	<TYPE>Button</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_MVAS.master_panel.body_panel.Seg1_Panel.circle_panel.circle_display.circle_label</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Panel.Label.Circle</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>BUTTON|#document.Panel_MVAS.master_panel.body_panel.SegmentPanel.Seg1</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Panel.Label.MobileRecharge</VALUE>
+	<TYPE>Button</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INCLUDEJSP|#document.Panel_MVAS.master_panel.header_panel.header_jsp</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Panel_Header.jsp</VALUE>
+	<TYPE>IncludeJSP</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>SELECT|#document.Panel_MVAS.master_panel.body_panel.Seg1_Panel.rechargemode_panel.rechargemode_value.RechargeMode</KEY>
+	<SCOPE>Cache</SCOPE>
+	<VALUE>RechargeModesDropdown</VALUE>
+	<TYPE>Select</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+	<EDIT_VAL></EDIT_VAL>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INPUT|#document.Panel_MVAS.master_panel.body_panel.Seg1_Panel.amount_panel.amount_value.ENTRY_AMT</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Input</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_MVAS.master_panel.body_panel.Seg1_Panel.amount_panel.amount_display.amount_label</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Panel.Label.Amount</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_MVAS.master_panel.body_panel.Seg1_Panel.acc_panel.acc_display.acc_label</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Panel.Label.DebitAccount</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_MVAS.master_panel.body_panel.Seg1_Panel.servicep_panel.servicep_display.servicep_label</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Panel.Label.ServiceProvider</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_MVAS.master_panel.body_panel.Seg1_Panel.mobileno_panel.mobileno_display.mobileno_label</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Panel.Label.Mobileno</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>BUTTON|#document.Panel_MVAS.master_panel.body_panel.Seg1_Panel.button_panel.continueRecharge</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Panel.Button.Continue</VALUE>
+	<TYPE>Button</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>SELECT|#document.Panel_MVAS.master_panel.body_panel.Seg1_Panel.acc_panel.acc_val.DebitAcc</KEY>
+	<SCOPE>Cache</SCOPE>
+	<VALUE>FromAccountDisplayDropDown</VALUE>
+	<TYPE>Select</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+	<EDIT_VAL></EDIT_VAL>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>HELP|#document.Panel_MVAS.master_panel.module_header_panel.help_panel.help</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>HELP</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>SELECT|#document.Panel_MVAS.master_panel.body_panel.Seg1_Panel.circle_panel.circle_value.Circle</KEY>
+	<SCOPE>Cache</SCOPE>
+	<VALUE>CirclesDropDown</VALUE>
+	<TYPE>Select</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+	<EDIT_VAL></EDIT_VAL>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_MVAS.master_panel.module_header_panel.module_panel.module_label</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Panel.Label.MVAS</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>SELECT|#document.Panel_MVAS.master_panel.body_panel.Seg1_Panel.servicep_panel.service_value.ServiceProvider</KEY>
+	<SCOPE>Cache</SCOPE>
+	<VALUE>ServiceProviderDropDown</VALUE>
+	<TYPE>Select</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+	<EDIT_VAL></EDIT_VAL>
+</PROPFILERECORD>		
+</PANEL_MVAS>

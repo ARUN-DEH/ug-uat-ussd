@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_SuccessAddBeneficiaryPage</pageName>
+        <Header>Panel_SuccessAddBeneficiary</Header>
+	<Record>	
+		<Question>What is Panel_SuccessAddBeneficiary</Question>
+		<Answer>Panel_SuccessAddBeneficiary</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

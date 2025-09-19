@@ -1,0 +1,107 @@
+<AddHomeCounterparty>
+	 <BNF_NAME> 
+		 <Type>Text</Type> 
+		 <Title>Name :</Title> 
+		 <Size>25</Size> 
+		 <Value></Value> 
+		 <Rqd>True</Rqd> 
+		 <Style>TextInputBox</Style> 
+	 </BNF_NAME> 
+	 <BNF_NICK_NAME> 
+		 <Type>Text</Type> 
+		 <Title>NickName :</Title> 
+		 <Size>25</Size> 
+		 <Value></Value> 
+		 <Rqd>True</Rqd> 
+		 <Style>TextInputBox</Style> 
+	 </BNF_NICK_NAME> 
+	 <BNF_ENTITY_TYPE> 
+	 <Type>Options</Type> 
+	 <Title>EntityType :</Title> 
+	 <Options> 
+		 <Option> 
+		 <Content>Select</Content> 
+		 <Value>-1</Value> 
+		 </Option> 
+		 <Option> 
+		 <Content>Corporate Creditor</Content> 
+		 <Value>CC</Value> 
+		 </Option> 				
+		 <Option> 
+		 <Content>Corporate Debtor</Content> 
+		 <Value>CD</Value> 
+		 </Option> 
+		 <Option> 
+		 <Content>Corporate Both</Content> 
+		 <Value>CB</Value> 
+		 </Option> 
+		 <Option> 
+		 <Content>Retail Creditor</Content> 
+		 <Value>RC</Value> 
+		 </Option> 
+		 <Option> 
+		 <Content>Retail Debtor</Content> 
+		 <Value>RD</Value> 
+		 </Option> 
+		 <Option> 
+		 <Content>Retail Both</Content> 
+		 <Value>RB</Value> 
+		 </Option> 
+	 </Options> 
+	 </BNF_ENTITY_TYPE> 
+	 <BNF_ACCT_NUMBER> 
+		 <Type>Text</Type> 
+		 <Title>AccountNumber :</Title> 
+		 <Size>25</Size> 
+		 <Value></Value> 
+		 <Rqd>True</Rqd> 
+		 <Style>TextInputBox</Style> 
+	 </BNF_ACCT_NUMBER> 
+	 <BNF_HOMEBANK_BRANCH> 
+		 <Type>Options</Type> 	
+		 <Title>BankBranch :</Title> 
+			 <Options> 
+				 <Option> 
+				 <Content>Select</Content> 
+				 <Value>0</Value> 
+				 </Option> 
+				 <BNF_HOMEBANK_BRANCH_LOOP> 
+					 <Option> 
+					 <Content>%BRANCHNAME%</Content> 
+					 <Value>%BRANCHID%</Value> 		
+					 </Option> 
+				</BNF_HOMEBANK_BRANCH_LOOP> 
+			 </Options> 
+	 </BNF_HOMEBANK_BRANCH> 
+	 <USER_ID> 
+		 <Type>Text</Type> 
+		 <Title>UserID :</Title> 
+		 <Size>25</Size> 
+		 <Value></Value> 
+		 <Rqd>True</Rqd> 
+		 <Style>TextInputBox</Style> 
+	 </USER_ID> 
+	
+	 <TRANSACTION_PASSWORD> 
+		 <Type>Password</Type> 
+		 <Title>Password :</Title> 
+		 <Size>25</Size> 
+		 <Rqd>True</Rqd> 
+		 <Style>TextInputBox</Style> 
+	 </TRANSACTION_PASSWORD> 
+	
+	 <AddHomeBnfConfrm> 
+		 <Type>Button</Type> 
+		 <DisplayType>Submit</DisplayType> 
+		 <BtnValue>Submit</BtnValue> 
+	 </AddHomeBnfConfrm> 
+	 <Back> 
+		 <Type>Button</Type> 
+		 <DisplayType>Submit</DisplayType> 
+		 <BtnValue>Back</BtnValue> 
+		 <ValidationEnabled>False</ValidationEnabled> 
+	 </Back> 
+
+	<SessKey>%SESSKEY%</SessKey>
+	
+	 </AddHomeCounterparty>

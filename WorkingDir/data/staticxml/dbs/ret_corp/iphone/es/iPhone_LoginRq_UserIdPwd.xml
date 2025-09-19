@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>iPhone_LoginRq_UserIdPwd</pageName>
+        <Header>iPhone_LoginRq_UserIdPwd</Header>
+	<Record>	
+		<Question>What is iPhone_LoginRq_UserIdPwd_es</Question>
+		<Answer>iPhone_LoginRq_UserIdPwd_es</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

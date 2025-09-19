@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Response>
+<text>ID_LIST</text>
+<errCode />
+<scenarioCode>01</scenarioCode>
+<sessiondestroyflag>True</sessiondestroyflag>
+<serviceResponse>
+	<IDENTIFIERLIST>
+		<IDENTIFIER>
+			<IDENTIFIERNAME>Mobile Number</IDENTIFIERNAME>
+			<IDENTIFIERId>1</IDENTIFIERId>
+			<IDENTIFIERCategory>category1</IDENTIFIERCategory>
+			<IDENTIFIERDescription>test</IDENTIFIERDescription>
+			<Selected>true</Selected>
+		</IDENTIFIER>
+		<IDENTIFIER>
+			<IDENTIFIERNAME>Card Number</IDENTIFIERNAME>
+			<IDENTIFIERId>2</IDENTIFIERId>
+			<IDENTIFIERCategory>category2</IDENTIFIERCategory>
+			<IDENTIFIERDescription>test</IDENTIFIERDescription>
+			<Selected>true</Selected>
+		</IDENTIFIER>
+
+		<IDENTIFIER>
+			<IDENTIFIERNAME>Account Number</IDENTIFIERNAME>
+			<IDENTIFIERId>3</IDENTIFIERId>
+			<IDENTIFIERCategory>category3</IDENTIFIERCategory>
+			<IDENTIFIERDescription>test</IDENTIFIERDescription>
+			<Selected>true</Selected>
+		</IDENTIFIER>
+
+	</IDENTIFIERLIST>
+</serviceResponse>
+</Response>

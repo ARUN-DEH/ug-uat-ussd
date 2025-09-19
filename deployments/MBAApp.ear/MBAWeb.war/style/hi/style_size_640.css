@@ -1,0 +1,166 @@
+body { color: #000000; font-family: sans-serif; font-size:18px; }
+p { font-family: sans-serif; font-size: 18px; text-indent: 0px; }
+span { font-family: sans-serif; font-size: 18px; text-indent: 0px; }
+option { font-family: sans-serif; font-size: 16px; }
+select { font-family: sans-serif; font-size: 16px; }
+text { font-family: sans-serif; font-size: 16px; }
+ul { margin-top:0px; margin-bottom:0px;  margin-left:0px; margin-right:0px; }
+li { list-style-type:square; }
+hr { width:640px;	}
+
+.DetailsLinkStyle{
+	background-color:grey;
+		color:white;
+		}
+	.clsMConError
+	{
+		color : red;
+	}
+	
+	.clsWordBreak{
+			word-break:break-all;
+		}
+	
+	.clsWordBreakWdw{
+			wrap-option:emergency;
+		}
+	
+	.clsWordBreakBB{
+			table-layout:fixed;
+		}
+    .CommonTableClass 
+	{
+		width: 640px; /* The width is same as the file name */
+        margin-left: 0px;
+       font-family: sans-serif; 
+	   font-size:18px;
+	}
+	
+	.clsCenterAlign{
+            text-align: center;
+    }
+	.clsLeftAlign{
+            text-align: left;
+    }
+	.clsRightAlign{
+            text-align: right;
+    } 
+	.OptionDateClass 
+	{
+		width:100px;/* The width is approx. 25% of the actual width */
+		font-size: 14px; 
+		font-family: Arial, Helvetica, sans-serif; 
+	}
+	
+	.OptionYearClass 
+	{
+		width:130px;/* The width is approx. 40% of the actual width */
+		font-size: 14px; 
+		font-family: Arial, Helvetica, sans-serif; 
+	}
+
+	.MCon_CountryCode
+	{
+		width:68px;
+		font-size: 16px; 
+		font-family: Arial, Helvetica, sans-serif; 
+	}
+	
+	.MCon_AreaCode
+	{
+		width:83px;
+		font-size: 16px; 
+		font-family: Arial, Helvetica, sans-serif; 
+	}
+	
+	.MCon_Number
+	{
+		width:175px;
+		font-size: 16px; 
+		font-family: Arial, Helvetica, sans-serif; 
+	}
+	.SpecialCharacter 
+	{
+		font-size: 18px;
+		font-family: Arial, Helvetica, sans-serif; 
+	}
+	.Mcon_SmallFont
+	{
+		font-size: 16px;
+	}
+	.mCon_noBorder{
+		border:0px;
+	}
+	.FullTable{
+		width:100%;
+	}
+	.clsArrow{
+	 border:0;
+	}
+	.clsPaginationLine2 {}
+	.clsPageNumStyle {}
+	.clsPaginationLine1 {}
+		.mCon_Bold
+	{
+	font-weight:bold;
+	}
+	.mCon_Italics
+	{
+	font-style:italic;
+	}
+	
+	.mCon_Underline
+	{
+	text-decoration:underline
+	}
+
+.imc_accordion_image_hide
+{
+	display: none;
+}
+.imc_accordion_icon_left{
+float:left;		
+}
+.imc_accordion_icon_right{
+float:right;		
+}
+.imc_accordion_menu_section {
+	display: block; #position: relative; overflow: hidden;
+}
+.imc_accordion_menu_head {
+  display: table;
+  background-color: grey;
+  font-weight: bold;
+  margin: 1px;
+  width:80%;
+  cursor: pointer;
+  padding: 5 5 5 5px;
+  vertical-align:middle;
+ }
+
+.imc_accordion_menu_body {
+  display:table; 
+   width:80%;
+  background-color:white;   
+  padding: 5 5 5 5px; 
+  border-color:grey;
+  border:1px solid;
+  border-bottom-left-radius:1em;
+  border-bottom-right-radius:1em; 
+ -moz-border-radius-bottomleft:1em;
+ -moz-border-radius-bottomright:1em; 
+ } 
+
+.rounded{position: relative; -moz-border-radius: 30px; -webkit-border-radius: 30px; border-radius: 30px; }
+.tl, .tr, .bl, .br{background-color: transparent; background-image: url(images/rounded-sprite.png); background-repeat: no-repeat; position: absolute;}
+.tl, .tr{top: 0;}
+.bl, .br{bottom: 0;}
+.tl, .bl{left: 0;}
+.tr, .br{right: 0;}
+.tl{background-position: 0 0;}
+.tr{background-position: -10px 0;}
+.bl{background-position: 0 -10px;}
+.br{background-position: -10px -10px;}
+	
+	
+	

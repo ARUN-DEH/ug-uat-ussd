@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>AndroidTab_DeactivateDevicePage</pageName>
+        <Header>AndroidTab_DeactivateDevice</Header>
+	<Record>	
+		<Question>What is AndroidTab_DeactivateDevice</Question>
+		<Answer>AndroidTab_DeactivateDevice</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

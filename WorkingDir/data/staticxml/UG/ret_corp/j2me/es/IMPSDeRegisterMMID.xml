@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>De Register IMPS</pageName>
+        <Header>De Register IMPS</Header>
+	<Record>	
+		<Question>What is De Register IMPS_es</Question>
+		<Answer>De Register IMPS_es</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

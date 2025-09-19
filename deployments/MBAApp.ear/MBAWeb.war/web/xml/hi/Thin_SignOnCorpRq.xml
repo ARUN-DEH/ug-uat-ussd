@@ -1,0 +1,146 @@
+<SignOnCorpRq>
+	<Header>Welcome to Finacle Mobile Banking</Header>
+	<message>
+		<Type>Display</Type>
+		<Content>Welcome to Finacle Mobile Banking- hindi</Content>
+		<Style>WFMB</Style>
+		<Rqd>True</Rqd>
+	</message>
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<CorporateId>
+		<Type>Text</Type>
+		<Title>Corporate Id</Title>
+		<Value></Value>
+		<Size>25</Size>
+		<Rqd>True</Rqd>
+		<Style>TextInputBox</Style>
+		
+	</CorporateId>	
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<CorpId>
+		<Type>Text</Type>
+		<Title>User Id</Title>
+		<Value></Value>
+		<Size>25</Size>
+		<Rqd>True</Rqd>
+		<Style>TextInputBox</Style>
+		
+	</CorpId>
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<PassWord>
+		<Type>Password</Type>
+		<Title>Login Password</Title>
+		<Value></Value>
+		<Size>25</Size>
+		<Rqd>True</Rqd>
+		<Style>TextInputBox</Style>
+		
+	</PassWord>
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+
+	<!--<Language>
+		<Type>Options</Type>
+		<Title>Language:</Title>
+		<Options>
+			<Option>
+				<Content>US English</Content>
+				<Value>001</Value>
+			</Option>
+			<Option>
+				<Content>Hindi</Content>
+				<Value>002</Value>
+			</Option>
+			<Option>
+				<Content>Russian</Content>
+				<Value>003</Value>				
+			</Option>
+		</Options>
+		<Style>TextInputBox</Style>
+	</Language>
+	-->
+	<LineBreak>
+    <Type>LineBreak</Type>
+   </LineBreak>
+	
+<!--	<CorporateSignonMPin>
+		  <Type>Password</Type> 
+		  <Title>mPIN</Title> 
+		  <Value></Value>
+		  <Size>6</Size> 
+		  <Rqd>False</Rqd> 
+		  <Style>TextInputBox</Style> 
+		  
+	</CorporateSignonMPin>
+	   
+	<CorporateSignonPasscode>
+		  <Type>Password</Type> 
+		  <Title>PassCode</Title> 
+		  <Value></Value>
+		  <Size>12</Size> 
+		  <Rqd>False</Rqd> 
+		  <Style>TextInputBox</Style>
+		   
+	</CorporateSignonPasscode>
+	<LoginMode>
+			<Type>RadioButton</Type>
+			<DisplayStyle>OBO</DisplayStyle>
+			<Title>Choose Login Mode</Title>
+			<Options>
+			<Option>
+			<Content>Login using MobiToken</Content>
+			<Value>M</Value>
+			</Option>
+			<Option>
+			<Content>Login using Password</Content>
+			<Value>N</Value>
+			</Option>
+			</Options>
+	</LoginMode>  -->
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<Type>Combo</Type> 
+	<ComboList>
+	<List>
+	<LoginRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Login</BtnValue>
+		<Style>LoginButton</Style>
+	</LoginRq>
+	</List>
+	<List>
+	 <Space>
+	  <Type>Space</Type>
+	    <Value>&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;</Value>
+	 </Space>
+	</List>
+	<List>
+	<SignOnCorpCancelRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Cancel</BtnValue>
+		<Style>CancelButton</Style>
+		<ValidationEnabled>False</ValidationEnabled>
+	</SignOnCorpCancelRq>
+	</List>
+	</ComboList>
+	<UserType>
+		<Type>HiddenDisplay</Type>
+		<Content>2</Content>
+	</UserType>
+	<MBLocale>
+        <Type>HiddenDisplay</Type>
+        <Content>hi</Content>
+    </MBLocale>	
+	
+	<MCon_Ads name = "ContextBasedAd_1" height="25" width="100"></MCon_Ads>
+</SignOnCorpRq>

@@ -1,0 +1,108 @@
+<%@ include file="CommonInclude.jsp" %>
+
+	<Viewcontainer id="AndroidTab_TransfersViewSingleDetail" layout="vertical" bgimagesrc="fb_login_bg.png" sepspacing="0" pagetype="update">
+	 <!-- Right Panel bottom -->
+				<Panel id="AcTransfer_PNL_Workflow" layout="vertical"  vscrollable="true" styleclass="RightMainPaneL_Style">
+
+					<Panel id="help" styleclass="Transfers_Panel_Components_Help">
+						<mba:Help/>
+					</Panel>
+					<Table id="miniStatementTable" styleclass="AcopminiStmt_TBL_Main_New"
+						vscrollable="true">
+				<tHeader styleclass="AcopminiStmt_TBL_tHeader">
+					<Label id="HeaderLabel112" styleclass="LBL_tHeaderLblFirst_new" valign="middle">
+								
+					</Label>
+					<Label id="HeaderLabel112" styleclass="AcopminiStmt_LBL_tHeaderLbl1">
+						<mba:message key="TransferSingle.ReferenceId"/>
+					</Label>
+					<Label id="HeaderLabel112" styleclass="AcopminiStmt_LBL_tHeaderLbl1">
+						<mba:message key="TransferSingle.DateLabel"/>
+					</Label>
+					<Label id="HeaderLabel112" styleclass="AcopminiStmt_LBL_tHeaderLbl1">
+						<mba:message key="TransferSingle.AmtLabel"/>
+					</Label>
+					<Label id="HeaderLabel112" styleclass="AcopminiStmt_LBL_tHeaderLbl1">
+						<mba:message key="TransferSingle.StatusLabel"/>
+					</Label>
+				</tHeader>
+				<mba:forEach items="${TXNDETAIL}" var="transferList" varStatus="position" >
+				<tRow styleclass="Mails_Table_RowOne" >
+			
+				<Input type="radio" id="position" name="position"  value="${position.index}|${TXNDETAIL[position.index].transactionStatus}"
+					<mba:choose>
+										<mba:when test="${position.index eq '0'}">
+											checked="1" 
+										</mba:when>
+										<mba:otherwise>
+										checked="0"
+										</mba:otherwise>
+					</mba:choose>
+									styleclass="Transfer_label_right_table_Inbox" />
+					<Label id="HeaderLabel112" styleclass="Transfer_label_right_DataSubject">
+							<mba:out value="${transferList.referenceId}"/>
+					</Label>
+						
+					<Label id="HeaderLabel112" styleclass="Transfer_label_right_DataSubject">
+						<mba:out value="${transferList.transactionDate}"/>
+					</Label>
+					<Label id="HeaderLabel112" styleclass="Transfer_label_right_DataSubject">
+						<mba:out value="${transferList.totalAmount}"/>
+					</Label>
+					<Label id="HeaderLabel112" styleclass="Transfer_label_right_DataSubject">
+						<mba:out value="${transferList.transactionStatusDescription}"/>
+					</Label>	
+				</tRow>
+				</mba:forEach>
+			</Table>
+			
+			<Panel id="line" styleclass="Transfers_Panel_Components">
+						<Image imagesrc="fb_billpay_page_seperator.png" umeenabled="false"
+							styleclass="ButtonPaneLBTNSepMid_Style" />
+
+					</Panel>
+				<Panel id="buttons" sepspacing="0" layout="horizontal" styleclass="Transfers_Panel_Components">
+				
+				<Button id="EditView" type="button" name="EditView"	value="Login" 	styleclass="Button_rightGrey_TransferMain" anchor="#EditViewSingle"  bgimagesrc="primary_action_blue.png">
+							<mba:message key="ViewSinglePmt.Button.Edit" />
+				</Button>
+				
+						
+				          
+				             
+						<Button id="StopViewSingle" type="button" name="StopViewSingle" value="Login" anchor="#AlertStop" styleclass="Button_rightGrey_TransferMainRight" bgimagesrc="primary_action_blue.png" >
+							
+							<mba:message key="ViewSinglePmt.Button.Stop" />
+						
+						</Button>
+						 
+						  
+					
+					</Panel>	
+					
+					<Alert id="EditViewSingle"  styleclass="alertStyle" >
+						
+							 <Button id="EditViewSingleYes" name="EditViewSingleYes" type="submit" value="Login" styleclass="AlertButton1">Yes</Button>                    
+					
+					         <Button id="EditViewSingleNo"  name="EditViewSingleNo" styleclass="AlertButton2">No</Button>                    
+					
+				       </Alert>
+				       
+				       	<Alert id="AlertStop"  message="<mba:message key="ViewSinglePmt.Alert.Stop" />" styleclass="alertStyle" >                    
+				              
+				              <Button id="StopSingleYes" name="StopSingleYes" type="submit" value="Login" styleclass="AlertButton1">Yes</Button>                    
+				            
+				              <Button id="StopSingleNo" name="StopSingleNo" styleclass="AlertButton2">No</Button>                    
+				     		
+				     		</Alert>
+				
+				<Input type="text" id="UserType" name="UserType" value="<mba:out name="USER_TYPE" object="cache" scope="session"/>" hidden="1" />  
+				<Input type="text" id="FrequencyType" name="FrequencyType" value="O" hidden="1" />
+				<Input type="text" id="DEBIT_ACCOUNT" name="DEBIT_ACCOUNT" value="<mba:out name="DEBIT_ACCOUNT" object="cache"/>" hidden="1" /> 
+				 
+	<SessKey><mba:out name="SESSION_KEY" object="cache" /></SessKey>
+	<mba:mbparam/>
+	
+	</Panel>
+
+</Viewcontainer>

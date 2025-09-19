@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XService>
+	<response>
+		<header>
+			<ERRORS>
+				<ERROR>
+					<ERROR_CODE>0000</ERROR_CODE>
+					<ERROR_DESC>Sucess</ERROR_DESC>
+					<ERROR_TYPE>SU</ERROR_TYPE>
+				</ERROR>
+			</ERRORS>
+			<PAGINATION>
+				<CURRENT_PAGE_SIZE>1</CURRENT_PAGE_SIZE>
+				<NUM_REC_RETURNED>2</NUM_REC_RETURNED>
+				<HAS_MORE_RECORDS>false</HAS_MORE_RECORDS>
+			</PAGINATION>
+		</header>
+		
+		<body>
+			<ActivityInquirySFG.RESULT_LIST_SIZE>0</ActivityInquirySFG.RESULT_LIST_SIZE>
+			<ActivityInquirySFG.ACCESS_CHANNEL_TEMP> </ActivityInquirySFG.ACCESS_CHANNEL_TEMP>
+			<ActivityInquirySFG.CHANNEL_TYPE_FLAG>N</ActivityInquirySFG.CHANNEL_TYPE_FLAG>
+			<RINQS>
+				<RINQS_REC>
+					<ActivityInquirySFG.ACTIVITY_DATE_ARRAY>09-08-2010 18:08:40</ActivityInquirySFG.ACTIVITY_DATE_ARRAY>
+					<ActivityInquirySFG.ACTIVITY_DESC_ARRAY>Loads the Account Summary Screen</ActivityInquirySFG.ACTIVITY_DESC_ARRAY>
+					<ActivityInquirySFG.RECORDED_DATA_ARRAY>Unable to get summary of accounts</ActivityInquirySFG.RECORDED_DATA_ARRAY>
+					<ActivityInquirySFG.REFERENCE_ID_ARRAY/>
+					<ActivityInquirySFG.ACCESS_CHANNEL_ARRAY>I</ActivityInquirySFG.ACCESS_CHANNEL_ARRAY>
+					<ActivityInquirySFG.USER_ID_ARRAY>EBCORP6</ActivityInquirySFG.USER_ID_ARRAY>
+					<ActivityInquirySFG.DIGITALLY_SIGNED_ARRAY>N</ActivityInquirySFG.DIGITALLY_SIGNED_ARRAY>
+					<ActivityInquirySFG.RM_PERFORMED_ARRAY>Y</ActivityInquirySFG.RM_PERFORMED_ARRAY>
+				</RINQS_REC>
+				<RINQS_REC>
+					<ActivityInquirySFG.ACTIVITY_DATE_ARRAY>09-08-2010 18:05:09</ActivityInquirySFG.ACTIVITY_DATE_ARRAY>
+					<ActivityInquirySFG.ACTIVITY_DESC_ARRAY>Default event for Account Summary Screen</ActivityInquirySFG.ACTIVITY_DESC_ARRAY>
+					<ActivityInquirySFG.RECORDED_DATA_ARRAY>Account Summary Fetched Successfully.</ActivityInquirySFG.RECORDED_DATA_ARRAY>
+					<ActivityInquirySFG.REFERENCE_ID_ARRAY/>
+					<ActivityInquirySFG.ACCESS_CHANNEL_ARRAY>I</ActivityInquirySFG.ACCESS_CHANNEL_ARRAY>
+					<ActivityInquirySFG.USER_ID_ARRAY>EBCORP6</ActivityInquirySFG.USER_ID_ARRAY>
+					<ActivityInquirySFG.DIGITALLY_SIGNED_ARRAY>N</ActivityInquirySFG.DIGITALLY_SIGNED_ARRAY>
+					<ActivityInquirySFG.RM_PERFORMED_ARRAY>Y</ActivityInquirySFG.RM_PERFORMED_ARRAY>
+				</RINQS_REC>
+				<RINQS_REC>
+					<ActivityInquirySFG.ACTIVITY_DATE_ARRAY>10-08-2010 18:05:09</ActivityInquirySFG.ACTIVITY_DATE_ARRAY>
+					<ActivityInquirySFG.ACTIVITY_DESC_ARRAY>Default event for Mini Statement Summary Screen</ActivityInquirySFG.ACTIVITY_DESC_ARRAY>
+					<ActivityInquirySFG.RECORDED_DATA_ARRAY>Mini Statement Summary Fetched Successfully.</ActivityInquirySFG.RECORDED_DATA_ARRAY>
+					<ActivityInquirySFG.REFERENCE_ID_ARRAY/>
+					<ActivityInquirySFG.ACCESS_CHANNEL_ARRAY>I</ActivityInquirySFG.ACCESS_CHANNEL_ARRAY>
+					<ActivityInquirySFG.USER_ID_ARRAY>EBCORP6</ActivityInquirySFG.USER_ID_ARRAY>
+					<ActivityInquirySFG.DIGITALLY_SIGNED_ARRAY>N</ActivityInquirySFG.DIGITALLY_SIGNED_ARRAY>
+					<ActivityInquirySFG.RM_PERFORMED_ARRAY>Y</ActivityInquirySFG.RM_PERFORMED_ARRAY>
+				</RINQS_REC>
+				
+			</RINQS>
+		</body>
+		<footer>
+			<CODEDESCRIPTION/>
+		</footer>
+	</response>
+</XService>

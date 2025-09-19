@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>AndroidTab_RegisterChannelSelection</pageName>
+        <Header>AndroidTab_RegisterChannelSelection</Header>
+	<Record>	
+		<Question>What is AndroidTab_RegisterChannelSelection</Question>
+		<Answer>AndroidTab_RegisterChannelSelection</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Activation_UserAndPassowrdRq</pageName>
+        <Header>Activation_UserAndPassowrdRq</Header>
+	<Record>	
+		<Question>What is Activation_UserAndPassowrdRq_es</Question>
+		<Answer>Changing Activation_UserAndPassowrdRq_es</Answer>		
+	</Record>
+        <Footer>this is help page Change Transaction Password</Footer>
+</Help>

@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_OtherChannelsConfirmation</pageName>
+        <Header>Channel Selection Confirmation</Header>
+	<Record>	
+		<Question>What is Channel Selection Confirmation?</Question>
+		<Answer>The screen is a confirmation screen display user's channel selection</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

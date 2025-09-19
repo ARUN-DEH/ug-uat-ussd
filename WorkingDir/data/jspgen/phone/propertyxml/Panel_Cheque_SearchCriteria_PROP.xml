@@ -1,0 +1,123 @@
+<PANEL_CHEQUE_SEARCHCRITERIA>
+<PROPFILERECORD>
+	<KEY>BUTTON|#document.Panel_Cheque_SearchCriteria.pnl_master.body_panel.pnl_btn.ChequeInq</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Cheques.InquireLabel</VALUE>
+	<TYPE>Button</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Cheque_SearchCriteria.pnl_master.module_header.pnl_modullabel.module_label</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Cheques.ChequesInquiryLabel</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Cheque_SearchCriteria.pnl_master.body_panel.pnl_dates.pnllbl_date1.lbl_date1</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Payment.BillPayment.DateLabel</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Cheque_SearchCriteria.pnl_master.body_panel.pnl_from.pnllbl_from.lbl_from</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Cheques.AccountNo.Label</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>HELP|#document.Panel_Cheque_SearchCriteria.pnl_master.module_header.module_help_panel.help</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>HELP</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>DATE|#document.Panel_Cheque_SearchCriteria.pnl_master.body_panel.pnl_dates.datepicker_panel.pnl_datefrom.FROM_DATE</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>${fn:parseCurrentDateWithFormat(cm, MBPanel_DateFormat)}</VALUE>
+	<TYPE>Date</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INCLUDEJSP|#document.Panel_Cheque_SearchCriteria.pnl_master.header_panel.INC_HEADER</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Panel_Header.jsp</VALUE>
+	<TYPE>IncludeJSP</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>SELECT|#document.Panel_Cheque_SearchCriteria.pnl_master.body_panel.pnl_from.pnl_fromvalue.ACCOUNT_ID</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>ValueObject1$#accountNumber$#accountNumber</VALUE>
+	<TYPE>Select</TYPE>
+	<LIST></LIST>
+	<MASK>ACCOUNTID</MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+	<EDIT_VAL></EDIT_VAL>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>DATE|#document.Panel_Cheque_SearchCriteria.pnl_master.body_panel.pnl_dates.datepicker_panel.pnl_dateto.TO_DATE</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>${fn:parseCurrentDateWithFormat(cm, MBPanel_DateFormat)}</VALUE>
+	<TYPE>Date</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>FAVORITE|#document.Panel_Cheque_SearchCriteria.pnl_master.module_header.favPanel.favorite</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>FAVORITE</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+</PANEL_CHEQUE_SEARCHCRITERIA>

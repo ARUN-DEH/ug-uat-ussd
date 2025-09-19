@@ -1,0 +1,30 @@
+<Viewcontainer id="mconnectLicenseErrorPanelTablet" bgcolor="#000000" supportedorientation="all">
+	<Panel id="panel1" layout="vertical" height="100%" width="100%" vscrollable="true" top="0" left="0" sepspacing="0">
+			<Panel id="panel1" layout="vertical" height="20%" width="100%" border="1" sepspacing="20">
+					<Image imagesrc="mConnect.jpg" id="image1" halign="center" valign="top"
+					alt="mConnect" umeenabled="false"/>
+	</Panel>
+			
+		<Panel id="panel1" layout="vertical" top="22%" height="60%" width="100%" border="1" sepspacing="20">
+				<Label id="label1" width="100%" height="100%" valign="top"
+					halign="center" fontcolor="#ffffff">Server error
+					Request Cannot be Processed due to the error code IMC_G01_001_VALIDATE.
+					Please contact System support.
+					</Label>
+				</Panel>
+		<Panel id="panel1" top="80%" height="20%" width="100%" border="1" sepspacing="20">
+			<Button id="back" type="button" value="BACK" halign="left" valign="middle">BACK
+				    <Events>
+				    <Event eventtype="click" actionscript="onbackkeypressed"/>
+				</Events>
+				
+				</Button>
+			<Button id="close" type="button" value="CLOSE APP" halign="right" valign="middle">CLOSE APP
+				 <Events>
+				    <Event eventtype="click" actionscript="clearstack"/>
+				</Events>
+				    </Button>
+				</Panel>
+			</Panel>	
+</Viewcontainer>
+

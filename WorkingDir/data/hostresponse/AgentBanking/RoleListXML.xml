@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Response>
+	<text>ROLESLIST</text>
+	<errCode />
+	<scenarioCode>01</scenarioCode>
+	<sessionDestroyFlag>True</sessionDestroyFlag>
+	<serviceResponse>
+		<ROLESLIST>
+			<listUserRole>
+				<roleID>Cashier</roleID>
+				<roleDescription>Cashier</roleDescription>
+			</listUserRole>
+			<listUserRole>
+				<roleID>Supervisor</roleID>
+				<roleDescription>Supervisor</roleDescription>
+			</listUserRole>
+		</ROLESLIST>
+	</serviceResponse>
+</Response>
+

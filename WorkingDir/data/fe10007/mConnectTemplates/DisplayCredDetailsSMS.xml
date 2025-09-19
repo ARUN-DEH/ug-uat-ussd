@@ -1,0 +1,260 @@
+		<ThickGPRSUrlRq>
+
+		<New_Header>
+
+
+		<Type>
+		Display
+
+		</Type>
+
+
+		<Content>
+		Credential Verification Screen
+
+		</Content>
+
+
+		<Style>
+		BodyText
+
+		</Style>
+		</New_Header>
+		
+		<New_Header>
+
+
+		<Type>
+		Display
+
+		</Type>
+
+
+		<Content>
+		Kindly enter the following information to download the J2ME Thick Client (GPRS) mobile client
+
+		</Content>
+
+
+		<Style>
+		BodyText
+
+		</Style>
+		</New_Header>
+		
+		<DateOfBirth>
+
+
+		<Type>
+		Text
+
+		</Type>
+
+
+		<Title>
+		Enter Date of Birth
+
+		</Title>
+
+
+		<Value>
+		
+
+		</Value>
+
+
+		<Size>
+		10
+
+		</Size>
+
+
+		<Rqd>
+		True
+
+		</Rqd>
+
+
+		<Style>
+		 TextInputBox
+
+		</Style>
+		</DateOfBirth>
+		<New_Header>
+
+
+		<Type>
+		Display
+
+		</Type>
+
+
+		<Content>
+		%DATEFORMAT%
+
+		</Content>
+
+
+		<Style>
+		BodyText
+
+		</Style>
+		</New_Header>
+		<ZipCode>
+
+
+		<Type>
+		Text
+
+		</Type>
+
+
+		<Title>
+		Enter Zip code
+
+		</Title>
+
+
+		<Value>
+		
+
+		</Value>
+
+
+		<Size>
+		9
+
+		</Size>
+
+
+		<Rqd>
+		True
+
+		</Rqd>
+
+
+		<Style>
+		 TextInputBox
+
+		</Style>
+		</ZipCode>
+		<PersonalId>
+
+
+		<Type>
+		Text
+
+		</Type>
+
+
+		<Title>
+		Enter Personal ID
+
+		</Title>
+
+
+		<Value>
+		
+
+		</Value>
+
+
+		<Size>
+		9
+
+		</Size>
+
+
+		<Rqd>
+		True
+
+		</Rqd>
+
+
+		<Style>
+		TextInputBox
+
+		</Style>
+		</PersonalId>
+		<mPin>
+
+
+		<Type>
+		Text
+
+		</Type>
+
+
+		<Title>
+		Enter mPin
+
+		</Title>
+
+
+		<Value>
+		
+
+		</Value>
+
+
+		<Size>
+		4
+
+		</Size>
+
+
+		<Rqd>
+		True
+
+		</Rqd>
+
+
+		<Style>
+		TextInputBox
+
+		</Style>
+		</mPin>
+		<Line1>
+		<Type>LineBreak</Type>
+		</Line1>
+		<DownloadRq>
+
+
+		<Type>
+		Button
+
+		</Type>
+
+
+		<DisplayType>
+		Submit
+
+		</DisplayType>
+
+
+		<BtnValue>
+		Download Client
+
+		</BtnValue>
+		</DownloadRq>
+		<MBankingClient>
+
+
+		<Type>
+		HiddenDisplay
+
+		</Type>
+
+
+		<Content>
+		G
+
+		</Content>
+		</MBankingClient>
+
+
+		
+		<SessKey>%SESSKEY%</SessKey>
+
+		
+		</ThickGPRSUrlRq>

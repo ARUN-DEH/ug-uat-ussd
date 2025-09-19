@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>AndroidTab_ServiceCreditCardLostMainPage</pageName>
+        <Header>AndroidTab_ServiceCreditCardLostMain</Header>
+	<Record>	
+		<Question>What is AndroidTab_ServiceCreditCardLostMain</Question>
+		<Answer>AndroidTab_ServiceCreditCardLostMain</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

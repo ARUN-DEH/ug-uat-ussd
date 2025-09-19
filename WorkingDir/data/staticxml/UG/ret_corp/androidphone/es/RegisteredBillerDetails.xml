@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>RegisteredBillerDetails</pageName>
+        <Header>RegisteredBillerDetails</Header>
+	<Record>	
+		<Question>What is RegisteredBillerDetails_es</Question>
+		<Answer>The  screen is RegisteredBillerDetails dude!!_es</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

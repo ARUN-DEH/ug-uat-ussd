@@ -1,0 +1,2136 @@
+html, body, div, span, object, iframe, h1, h2, h3, h4, h5, h6, p, blockquote, pre, a, abbr, address, cite, code, del, dfn, em, font, img, ins, kbd, q, samp, small, strong, sub, sup, var, dl, dt, dd, ol, ul, li, fieldset, form, label, legend, table, caption, tbody, tfoot, thead, tr, th, td, header, nav, article, aside, footer, hgroup, section {
+	font-weight: inherit;
+	font-style: inherit;
+	font-family: inherit;
+}
+
+.CommonTableClass
+{
+	width:100%;
+}
+.clsCenterAlign
+{
+	text-align:center;
+}
+.clsLeftAlign
+{
+	text-align:left;
+}
+.clsRightAlign
+{
+	text-align:right;
+}
+select.OptionDateClass
+{
+	width:10%;
+	font-size: 15px;
+}
+select.OptionYearClass
+{
+	width:20%;
+	font-size: 15px; 
+}
+input[type=text].MCon_CountryCode
+{
+	width:15%;
+	font-size: 15px;
+}
+input[type=text].MCon_AreaCode
+{
+	width:20%;
+	font-size: 15px; 
+}
+input[type=text].MCon_Number
+{
+	width:44%;
+	font-size: 15px; 
+}
+.Mcon_SmallFont
+{
+	font-size: 12px;
+}
+.clsMConError
+{
+	color:#ff0000;
+}
+.DetailsLinkStyle
+{
+
+}
+.clsPaginationLine2
+{
+
+}
+.clsPageNumStyle
+{
+
+}
+.clsPaginationLine1
+{
+
+}
+.clsArrow
+{
+
+}
+.FullTable
+{
+
+}
+
+/*MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM CONTROL'S STYLES MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM*/
+.clsComboTd input[type='text'], 
+.clsStructuredComboTd input[type='text'],
+.clsFooterComboTd input[type='text']
+{
+	height:35px;
+	font-size:14px;
+	-webkit-border-radius:8px;
+	font-family: inherit;
+	border:1px solid #E6E6E6;
+	width:auto;
+}
+
+.clsComboTd input[type='password'],
+.clsStructuredComboTd input[type='password'],
+.clsFooterComboTd input[type='password']
+{
+	height:35px;
+	font-size:14px;
+	-webkit-border-radius:8px;
+	font-family: inherit;
+	border:1px solid #E6E6E6;
+	width:auto;
+}
+
+.clsComboTd textarea,
+.clsStructuredComboTd textarea,
+.clsFooterComboTd textarea
+{
+	font-size:14px;
+	-webkit-border-radius:8px;
+	font-family: inherit;
+	border:1px solid #E6E6E6;
+	width:auto;
+}
+.clsComboTd input[type='submit'],.clsComboTd input[type='button'],
+.clsStructuredComboTd input[type='submit'],.clsComboTd input[type='button'],
+.clsFooterComboTd input[type='submit'],.clsComboTd input[type='button']
+{
+	font-size:15px;
+	background-image: -webkit-gradient(linear,left bottom,left top,color-stop(0, #F3F3F3),color-stop(1, #FFFFFF));
+	background: -webkit-gradient(linear,left bottom,left top,color-stop(0, #F3F3F3),color-stop(1, #FFFFFF));
+	border:1px solid #E6E6E6;
+	color:#0E96C4;
+	text-transform:uppercase;
+	-webkit-border-radius:8px;
+	height:50px;
+}
+
+.clsComboTd select,
+.clsStructuredComboTd select,
+.clsFooterComboTd select
+{
+	font-size:14px;
+	width:auto;
+	height:35px;
+	font-family: inherit;
+	-webkit-border-radius:8px;
+	border:1px solid #E6E6E6;
+}
+
+.clsComboTd input[type=checkbox],
+.clsStructuredComboTd input[type=checkbox],
+.clsFooterComboTd input[type=checkbox]
+{
+
+}
+
+.clsComboTd input[type=radio],
+.clsStructuredComboTd input[type=radio],
+.clsFooterComboTd input[type=radio]
+{
+
+}
+
+a.clsComboHyperlinkDisplayLink,a.clsStructuredComboHyperlinkDisplayLink,a.clsFooterComboHyperlinkDisplayLink,a.clsTableHyperlinkDisplayLink,
+a.clsComboHyperlink2AnchorLink,a.clsStructuredComboHyperlink2AnchorLink,a.clsFooterComboHyperlink2AnchorLink,
+a.clsComboPhoneNumberLink,a.clsStructuredComboPhoneNumberLink,a.clsFooterComboPhoneNumberLink,a.clsTablePhoneNumberLink,
+a.clsComboEmailLink,a.clsStructuredComboEmailLink,a.clsFooterComboEmailLink,a.clsTableEmailLink,.DetailsLinkStyle a
+{
+	text-decoration:none;
+	-webkit-border-radius: 5px;
+	-moz-border-radius: 5px;
+	background: -moz-linear-gradient(19% 75% 90deg,#FFFFFF, #A1A1A1);
+	background: #fff -webkit-gradient(linear, 0% 0%, 0% 100%, from(#A1A1A1), to(#FFFFFF));
+	border: 1px solid #e5e5e5;
+	-webkit-box-shadow: #fff -1px 0px 3px;
+	color:#000000;
+	padding:8px;
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow:ellipsis;
+	word-wrap:break-word;
+	width:auto;
+}
+
+.clsTableTable input[type='text'], 
+{
+	height:35px;
+	font-size:14px;
+	-webkit-border-radius:8px;
+	font-family: inherit;
+	border:1px solid #E6E6E6;
+	width:auto;
+}
+
+.clsTableTable input[type='password']
+{
+	height:35px;
+	font-size:14px;
+	-webkit-border-radius:8px;
+	font-family: inherit;
+	border:1px solid #E6E6E6;
+	width:auto;
+}
+
+.clsTableTable textarea
+{
+	font-size:14px;
+	-webkit-border-radius:8px;
+	font-family: inherit;
+	border:1px solid #E6E6E6;
+	width:auto;
+}
+.clsTableTable input[type='submit'],.clsComboTd input[type='button']
+{
+	font-size:15px;
+	background-image: -webkit-gradient(linear,left bottom,left top,color-stop(0, #F3F3F3),color-stop(1, #FFFFFF));
+	background: -webkit-gradient(linear,left bottom,left top,color-stop(0, #F3F3F3),color-stop(1, #FFFFFF));
+	border:1px solid #E6E6E6;
+	color:#0E96C4;
+	text-transform:uppercase;
+	-webkit-border-radius:8px;
+	height:50px;
+}
+
+.clsTableTable select
+{
+	font-size:14px;
+	width:auto;
+	height:35px;
+	font-family: inherit;
+	-webkit-border-radius:8px;
+	border:1px solid #E6E6E6;
+}
+
+.clsTableTable input[type=checkbox]
+{
+
+}
+
+.clsTableTable input[type=radio]
+{
+
+}
+
+.clsTableTable > tbody > tr > td
+{
+	height:45px;
+}
+
+input[type='text']
+{
+	height:35px;
+	font-size:14px;
+	-webkit-border-radius:8px;
+	font-family: inherit;
+	border:1px solid #E6E6E6;
+	width:80%;
+}
+
+input[type='password']
+{
+	height:35px;
+	font-size:14px;
+	-webkit-border-radius:8px;
+	font-family: inherit;
+	border:1px solid #E6E6E6;
+	width:80%;
+}
+
+textarea
+{
+	font-size:14px;
+	-webkit-border-radius:8px;
+	font-family: inherit;
+	border:1px solid #E6E6E6;
+	width:80%;
+}
+input[type='submit'],input[type='button']
+{
+	font-size:15px;
+	background-image: -webkit-gradient(linear,left bottom,left top,color-stop(0, #F3F3F3),color-stop(1, #FFFFFF));
+	background: -webkit-gradient(linear,left bottom,left top,color-stop(0, #F3F3F3),color-stop(1, #FFFFFF));
+	border:1px solid #E6E6E6;
+	color:#0E96C4;
+	text-transform:uppercase;
+	-webkit-border-radius:8px;
+	height:50px;
+}
+
+select
+{
+	font-size:14px;
+	width:80%;
+	height:35px;
+	font-family: inherit;
+	-webkit-border-radius:8px;
+	border:1px solid #E6E6E6;
+}
+
+input[type=checkbox]
+{
+
+}
+
+input[type=radio]
+{
+
+}
+a{text-decoration:none;}
+/*MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM*/
+/*MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM CONTROL'S CONTAINER STYLES MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM*/
+.clsCheckBoxTitleTd
+{
+	height:30px;
+	background-color:#E6E6E6;
+	text-align:right;
+}
+.clsRadioButtonTitleTd
+{
+	height:30px;
+	background-color:#E6E6E6;
+	text-align:right;
+}
+.clsTextTitleTd
+{
+	height:30px;
+	background-color:#E6E6E6;
+	text-align:right;
+}
+.clsTextAreaTitleTd
+{
+	background-color:#E6E6E6;
+}
+.clsPasswordTitleTd
+{
+	height:30px;
+	background-color:#E6E6E6;
+	text-align:right;
+}
+
+.clsNumberTitleTd
+{
+	height:30px;
+	background-color:#E6E6E6;
+	text-align:right;
+}
+
+.clsOptionsTitleTd
+{
+	height:30px;
+	background-color:#E6E6E6;
+	text-align:right;
+}
+
+.clsPhoneInputTitleTd
+{
+	height:30px;
+	background-color:#E6E6E6;
+	text-align:right;
+}
+
+.clsDateTitleTd
+{
+	height:30px;
+	background-color:#E6E6E6;
+	text-align:right;
+}
+
+.clsComboTd
+{
+padding:8px;
+margin:5px;
+}
+
+.clsFooterComboTd
+{
+padding:8px;
+margin:5px;
+
+}
+
+.clsStructuredComboTable
+{
+padding:8px;
+margin:5px;
+
+}
+
+.clsCheckBoxTd
+{
+	background-color:#F4F4F4;
+}
+
+.clsCheckBoxTd1
+{
+	
+}
+
+.clsCheckBoxTd2
+{
+
+}
+
+.clsRadioButtonTd
+{
+	background-color:#F4F4F4;
+}
+
+.clsRadioButtonTd1
+{
+
+}
+
+.clsRadioButtonTd2
+{
+
+}
+.clsTextTd
+{
+	background-color:#F4F4F4;
+}
+.clsTextAreaTd
+{
+	background-color:#F4F4F4;
+}
+.clsPasswordTd
+{
+	background-color:#F4F4F4;
+}
+
+.clsNumberTd
+{
+	background-color:#F4F4F4;
+}
+
+.clsOptionsTd
+{
+	background-color:#F4F4F4;
+}
+
+.clsPhoneInputTd
+{
+	background-color:#F4F4F4;
+}
+
+.clsDateTd
+{
+	background-color:#F4F4F4;
+}
+
+a.clsDatePickerLink
+{
+	font-size:15px;
+	color:#ffffff;
+	text-decoration:none;
+	padding:0px;/*top right bottom left*/
+}
+
+.clsDatePickerImg
+{
+	border:0px;
+}
+
+.clsHyperlinkDisplayTd
+{
+	
+}
+
+.clsHyperlinkDisplayLink
+{
+		/*display: block;
+		-webkit-border-radius: 3px;
+		-moz-border-radius: 3px;
+		background: -moz-linear-gradient(19% 75% 90deg,#FFFFFF, #A1A1A1);
+		background: #fff -webkit-gradient(linear, 0% 0%, 0% 100%, from(#A1A1A1), to(#FFFFFF));
+		border: 1px solid #e5e5e5;
+		width: 97%;
+		-webkit-box-shadow: #fff -1px 0px 3px;
+		color:#000000;
+		padding:8px;
+		text-decoration:none;*/
+		text-decoration:none;
+	-webkit-border-radius: 5px;
+	-moz-border-radius: 5px;
+	background: -moz-linear-gradient(19% 75% 90deg,#FFFFFF, #A1A1A1);
+	background: #fff -webkit-gradient(linear, 0% 0%, 0% 100%, from(#A1A1A1), to(#FFFFFF));
+	border: 1px solid #e5e5e5;
+	-webkit-box-shadow: #fff -1px 0px 3px;
+	color:#000000;
+	padding:8px;
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow:ellipsis;
+	word-wrap:break-word;
+	width:250px;
+	display: block;
+}
+
+.clsHyperlinkDisplayLink:hover
+{
+		/*width: 97%;
+		-webkit-border-radius: 3px;
+		-moz-border-radius: 3px;
+		background: -webkit-gradient(linear, 0% 0%, 0% 100%, from(#14539C), to(#3095C7));
+		-webkit-box-shadow: #fff -1px 0px 3px;
+		color:#ffffff;
+		border: 1px solid #14539C;
+		padding:8px;
+		display:block;
+		text-decoration:none;*/
+		text-decoration:none;
+	-webkit-border-radius: 5px;
+	-moz-border-radius: 5px;
+	background: -webkit-gradient(linear, 0% 0%, 0% 100%, from(#14539C), to(#3095C7));
+	border: 1px solid #e5e5e5;
+	-webkit-box-shadow: #fff -1px 0px 3px;
+	color:#000000;
+	padding:8px;
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow:ellipsis;
+	word-wrap:break-word;
+	width:250px;
+	display: block;
+}
+.clsLinkContent
+{}
+
+.clsLinkRightArrow
+{
+		/*border-color: transparent transparent transparent #eeeeee;
+  		border-style: solid;
+  		border-width: 10px 8px;
+		height: 0;
+		width: 0;
+		float: right;*/
+}
+
+.clsHyperlink2AnchorTd
+{
+	padding-top:9px;
+	padding-bottom:9px;
+}
+
+.clsHyperlink2AnchorLink
+{
+		-webkit-border-radius: 3px;
+		-moz-border-radius: 3px;
+		background: -moz-linear-gradient(19% 75% 90deg,#FFFFFF, #A1A1A1);
+		background: #fff -webkit-gradient(linear, 0% 0%, 0% 100%, from(#A1A1A1), to(#FFFFFF));
+		border: 1px solid #e5e5e5;
+		-webkit-box-shadow: #fff -1px 0px 3px;
+		color:#000000;
+		padding:8px;
+		text-decoration:none;
+}
+
+.clsHyperlink2AnchorLink:hover
+{
+		-webkit-border-radius: 3px;
+		-moz-border-radius: 3px;
+		background: -webkit-gradient(linear, 0% 0%, 0% 100%, from(#14539C), to(#3095C7));
+		-webkit-box-shadow: #fff -1px 0px 3px;
+		color:#ffffff;
+		border: 1px solid #14539C;
+		padding:8px;
+		text-decoration:none;
+}
+
+.clsPhoneNumberTd
+{
+	padding-top:9px;
+	padding-bottom:9px;
+}
+.clsPhoneNumberLink
+{
+		-webkit-border-radius: 3px;
+		-moz-border-radius: 3px;
+		background: -moz-linear-gradient(19% 75% 90deg,#FFFFFF, #A1A1A1);
+		background: #fff -webkit-gradient(linear, 0% 0%, 0% 100%, from(#A1A1A1), to(#FFFFFF));
+		border: 1px solid #e5e5e5;
+		-webkit-box-shadow: #fff -1px 0px 3px;
+		color:#000000;
+		padding:8px;
+		text-decoration:none;
+}
+
+.clsPhoneNumberLink:hover
+{
+		-webkit-border-radius: 3px;
+		-moz-border-radius: 3px;
+		background: -webkit-gradient(linear, 0% 0%, 0% 100%, from(#14539C), to(#3095C7));
+		-webkit-box-shadow: #fff -1px 0px 3px;
+		color:#ffffff;
+		border: 1px solid #14539C;
+		padding:8px;
+		text-decoration:none;
+}
+
+.clsEmailTd
+{
+	padding-top:9px;
+	padding-bottom:9px;
+}
+.clsEmailLink
+{
+		-webkit-border-radius: 3px;
+		-moz-border-radius: 3px;
+		background: -moz-linear-gradient(19% 75% 90deg,#FFFFFF, #A1A1A1);
+		background: #fff -webkit-gradient(linear, 0% 0%, 0% 100%, from(#A1A1A1), to(#FFFFFF));
+		border: 1px solid #e5e5e5;
+		-webkit-box-shadow: #fff -1px 0px 3px;
+		color:#000000;
+		padding:8px;
+		text-decoration:none;
+}
+
+.clsEmailLink:hover
+{
+		-webkit-border-radius: 3px;
+		-moz-border-radius: 3px;
+		background: -webkit-gradient(linear, 0% 0%, 0% 100%, from(#14539C), to(#3095C7));
+		-webkit-box-shadow: #fff -1px 0px 3px;
+		color:#ffffff;
+		border: 1px solid #14539C;
+		padding:8px;
+		text-decoration:none;
+}
+
+
+/*MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM*/
+body
+{
+	margin:0;
+	color: #333;
+	font-size: 14px ;
+	font-family:Arial,san-serif;
+	text-align: justify;
+}
+
+/*MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM*/
+/*MMMMMMMMMMMMMMMMMMMMMMMMM FOR OTHER TEMPLATES STYLES - START MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM*/
+/*tBasic*/
+.clstBasicLink
+{
+	display: block;
+		-webkit-border-radius: 3px;
+		-moz-border-radius: 3px;
+		background: -moz-linear-gradient(19% 75% 90deg,#FFFFFF, #A1A1A1);
+		background: #fff -webkit-gradient(linear, 0% 0%, 0% 100%, from(#A1A1A1), to(#FFFFFF));
+		border: 1px solid #e5e5e5;
+		width: 97%;
+		-webkit-box-shadow: #fff -1px 0px 3px;
+		color:#000000;
+		text-decoration:none;
+		height:25px;
+		padding-top:5px;
+}
+.clstBasicLink:hover
+{
+		background: -webkit-gradient(linear, 0% 0%, 0% 100%, from(#14539C), to(#3095C7));
+		-webkit-box-shadow: #fff -1px 0px 3px;
+		color:#ffffff;
+}
+.clstBasicLinkContent
+{
+	
+}
+.clstBasicLinkRightArrow
+{
+		border-color: transparent transparent transparent #eeeeee;
+  		border-style: solid;
+  		border-width: 10px 8px;
+		height: 0;
+		width: 0;
+		float: right;
+}
+
+/*tImages*/
+.clstImagesLink
+{
+	
+}
+.clstImagesImg
+{
+	
+}
+/*tRss*/
+.clstRssImg
+{
+	
+}
+.clstRssLink
+{
+	display: block;
+		-webkit-border-radius: 3px;
+		-moz-border-radius: 3px;
+		background: -moz-linear-gradient(19% 75% 90deg,#FFFFFF, #A1A1A1);
+		background: #fff -webkit-gradient(linear, 0% 0%, 0% 100%, from(#A1A1A1), to(#FFFFFF));
+		border: 1px solid #e5e5e5;
+		width: 97%;
+		-webkit-box-shadow: #fff -1px 0px 3px;
+		color:#000000;
+		text-decoration:none;
+		height:30px;
+		padding-top:8px;
+}
+.clstRssLink:hover
+{
+		background: -webkit-gradient(linear, 0% 0%, 0% 100%, from(#14539C), to(#3095C7));
+		-webkit-box-shadow: #fff -1px 0px 3px;
+		color:#ffffff;
+}
+.clstRssHr
+{
+	width:100%;
+}
+/*tTitle*/
+.clstTileLink
+{
+	
+}
+.clstTileImg
+{
+	
+}
+/*tLinks*/
+.clstLinksLink
+{
+		-webkit-border-radius: 5px;
+		-moz-border-radius: 5px;
+		background: -moz-linear-gradient(19% 75% 90deg,#FFFFFF, #A1A1A1);
+		background: #fff -webkit-gradient(linear, 0% 0%, 0% 100%, from(#A1A1A1), to(#FFFFFF));
+		border: 1px solid #e5e5e5;
+		-webkit-box-shadow: #fff -1px 0px 3px;
+		color:#000000;
+		text-decoration:none;
+		
+}
+
+.clstLinksLink:hover
+{
+		background: -webkit-gradient(linear, 0% 0%, 0% 100%, from(#14539C), to(#3095C7));
+		-webkit-box-shadow: #fff -1px 0px 3px;
+		color:#ffffff;
+		
+}
+
+/*iNav*/
+.clsiNavLink
+{
+		display: block;
+		-webkit-border-radius: 3px;
+		-moz-border-radius: 3px;
+		background: -moz-linear-gradient(19% 75% 90deg,#FFFFFF, #A1A1A1);
+		background: #fff -webkit-gradient(linear, 0% 0%, 0% 100%, from(#A1A1A1), to(#FFFFFF));
+		border: 1px solid #e5e5e5;
+		width: 97%;
+		-webkit-box-shadow: #fff -1px 0px 3px;
+		color:#000000;
+		text-decoration:none;
+		height:30px;
+		padding-top:8px;
+}
+	
+.clsiNavLink:hover
+{
+		background: -webkit-gradient(linear, 0% 0%, 0% 100%, from(#14539C), to(#3095C7));
+		-webkit-box-shadow: #fff -1px 0px 3px;
+		color:#ffffff;
+}
+.clsiNavImg
+{
+	
+}
+.clsiNavHr
+{
+	width:100%;
+	height:1px;
+}
+/*tBground*/
+.clstBgroundLink
+{
+	
+}
+/*tTab*/
+.clstTabLink
+{
+	
+}
+.clstTabImg
+{
+
+}
+/*MMMMMMMMMMMMMMMMMMMMMMMMM FOR OTHER TEMPLATES STYLES - END MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM*/
+/*MMMMMMMMMMMMMMMMMMMMMMMMM FOR TWO COLUMN FRAME :1 AND 2 - START MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM*/
+/*#container
+{
+	width:95%;
+	border:1px solid  #cccccc;
+	background-color: #fff;
+	-webkit-border-radius: 10px;
+	-webkit-box-shadow: 0 0 10px #629996;
+	margin-left:2%;
+	overflow:auto;
+}
+
+#column1
+{
+	width:24%;
+	float:left;
+	background-color:#fff;
+	border:1px solid #cccccc;
+	margin-right:5px;
+}
+
+#column2
+{
+	background-color:#fff;
+	float:right;
+	width:75%;
+	border-left:0px solid #ccc;
+}
+
+ul,li
+{
+	margin:0px;
+	padding:0px;
+	list-style:none;
+}
+
+p
+{
+	margin:0px;
+	padding:0px;
+}
+
+li
+{
+	border-bottom:0px solid #ccc;
+	vertical-align: middle;
+}
+
+
+ul#MainMenu > li > a{
+	text-shadow: rgba(0, 0, 0, 0.4) 0 1px 0;
+	font-size:15px;
+	color:#000;
+	text-decoration:none;
+	display:block;
+	min-height:39px;
+	padding-top:18px;
+	vertical-align: middle;
+	text-transform: uppercase;
+	background: #fff -webkit-gradient(linear, 0% 0%, 0% 100%, from(#A1A1A1), to(#FFFFFF));
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow:ellipsis;
+	word-wrap:break-word;
+	
+}
+
+ul#MainMenu > li a > span {
+	padding-left:5px;
+	
+}
+
+ul#MainMenu > li > a:hover {
+   background: -webkit-gradient(linear, 0% 0%, 0% 100%, from(#14539C), to(#3095C7));
+	color:#ffffff;
+	text-decoration:none;
+}
+
+ul#MainMenu > li > a.activelink {
+	background: -webkit-gradient(linear, 0% 0%, 0% 100%, from(#14539C), to(#3095C7));
+	color:#ffffff;
+	text-decoration:none;
+}
+
+ul#MainMenu > li > div
+{
+	background-color:#FFCCCC;
+}
+
+ul#SubMenu > li > a{
+	text-shadow: rgba(0, 0, 0, 0.4) 0 1px 0;
+	font-size:13px;
+	color:#000;
+	text-decoration:none;
+	display:block;
+	min-height:39px;
+	padding-top:18px;
+	text-transform: uppercase;
+	margin-left:2px;
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow:ellipsis;
+	word-wrap:break-word;
+	background: #fff -webkit-gradient(linear, 0% 0%, 0% 100%, from(#A1A1A1), to(#FFFFFF));
+	border-top:1px solid #fff;
+	border-bottom:1px solid #fff;
+}
+
+ul#SubMenu > li > a:hover {
+    background: -webkit-gradient(linear, 0% 0%, 0% 100%, from(#14539C), to(#3095C7));
+	color:#ffffff;
+	text-decoration:none;
+}
+
+ul#SubMenu > li > a.activelink {
+	background: -webkit-gradient(linear, 0% 0%, 0% 100%, from(#14539C), to(#3095C7));
+	color:#ffffff;
+	text-decoration:none;
+}
+
+ul#SubMenu > li > a > span {
+	padding-left:15px;
+	
+}
+
+ul#SubMenu > li > div
+{
+	background-color:#FFCCCC;
+}
+
+
+/*MMMMMMMMMMMMMMMMMMMMMMMMMM FOR TWO COLUMN FRAME 1 AND 2 - END MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM*/
+/*MMMMMMMMMMMMMMMMMMMMMMMMMM FOR TWO COLUMN FRAME :3 - START MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM*/
+/*
+Uncomment this if any of the page is configured for TwoColumnFrame_3 template
+*/
+#container
+{
+	width:95%;
+	border:1px solid  #cccccc;
+	background-color: #fff;
+	-webkit-border-radius: 10px;
+	-webkit-box-shadow: 0 0 10px #629996;
+	margin-left:2%;
+	overflow:auto;
+}
+
+#column1{
+	border-right:1px solid #ccc;
+	width:24%;
+	float:left;
+	background-color:#fff;
+	margin-right:5px;
+	z-index:999999;
+}
+
+#column2
+{
+	background-color:#fff;
+	float:right;
+	width:75%;
+	border-left:0px solid #ccc;
+}
+
+ul,li
+{
+	margin:0px;
+	padding:0px;
+	list-style:none;
+}
+
+p
+{
+	margin:0px;
+	padding:0px;
+}
+
+li
+{
+	border-bottom:0px solid #ccc;
+	vertical-align: middle;
+}
+
+
+
+#column1 ul a{
+	text-shadow: rgba(0, 0, 0, 0.4) 0 1px 0;
+	font-size:14px;
+	color:#000000;
+	text-decoration:none;
+	display:block;
+	min-height:39px;
+	padding-top:18px;
+	padding-left:5px;
+	text-transform: uppercase;
+	background: #fff -webkit-gradient(linear, 0% 0%, 0% 100%, from(#A1A1A1), to(#FFFFFF));
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow:ellipsis;
+	word-wrap:break-word;
+}
+
+#column1 ul a:hover{
+	background: -webkit-gradient(linear, 0% 0%, 0% 100%, from(#14539C), to(#3095C7));
+	color:#ffffff;
+	text-decoration:none;
+}
+
+#column1 ul a:active{
+	background: -webkit-gradient(linear, 0% 0%, 0% 100%, from(#14539C), to(#3095C7));
+	color:#ffffff;
+	text-decoration:none;
+}
+
+#column1 ul ul a:hover{
+	background: -webkit-gradient(linear, 0% 0%, 0% 100%, from(#14539C), to(#3095C7));
+	color:#ffffff;
+	text-decoration:none;
+}
+
+#column1 ul ul a:active{
+	background: -webkit-gradient(linear, 0% 0%, 0% 100%, from(#14539C), to(#3095C7));
+	color:#ffffff;
+	text-decoration:none;
+}
+
+#column1 ul ul a.activelink{
+	background: -webkit-gradient(linear, 0% 0%, 0% 100%, from(#14539C), to(#3095C7));
+	color:#ffffff;
+	text-decoration:none;
+}
+
+#column1 ul a.activelink{
+	background: -webkit-gradient(linear, 0% 0%, 0% 100%, from(#14539C), to(#3095C7));
+	color:#ffffff;
+	text-decoration:none;
+}
+
+aside#column1 li, aside#column1 li:hover{
+position:relative;
+}
+
+aside#column1 li div{
+position:absolute;
+left:100%;
+top:0px;
+border:1px solid #cccccc;
+background-color:#fff;
+width:250px;
+}
+
+/*MMMMMMMMMMMMMMMMMMMM FOR TWO COLUMN FRAME :3 - ENDMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM*/
+/*MMMMMMMMMMMMMMMMMMMM FOR IPHONE NATIVE RADIO AND CHECKBOX(INDIVIDUALS) - START MMMMMMMMMMMMMMMMMMMMMMM*/
+td > input[type=radio],
+td > input[type=checkbox]
+{
+	padding: 0;
+	margin: 0;
+	height: 16px;
+	width: 16px;
+	float: left;
+	position: absolute;
+	left: 0;
+	opacity: 0;
+}
+
+td > input[type=radio] + label ,
+td > input[type=checkbox] + label 
+{ 
+	float: left; 
+	line-height: 16px; 
+	padding: 0 0 0 18px;
+	-moz-transition: color 1s ease; 
+	-o-transition: color 1s ease; 
+	-webkit-transition: color 1s ease; 
+	transition: color 1s ease; 
+}
+
+td > label 
+{ 
+	float: left; 
+	line-height: 16px; 
+	padding: 0 0 0 0px;
+	margin-right:10px;
+	-moz-transition: color 1s ease; 
+	-o-transition: color 1s ease; 
+	-webkit-transition: color 1s ease; 
+	transition: color 1s ease; 
+}
+
+td > input:hover + label,
+td > input:focus + label,
+td > input + label:hover, 
+td > input:focus + label			{ text-shadow: 1px 1px 3px #000; color: #2C7AD0; }
+
+td > input + label
+{
+	background: url(../../web/images/gr_custom-inputs.png) 0 -1px no-repeat;
+	height: 16px;
+}
+td > input[type=radio] + label										{ background-position: 0 -161px; }
+
+/* Checked styles */
+td > input[type=radio]:checked + label 							{ background-position: 0 -241px; }
+td > input[type=checkbox]:checked + label 							{ background-position: 0 -81px; }
+td > input[type=checkbox]:hover:checked + label,
+td > input[type=checkbox]:focus:checked + label,
+td > input[type=checkbox]:checked + label:hover,
+td > input[type=checkbox]:focus:checked + label 					{ background-position: 0 -101px; }
+td > input[type=radio]:hover:checked + label,
+td > input[type=radio]:focus:checked + label,
+td > input[type=radio]:checked + label:hover,
+td > input[type=radio]:focus:checked + label 						{ background-position: 0 -261px; }
+
+/* Hover & Focus styles */
+td > input[type=checkbox]:hover + label,
+td > input[type=checkbox]:focus + label,
+td > input[type=checkbox] + label:hover 							{ background-position: 0 -21px; }
+td > input[type=radio]:hover + label,
+td > input[type=radio]:focus + label,
+td > input[type=radio] + label:hover								{ background-position: 0 -181px; }
+
+/* Active styles */
+td > input[type=checkbox]:active + label,
+td > input[type=checkbox] + label:hover:active						{ background-position: 0 -41px; }
+td > input[type=radio]:active + label,
+td > input[type=radio] + label:hover:active						{ background-position: 0 -201px; }
+td > input[type=checkbox]:active:checked + label,
+td > input[type=checkbox]:checked + label:hover:active				{ background-position: 0 -121px; }
+td > input[type=radio]:active:checked + label,
+td > input[type=radio]:checked + label:hover:active				{ background-position: 0 -281px; }
+
+/* Disabled styles */
+td > input[type=checkbox]:disabled + label,
+td > input[type=checkbox]:hover:disabled + label,
+td > input[type=checkbox]:focus:disabled + label,
+td > input[type=checkbox]:disabled + label:hover,
+td > input[type=checkbox]:disabled + label:hover:active			{ background-position: 0 -61px; }
+td > input[type=radio]:disabled + label,
+td > input[type=radio]:hover:disabled + label,
+td > input[type=radio]:focus:disabled + label,
+td > input[type=radio]:disabled + label:hover,
+td > input[type=radio]:disabled + label:hover:active				{ background-position: 0 -221px; }
+td > input[type=checkbox]:disabled:checked + label,
+td > input[type=checkbox]:hover:disabled:checked + label,
+td > input[type=checkbox]:focus:disabled:checked + label,
+td > input[type=checkbox]:disabled:checked + label:hover,
+td > input[type=checkbox]:disabled:checked + label:hover:active	{ background-position: 0 -141px; }
+td > input[type=radio]:disabled:checked + label,
+td > input[type=radio]:hover:disabled:checked + label,
+td > input[type=radio]:focus:disabled:checked + label,
+td > input[type=radio]:disabled:checked + label:hover,
+td > input[type=radio]:disabled:checked + label:hover:active		{ background-position: 0 -301px; }
+
+
+td[align=right] > input + label												{ background-position: 100% -1px; }
+td[align=right] > input[type=radio] + label									{ background-position: 100% -161px; }
+
+/* Checked styles */
+td[align=right] > input[type=radio]:checked + label 							{ background-position: 100% -241px; }
+td[align=right] > input[type=checkbox]:checked + label 						{ background-position: 100% -81px; }
+td[align=right] > input[type=checkbox]:hover:checked + label,
+td[align=right] > input[type=checkbox]:focus:checked + label,
+td[align=right] > input[type=checkbox]:checked + label:hover,
+td[align=right] > input[type=checkbox]:focus:checked + label 					{ background-position: 100% -101px; }
+td[align=right] > input[type=radio]:hover:checked + label,
+td[align=right] > input[type=radio]:focus:checked + label,
+td[align=right] > input[type=radio]:checked + label:hover,
+td[align=right] > input[type=radio]:focus:checked + label 					{ background-position: 100% -261px; }
+
+/* Hover & Focus styles */
+td[align=right] > input[type=checkbox]:hover + label,
+td[align=right] > input[type=checkbox]:focus + label,
+td[align=right] > input[type=checkbox] + label:hover 							{ background-position: 100% -21px; }
+td[align=right] > input[type=radio]:hover + label,
+td[align=right] > input[type=radio]:focus + label,
+td[align=right] > input[type=radio] + label:hover								{ background-position: 100% -181px; }
+
+/* Active styles */
+td[align=right] > input[type=checkbox]:active + label,
+td[align=right] > input[type=checkbox] + label:hover:active					{ background-position: 100% -41px; }
+td[align=right] > input[type=radio]:active + label,
+td[align=right] > input[type=radio] + label:hover:active						{ background-position: 100% -201px; }
+td[align=right] > input[type=checkbox]:active:checked + label,
+td[align=right] > input[type=checkbox]:checked + label:hover:active			{ background-position: 100% -121px; }
+td[align=right] > input[type=radio]:active:checked + label,
+td[align=right] > input[type=radio]:checked + label:hover:active				{ background-position: 100% -281px; }
+
+/* Disabled styles */
+td[align=right] > input[type=checkbox]:disabled + label,
+td[align=right] > input[type=checkbox]:hover:disabled + label,
+td[align=right] > input[type=checkbox]:focus:disabled + label,
+td[align=right] > input[type=checkbox]:disabled + label:hover,
+td[align=right] > input[type=checkbox]:disabled + label:hover:active			{ background-position: 100% -61px; }
+td[align=right] > input[type=radio]:disabled + label,
+td[align=right] > input[type=radio]:hover:disabled + label,
+td[align=right] > input[type=radio]:focus:disabled + label,
+td[align=right] > input[type=radio]:disabled + label:hover,
+td[align=right] > input[type=radio]:disabled + label:hover:active				{ background-position: 100% -221px; }
+td[align=right] > input[type=checkbox]:disabled:checked + label,
+td[align=right] > input[type=checkbox]:hover:disabled:checked + label,
+td[align=right] > input[type=checkbox]:focus:disabled:checked + label,
+td[align=right] > input[type=checkbox]:disabled:checked + label:hover,
+td[align=right] > input[type=checkbox]:disabled:checked + label:hover:active	{ background-position: 100% -141px; }
+td[align=right] > input[type=radio]:disabled:checked + label,
+td[align=right] > input[type=radio]:hover:disabled:checked + label,
+td[align=right] > input[type=radio]:focus:disabled:checked + label,
+td[align=right] > input[type=radio]:disabled:checked + label:hover,
+td[align=right] > input[type=radio]:disabled:checked + label:hover:active		{ background-position: 100% -301px; }
+
+/*MMMMMMMMMMMMMMMMMMM FOR IPHONE NATIVE RADIO AND CHECKBOX(INDIVIDUALS) - END MMMMMMMMMMMMMMMMMMMMMMMMMM*/
+/*MMMMMMMMMMMMMMMMMMM FOR IPHONE NATIVE RADIO AND CHECKBOX(INSIDE TABLE/COMBO) -START MMMMMMMMMMMMMMMMMM*/
+span.obocSpan > input[type=radio],
+span.obocSpan > input[type=checkbox]
+{
+	padding: 0;
+	margin: 0;
+	height: 16px;
+	width: 16px;
+	float: left;
+	position: absolute;
+	left: 0;
+	opacity: 0;
+}
+
+span.obocSpan > input[type=radio] + label ,
+span.obocSpan > input[type=checkbox] + label 
+{ 
+/*	float: left; */
+	line-height: 16px; 
+	padding: 0 0 0 18px;
+	-moz-transition: color 1s ease; 
+	-o-transition: color 1s ease; 
+	-webkit-transition: color 1s ease; 
+	transition: color 1s ease; 
+	background-repeat:no-repeat;
+	font-size:16px;
+}
+
+span.obocSpan > label 
+{ 
+	/*float: left; */
+	line-height: 16px; 
+	padding: 0 0 0 0px;
+	-moz-transition: color 1s ease; 
+	-o-transition: color 1s ease; 
+	-webkit-transition: color 1s ease; 
+	transition: color 1s ease; 
+	background-repeat:no-repeat;
+}
+
+span.obocSpan > input:hover + label,
+span.obocSpan > input:focus + label,
+span.obocSpan > input + label:hover, 
+span.obocSpan > input:focus + label			{ text-shadow: 1px 1px 3px #000; color: #2C7AD0; }
+
+span.obocSpan > input + label
+{
+	background: url(../../web/images/gr_custom-inputs.png) 0 -1px no-repeat;
+	height: 16px;
+}
+span.obocSpan > input[type=radio] + label										{ background-position: 0 -161px; }
+
+/* Checked styles */
+span.obocSpan > input[type=radio]:checked + label 							{ background-position: 0 -241px; }
+span.obocSpan > input[type=checkbox]:checked + label 							{ background-position: 0 -81px; }
+span.obocSpan > input[type=checkbox]:hover:checked + label,
+span.obocSpan > input[type=checkbox]:focus:checked + label,
+span.obocSpan > input[type=checkbox]:checked + label:hover,
+span.obocSpan > input[type=checkbox]:focus:checked + label 					{ background-position: 0 -101px; }
+span.obocSpan > input[type=radio]:hover:checked + label,
+span.obocSpan > input[type=radio]:focus:checked + label,
+span.obocSpan > input[type=radio]:checked + label:hover,
+span.obocSpan > input[type=radio]:focus:checked + label 						{ background-position: 0 -261px; }
+
+/* Hover & Focus styles */
+span.obocSpan > input[type=checkbox]:hover + label,
+span.obocSpan > input[type=checkbox]:focus + label,
+span.obocSpan > input[type=checkbox] + label:hover 							{ background-position: 0 -21px; }
+span.obocSpan > input[type=radio]:hover + label,
+span.obocSpan > input[type=radio]:focus + label,
+span.obocSpan > input[type=radio] + label:hover								{ background-position: 0 -181px; }
+
+/* Active styles */
+span.obocSpan > input[type=checkbox]:active + label,
+span.obocSpan > input[type=checkbox] + label:hover:active						{ background-position: 0 -41px; }
+span.obocSpan > input[type=radio]:active + label,
+span.obocSpan > input[type=radio] + label:hover:active						{ background-position: 0 -201px; }
+span.obocSpan > input[type=checkbox]:active:checked + label,
+span.obocSpan > input[type=checkbox]:checked + label:hover:active				{ background-position: 0 -121px; }
+span.obocSpan > input[type=radio]:active:checked + label,
+span.obocSpan > input[type=radio]:checked + label:hover:active				{ background-position: 0 -281px; }
+
+/* Disabled styles */
+span.obocSpan > input[type=checkbox]:disabled + label,
+span.obocSpan > input[type=checkbox]:hover:disabled + label,
+span.obocSpan > input[type=checkbox]:focus:disabled + label,
+span.obocSpan > input[type=checkbox]:disabled + label:hover,
+span.obocSpan > input[type=checkbox]:disabled + label:hover:active			{ background-position: 0 -61px; }
+span.obocSpan > input[type=radio]:disabled + label,
+span.obocSpan > input[type=radio]:hover:disabled + label,
+span.obocSpan > input[type=radio]:focus:disabled + label,
+span.obocSpan > input[type=radio]:disabled + label:hover,
+span.obocSpan > input[type=radio]:disabled + label:hover:active				{ background-position: 0 -221px; }
+span.obocSpan > input[type=checkbox]:disabled:checked + label,
+span.obocSpan > input[type=checkbox]:hover:disabled:checked + label,
+span.obocSpan > input[type=checkbox]:focus:disabled:checked + label,
+span.obocSpan > input[type=checkbox]:disabled:checked + label:hover,
+span.obocSpan > input[type=checkbox]:disabled:checked + label:hover:active	{ background-position: 0 -141px; }
+span.obocSpan > input[type=radio]:disabled:checked + label,
+span.obocSpan > input[type=radio]:hover:disabled:checked + label,
+span.obocSpan > input[type=radio]:focus:disabled:checked + label,
+span.obocSpan > input[type=radio]:disabled:checked + label:hover,
+span.obocSpan > input[type=radio]:disabled:checked + label:hover:active		{ background-position: 0 -301px; }
+
+/*MMMMMMMMMMMMMMMMMMMMM FOR IPHONE NATIVE RADIO AND CHECKBOX(INSIDE TABLE/COMBO) - END MMMMMMMMMMMMMMMMMM*/
+/*MMMMMMMMMMMMMMMMMMMMM FOR SEGMENTED RADIO BUTTON - START MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM*/
+.segmentedRadioButtonDiv
+{
+	padding-top:15px;
+	padding-bottom:15px;
+}
+.segmentedRadioButtonDiv > input[type=radio]
+{
+	display:none;
+}
+
+.segmentedRadioButtonDiv > label:nth-child(2) 
+{
+	margin-left:0;
+    -webkit-border-top-left-radius: 5px;
+    -webkit-border-bottom-left-radius: 5px;
+    -moz-border-radius-topleft: 5px;
+    -moz-border-radius-bottomleft: 5px;
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+}
+
+.segmentedRadioButtonDiv > input[type=radio]+label:last-child
+{
+	 -webkit-border-top-right-radius: 5px;
+    -webkit-border-bottom-right-radius: 5px;
+    -moz-border-radius-topright: 5px;
+    -moz-border-radius-bottomright: 5px;
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+}
+
+.segmentedRadioButtonDiv > label:first-child
+{
+	-webkit-border-top-left-radius: 5px;
+    -webkit-border-bottom-left-radius: 5px;
+    -moz-border-radius-topleft: 5px;
+    -moz-border-radius-bottomleft: 5px;
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+}
+
+.segmentedRadioButtonDiv > input[type=radio]:checked + label:last-child
+{
+	-webkit-border-top-right-radius: 5px;
+    -webkit-border-bottom-right-radius: 5px;
+    -moz-border-radius-topright: 5px;
+    -moz-border-radius-bottomright: 5px;
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+	
+}
+
+.segmentedRadioButtonDiv > input[type=radio]:checked +label
+{
+	color:#ffffff;
+	padding:5px;
+	margin:0px;
+	text-shadow: #093B5C 0px -1px 1px;
+	font-weight:bold;
+	background: -moz-linear-gradient(19% 75% 90deg,#3095C7, #14539C); 
+	background: -webkit-gradient(linear, 0% 0%, 0% 100%, from(#14539C), to(#3095C7));
+	-webkit-box-shadow: #fff -1px 0px 3px;
+	height:34px;
+	
+}
+
+.segmentedRadioButtonDiv > input[type=radio] + label
+{
+	color:#1B63A6;
+	padding:5px;
+	margin:0px;
+	text-shadow: #fff 0px -1px 1px;
+	font-weight:bold;
+	background: -moz-linear-gradient(19% 75% 90deg,#FFFFFF, #A1A1A1);
+	background: #fff -webkit-gradient(linear, 0% 0%, 0% 100%, from(#A1A1A1), to(#FFFFFF));
+	-webkit-box-shadow: #244766 -1px 0px 3px;
+	height:34px;
+	
+}
+
+.segmentedRadioButtonDiv > input[type=radio]:disabled + label
+{
+	color:#cccccc;
+	background: #fff -webkit-gradient(linear, 0% 0%, 0% 100%, from(#A1A1A1), to(#FFFFFF));
+}
+
+/*MMMMMMMMMMMMMMMMMMMMM FOR SEGMENTED RADIO BUTTON - END MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM*/
+/*MMMMMMMMMMMMMMMMMMMMM FOR OBOSWITCH RADIO BUTTON - START MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM*/
+td.oboSwitchRadioButtonTd1
+{
+	text-align:left;
+}
+td.oboSwitchRadioButtonTd1 > p > input[type=radio]
+{
+	display:none;
+}
+
+td.oboSwitchRadioButtonTd1 > p.disabled {
+	background: #fff -webkit-gradient(linear, 0% 0%, 0% 100%, from(#A1A1A1), to(#FFFFFF));
+}
+
+td.oboSwitchRadioButtonTd1 > p {
+	display: block;
+	margin-bottom: 20px;
+	background: -moz-linear-gradient(19% 75% 90deg,#3095C7, #14539C); 
+	background: -webkit-gradient(linear, 0% 0%, 0% 100%, from(#14539C), to(#3095C7));
+	-webkit-border-radius: 4px;
+	-webkit-border-radius: 4px;
+	-moz-border-radius: 4px;
+	border: 1px solid #555555;
+	width: 80px;
+	position: relative;
+	height: 32px;
+}
+ 
+td.oboSwitchRadioButtonTd1 > p:before {
+	content: "ON";
+	padding-left: 9px;
+	line-height: 32px;
+	color: #fff;
+	font-size: 13px;
+	text-shadow: #093B5C 0px -1px 1px;
+ 
+}
+ 
+td.oboSwitchRadioButtonTd1 > p:after {
+	content: "OFF";
+	padding-left: 15px;
+	line-height: 32px;
+	color: #fff;
+	font-size: 13px;
+	text-shadow: #093B5C 0px -1px 1px;
+}
+ 
+label.check { 
+	display: block;
+	width: 40px;
+	height: 30px;
+	-webkit-border-radius: 3px;
+	-moz-border-radius: 3px;
+	-webkit-border-radius: 3px;
+	background: -moz-linear-gradient(19% 75% 90deg,#FFFFFF, #A1A1A1);
+	background: #fff -webkit-gradient(linear, 0% 0%, 0% 100%, from(#A1A1A1), to(#FFFFFF));
+	border: 1px solid #e5e5e5;
+	position: absolute;
+	top: 0px;
+	left: 0px;
+}
+ 
+td.oboSwitchRadioButtonTd1{
+vertical-align:top;
+}
+
+td#oboSwitchRadioButtonTd2{
+vertical-align:top;
+}
+ 
+td.oboSwitchRadioButtonTd1 > input[type=radio] {
+	display: none;
+}
+ 
+@-webkit-keyframes labelON {
+	0% {
+		top: 0px;
+    	left: 0px;
+	}
+	
+	100% { 
+		top: 0px;
+    	left: 38px;
+	}
+}
+ 
+input[type=radio]:checked + label.check {
+	top: 0px;
+	left: 38px;
+	-webkit-animation-name: labelON; 
+  	-webkit-animation-duration: .2s; 
+  	-webkit-animation-iteration-count: 1;
+  	-webkit-animation-timing-function: ease-in;
+  	-webkit-box-shadow: #244766 -1px 0px 3px;
+}
+ 
+@-webkit-keyframes labelOFF {
+	0% {
+		top: 0px;
+    	left: 38px;
+	}
+	
+	100% { 
+		top: 0px;
+    	left: 0px;
+	}
+}
+ 
+input[type=radio] + label.check {
+	top: 0px;
+	left: 0px;
+	-webkit-animation-name: labelOFF; 
+  	-webkit-animation-duration: .2s; 
+  	-webkit-animation-iteration-count: 1;
+  	-webkit-animation-timing-function: ease-in;
+  	-webkit-box-shadow: #244766 1px 0px 3px;
+}
+ 
+label.info {
+	line-height: 32px;
+	width: 200px;
+}
+
+/*MMMMMMMMMMMMMMMMMMMMM INSIDE TABLE MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM*/
+p.oboSwitchRadioButtonP > input[type=radio]
+{
+	display:none;
+}
+
+p.disabled {
+	background: #fff -webkit-gradient(linear, 0% 0%, 0% 100%, from(#A1A1A1), to(#FFFFFF));
+}
+
+p.oboSwitchRadioButtonP {
+	display: block;
+	margin-bottom: 20px;
+	background: -moz-linear-gradient(19% 75% 90deg,#3095C7, #14539C); 
+	background: -webkit-gradient(linear, 0% 0%, 0% 100%, from(#14539C), to(#3095C7));
+	-webkit-border-radius: 4px;
+	-moz-border-radius: 4px;
+	-webkit-border-radius: 4px;
+	border: 1px solid #555555;
+	width: 80px;
+	position: relative;
+	height: 32px;
+}
+ 
+p.oboSwitchRadioButtonP:before {
+	content: "ON";
+	padding-left: 9px;
+	line-height: 32px;
+	color: #fff;
+	font-size: 13px;
+	text-shadow: #093B5C 0px -1px 1px;
+ 
+}
+ 
+p.oboSwitchRadioButtonP:after {
+	content: "OFF";
+	padding-left: 15px;
+	line-height: 32px;
+	color: #fff;
+	font-size: 13px;
+	text-shadow: #093B5C 0px -1px 1px;
+}
+ 
+
+p.oboSwitchRadioButtonP{
+vertical-align:top;
+}
+
+p.oboSwitchRadioButtonP > input[type=radio] {
+	display: none;
+}
+ 
+/*MMMMMMMMMMMMMMMMMMMMM INSIDE COMBO MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM*/
+label.infoSpan {
+	line-height: 32px;
+	width: 200px;
+}
+span.oboSwitchRadioButtonSpanDisabled {
+	background: #fff -webkit-gradient(linear, 0% 0%, 0% 100%, from(#A1A1A1), to(#FFFFFF));
+	margin-bottom:20px;
+	-webkit-border-radius: 4px;
+	-moz-border-radius: 4px;
+	-webkit-border-radius: 4px;
+	border: 1px solid #555555;
+	width: 80px;
+	height: 32px;
+	position:relative;
+	font-size:28px;
+}
+
+span.oboSwitchRadioButtonSpanDisabled:before {
+	content: "ON";
+	padding-left: 9px;
+	line-height: 32px;
+	color: #fff;
+	font-size:13px;
+	text-shadow: #093B5C 0px -1px 1px;
+ 	vertical-align:middle;
+}
+
+span.oboSwitchRadioButtonSpanDisabled:after {
+	content: "OFF";
+	padding-left: 15px;
+	line-height: 32px;
+	color: #fff;
+	font-size: 13px;
+	text-shadow: #093B5C 0px -1px 1px;
+	vertical-align:middle;
+}
+
+span.oboSwitchRadioButtonSpanDisabled > input[type=radio]
+{
+	display:none;
+}
+
+span.oboSwitchRadioButtonSpan > input[type=radio]
+{
+	display:none;
+}
+
+span.oboSwitchRadioButtonSpan {
+	margin-bottom:20px;
+	background: -moz-linear-gradient(19% 75% 90deg,#3095C7, #14539C); 
+	background: -webkit-gradient(linear, 0% 0%, 0% 100%, from(#14539C), to(#3095C7));
+	-webkit-border-radius: 4px;
+	-moz-border-radius: 4px;
+	-webkit-border-radius: 4px;
+	border: 1px solid #555555;
+	width: 80px;
+	height: 32px;
+	position:relative;
+	font-size:28px;
+}
+ 
+span.oboSwitchRadioButtonSpan:before {
+	content: "ON";
+	padding-left: 9px;
+	line-height: 32px;
+	color: #fff;
+	font-size:13px;
+	text-shadow: #093B5C 0px -1px 1px;
+ 	vertical-align:middle;
+}
+
+span.oboSwitchRadioButtonSpan:after {
+	content: "OFF";
+	padding-left: 15px;
+	line-height: 32px;
+	color: #fff;
+	font-size: 13px;
+	text-shadow: #093B5C 0px -1px 1px;
+	vertical-align:middle;
+}
+
+
+
+.checkSpan { 
+	width: 32px;
+	height: 29px;
+	-webkit-border-radius: 3px;
+	-moz-border-radius: 3px;
+	-webkit-border-radius: 3px;
+	background: -moz-linear-gradient(19% 75% 90deg,#FFFFFF, #A1A1A1);
+	background: #fff -webkit-gradient(linear, 0% 0%, 0% 100%, from(#A1A1A1), to(#FFFFFF));
+	border: 1px solid #e5e5e5;
+	position:absolute;
+	top: 0px;
+	left: 0px;
+	
+}
+
+@-webkit-keyframes spanLabelON {
+	0% {
+		top: 0px;
+    	left: 0px;
+	}
+	
+	100% { 
+		top: 0px;
+    	left: 36px;
+	}
+}
+ 
+span.oboSwitchRadioButtonSpan > input[type=radio]:checked + label.checkSpan {
+	top: 0px;
+	left: 36px;
+	-webkit-animation-name: spanLabelON; 
+  	-webkit-animation-duration: .2s; 
+  	-webkit-animation-iteration-count: 1;
+  	-webkit-animation-timing-function: ease-in;
+  	-webkit-box-shadow: #244766 -1px 0px 3px;
+}
+ 
+@-webkit-keyframes spanLabelOFF {
+	0% {
+		top: 0px;
+    	left: 36px;
+	}
+	
+	100% { 
+		top: 0px;
+    	left: 0px;
+	}
+}
+ 
+span.oboSwitchRadioButtonSpan > input[type=radio] + label.checkSpan {
+	top: 0px;
+	left: 0px;
+	-webkit-animation-name: spanLabelOFF; 
+  	-webkit-animation-duration: .2s; 
+  	-webkit-animation-iteration-count: 1;
+  	-webkit-animation-timing-function: ease-in;
+  	-webkit-box-shadow: #244766 1px 0px 3px;
+}
+ 
+
+/*MMMMMMMMMMMMMMMMMMMMM FOR OBOSWITCH RADIO BUTTON - START MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM*/
+
+/*MMMMMMMMMMMMMMMMMMMMM FOR OBOSWITCH CHECKBOX - START MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM*/
+td.oboSwitchCheckBoxTd1
+{
+	text-align:left;
+}
+
+td.oboSwitchCheckBoxTd2
+{
+	vertical-align:middle;
+}
+
+td.oboSwitchCheckBoxTd1  > p.disabled {
+	background: #fff -webkit-gradient(linear, 0% 0%, 0% 100%, from(#A1A1A1), to(#FFFFFF));
+}
+
+td.oboSwitchCheckBoxTd1  > p {
+	display: block;
+	margin-bottom: 20px;
+	background: -moz-linear-gradient(19% 75% 90deg,#3095C7, #14539C); 
+	background: -webkit-gradient(linear, 0% 0%, 0% 100%, from(#14539C), to(#3095C7));
+	-webkit-border-radius: 4px;
+	-moz-border-radius: 4px;
+	-webkit-border-radius: 4px;
+	border: 1px solid #555555;
+	width: 80px;
+	position: relative;
+	height: 32px;
+}
+ 
+td.oboSwitchCheckBoxTd1 > p:before {
+	content: "ON";
+	padding-left: 9px;
+	line-height: 32px;
+	color: #fff;
+	font-size: 13px;
+	text-shadow: #093B5C 0px -1px 1px;
+ 
+}
+ 
+td.oboSwitchCheckBoxTd1 > p:after {
+	content: "OFF";
+	padding-left: 15px;
+	line-height: 32px;
+	color: #fff;
+	font-size: 13px;
+	text-shadow: #093B5C 0px -1px 1px;
+}
+ 
+.check { 
+	display: block;
+	width: 40px;
+	height: 30px;
+	-webkit-border-radius: 3px;
+	-moz-border-radius: 3px;
+	-webkit-border-radius: 3px;
+	background: -moz-linear-gradient(19% 75% 90deg,#FFFFFF, #A1A1A1);
+	background: #fff -webkit-gradient(linear, 0% 0%, 0% 100%, from(#A1A1A1), to(#FFFFFF));
+	border: 1px solid #e5e5e5;
+	position: absolute;
+	top: 0px;
+	left: 0px;
+}
+ 
+ 
+ 
+td.oboSwitchCheckBoxTd1  > p > input[type=checkbox] {
+	display: none;
+}
+ 
+@-webkit-keyframes labelON {
+	0% {
+		top: 0px;
+    	left: 0px;
+	}
+	
+	100% { 
+		top: 0px;
+    	left: 38px;
+	}
+}
+ 
+input[type=checkbox]:checked + label.check {
+	top: 0px;
+	left: 38px;
+	-webkit-animation-name: labelON; 
+  	-webkit-animation-duration: .2s; 
+  	-webkit-animation-iteration-count: 1;
+  	-webkit-animation-timing-function: ease-in;
+  	-webkit-box-shadow: #244766 -1px 0px 3px;
+}
+ 
+@-webkit-keyframes labelOFF {
+	0% {
+		top: 0px;
+    	left: 38px;
+	}
+	
+	100% { 
+		top: 0px;
+    	left: 0px;
+	}
+}
+ 
+input[type=checkbox] + label.check {
+	top: 0px;
+	left: 0px;
+	-webkit-animation-name: labelOFF; 
+  	-webkit-animation-duration: .2s; 
+  	-webkit-animation-iteration-count: 1;
+  	-webkit-animation-timing-function: ease-in;
+  	-webkit-box-shadow: #244766 1px 0px 3px;
+}
+
+
+/*MMMMMMMMMMMMMMMMMMMMM INSIDE TABLE MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM*/
+p.oboSwitchCheckBoxP > input[type=checkbox]
+{
+	display:none;
+}
+
+p.oboSwitchCheckBoxP {
+	display: block;
+	margin-bottom: 20px;
+	background: -moz-linear-gradient(19% 75% 90deg,#3095C7, #14539C); 
+	background: -webkit-gradient(linear, 0% 0%, 0% 100%, from(#14539C), to(#3095C7));
+	-webkit-border-radius: 4px;
+	-moz-border-radius: 4px;
+	-webkit-border-radius: 4px;
+	border: 1px solid #555555;
+	width: 80px;
+	position: relative;
+	height: 32px;
+}
+ 
+p.oboSwitchCheckBoxP:before {
+	content: "ON";
+	padding-left: 9px;
+	line-height: 32px;
+	color: #fff;
+	font-size: 13px;
+	text-shadow: #093B5C 0px -1px 1px;
+ 
+}
+ 
+p.oboSwitchCheckBoxP:after {
+	content: "OFF";
+	padding-left: 15px;
+	line-height: 32px;
+	color: #fff;
+	font-size: 13px;
+	text-shadow: #093B5C 0px -1px 1px;
+}
+
+
+
+p.oboSwitchCheckBoxP{
+vertical-align:top;
+}
+
+ 
+p.oboSwitchCheckBoxP > input[type=checkbox] {
+	display: none;
+}
+/*MMMMMMMMMMMMMMMMMMMMM INSIDE COMBO MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM*/
+
+
+span.oboSwitchCheckBoxSpanDisabled > input[type=checkbox]
+{
+	display:none;
+}
+
+span.oboSwitchCheckBoxSpanDisabled {
+	margin-bottom:20px;
+	background: #fff -webkit-gradient(linear, 0% 0%, 0% 100%, from(#A1A1A1), to(#FFFFFF));
+	-webkit-border-radius: 4px;
+	-moz-border-radius: 4px;
+	-webkit-border-radius: 4px;
+	border: 1px solid #555555;
+	width: 80px;
+	height: 32px;
+	position:relative;
+	font-size:28px;
+}
+ 
+span.oboSwitchCheckBoxSpanDisabled:before {
+	content: "ON";
+	padding-left: 9px;
+	line-height: 32px;
+	color: #fff;
+	font-size:13px;
+	text-shadow: #093B5C 0px -1px 1px;
+ 	vertical-align:middle;
+}
+
+span.oboSwitchCheckBoxSpanDisabled:after {
+	content: "OFF";
+	padding-left: 15px;
+	line-height: 32px;
+	color: #fff;
+	font-size: 13px;
+	text-shadow: #093B5C 0px -1px 1px;
+	vertical-align:middle;
+}
+
+span.oboSwitchCheckBoxSpan > input[type=checkbox]
+{
+	display:none;
+}
+
+span.oboSwitchCheckBoxSpan {
+	margin-bottom:20px;
+	background: -moz-linear-gradient(19% 75% 90deg,#3095C7, #14539C); 
+	background: -webkit-gradient(linear, 0% 0%, 0% 100%, from(#14539C), to(#3095C7));
+	-webkit-border-radius: 4px;
+	-moz-border-radius: 4px;
+	-webkit-border-radius: 4px;
+	border: 1px solid #555555;
+	width: 80px;
+	height: 32px;
+	position:relative;
+	font-size:28px;
+}
+ 
+span.oboSwitchCheckBoxSpan:before {
+	content: "ON";
+	padding-left: 9px;
+	line-height: 32px;
+	color: #fff;
+	font-size:13px;
+	text-shadow: #093B5C 0px -1px 1px;
+ 	vertical-align:middle;
+}
+
+span.oboSwitchCheckBoxSpan:after {
+	content: "OFF";
+	padding-left: 15px;
+	line-height: 32px;
+	color: #fff;
+	font-size: 13px;
+	text-shadow: #093B5C 0px -1px 1px;
+	vertical-align:middle;
+}
+
+
+
+.checkSpan { 
+	width: 32px;
+	height: 29px;
+	-webkit-border-radius: 3px;
+	-moz-border-radius: 3px;
+	-webkit-border-radius: 3px;
+	background: -moz-linear-gradient(19% 75% 90deg,#FFFFFF, #A1A1A1);
+	background: #fff -webkit-gradient(linear, 0% 0%, 0% 100%, from(#A1A1A1), to(#FFFFFF));
+	border: 1px solid #e5e5e5;
+	position:absolute;
+	top: 0px;
+	left: 0px;
+	
+}
+
+@-webkit-keyframes spanLabelON {
+	0% {
+		top: 0px;
+    	left: 0px;
+	}
+	
+	100% { 
+		top: 0px;
+    	left: 36px;
+	}
+}
+ 
+span.oboSwitchCheckBoxSpan > input[type=checkbox]:checked + label.checkSpan {
+	top: 0px;
+	left: 36px;
+	-webkit-animation-name: spanLabelON; 
+  	-webkit-animation-duration: .2s; 
+  	-webkit-animation-iteration-count: 1;
+  	-webkit-animation-timing-function: ease-in;
+  	-webkit-box-shadow: #244766 -1px 0px 3px;
+}
+ 
+@-webkit-keyframes spanLabelOFF {
+	0% {
+		top: 0px;
+    	left: 36px;
+	}
+	
+	100% { 
+		top: 0px;
+    	left: 0px;
+	}
+}
+ 
+span.oboSwitchCheckBoxSpan > input[type=checkbox] + label.checkSpan {
+	top: 0px;
+	left: 0px;
+	-webkit-animation-name: spanLabelOFF; 
+  	-webkit-animation-duration: .2s; 
+  	-webkit-animation-iteration-count: 1;
+  	-webkit-animation-timing-function: ease-in;
+  	-webkit-box-shadow: #244766 1px 0px 3px;
+}
+/*MMMMMMMMMMMMMMMMMMMMM FOR OBOSWITCH CHECKBOX - END MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM*/
+
+/*MMMMMMMMMMMMMMMMMMMMM CALENDAR STYLES - START MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM*/
+table#calendar
+{
+	-webkit-border-radius:8px;
+	border:1px solid #ccc;
+	width:150px;
+}
+
+table#calendar > tbody > tr > td 
+{
+	background-image: -webkit-gradient(linear,left bottom,left top,color-stop(0, #D1D1D1),color-stop(1, #7D7D7D));
+	text-shadow: rgba(0, 0, 0, 0.4) 0 1px 0;
+	color:#ffffff;
+	font-weight:bold;
+	height:30px;
+	text-align:center;
+	padding-right:15px;
+}
+
+table#calendar > tbody > tr > td > a
+{
+	color:#ffffff;
+	margin:0px;
+	padding:0px;
+	text-decoration:none;
+	height:30px;
+	-webkit-border-radius:5px;
+	vertical-align: middle;
+	text-transform: uppercase;
+	display:block;
+	white-space: nowrap;
+}
+
+table#calendar > tbody > tr > td > span > a
+{
+	text-shadow: rgba(0, 0, 0, 0.4) 0 1px 0;
+	color:#ffffff;
+	font-weight:bold;
+	text-decoration:none;
+	display:block;
+	white-space: nowrap;
+	text-align:center;
+	
+}
+
+table#calendar > tbody > tr > td > span > a:hover,
+table#calendar > tbody > tr > td > span > a:focus,
+table#calendar > tbody > tr > td > span > a:active
+{ 
+-moz-transition: color 1s ease; 
+-o-transition: color 1s ease; 
+-webkit-transition: color 1s ease; 
+transition: color 1s ease; 
+text-shadow: 1px 1px 3px #000; 
+color:#000;
+}
+
+table#calendar > tbody > tr > td > span > a.clsActive
+{
+	color:#ff0000;
+}
+
+
+
+/*MMMMMMMMMMMMMMMMMMMMM CALENDAR STYLES - END MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM*/
+/*MMMMMMMMMMMMMMMMMMMMM APPLICATION SPECIFIC CSS CLASSES - START MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM*/
+td
+{
+	font-size: 16px;
+	padding-left:20px;
+}
+
+table#CommonTableClass > tbody > tr > td
+{
+	margin:5px;
+	padding:10px;
+}
+
+.clstdA
+{
+	margin:5px;
+	padding:10px 0 10px 0;
+}
+
+
+a.clsLink
+{
+	width:420px;
+	display:block;
+	padding-top:15px;
+}
+
+.clsTitle
+{
+	font-size:18px;
+	color:#0E96C4;
+	text-transform:uppercase;
+}
+
+.clsBold
+{
+	font-weight:Bold;
+}
+.mCon_Bold
+ {
+ font-weight:bold;
+ }
+ .mCon_Italics
+ {
+ font-style:italic;
+ }
+ 
+ .mCon_Underline
+ {
+ text-decoration:underline
+ }
+ 
+
+/*MMMMMMMMMMMMMMMMMMMMM APPLICATION SPECIFIC CSS CLASSES - END MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM*/

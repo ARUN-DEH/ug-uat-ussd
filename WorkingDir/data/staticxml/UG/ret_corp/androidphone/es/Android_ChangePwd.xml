@@ -1,0 +1,9 @@
+<Android_ChangePwd>
+    	<pageName>DashboardPage</pageName>
+        <Header>Dash board</Header>
+	<Record>	
+		<Question>_es</Question>
+		<Answer>Please enter the login /transaction password and submit to change the password _es</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Android_ChangePwd>

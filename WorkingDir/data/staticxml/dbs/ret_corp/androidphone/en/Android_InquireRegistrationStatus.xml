@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Android_InquireRegistrationStatus</pageName>
+        <Header>Android_InquireRegistrationStatus</Header>
+	<Record>	
+		<Question>What is Android_InquireRegistrationStatus</Question>
+		<Answer>this is  Android_InquireRegistrationStatus page. </Answer>		
+	</Record>
+        <Footer>this is help page Android_InquireRegistrationStatus</Footer>
+</Help>

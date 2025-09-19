@@ -1,0 +1,45 @@
+<BillsMenuRq>
+	<!-- <BillPaymentRq>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Payment</Content>
+		<URL>BillPaymentRq</URL>
+		</BillPaymentRq> -->
+	<L1>
+		<Type>LineBreak</Type>
+	</L1>
+	<BillPresentmentRq>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Presentment</Content>
+		<Style>MainMenuStyle</Style>
+		<URL>BillPresentmentRq</URL>
+	</BillPresentmentRq>
+	<L2>
+		<Type>LineBreak</Type>
+	</L2>
+	<BillPaidRq>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Paid</Content>
+		<Style>MainMenuStyle</Style>
+		<URL>BillPaidRq</URL>
+	</BillPaidRq>
+	<L3>
+		<Type>LineBreak</Type>
+	</L3>
+	<BillViewRejectedRq>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Rejected</Content>
+		<Style>MainMenuStyle</Style>
+		<URL>BillViewRejectedRq</URL>
+	</BillViewRejectedRq>
+	<L4>
+		<Type>LineBreak</Type>
+	</L4>
+	<BackRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Back</BtnValue>
+		<Style>CancelButton</Style>
+	</BackRq>
+	<SessKey>%SESSKEY%</SessKey>
+</BillsMenuRq>
+

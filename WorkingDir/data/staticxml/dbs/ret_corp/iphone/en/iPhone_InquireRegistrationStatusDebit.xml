@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>iPhone_InquireRegistrationStatusDebit</pageName>
+        <Header>iPhone_InquireRegistrationStatusDebit</Header>
+	<Record>	
+		<Question>What is iPhone_InquireRegistrationStatusDebit</Question>
+		<Answer>iPhone_InquireRegistrationStatusDebit</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

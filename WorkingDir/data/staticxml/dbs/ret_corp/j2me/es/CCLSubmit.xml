@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Change Credit card limit</pageName>
+        <Header>Change Credit card limit</Header>
+	<Record>	
+		<Question>What is Change Credit card limit_es</Question>
+		<Answer>Change Credit card limit_es</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

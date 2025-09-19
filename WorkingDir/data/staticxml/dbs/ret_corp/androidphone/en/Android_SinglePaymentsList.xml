@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Android_SinglePaymentsList</pageName>
+        <Header>View Payment Details</Header>
+	<Record>	
+		<Question>What is Single Payments List</Question>
+		<Answer>Returns lsit of single payements</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

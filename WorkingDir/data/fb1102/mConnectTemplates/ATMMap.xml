@@ -1,0 +1,97 @@
+<ATMMap>
+	<HeaderDisplay>
+		<Type>Display</Type>
+		<Content>%SEARCH_FOR% Locator</Content>
+		<Style>headerText</Style>
+	</HeaderDisplay>
+<List>
+				
+			   <Help>
+      <Type>Button</Type>
+      <Value>%HELP%</Value>
+      <BtnValue>%HELP%</BtnValue>
+      <Style>%btnhelp%</Style>
+      <ScaleFactor>.2</ScaleFactor>
+      <ValidationEnabled>False</ValidationEnabled>
+      <DisplayType>Submit</DisplayType>
+    </Help>
+</List>
+	<NewLine>
+		<Type>LineBreak</Type>
+	</NewLine>
+
+	<ATMS>
+		<AtmAddressDisp>
+			<Type>Display</Type>
+			<Content>%ADDRESS%</Content>
+		</AtmAddressDisp>
+		
+		<NewLine>
+		<Type>LineBreak</Type> 
+</NewLine>
+	</ATMS>
+
+	<MapImage>
+		<Type>Image</Type>
+		<ImgSrc>%URL%</ImgSrc>
+		<AltText>Investec</AltText>
+	</MapImage>
+
+	<Map>
+		<Type>MapViewerHelper</Type>
+		<ZoomIn>
+			<Path>http://imagepath</Path>
+			<URL>ATMMap&amp;PARAMS=%ZOOMIN_PARAMS%</URL>
+		</ZoomIn>
+		<ZoomOut>
+			<Path>http://imagepath</Path>
+			<URL>ATMMap&amp;PARAMS=%ZOOMOUT_PARAMS%</URL>
+		</ZoomOut>
+		<West>
+			<Path>Cancel.png</Path>
+			<URL>ATMMap&amp;PARAMS=%LEFT_PARAMS%</URL>
+		</West>
+		<North>
+			<Path>Cancel.png</Path>
+			<URL>ATMMap&amp;PARAMS=%UP_PARAMS%</URL>
+		</North>
+		<South>
+			<Path>Cancel.png</Path>
+			<URL>ATMMap&amp;PARAMS=%DOWN_PARAMS%</URL>
+		</South>
+		<East>
+			<Path>Cancel.png</Path>
+			<URL>ATMMap&amp;PARAMS=%RIGHT_PARAMS%</URL>
+		</East>
+	</Map>
+
+	<ExitRq>
+		<Type>Button</Type>
+		<DisplayType>Button</DisplayType>
+		<BtnValue>Exit</BtnValue>
+		<Value>Exit</Value>
+		<OnClick>Menu</OnClick>
+	</ExitRq>
+
+	<__BACK__>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Back</BtnValue>
+		<Value>Back</Value>
+	</__BACK__>
+	
+	<HomeBtn>
+		<Type>Button</Type>
+		<DisplayType>Button</DisplayType>
+		<BtnValue>Home</BtnValue>
+		<Value>Home</Value>
+		<OnClick>Menu</OnClick>
+	</HomeBtn>
+
+	<SessKey>%SESSKEY%</SessKey>
+
+    <helpPage>
+      <Type>HiddenDisplay</Type>
+      <Content>ATMMap</Content>
+     </helpPage>
+</ATMMap>

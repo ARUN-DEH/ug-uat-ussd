@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XService>
+ <response>
+	 <header>
+			 <ERRORS>
+				 <ERROR>
+					<ERROR_CODE>0000</ERROR_CODE>
+					<ERROR_DESC>SUCCESS</ERROR_DESC>
+					<ERROR_TYPE>SU</ERROR_TYPE>
+				</ERROR>
+			</ERRORS>
+		</header>
+		 <body>
+			<OpAccountDetailsSFG.ACCOUNT_ID>SBB3</OpAccountDetailsSFG.ACCOUNT_ID>
+			<OpAccountDetailsSFG.CRN_CODE>USD</OpAccountDetailsSFG.CRN_CODE>
+			<OpAccountDetailsSFG.LEDGER_BAL>Dear Customer, Total Available Balance for  your account number xxxxx123 is USD|1056665.5</OpAccountDetailsSFG.LEDGER_BAL>
+			<OpAccountDetailsSFG.AVAILABLE_BAL>USD|1056335.5</OpAccountDetailsSFG.AVAILABLE_BAL>
+			<OpAccountDetailsSFG.FLOAT_BAL>USD|0.0</OpAccountDetailsSFG.FLOAT_BAL>
+			<OpAccountDetailsSFG.EFFECTIVE_BAL>USD|1056335.5</OpAccountDetailsSFG.EFFECTIVE_BAL>
+			<OpAccountDetailsSFG.LIEN_BAL>USD|330.0</OpAccountDetailsSFG.LIEN_BAL>
+			<OpAccountDetailsSFG.UNCLEAR_BAL>USD|0.0</OpAccountDetailsSFG.UNCLEAR_BAL>
+			<OpAccountDetailsSFG.OTHER_BAL>USD|0.0</OpAccountDetailsSFG.OTHER_BAL>
+			<OpAccountDetailsSFG.MAIN_ACCOUNT_TYPE />
+		</body>
+		</response>
+</XService>

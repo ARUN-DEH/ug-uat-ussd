@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>TxnAuthModeDisplayADHOCBENF</pageName>
+        <Header>TXN adhoc</Header>
+	<Record>	
+		<Question>What is dashboard</Question>
+		<Answer>dashboard</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

@@ -1,0 +1,151 @@
+<MiniAccountTypeSelectRq>
+	<Header>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<WelcomeNote>
+					<Type>Display</Type>
+					<Content>%CURRENT_PROFILE_LABEL%</Content>
+					<Style>userNameStyle</Style>
+				</WelcomeNote>
+			</List>
+
+			<List>
+				<Space1>
+					<Type>Space</Type>
+					<Value>&amp;#32;</Value>
+				</Space1>
+			</List>
+
+			<List>
+				<CurrentProfileDisp>
+					%USER_ALIAS_NAME%
+				</CurrentProfileDisp>
+			</List>
+		</ComboList>
+	</Header>
+<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<Value>%BACK%</Value>
+					<BtnValue>%BACK%</BtnValue>
+					<Style>%btnBack%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<ValidationEnabled>False</ValidationEnabled>
+					<DisplayType>Submit</DisplayType>
+				</__BACK__>
+			</List>
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>%ModuleName%</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<Value>%LOGOUT%</Value>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnLogOut%</Style>
+					<ValidationEnabled>False</ValidationEnabled>
+					<DisplayType>Submit</DisplayType>
+				</LogOut>
+			</List>
+			<List>
+				
+			   <Help>
+      <Type>Button</Type>
+      <Value>%HELP%</Value>
+      <BtnValue>%HELP%</BtnValue>
+      <Style>%btnhelp%</Style>
+      <ScaleFactor>.2</ScaleFactor>
+      <ValidationEnabled>False</ValidationEnabled>
+      <DisplayType>Submit</DisplayType>
+    </Help>
+</List>
+
+			<List>
+				<__HOME__>
+					<Type>Button</Type>
+					<Value>%HOME%</Value>
+					<BtnValue>%HOME%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnHome%</Style>
+					<ValidationEnabled>False</ValidationEnabled>
+					<DisplayType>Submit</DisplayType>
+				</__HOME__>
+			</List>
+			<List>%FAVORITES%</List>
+		</ComboList>
+	</Combo1>
+	<line8>
+		<Type>LineBreak</Type>
+	</line8>
+	
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+	<!--added  for ticket 685998-->
+	<Combo4>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+				<Text>
+					<Type>Display</Type>
+					<Content>Select A/c. Type:</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+				</Text>
+			</List>
+			<List>
+				<MAIN_ACCOUNT_TYPE>
+					<Type>Options</Type>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+					<InputFieldStyle>dropdown_large</InputFieldStyle>
+					<Options>%ACCOUNT_TYPE%</Options>
+				</MAIN_ACCOUNT_TYPE>
+			</List>
+		</ComboList>
+	</Combo4>
+
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+	<Submit>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<Value>Proceed</Value>
+		<BtnValue>Proceed</BtnValue>
+		<Style>selectButton</Style>
+	</Submit>
+
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+	<SessKey>%SESSKEY%</SessKey>
+	
+	<PageRequestType>
+		<Type>HiddenDisplay</Type>
+		<Content>%PAGENAME%</Content>
+	</PageRequestType>
+
+
+
+    <helpPage>
+      <Type>HiddenDisplay</Type>
+      <Content>MiniAccountType</Content>
+     </helpPage>
+</MiniAccountTypeSelectRq>

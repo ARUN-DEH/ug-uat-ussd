@@ -1,0 +1,272 @@
+
+<RejectedBillsRq>
+
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+
+	<Rejectbills1>
+
+		<Type>Display</Type>
+
+		<Content>List Of Rejected Bills</Content>
+
+	</Rejectbills1>
+
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+
+	<Header>
+
+		<Type>Display</Type>
+
+		<Content>
+
+			*************************************
+
+		</Content>
+
+	</Header>
+
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+
+
+	<reject>
+		<RejectedList>
+			<CARDNUMBER>
+
+				<Type>Combo</Type>
+
+				<ComboList>
+
+					<Style>Combo</Style>
+
+					<List>
+
+						<CARDNUMBER_VALUE>
+
+							<Type>Display</Type>
+
+							<Content>Reference Id :</Content>
+
+						</CARDNUMBER_VALUE>
+
+					</List>
+
+					<List>
+
+						<CARDNUMBER_VALUE>
+
+							<Type>Display</Type>
+
+							<Content>%batchId%</Content>
+
+						</CARDNUMBER_VALUE>
+
+					</List>
+
+				</ComboList>
+
+			</CARDNUMBER>
+
+
+
+			<ACCOUNTNAME>
+
+				<Type>Combo</Type>
+
+				<ComboList>
+
+					<Style>Combo</Style>
+
+					<List>
+
+						<ACCOUNTNAME_VALUE>
+
+							<Type>Display</Type>
+
+							<Content>Rejected Date :</Content>
+
+						</ACCOUNTNAME_VALUE>
+					</List>
+
+					<List>
+						<ACCOUNTNAME_VALUE>
+
+							<Type>Display</Type>
+
+							<Content>%rejecteDate%</Content>
+
+						</ACCOUNTNAME_VALUE>
+
+					</List>
+
+				</ComboList>
+
+			</ACCOUNTNAME>
+
+
+
+			<STATUS>
+
+				<Type>Combo</Type>
+
+				<ComboList>
+
+					<Style>Combo</Style>
+
+					<List>
+
+						<STATUS_VALUE>
+
+							<Type>Display</Type>
+
+							<Content>Bill Amount :</Content>
+
+						</STATUS_VALUE>
+					</List>
+
+					<List>
+						<STATUS_VALUE>
+
+							<Type>Display</Type>
+
+							<Content>%billAmount%</Content>
+
+						</STATUS_VALUE>
+
+					</List>
+
+				</ComboList>
+
+			</STATUS>
+
+
+
+			<CARDTYPE>
+
+				<Type>Combo</Type>
+
+				<ComboList>
+
+					<Style>Combo</Style>
+
+					<List>
+
+						<CARDTYPE_VALUE>
+
+							<Type>Display</Type>
+
+							<Content>Payee Name :</Content>
+
+						</CARDTYPE_VALUE>
+					</List>
+
+					<List>
+						<CARDTYPE_VALUE>
+
+							<Type>Display</Type>
+
+							<Content>%payeeName%</Content>
+
+						</CARDTYPE_VALUE>
+
+					</List>
+
+				</ComboList>
+
+			</CARDTYPE>
+
+
+
+
+			<AVLCRLIMIT>
+
+				<Type>Combo</Type>
+
+				<ComboList>
+
+					<Style>Combo</Style>
+
+					<List>
+
+						<AVLCRLIMIT_VALUE>
+
+							<Type>Display</Type>
+
+							<Content>Payment Remarks :</Content>
+
+
+						</AVLCRLIMIT_VALUE>
+					</List>
+
+					<List>
+						<AVLCRLIMIT_VALUE>
+
+							<Type>Display</Type>
+
+							<Content>%paymentRemarks%</Content>
+
+						</AVLCRLIMIT_VALUE>
+
+					</List>
+
+				</ComboList>
+
+			</AVLCRLIMIT>
+
+			<LineBreak>
+				<Type>LineBreak</Type>
+			</LineBreak>
+
+			<Header>
+
+				<Type>Display</Type>
+
+				<Content>
+
+					*************************************
+
+				</Content>
+
+			</Header>
+
+			<LineBreak>
+				<Type>LineBreak</Type>
+			</LineBreak>
+		</RejectedList>
+	</reject>
+
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+
+	<BackRq>
+
+		<Type>Button</Type>
+
+		<DisplayType>Submit</DisplayType>
+
+		<ValidationEnabled>False</ValidationEnabled>
+
+		<BtnValue>Back</BtnValue>
+
+		<Style>CancelButton</Style>
+
+	</BackRq>
+
+	<SessKey>%SESSKEY%</SessKey>
+
+
+
+</RejectedBillsRq>
+
+
+
+
+
+
+

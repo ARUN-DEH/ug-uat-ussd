@@ -1,0 +1,9 @@
+<Help>
+	<pageName>SelfEnrollmentOnlineDetails</pageName>
+	<Header>Customer Self Enrollment Details</Header>
+	<Record>
+		<Question>What is Customer Self Enrollment Details?</Question>
+		<Answer>The screen where user can enter his details for self-enrollment process!</Answer>
+	</Record>
+	<Footer>This is help page</Footer>
+</Help>

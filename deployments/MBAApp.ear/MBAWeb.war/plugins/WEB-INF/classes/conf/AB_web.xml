@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<web-app id="WebApp_9" version="2.4" xmlns="http://java.sun.com/xml/ns/j2ee" 
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+	xsi:schemaLocation="http://java.sun.com/xml/ns/j2ee http://java.sun.com/xml/ns/j2ee/web-app_2_4.xsd">
+  <display-name>Welcome to Tomcat</display-name>
+  <description>
+     Welcome to Tomcat
+  </description>
+<distributable /> 
+ <resource-ref>
+   	<description>SQL Server 2005 Datasource example</description>
+   	<res-ref-name>jdbc/mconnectDB</res-ref-name>
+   	<res-type>javax.sql.DataSource</res-type>
+   	<res-auth>Container</res-auth>
+    </resource-ref>
+<resource-ref>
+  <res-ref-name>wm/WorkManager</res-ref-name> 
+  <res-type>commonj.work.WorkManager</res-type> 
+  <res-auth>Container</res-auth> 
+  <res-sharing-scope>Shareable</res-sharing-scope> 
+  </resource-ref>
+
+  <context-param>
+  	<param-name>PARAMETER_ENCODING</param-name>
+  	<param-value>UTF-8</param-value>
+  </context-param>
+  
+
+<!-- JSPC servlet mappings start -->
+
+	<servlet>
+        <servlet-name>mconnect</servlet-name>
+        <servlet-class>com.infosys.mconnect.core.Controller</servlet-class>
+        <load-on-startup>1</load-on-startup>
+    </servlet>
+    
+   
+    <servlet-mapping>
+        <servlet-name>mconnect</servlet-name>
+        <url-pattern>/FMB</url-pattern>
+    </servlet-mapping>
+	
+	 <!--Servlet mapping for UME-->
+     <servlet>
+		<servlet-name>MbaController</servlet-name>
+		<servlet-class>com.infosys.mba.framework.controller.MbaServletController</servlet-class>
+		<load-on-startup>0</load-on-startup>
+	</servlet>
+	
+	<servlet-mapping>
+        <servlet-name>MbaController</servlet-name>
+        <url-pattern>/MbaServletController</url-pattern>
+    </servlet-mapping>
+     <servlet>
+        <servlet-name>UMEServlet</servlet-name>
+        <servlet-class>com.infosys.mconnect.ume.base.BaseFile</servlet-class>
+        <load-on-startup>1</load-on-startup>
+    </servlet>    
+   
+    <servlet-mapping>
+        <servlet-name>UMEServlet</servlet-name>
+        <url-pattern>/UMEServlet</url-pattern>
+    </servlet-mapping>
+    
+     <!--Servlet mapping for UMEVisualisation-->
+    <servlet>
+        <servlet-name>Visualize</servlet-name>
+        <servlet-class>com.infosys.mconnect.umevisualize.base.Visualize</servlet-class>
+         <load-on-startup>1</load-on-startup>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>Visualize</servlet-name>
+        <url-pattern>/UMEVisualize</url-pattern>
+    </servlet-mapping>
+    <servlet>
+    		<servlet-name>SMSServletController</servlet-name>
+    		<servlet-class>
+    			com.infosys.mba.framework.sms.SMSServletController
+    		</servlet-class>
+    		<load-on-startup>1</load-on-startup>
+     </servlet>
+     <servlet-mapping>
+		<servlet-name>SMSServletController</servlet-name>
+		<url-pattern>/SMSServletController </url-pattern>
+	</servlet-mapping>
+	<servlet>
+		<servlet-name>AuthenticationController</servlet-name>
+		<servlet-class>com.infosys.mba.framework.controller.AuthenticationController</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>AuthenticationController</servlet-name>
+		<url-pattern>/AuthenticationController</url-pattern>
+	</servlet-mapping>
+	<listener>
+		<description>sessionListener</description>
+		<listener-class>
+			com.infosys.mbanking.ota.OtaSessionListener
+		</listener-class>
+	</listener>
+
+<!-- JSPC servlet mappings end -->
+<!-- For USSD start-->
+
+<servlet>
+
+<description></description>
+
+<display-name>USSDServletController</display-name>
+
+<servlet-name>USSDServletController</servlet-name>
+
+<servlet-class>
+
+com.infosys.mba.framework.ussd.USSDServletController
+
+</servlet-class>
+
+</servlet>
+
+<servlet-mapping>
+
+<servlet-name>USSDServletController</servlet-name>
+
+<url-pattern>/USSDServletController</url-pattern>
+
+</servlet-mapping>
+
+
+<!-- For USSD end-->
+<jsp-config>
+<taglib>
+	<taglib-uri>AB_Response</taglib-uri>
+	<taglib-location>/WEB-INF/tld/AB_ResponseTag.tld</taglib-location>
+</taglib>
+<taglib>
+    <taglib-uri>/mba.tld</taglib-uri>
+    <taglib-location>/WEB-INF/tld/mba.tld</taglib-location>
+</taglib>
+<taglib>
+    <taglib-uri>AB_Fmt</taglib-uri>
+    <taglib-location>/WEB-INF/tld/AB_Fmt.tld</taglib-location>
+</taglib>
+</jsp-config>
+
+</web-app>

@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>AndroidTab_SetSecurityQuestions</pageName>
+        <Header>AndroidTab_SetSecurityQuestions</Header>
+	<Record>	
+		<Question>What is AndroidTab_SetSecurityQuestions</Question>
+		<Answer>AndroidTab_SetSecurityQuestions</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

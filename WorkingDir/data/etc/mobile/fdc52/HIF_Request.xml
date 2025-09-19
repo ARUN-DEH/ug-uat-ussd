@@ -1,0 +1,1333 @@
+<HIFConfig>
+	<implementationConfigList>
+		<implementationConfig>
+			<requestConfigList>
+				<!-- Agent Login Starts -->
+				<requestConfig requestName='AB_AgentLogin'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_AgentLogin"
+							sequenceNumber="0" />
+							<requestToMessageConfig messageName="AB_CustomerAuthorization_Load"
+							sequenceNumber="1" />
+							
+					</requestToMessageConfigList>
+				</requestConfig>
+				<!-- Agent Login ends -->
+				
+				<!-- Agent Logout starts -->
+				<requestConfig requestName='AB_Logout'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_Logout"
+							sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<!-- Agent Logout ends -->
+				
+				<!-- Customer Registration Starts -->
+				<requestConfig requestName='AB_CustomerRegistration_Auth'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.AB_CustomerAuthorizationResolverImpl</messageResolverClassName>
+						
+					<requestToMessageConfigList>
+					<requestToMessageConfig messageName="AB_Voucher_Cust_Search"
+							sequenceNumber="0" />
+					<requestToMessageConfig messageName="AB_CustomerStatus"
+							sequenceNumber="1" />
+						<requestToMessageConfig messageName="AB_CustomerRegistration_FetchTnC"
+							sequenceNumber="2" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<requestConfig requestName='AB_CustomerRegistration_TnC'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.AB_OtpAuthenticationImpl</messageResolverClassName>
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_CustomerRegistration_Cnfm"
+							sequenceNumber="0" />
+							<requestToMessageConfig messageName="AB_Logout"
+							sequenceNumber="1" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<requestConfig requestName='AB_CustomerRegistration_TnC_Decline'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_CustomerRegistration_Cnfm_Decline"
+							sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<!-- Customer Registration Ends -->
+				
+				<!-- Customer Authorization Starts -->
+				<requestConfig requestName='AB_CustomerAuthorization_Load'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_CustomerAuthorization_Load"
+							sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<!-- Customer Authorization Ends -->
+				
+				<!-- Accounts starts -->
+				<!-- Balance Enquiry Starts -->
+				<requestConfig requestName='AB_AccountsBalanceEnquiry_Auth'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.AB_CustomerAuthorizationResolverImpl</messageResolverClassName>
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_CustomerAuthorization"
+							sequenceNumber="0" />
+						<requestToMessageConfig messageName="AB_FetchAccountList"
+							sequenceNumber="1" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<requestConfig requestName='AB_AccountsBalanceEnquiry_CnfmRq'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+				<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.AB_OtpAuthenticationImpl</messageResolverClassName>	
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_AccountsBalanceEnquiry_Cnfm"
+							sequenceNumber="0" />
+							<requestToMessageConfig messageName="AB_Logout"
+							sequenceNumber="1" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<!-- Balance Enquiry Ends -->
+				<!-- Mini Statement Starts -->
+				<requestConfig requestName='AB_AccountsMiniStatement_Auth'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.AB_CustomerAuthorizationResolverImpl</messageResolverClassName>
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_CustomerAuthorization"
+							sequenceNumber="0" />
+						<requestToMessageConfig messageName="AB_FetchAccountList"
+							sequenceNumber="1" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<requestConfig requestName='AB_AccountsMiniStatement_CnfmRq'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.AB_OtpAuthenticationImpl</messageResolverClassName>
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_AccountsMiniStatement_Cnfm"
+							sequenceNumber="0" />
+							<requestToMessageConfig messageName="AB_Logout"
+							sequenceNumber="1" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<!-- Mini Statement ends -->
+				<!-- 30 Days Statement Starts -->
+				<requestConfig requestName='AB_Accounts30DayStatement_Auth'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.AB_CustomerAuthorizationResolverImpl</messageResolverClassName>
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_CustomerAuthorization"
+							sequenceNumber="0" />
+						<requestToMessageConfig messageName="AB_FetchAccountList"
+							sequenceNumber="1" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<requestConfig requestName='AB_Accounts30DayStatement_CnfmRq'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.AB_OtpAuthenticationImpl</messageResolverClassName>
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_Accounts30DayStatement_Cnfm"
+							sequenceNumber="0" />
+							<requestToMessageConfig messageName="AB_Logout"
+							sequenceNumber="1" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<!-- 30 Days Statement ends -->
+				<!-- Accounts ends -->
+				
+				<!-- Cash deposit starts -->
+				<requestConfig requestName='AB_CashDepositCompletionXML'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_CashDepositCompletionXML"
+							sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<!-- Cash deposit ends -->
+		
+				<!-- Cash withdrawal starts -->
+				<requestConfig requestName='AB_CashWithdrawal'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_CustomerAuthorization_Load"
+							sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<requestConfig requestName='AB_CashWithdrawal_Auth'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.AB_CustomerAuthorizationResolverImpl</messageResolverClassName>					
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_CustomerAuthorization"
+							sequenceNumber="0" />
+						<requestToMessageConfig messageName="AB_FetchAccountList"
+							sequenceNumber="1" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<requestConfig requestName='AB_CashwithdrawalCompletionXML'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.AB_OtpAuthenticationImpl</messageResolverClassName>
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_CashwithdrawalCompletionXML"
+							sequenceNumber="0" />
+							<requestToMessageConfig messageName="AB_Logout"
+							sequenceNumber="1" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<!-- Cash withdrawal ends -->
+			
+				<!--Transfers starts-->
+				<!-- Self Fund transfer Starts -->
+				<requestConfig requestName='AB_SelfFundTransfer_Auth'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.AB_CustomerAuthorizationResolverImpl</messageResolverClassName>
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_CustomerAuthorization"
+							sequenceNumber="0" />
+						<requestToMessageConfig messageName="AB_FetchAccountList"
+							sequenceNumber="1" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<requestConfig requestName='AB_AccountCheck'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_AgentAccountInformation_Fetch"
+							sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				
+				<requestConfig requestName='AB_SelfFundTransfer_Cnfm'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.AB_OtpAuthenticationImpl</messageResolverClassName>
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_SelfFundTransfer_Cnfm"
+							sequenceNumber="0" />
+							<requestToMessageConfig messageName="AB_Logout"
+							sequenceNumber="1" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<!-- Self Fund transfer Ends -->
+				<!-- Inter account transfer starts -->
+				<requestConfig requestName='AB_InterAccountTransfer_Auth'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.AB_CustomerAuthorizationResolverImpl</messageResolverClassName>
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_CustomerAuthorization"
+							sequenceNumber="0" />
+						<requestToMessageConfig messageName="AB_FetchAccountList"
+							sequenceNumber="1" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<requestConfig requestName='AB_InterAccountTransfer_Cnfm'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.AB_OtpAuthenticationImpl</messageResolverClassName>
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_InterAccountTransfer_Cnfm"
+							sequenceNumber="0" />
+							<requestToMessageConfig messageName="AB_Logout"
+							sequenceNumber="1" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<!-- Inter account transfer Ends -->
+				<!-- Inter bank transfer starts -->
+				<requestConfig requestName='AB_InterBankTransfer_Auth'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.AB_CustomerAuthorizationResolverImpl</messageResolverClassName>
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_CustomerAuthorization"
+							sequenceNumber="0" />
+						<requestToMessageConfig messageName="AB_FetchAccountList"
+							sequenceNumber="1" />
+						<requestToMessageConfig messageName="AB_FetchBanksList"
+							sequenceNumber="2" />
+					
+					</requestToMessageConfigList>
+				</requestConfig>
+				<requestConfig requestName='AB_ListBranches'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_FetchBranchesList"
+							sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<requestConfig requestName='AB_InterBankTransfer_Cnfm'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.AB_OtpAuthenticationImpl</messageResolverClassName>
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_InterBankTransfer_Cnfm"
+							sequenceNumber="0" />
+							<requestToMessageConfig messageName="AB_Logout"
+							sequenceNumber="1" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<!-- Inter bank transfer Ends -->
+				<!-- Transfers ends -->
+
+				<!-- Bluecash/vouchers starts -->
+				<!-- cash to voucher starts -->
+				<requestConfig requestName='AB_BlueCash_CashToVoucher'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_FetchCOCDList_IdType"
+							sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<requestConfig requestName='AB_BlueCash_CashToVoucher_Txn'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_BlueCash_Validate_FetchCharges"
+							sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<requestConfig requestName='AB_BlueCash_CashToVoucher_Cnfm'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_BlueCash_CashToVoucher_Cnfm"
+							sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<!-- cash to voucher endss -->
+				<!-- account to voucher starts -->
+				<requestConfig requestName='AB_BlueCash_AccountToVoucher_Auth'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+				   <messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.AB_CustomerAuthorizationResolverImpl</messageResolverClassName>
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_CustomerAuthorization"
+							sequenceNumber="0" />
+						<requestToMessageConfig messageName="AB_FetchAccountList"
+							sequenceNumber="1" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<requestConfig requestName='AB_BlueCash_AccountToVoucher_Txn'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_FetchAccountList"
+							sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<requestConfig requestName='AB_BlueCash_AccountToVoucher_Cnfm'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.AB_OtpAuthenticationImpl</messageResolverClassName>
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_BlueCash_AccountToVoucher_Cnfm"
+							sequenceNumber="0" />
+							<requestToMessageConfig messageName="AB_Logout"
+							sequenceNumber="1" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<!-- account to voucher ends -->
+				<!-- voucher to cash starts -->
+				<requestConfig requestName='AB_BlueCash_VoucherToCash_Txn'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_FetchCOCDList_IdType"
+							sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<requestConfig requestName='AB_VoucherAmountXML'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+		<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.AB_VoucherCodeAuthenticationImpl</messageResolverClassName>					
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_VoucherAmountXML"
+							sequenceNumber="0" />
+					<requestToMessageConfig messageName="AB_Logout"
+							sequenceNumber="1" />		
+					</requestToMessageConfigList>
+				</requestConfig>
+				<requestConfig requestName='AB_Cust_Search'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+		<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.AB_VoucherCodeAuthenticationImpl</messageResolverClassName>					
+					<requestToMessageConfigList>
+					 <requestToMessageConfig messageName="AB_Voucher_Cust_Search"
+							sequenceNumber="0" />	
+						<requestToMessageConfig messageName="AB_VoucherAmountXML"
+							sequenceNumber="1" />	
+					<requestToMessageConfig messageName="AB_Logout"
+							sequenceNumber="2" />		
+					</requestToMessageConfigList>
+				</requestConfig>
+				
+					<requestConfig requestName='Cust_Search'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+		<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.AB_VoucherCodeAuthenticationImpl</messageResolverClassName>					
+					<requestToMessageConfigList>
+					 <requestToMessageConfig messageName="AB_Voucher_Cust_Search"
+							sequenceNumber="0" />			
+								 <requestToMessageConfig messageName="AB_Logout"
+							sequenceNumber="1" />		
+					</requestToMessageConfigList>
+				</requestConfig>
+				
+				
+				
+				
+				
+				
+					
+				<requestConfig requestName='AB_BlueCash_VoucherToCash_Cnfm'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+			<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.AB_VoucherPinAuthenticationImpl</messageResolverClassName>		
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_BlueCash_VoucherToCash_Cnfm"
+							sequenceNumber="0" />
+						<requestToMessageConfig messageName="AB_Logout"
+							sequenceNumber="1" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<!-- voucher to cash ends -->
+				<!-- voucher to account starts -->
+				<requestConfig requestName='AB_BlueCash_VoucherToAccount_Txn'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_FetchCOCDList_IdType"
+							sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<requestConfig requestName='AB_BlueCash_VoucherToAccount_Cnfm'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.AB_VoucherPinAuthenticationImpl</messageResolverClassName>	
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_BlueCash_VoucherToAccount_Cnfm"
+							sequenceNumber="0" />
+						<requestToMessageConfig messageName="AB_Logout"
+							sequenceNumber="1" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<!-- voucher to account ends -->
+				<!-- Bluecash/vouchers ends -->
+				
+				<!-- PayBiller starts -->
+				<!-- Account to account starts -->
+				<requestConfig requestName='AB_PayBillerAcc2Acc_Auth'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.AB_CustomerAuthorizationResolverImpl</messageResolverClassName>
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_CustomerAuthorization"
+							sequenceNumber="0" />
+						<requestToMessageConfig messageName="AB_FetchAccountList"
+							sequenceNumber="1" />
+						<requestToMessageConfig messageName="AB_FetchBillers"
+							sequenceNumber="2" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<requestConfig requestName='AB_PayBillerAcc2Acc_Cnfm'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.AB_OtpAuthenticationImpl</messageResolverClassName>
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_PayBillerAcc2Acc_Cnfm"
+							sequenceNumber="0" />
+							<requestToMessageConfig messageName="AB_Logout"
+							sequenceNumber="1" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<!-- Account to account ends -->
+				<!-- Cash to account starts -->
+				<requestConfig requestName='AB_PayBillerCash2Acc'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_FetchBillers"
+							sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<requestConfig requestName='AB_PayBillerCash2Acc_Cnfm'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_PayBillerCash2Acc_Cnfm"
+							sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<!-- Cash to account ends -->
+				<!-- PayBiller ends -->
+				
+				<!-- Airtime TopUp -->
+				<!-- Account to mobile direct starts -->
+				<requestConfig requestName='AB_AirtimeAcc2MobDirect_Auth'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.AB_CustomerAuthorizationResolverImpl</messageResolverClassName>
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_CustomerAuthorization"
+							sequenceNumber="0" />
+						<requestToMessageConfig messageName="AB_FetchAccountList"
+							sequenceNumber="1" />
+						<requestToMessageConfig messageName="AB_FetchCOCDList_MNOs"
+							sequenceNumber="2" />
+						<requestToMessageConfig messageName="AB_FetchCOCDList_AIRTIMEVALUES"
+							sequenceNumber="3" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<requestConfig requestName='AB_AirtimeAcc2MobDirect_Cnfm'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.AB_OtpAuthenticationImpl</messageResolverClassName>
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_AirtimeAcc2MobDirect_Cnfm"
+							sequenceNumber="0" />
+							<requestToMessageConfig messageName="AB_Logout"
+							sequenceNumber="1" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<!-- Account to mobile direct ends -->
+				<!-- Cash to mobile direct starts -->
+				<requestConfig requestName='AB_AirtimeCash2MobDirect'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_FetchCOCDList_MNOs"
+							sequenceNumber="0" />
+						<requestToMessageConfig messageName="AB_FetchCOCDList_AIRTIMEVALUES"
+							sequenceNumber="1" />							
+					</requestToMessageConfigList>
+				</requestConfig>
+				<requestConfig requestName='AB_AirtimeCash2MobDirect_Cnfm'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_AirtimeCash2MobDirect_Cnfm"
+							sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<!-- Cash to mobile direct ends -->
+				<!-- Account to mobile direct voucher starts -->
+				<requestConfig requestName='AB_AirtimeAcc2MobVoucher_Auth'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.AB_CustomerAuthorizationResolverImpl</messageResolverClassName>
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_CustomerAuthorization"
+							sequenceNumber="0" />
+						<requestToMessageConfig messageName="AB_FetchAccountList"
+							sequenceNumber="1" />
+						<requestToMessageConfig messageName="AB_FetchCOCDList_MNOs"
+							sequenceNumber="2" />
+						<requestToMessageConfig messageName="AB_FetchCOCDList_AIRTIMEVALUES"
+							sequenceNumber="3" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<requestConfig requestName='AB_AirtimeAcc2MobVoucher_Cnfm'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_AirtimeAcc2MobVoucher_Cnfm"
+							sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<!-- Account to mobile direct voucher ends -->
+				<!-- Cash to mobile direct voucher ends -->
+				<requestConfig requestName='AB_AirtimeCash2MobVoucher'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_FetchCOCDList_MNOs"
+							sequenceNumber="0" />
+						<requestToMessageConfig messageName="AB_FetchCOCDList_AIRTIMEVALUES"
+							sequenceNumber="1" />	
+					</requestToMessageConfigList>
+				</requestConfig>
+				<requestConfig requestName='AB_AirtimeCash2MobVoucher_Cnfm'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_AirtimeCash2MobVoucher_Cnfm"
+							sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<!-- Cash to mobile direct voucher ends -->
+				<!--Airtime ends -->
+
+				<!-- Remote initiation starts -->
+				<!-- Initiate Loan Lead Starts -->
+				<requestConfig requestName='AB_LoanLead_Cnfm'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_LoanLead_Cnfm"
+							sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<requestConfig requestName='AB_LoanLead_Auth'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_FetchCOCDList_IdType"
+							sequenceNumber="0" />
+						<requestToMessageConfig messageName="AB_FetchCOCDList_Loan"
+							sequenceNumber="1" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<!-- Initiate Loan Lead Ends -->
+				<!-- Remote initiation ends -->
+				
+				<!-- user management starts -->
+				<!-- Register starts -->
+				<requestConfig requestName='AB_UserMgmtRegister'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.ErrorHandlingResolverImpl</messageResolverClassName>
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_RoleList" 
+					        sequenceNumber="0" />
+						<requestToMessageConfig messageName="AB_FetchCOCDList_IDPR"
+							sequenceNumber="1" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<requestConfig requestName='AB_UserMgmtRegister_BasicInfo'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_AllowedTransactions"
+							sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<requestConfig requestName='AB_UserMgmtRegister_AllowedTrans'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_AgentDevices"
+							sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<requestConfig requestName='AB_UserMgmtRegister_Cnfm'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_UserMgmtRegister_Cnfm"
+							sequenceNumber="0" />
+							<requestToMessageConfig messageName="AB_FetchCOCDList_IDPR"
+							sequenceNumber="1" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<!-- Register ends -->
+				<!--  view user starts-->
+				<requestConfig requestName='AB_UsersList'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_UsersList"
+							sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<requestConfig requestName='AB_UserMgmtViewUser_Srch'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_UserManagement"
+							sequenceNumber="0" />
+							<requestToMessageConfig messageName="AB_FetchCOCDList_IDPR"
+							sequenceNumber="1" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<requestConfig requestName='AB_UserMgmtView_AllowedTrans'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_AgentDevices"
+							sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<!-- View user ends -->			
+				<!-- modify starts -->
+				<requestConfig requestName='AB_UserManagement_Modify'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_UsersList"
+							sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<requestConfig requestName='AB_UserMgmtModify_SearchResult'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.ErrorHandlingResolverImpl</messageResolverClassName>
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_RoleList" 
+					        sequenceNumber="0" />
+						<requestToMessageConfig messageName="AB_FetchCOCDList_IDPR"
+							sequenceNumber="1" />
+						<requestToMessageConfig messageName="AB_UserManagement"
+							sequenceNumber="2" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<requestConfig requestName='AB_UserMgmtModify_BasicInfo'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_AllowedTransactions"
+							sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<requestConfig requestName='AB_UserMgmtModify_AllowedTrans'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_AgentDevices"
+							sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<requestConfig requestName='AB_UserMgmtModify_Cnfm'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_UserMgmtModify_Cnfm"
+							sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<!--modify ends -->
+				<!-- Suspend starts --> 
+				<requestConfig requestName='AB_Suspend_Name'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_UserManagement"
+							sequenceNumber="0" />
+                                          <requestToMessageConfig messageName="AB_FetchCOCDList_IDPR"
+							sequenceNumber="1" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<requestConfig requestName='AB_SuspendReasonsList'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_ReasonsList"
+							sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<requestConfig requestName='AB_UserMgmt_SuspendCmplXML'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_UserMgmt_SuspendCmplXML"
+							sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<!-- Suspend ends -->
+				<!-- Unlock starts -->
+				<requestConfig requestName='AB_UserManagement_Unlock'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_UsersList"
+							sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<requestConfig requestName='AB_UnLock_Name'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_UserManagement"
+							sequenceNumber="0" />
+							<requestToMessageConfig messageName="AB_FetchCOCDList_IDPR"
+							sequenceNumber="1" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<requestConfig requestName='AB_UnlockReasonsList'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_ReasonsList"
+							sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<requestConfig requestName='AB_UserMgmt_UnlockCmplXML'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_UserMgmt_UnlockCmplXML"
+							sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<!-- Unlock ends -->
+				<!-- Unsuspend starts -->
+				<requestConfig requestName='AB_Status'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_StatusListLoad"
+							sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<requestConfig requestName='AB_Suspend'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_StatusListSuspendLoad"
+							sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<requestConfig requestName='AB_UnSuspend'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_UsersList"
+							sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<requestConfig requestName='AB_UnSuspend_Name'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_UserManagement"
+							sequenceNumber="0" />
+							<requestToMessageConfig messageName="AB_FetchCOCDList_IDPR"
+							sequenceNumber="1" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<requestConfig requestName='AB_UnsuspendReasonsList'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_ReasonsList"
+							sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<requestConfig requestName='AB_UserMgmt_UnsuspendCmplXML'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_UserMgmt_UnsuspendCmplXML"
+							sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<!-- Unsuspend ends -->
+				<!-- Deregister starts -->
+				<requestConfig requestName='AB_Deregister_Name'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_UserManagement"
+							sequenceNumber="0" />
+							<requestToMessageConfig messageName="AB_FetchCOCDList_IDPR"
+							sequenceNumber="1" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<requestConfig requestName='AB_DeregisterReasonsList'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_ReasonsList"
+							sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<requestConfig requestName='AB_UserMgmt_DeregisterCmplXML'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_UserMgmt_DeregisterCmplXML"
+							sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<!-- Deregister ends -->
+				<!-- Reset Pin starts -->
+				<requestConfig requestName='AB_ResetPin'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_UsersList"
+							sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<requestConfig requestName='AB_Reset_Name'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_UserManagement"
+							sequenceNumber="0" />
+								<requestToMessageConfig messageName="AB_FetchCOCDList_IDPR"
+							sequenceNumber="1" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<requestConfig requestName='AB_UserMgmt_ResetCmplXML'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_UserMgmt_ResetCmplXML"
+							sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<!-- reset pin ends -->	
+			    <!--  User Management Ends  -->
+			    
+			   	<!-- My Profile Starts -->
+				<!-- Change my pin starts -->
+				<requestConfig requestName='AB_MyProfileChangeMPin_Start'
+                	transactionHandlerType="LOG_ERROR_AND_STOP">
+                	<requestToMessageConfigList>
+                    	<requestToMessageConfig messageName="AB_MyProfileChangeMPin_Start" 
+                                                sequenceNumber="0" />
+                    </requestToMessageConfigList>
+                </requestConfig>
+                <!-- Change my pin ends -->
+                <!-- Edit my profile starts -->
+                <requestConfig requestName='AB_MyProfileEditMyProfile'
+                	transactionHandlerType="LOG_ERROR_AND_STOP">
+                	<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.ErrorHandlingResolverImpl</messageResolverClassName>
+                	<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_RoleList" 
+					        sequenceNumber="0" />
+						<requestToMessageConfig messageName="AB_FetchCOCDList_IdType"
+							sequenceNumber="1" />
+						<requestToMessageConfig messageName="AB_MyProfile"
+							sequenceNumber="2" />	
+					</requestToMessageConfigList>
+                </requestConfig>
+                 <requestConfig requestName='AB_MyProfileEditMyProfile_TxnAllowed'
+    	            transactionHandlerType="LOG_ERROR_AND_STOP">
+        	        <requestToMessageConfigList>
+                         <requestToMessageConfig messageName="AB_AgentDevices" 
+                              sequenceNumber="0" />
+            	    </requestToMessageConfigList>
+                </requestConfig>
+                <requestConfig requestName='AB_MyProfileEditMyProfile_Cnfm'
+                	transactionHandlerType="LOG_ERROR_AND_STOP">
+                <requestToMessageConfigList>
+                   	   <requestToMessageConfig messageName="AB_MyProfileEditMyProfile_Cnfm" 
+                             sequenceNumber="0" />
+                </requestToMessageConfigList>
+                </requestConfig>
+                <!-- Edit my profile ends -->
+       			<!-- View My Profile starts -->
+                 <requestConfig requestName='AB_MyProfile_ViewMyProfile'
+                       transactionHandlerType="LOG_ERROR_AND_STOP">
+                       <requestToMessageConfigList>
+                       <requestToMessageConfig messageName="AB_MyProfile" 
+                       sequenceNumber="0" />
+                       <requestToMessageConfig messageName="AB_FetchCOCDList_IDPR"
+							sequenceNumber="1" />
+                       </requestToMessageConfigList>
+                 </requestConfig>
+                 <requestConfig requestName='AB_MyProfileViewProfile_AllowedTxn'
+                       transactionHandlerType="LOG_ERROR_AND_STOP">
+                       <requestToMessageConfigList>
+                       <requestToMessageConfig messageName="AB_AgentDevices" 
+                       sequenceNumber="0" />
+                       </requestToMessageConfigList>
+                 </requestConfig>
+                 <!-- View My Profile ends -->
+                <!-- My Profile Ends -->
+			    
+ 				<!-- Wallet Management Starts -->
+ 				<!-- wallet to wallet starts -->
+				  <requestConfig requestName='AB_WalletToWallet_Load'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.ErrorHandlingResolverImpl</messageResolverClassName>
+					<requestToMessageConfigList>
+							<requestToMessageConfig messageName="AB_WalletList"
+							sequenceNumber="0" />
+							<requestToMessageConfig messageName="AB_AgentAccountInformation_Fetch"
+							sequenceNumber="1" />
+					</requestToMessageConfigList>
+				  </requestConfig> 
+				  <requestConfig requestName='AB_WalletToWallet_Cnfm'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+				<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.AB_OtpAuthenticationImpl</messageResolverClassName>	
+					<requestToMessageConfigList>
+							<requestToMessageConfig messageName="AB_WalletToWallet_Cnfm"
+							sequenceNumber="0" />
+							<requestToMessageConfig messageName="AB_Logout"
+							sequenceNumber="1" />
+					</requestToMessageConfigList>
+				  </requestConfig>
+				  <!-- wallet to wallet ends -->
+				  <!-- wallet to account starts -->
+				  <requestConfig requestName='AB_WalletToAccount_Load'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+							<requestToMessageConfig messageName="AB_AgentAccountInformation_Fetch"
+							sequenceNumber="0" />
+					</requestToMessageConfigList>
+				  </requestConfig>
+				   <requestConfig requestName='AB_WalletToAccount_Cnfm'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.AB_OtpAuthenticationImpl</messageResolverClassName>
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_WalletToAccount_Cnfm"
+							sequenceNumber="0" />
+							<requestToMessageConfig messageName="AB_Logout"
+							sequenceNumber="1" />
+					</requestToMessageConfigList>
+				 </requestConfig>
+				  <!-- wallet to account ends -->
+				  <!-- wallet balance starts -->
+				  <requestConfig requestName='AB_WalletBalance'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_WalletBalance"
+							sequenceNumber="0" />
+					</requestToMessageConfigList>
+				 </requestConfig>
+				 <!-- wallet balance ends -->
+				 <!-- account to wallet starts -->
+				 <requestConfig requestName='AB_AccountToWallet_Load'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_WalletList"
+							sequenceNumber="0" />
+							<requestToMessageConfig messageName="AB_AgentAccountInformation_Fetch"
+							sequenceNumber="1" />
+					</requestToMessageConfigList>
+				 </requestConfig>
+				 <requestConfig requestName='AB_AccountToWallet_Cnfm'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.AB_OtpAuthenticationImpl</messageResolverClassName>
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_AccountToWallet_Cnfm"
+							sequenceNumber="0" />
+							<requestToMessageConfig messageName="AB_Logout"
+							sequenceNumber="1" />
+					</requestToMessageConfigList>
+				 </requestConfig>
+				 <!-- account to wallet ends -->
+				 <!-- Wallet Management Ends -->
+				
+				<!-- Contact Us Starts -->
+				<requestConfig requestName='AB_ContactUsRq'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_ContactUs"
+							sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<!-- Contact Us Ends -->				  
+				  
+				<!-- ########################### Customization starts ###########################-->
+				<!-- Shift Management Starts -->
+				<!-- Open shift starts -->
+				<requestConfig requestName='AB_OpenShiftRq'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_OpenShift"
+							sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<!-- Open shift ends -->
+				<!-- Close shift starts -->
+				<requestConfig requestName='AB_CloseShiftRq'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_CloseShift"
+							sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<!-- Close shift ends -->
+				<!-- Shift Management Ends -->
+				<!-- Reports Starts -->				
+				<requestConfig requestName='AB_ShiftReport_Select'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_FetchAccountList"
+							sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<!-- Voucher Activity report -->
+				<requestConfig requestName='AB_VoucherActivity_genReport'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_VoucherActivity"
+							sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<requestConfig requestName='AB_Dialogue'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_VoucherActivity"
+							sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<requestConfig requestName='AB_Reports_List'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_FetchAccountList"
+							sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<requestConfig requestName='AB_Reports_LiquidityTable'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_Reports_LiquidityTable"
+							sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<requestConfig requestName='AB_VoucherActivityReportFilter'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_VoucherActivityReportFilter"
+							sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<requestConfig requestName='AB_VoucherActivityReportTable2'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_VoucherActivityReportTable2"
+							sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<!-- Txn success starts -->
+				<requestConfig requestName='AB_TxnSuccessReportTableRq'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_TxnSuccess"
+							sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<requestConfig requestName='AB_TxnSuccessReportTableRq2'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_TxnSuccessReportTableRq2"
+							sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<requestConfig requestName='AB_DialogueTxnSuccess'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_TxnSuccessFilter"
+							sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<!-- Transaction Failure -->
+				<requestConfig requestName='AB_DialogueTransFailure'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_TranFailureReportsFilter"
+							sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<requestConfig requestName='AB_TxFailure_TableRq'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_TranFailureReports"
+							sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<requestConfig requestName='AB_TransactionFailureReport_Table'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_TranFailureReportsFilter"
+							sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<requestConfig requestName='AB_TransactionFailureReport_Table2'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_TransactionFailureReport_Table2"
+							sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<!-- Reports HomePage -->
+				<requestConfig requestName='AB_ReportTypeList'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_ReportTypeList"
+							sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<!-- shift report -->
+				<requestConfig requestName='AB_ShiftReport_Select'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_FetchAccountList"
+							sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<requestConfig requestName='AB_ShiftReport_TableRq'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_ShiftReport"
+							sequenceNumber="0" />
+						<requestToMessageConfig messageName="AB_ShiftReportFilter"
+							sequenceNumber="1" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<requestConfig requestName='AB_ShiftReport_Dialogue'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_ShiftReportFilterGeneric"
+							sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<requestConfig requestName='AB_ShiftReport_Table2Rq'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_ShiftReport_Table2Rq"
+							sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<!-- Reports ends -->
+				<!-- ######################### Customization ends ###################################### -->
+				  
+				 <!-- ####################descoped################################### -->
+				 <!-- Open Account starts -->
+				<requestConfig requestName='AB_OpenAccountTrans'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_FetchAccountList"
+							sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<requestConfig requestName='AB_OpenAccountConfirm'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_OpenAccountConfirm"
+							sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<!-- Open Account starts -->
+				<!-- Voucher to direct airtime top up starts -->
+				<requestConfig requestName='AB_VoucherToAirtimeDirectTopUp'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_FetchCOCDList_MNOs"
+							sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<requestConfig requestName='AB_AirtimeDirectTopUpCompletionXML'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_AirtimeDirectTopUpCompletionXML"
+							sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<!-- Voucher to direct airtime top up ends -->
+				
+				<!-- Prepaid VAS Vouchers Starts -->
+				<!-- Account to voucher starts -->
+				<requestConfig requestName='AB_PrepaidServicesAcc2Voucher_Auth'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.AB_CustomerAuthorizationResolverImpl</messageResolverClassName>
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_CustomerAuthorization"
+							sequenceNumber="0" />
+						<requestToMessageConfig messageName="AB_FetchAccountList"
+							sequenceNumber="1" />
+						<requestToMessageConfig messageName="AB_FetchCOCDList_VAS"
+							sequenceNumber="2" />
+						<requestToMessageConfig messageName="AB_FetchCOCDList_Denominations"
+							sequenceNumber="3" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<requestConfig requestName='AB_PrepaidServicesAcc2Voucher_Cnfm'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_PrepaidServicesAcc2Voucher_Cnfm"
+							sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<!-- Account to voucher ends -->
+				<!-- Cash to voucher starts -->
+				<requestConfig requestName='AB_PrepaidServicesCash2Voucher'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_FetchCOCDList_VAS"
+							sequenceNumber="0" />
+						<requestToMessageConfig messageName="AB_FetchCOCDList_Denominations"
+							sequenceNumber="1" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<requestConfig requestName='AB_PrepaidServicesCash2Voucher_Cnfm'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_PrepaidServicesCash2Voucher_Cnfm"
+							sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<!-- Cash to voucher starts -->
+				<!-- Prepaid VAS Vouchers Ends -->
+				
+				<!-- Mobile Money Starts -->
+				<!-- cash to wallet starts -->
+				<requestConfig requestName='AB_MobileMoneyCW'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_FetchCOCDList_MNOs"
+							sequenceNumber="0" />
+						<requestToMessageConfig messageName="AB_FetchCOCDList_Currencies"
+							sequenceNumber="1" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<requestConfig requestName='AB_MobileMoney_CashToWallet_CmplXML'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_MobileMoney_CashToWallet_CmplXML"
+							sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<!-- Cash to wallet ends -->
+				<!-- Account to wallet starts -->
+				<requestConfig requestName='AB_MobileMoney_AccountToWallet_Auth'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<messageResolverClassName>com.infosys.radien6.subframework.integration.core.impl.AB_CustomerAuthorizationResolverImpl</messageResolverClassName>
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_CustomerAuthorization"
+							sequenceNumber="0" />
+						<requestToMessageConfig messageName="AB_FetchCOCDList_MNOs"
+							sequenceNumber="1" />
+						<requestToMessageConfig messageName="AB_FetchCOCDList_Currencies"
+							sequenceNumber="2" />
+						<requestToMessageConfig messageName="AB_FetchAccountList"
+							sequenceNumber="3" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<requestConfig requestName='AB_MobileMoney_AccountToWallet_CmplXML'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_MobileMoney_AccountToWallet_CmplXML"
+							sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<!-- Account to wallet ends -->
+				<!-- Wallet to cash starts -->
+				<requestConfig requestName='AB_MobileMoneyWC'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_FetchCOCDList_MNOs"
+							sequenceNumber="0" />
+						<requestToMessageConfig messageName="AB_FetchCOCDList_Currencies"
+							sequenceNumber="1" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<requestConfig requestName='AB_MobileMoney_WalletToCash_CmplXML'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_MobileMoney_WalletToCash_CmplXML"
+							sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<!-- Wallet to cash ends -->
+				<!-- Wallet to account starts -->
+				<requestConfig requestName='AB_MobileMoneyWA'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_FetchCOCDList_MNOs"
+							sequenceNumber="0" />
+						<requestToMessageConfig messageName="AB_FetchCOCDList_Currencies"
+							sequenceNumber="1" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<requestConfig requestName='AB_MobileMoney_WalletToAccount_CmplXML'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_MobileMoney_WalletToAccount_CmplXML"
+							sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<!-- Wallet to account ends -->
+				<!-- Mobile Money Ends -->
+				<!-- Bluecash/vouchers descoped -->
+				<requestConfig requestName='AB_BlueCash_VoucherToPrepaidVASVoucher'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_FetchCOCDList_VAS"
+							sequenceNumber="0" />
+						<requestToMessageConfig messageName="AB_FetchCOCDList_Denominations"
+							sequenceNumber="1" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<requestConfig requestName='AB_BlueCash_VoucherToPrepaidVASVoucher_Cnfm'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_PrepaidServicesAcc2Voucher_Cnfm"
+							sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<requestConfig requestName='AB_BlueCash_VoucherToMCG_Cnfm'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_BlueCash_VoucherToMCG_Cnfm"
+							sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<!-- Bluecash/vouchers descoped -->
+				
+				<!-- Vouchers descoped starts-->
+				<!-- Voucher to direct airtime top up starts -->
+				<requestConfig requestName='AB_VoucherToAirtimeVoucherTopUp'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_FetchCOCDList_MNOs"
+							sequenceNumber="0" />
+						<requestToMessageConfig messageName="AB_FetchCOCDList_Denominations"
+							sequenceNumber="1" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<requestConfig requestName='AB_AirtimeVoucherTopUpCompletionXML'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_AirtimeDirectTopUpCompletionXML"
+							sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+				<!-- Voucher to direct airtime top up ends -->
+				<!-- Voucher to MNO Wallet starts -->
+				<requestConfig requestName='AB_VoucherToMNOWallet'
+					transactionHandlerType="LOG_ERROR_AND_STOP">
+					<requestToMessageConfigList>
+						<requestToMessageConfig messageName="AB_FetchCOCDList_MNOs"
+							sequenceNumber="0" />
+					</requestToMessageConfigList>
+				</requestConfig>
+			
+				<!-- Voucher to MNO Wallet ends -->
+				<!-- Vouchers descoped ends-->
+			</requestConfigList>
+		</implementationConfig>
+	</implementationConfigList>
+</HIFConfig>

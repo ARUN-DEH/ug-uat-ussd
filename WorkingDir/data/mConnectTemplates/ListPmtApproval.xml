@@ -1,0 +1,204 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ListPmtApproval>
+
+<Header>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<WelcomeNote>
+					<Type>Display</Type>
+					<Content>%CURRENT_PROFILE_LABEL%</Content>
+					<Style>userNameStyle</Style>
+				</WelcomeNote>
+			</List>
+
+			<List>
+				<Space1>
+					<Type>Space</Type>
+					<Value>&amp;#32;</Value>
+				</Space1>
+			</List>
+
+			<List>
+				<CurrentProfileDisp>%USER_ALIAS_NAME%</CurrentProfileDisp>
+			</List>
+		</ComboList>
+	</Header>
+
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+
+
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<BtnValue>%BACK%</BtnValue>
+					<Value>%BACK%</Value>
+					<Style>%btnBack%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__BACK__>
+			</List>
+
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Incoming Payment Approvals</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<Value>%LOGOUT%</Value>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnLogOut%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</LogOut>
+			</List>
+<List>
+				
+			   <Help>
+      <Type>Button</Type>
+      <Value>%HELP%</Value>
+      <BtnValue>%HELP%</BtnValue>
+      <Style>%btnhelp%</Style>
+      <ScaleFactor>.2</ScaleFactor>
+      <ValidationEnabled>False</ValidationEnabled>
+      <DisplayType>Submit</DisplayType>
+    </Help>
+</List>
+			<List>
+				%ButtonDisplay% </List>
+
+		</ComboList>
+	</Combo1>
+
+	<line7>
+		<Type>LineBreak</Type>
+	</line7>
+	<Header>
+		<Type>Display</Type>
+		<Content>Payment Request List</Content>
+		<Style>Bodytext</Style>
+	</Header>
+<line7>
+		<Type>LineBreak</Type>
+	</line7>
+	
+	
+	<AccountsDisplayTable>
+		<Type>Table</Type>
+		<Style>AccountsDisplayTableStyle</Style>
+		<AccountsHeader>
+			<Type>THeader</Type>
+			<Column1>
+				<acc1>
+					<Type>Display</Type>
+					<Content>Select</Content>
+				</acc1>
+			</Column1>
+
+			<Column2>
+				<acc2>
+					<Type>Display</Type>
+					<Content>Request No</Content>
+				</acc2>
+			</Column2>
+
+			<Column3>
+				<acc3>
+					<Type>Display</Type>
+					<Content>Payee Name</Content>
+				</acc3>
+			</Column3>
+
+
+			<Column4>
+				<acc4>
+					<Type>Display</Type>
+					<Content>Amount</Content>
+				</acc4>
+			</Column4>
+		</AccountsHeader>
+
+		<PAYEE_DETAILS>
+		<PAYEE_DATA>
+				<Column1>
+					<PMT_DETAILS>
+						<Type>RadioButton</Type>
+						<Rqd>True</Rqd>
+						<Options>
+							<Option>
+								<Value>%PMT_VAL%</Value>
+								<Checked>%CHECKED%</Checked>
+							</Option>
+						</Options>
+					</PMT_DETAILS>
+				</Column1>
+
+				<Column2>
+					<acc2>
+						<Type>Display</Type>
+						<Content>%REQ_NO%</Content>
+					</acc2>
+				</Column2>
+
+				<Column3>
+					<acc3>
+						<Type>Display</Type>
+						<Content>%PAYEE_NAME%</Content>
+					</acc3>
+				</Column3>
+
+				<Column4>
+					<acc4>
+						<Type>Display</Type>
+						<Content>%TXN_AMT%</Content>
+					</acc4>
+				</Column4>
+			</PAYEE_DATA>
+		</PAYEE_DETAILS>
+
+	</AccountsDisplayTable>
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+	
+	
+	
+	
+	<Line30>
+		<Type>LineBreak</Type>
+	</Line30>
+	<Combo1>
+	<Type>Combo</Type>
+	<ComboList>
+		<List>
+			<ReqTypeSelectRq>
+				<Type>Button</Type>
+				<DisplayType>Submit</DisplayType>
+					<Value>View Request</Value>
+				<BtnValue>View Request</BtnValue>
+				<Style>selectButton</Style>
+			</ReqTypeSelectRq>	
+		</List>		
+	</ComboList>
+	</Combo1>
+	<SessKey>%SESSKEY%</SessKey>
+
+    <helpPage>
+      <Type>HiddenDisplay</Type>
+      <Content>ListPmtApproval</Content>
+     </helpPage>
+</ListPmtApproval>

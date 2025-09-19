@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>AndroidTab_RegisterSetSmsAndUssdPwd</pageName>
+        <Header>AndroidTab_RegisterSetSmsAndUssdPwd</Header>
+	<Record>	
+		<Question>What is AndroidTab_RegisterSetSmsAndUssdPwd</Question>
+		<Answer>AndroidTab_RegisterSetSmsAndUssdPwd</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

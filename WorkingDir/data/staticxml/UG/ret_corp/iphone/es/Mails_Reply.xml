@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Mails_Reply</pageName>
+        <Header>Inbox</Header>
+	<Record>	
+		<Question>_es</Question>
+		<Answer>_es</Answer>		
+	</Record>
+        <Footer>this is help page for replying the mail</Footer>
+</Help>

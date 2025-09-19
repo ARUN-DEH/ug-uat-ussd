@@ -1,0 +1,1340 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TxnAuthParams>
+	<SLF>
+		<Param type="Display" mode="Direct">
+			<TagName>ExhRate</TagName>
+			<Content>Exchange Rate</Content>
+			<Value>EXCHANGE_RATE</Value>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>InitorId</TagName>
+			<Content>From A/c.</Content>
+			<Value seperator="|" position="0">DEBIT_ACCOUNT</Value>
+			<MaskEntity>ACCOUNTID</MaskEntity>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>TranId</TagName>
+			<Content>To A/c.</Content>
+			<Value seperator="|" position="0">CREDIT_ACCOUNT</Value>
+			<MaskEntity>ACCOUNTID</MaskEntity>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>TxnCurr</TagName>
+			<Content>Txn. Currency</Content>
+			<Value>TXN_CRN</Value>
+			<CommonCode>CRN</CommonCode>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>Amount</TagName>
+			<Content>Amt.</Content>
+			<Value>ENTRY_AMT</Value>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>Remarks</TagName>
+			<Content>Remarks</Content>
+			<Value>REMARKS</Value>
+		</Param>
+
+	</SLF>
+
+	<TPF>
+	<Param type="Display" mode="Direct">
+			<TagName>ExhRate</TagName>
+			<Content>Exchange Rate</Content>
+			<Value>EXCHANGE_RATE</Value>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>BenfId</TagName>
+			<Content>Beneficiary</Content>
+			<Value seperator="|" position="0">CREDIT_ACCOUNT</Value>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>InitorId</TagName>
+			<Content>From A/c.</Content>
+			<Value seperator="|" position="0">DEBIT_ACCOUNT</Value>
+			<MaskEntity>ACCOUNTID</MaskEntity>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>NetworkId</TagName>
+			<Content>Network</Content>
+			<Value>NETWORK_ID</Value>
+			<CommonCode>PNWK</CommonCode>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>TxnCurr</TagName>
+			<Content>Txn. Currency</Content>
+			<Value>TXN_CRN</Value>
+			<CommonCode>CRN</CommonCode>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>Amount</TagName>
+			<Content>Amt.</Content>
+			<Value>ENTRY_AMT</Value>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>Remarks</TagName>
+			<Content>Remarks</Content>
+			<Value>REMARKS</Value>
+		</Param>
+		<Param type="Display" mode="Method">
+			<MethodName>getNotificationDetails</MethodName>
+		</Param>
+
+	</TPF>
+
+	<SCHSLF>
+	<Param type="Display" mode="Direct">
+			<TagName>ExhRate</TagName>
+			<Content>Exchange Rate</Content>
+			<Value>EXCHANGE_RATE</Value>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>InitorId</TagName>
+			<Content>From A/c.</Content>
+			<Value seperator="|" position="0">DEBIT_ACCOUNT</Value>
+			<MaskEntity>ACCOUNTID</MaskEntity>
+		</Param>
+		<Param type="Display" mode="Method">
+			<MethodName>getFrequencyType</MethodName>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>TranId</TagName>
+			<Content>To A/c.</Content>
+			<Value seperator="|" position="0">CREDIT_ACCOUNT</Value>
+			<MaskEntity>ACCOUNTID</MaskEntity>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>TxnCurr</TagName>
+			<Content>Txn. Currency</Content>
+			<Value>TXN_CRN</Value>
+			<CommonCode>CRN</CommonCode>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>Amount</TagName>
+			<Content>Amt.</Content>
+			<Value>ENTRY_AMT</Value>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>TxnDate</TagName>
+			<Content>Txn. Date</Content>
+			<Value>TXN_DATE</Value>
+		</Param>
+		<Param type="Display" mode="Method">
+			<MethodName>getOnHolidays</MethodName>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>Remarks</TagName>
+			<Content>Remarks</Content>
+			<Value>REMARKS</Value>
+		</Param>
+	</SCHSLF>
+
+	<SCHRSLF>
+	<Param type="Display" mode="Direct">
+			<TagName>ExhRate</TagName>
+			<Content>Exchange Rate</Content>
+			<Value>EXCHANGE_RATE</Value>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>InitorId</TagName>
+			<Content>From A/c.</Content>
+			<Value seperator="|" position="0">DEBIT_ACCOUNT</Value>
+			<MaskEntity>ACCOUNTID</MaskEntity>
+		</Param>
+		<Param type="Display" mode="Method">
+			<MethodName>getFrequencyType</MethodName>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>TranId</TagName>
+			<Content>To A/c.</Content>
+			<Value seperator="|" position="0">CREDIT_ACCOUNT</Value>
+			<MaskEntity>ACCOUNTID</MaskEntity>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>TxnCurr</TagName>
+			<Content>Txn. Currency</Content>
+			<Value>TXN_CRN</Value>
+			<CommonCode>CRN</CommonCode>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>Amount</TagName>
+			<Content>Amt.</Content>
+			<Value>ENTRY_AMT</Value>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>TxnDate</TagName>
+			<Content>Txn. Date</Content>
+			<Value>TXN_DATE</Value>
+		</Param>
+		<Param type="Display" mode="Method">
+			<MethodName>getOnHolidays</MethodName>
+		</Param>
+		<Param type="Display" mode="Method">
+			<MethodName>getRecurringFrequency</MethodName>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>Installments</TagName>
+			<Content>No. of Installments</Content>
+			<Value>REC_INSTLMNT</Value>
+		</Param>
+		<Param type="Display" mode="Method">
+			<MethodName>getNoOfDays</MethodName>
+		</Param>
+
+		<Param type="Display" mode="Direct">
+			<TagName>Remarks</TagName>
+			<Content>Remarks</Content>
+			<Value>REMARKS</Value>
+		</Param>
+	</SCHRSLF>
+
+	<SCHTPF>
+		<Param type="Display" mode="Direct">
+			<TagName>ExhRate</TagName>
+			<Content>Exchange Rate</Content>
+			<Value>EXCHANGE_RATE</Value>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>BenfId</TagName>
+			<Content>Beneficiary</Content>
+			<Value seperator="|" position="0">CREDIT_ACCOUNT</Value>
+		</Param>
+		<Param type="Display" mode="Method">
+			<MethodName>getFrequencyType</MethodName>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>InitorId</TagName>
+			<Content>From A/c.</Content>
+			<Value seperator="|" position="0">DEBIT_ACCOUNT</Value>
+			<MaskEntity>ACCOUNTID</MaskEntity>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>NetworkId</TagName>
+			<Content>Network</Content>
+			<Value>NETWORK_ID</Value>
+			<CommonCode>PNWK</CommonCode>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>TxnCurr</TagName>
+			<Content>Txn. Currency</Content>
+			<Value>TXN_CRN</Value>
+			<CommonCode>CRN</CommonCode>
+		</Param>
+		<Param type="Display" mode="Direct">
+		       <TagName>TxnDate</TagName>
+		       <Content>Txn. Date</Content>
+		       <Value>TXN_DATE</Value>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>Amount</TagName>
+			<Content>Amt.</Content>
+			<Value>ENTRY_AMT</Value>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>Remarks</TagName>
+			<Content>Remarks</Content>
+			<Value>REMARKS</Value>
+		</Param>
+		<Param type="Display" mode="Method">
+			<MethodName>getNotificationDetails</MethodName>
+		</Param>
+	</SCHTPF>
+
+	<SCHRTPF>
+	<Param type="Display" mode="Direct">
+			<TagName>ExhRate</TagName>
+			<Content>Exchange Rate</Content>
+			<Value>EXCHANGE_RATE</Value>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>BenfId</TagName>
+			<Content>Beneficiary</Content>
+			<Value seperator="|" position="0">CREDIT_ACCOUNT</Value>
+		</Param>
+		<Param type="Display" mode="Method">
+			<MethodName>getFrequencyType</MethodName>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>InitorId</TagName>
+			<Content>From A/c.</Content>
+			<Value seperator="|" position="0">DEBIT_ACCOUNT</Value>
+			<MaskEntity>ACCOUNTID</MaskEntity>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>NetworkId</TagName>
+			<Content>Network</Content>
+			<Value>NETWORK_ID</Value>
+			<CommonCode>PNWK</CommonCode>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>TxnCurr</TagName>
+			<Content>Txn. Currency</Content>
+			<Value>TXN_CRN</Value>
+			<CommonCode>CRN</CommonCode>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>Amount</TagName>
+			<Content>Amt.</Content>
+			<Value>ENTRY_AMT</Value>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>TxnDate</TagName>
+			<Content>Txn. Date</Content>
+			<Value>TXN_DATE</Value>
+		</Param>
+		<Param type="Display" mode="Method">
+			<MethodName>getOnHolidays</MethodName>
+		</Param>
+		<Param type="Display" mode="Method">
+			<MethodName>getRecurringFrequency</MethodName>
+		</Param>
+		<Param type="Display" mode="Method">
+			<MethodName>getNoOfDays</MethodName>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>Installments</TagName>
+			<Content>No. of Installments</Content>
+			<Value>REC_INSTLMNT</Value>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>Remarks</TagName>
+			<Content>Remarks</Content>
+			<Value>REMARKS</Value>
+		</Param>
+		<Param type="Display" mode="Method">
+			<MethodName>getNotificationDetails</MethodName>
+		</Param>
+	</SCHRTPF>
+
+	<ADHOCBENF>
+	<Param type="Display" mode="Direct">
+			<TagName>ExhRate</TagName>
+			<Content>Exchange Rate</Content>
+			<Value>EXCHANGE_RATE</Value>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>InitorId</TagName>
+			<Content>From A/c.</Content>
+			<Value seperator="|" position="0">DEBIT_ACCOUNT</Value>
+			<MaskEntity>ACCOUNTID</MaskEntity>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>BenfName</TagName>
+			<Content>Beneficiary Name</Content>
+			<Value>Beneficiary</Value>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>AccNumber</TagName>
+			<Content>To Account</Content>
+			<Value>CREDIT_ACCOUNT</Value>
+			<MaskEntity>ACCOUNTID</MaskEntity>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>NetworkId</TagName>
+			<Content>Network</Content>
+			<Value>NETWORK_ID</Value>
+			<CommonCode>PNWK</CommonCode>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>BankName</TagName>
+			<Content>Bank Name</Content>
+			<Value seperator="|" position="0">BankName</Value>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>BranchName</TagName>
+			<Content>Branch Name</Content>
+			<Value seperator="|" position="0">BranchName</Value>
+		</Param>
+		<!-- 1024 recon -->
+		<Param type="Display" mode="Direct">
+			<TagName>Routing_Num</TagName>
+			<Content>Routing Number</Content>
+			<Value>Routing_Num</Value>
+		</Param>
+		
+		<Param type="Display" mode="Direct">
+			<TagName>TxnCurr</TagName>
+			<Content>Txn. Currency</Content>
+			<Value>TXN_CRN</Value>
+			<CommonCode>CRN</CommonCode>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>Amount</TagName>
+			<Content>Amt.</Content>
+			<Value>ENTRY_AMT</Value>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>TxnDate</TagName>
+			<Content>Txn. Date</Content>
+			<Value>TXN_DATE</Value>
+		</Param>
+
+		<Param type="Display" mode="Direct">
+			<TagName>Remarks</TagName>
+			<Content>Remarks</Content>
+			<Value>REMARKS</Value>
+		</Param>
+		<Param type="Display" mode="Method">
+			<MethodName>getNotificationDetails</MethodName>
+		</Param>
+	</ADHOCBENF>
+
+	<ADHOCBILL>
+		<Param type="Display" mode="Direct">
+			<TagName>InitorId</TagName>
+			<Content>From A/c.</Content>
+			<Value seperator="|" position="0">DEBIT_ACCOUNT</Value>
+			<MaskEntity>ACCOUNTID</MaskEntity>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>BILLER_NAME</TagName>
+			<Content>Biller Name</Content>
+			<Value seperator="#" position="0">CREDIT_ACCOUNT</Value>
+		</Param>
+		<Param type="Display" mode="Method">
+			<MethodName>getConsumerCode</MethodName>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>NetworkId</TagName>
+			<Content>Network</Content>
+			<Value>NETWORK_ID</Value>
+			<CommonCode>PNWK</CommonCode>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>Amount</TagName>
+			<Content>Amt.</Content>
+			<Value>ENTRY_AMT</Value>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>TxnDate</TagName>
+			<Content>Txn. Date</Content>
+			<Value>TXN_DATE</Value>
+		</Param>
+
+		<Param type="Display" mode="Direct">
+			<TagName>Remarks</TagName>
+			<Content>Remarks</Content>
+			<Value>REMARKS</Value>
+		</Param>
+	</ADHOCBILL>
+
+	<PAY>
+		<Param type="Display" mode="Direct">
+			<TagName>ToBiller</TagName>
+			<Content>To Biller</Content>
+			<Value seperator="#" position="0">CREDIT_ACCOUNT</Value>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>InitorId</TagName>
+			<Content>From A/c.</Content>
+			<Value seperator="|" position="0">DEBIT_ACCOUNT</Value>
+			<MaskEntity>ACCOUNTID</MaskEntity>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>TxnCurr</TagName>
+			<Content>Txn. Currency</Content>
+			<Value>TXN_CRN</Value>
+			<CommonCode>CRN</CommonCode>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>Amount</TagName>
+			<Content>Amt.</Content>
+			<Value>ENTRY_AMT</Value>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>Remarks</TagName>
+			<Content>Remarks</Content>
+			<Value>REMARKS</Value>
+		</Param>
+	</PAY>
+
+	<SCHOPAY>
+		<Param type="Display" mode="Direct">
+			<TagName>ToBiller</TagName>
+			<Content>To Biller</Content>
+			<Value seperator="#" position="0">CREDIT_ACCOUNT</Value>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>InitorId</TagName>
+			<Content>From A/c.</Content>
+			<Value seperator="|" position="0">DEBIT_ACCOUNT</Value>
+			<MaskEntity>ACCOUNTID</MaskEntity>
+		</Param>
+		<Param type="Display" mode="Method">
+			<MethodName>getFrequencyType</MethodName>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>TxnCurr</TagName>
+			<Content>Txn. Currency</Content>
+			<Value>TXN_CRN</Value>
+			<CommonCode>CRN</CommonCode>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>Amount</TagName>
+			<Content>Amt.</Content>
+			<Value>ENTRY_AMT</Value>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>TxnDate</TagName>
+			<Content>Txn. Date</Content>
+			<Value>TXN_DATE</Value>
+		</Param>
+		<Param type="Display" mode="Method">
+			<MethodName>getOnHolidays</MethodName>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>Remarks</TagName>
+			<Content>Remarks</Content>
+			<Value>ENTRY_REMARKS</Value>
+		</Param>
+	</SCHOPAY>
+
+	<SCHRPAY>
+		<Param type="Display" mode="Direct">
+			<TagName>ToBiller</TagName>
+			<Content>To Biller</Content>
+			<Value seperator="#" position="0">CREDIT_ACCOUNT</Value>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>InitorId</TagName>
+			<Content>From A/c.</Content>
+			<Value seperator="|" position="0">DEBIT_ACCOUNT</Value>
+			<MaskEntity>ACCOUNTID</MaskEntity>
+		</Param>
+		<Param type="Display" mode="Method">
+			<MethodName>getFrequencyType</MethodName>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>TxnCurr</TagName>
+			<Content>Txn. Currency</Content>
+			<Value>TXN_CRN</Value>
+			<CommonCode>CRN</CommonCode>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>Amount</TagName>
+			<Content>Amt.</Content>
+			<Value>ENTRY_AMT</Value>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>TxnDate</TagName>
+			<Content>Txn. Date</Content>
+			<Value>TXN_DATE</Value>
+		</Param>
+		<Param type="Display" mode="Method">
+			<MethodName>getOnHolidays</MethodName>
+		</Param>
+		<Param type="Display" mode="Method">
+			<MethodName>getRecurringFrequency</MethodName>
+		</Param>
+		<Param type="Display" mode="Method">
+			<MethodName>getNoOfDays</MethodName>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>Installments</TagName>
+			<Content>No. of Installments</Content>
+			<Value>REC_INSTLMNT</Value>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>Remarks</TagName>
+			<Content>Remarks</Content>
+			<Value>ENTRY_REMARKS</Value>
+		</Param>
+	</SCHRPAY>
+
+	<REGBILL>
+		<Param type="Display" mode="Direct">
+			<TagName>BillerName</TagName>
+			<Content>Biller Name</Content>
+			<Value seperator="#" position="0">BILLER_NAME</Value>
+		</Param>
+		<Param type="Display" mode="Method">
+			<MethodName>getBillerType</MethodName>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>Nickname</TagName>
+			<Content>Biller Nickname</Content>
+			<Value>BILLER_NICK_NAME</Value>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>SubscriptionDate</TagName>
+			<Content>Subscription Date</Content>
+			<Value>SUBSCRIPTION_DATE</Value>
+		</Param>
+		
+		<Param type="Display" mode="Direct">
+			<TagName>AutoPay</TagName>
+			<Content>Auto Pay</Content>
+			<Value>AutoPayRequired</Value>
+		</Param>
+		
+		<Param type="Display" mode="Direct">
+			<TagName>AutoPayMode</TagName>
+			<Content>Auto Pay Mode</Content>
+			<Value>AutoPayMode</Value>
+		</Param>
+		
+		<Param type="Display" mode="Direct">
+			<TagName>LimitAmount</TagName>
+			<Content>Limit Amount</Content>
+			<Value>BILLER_LIMIT_AMOUNT</Value>
+		</Param>
+		
+		<Param type="Display" mode="Direct">
+			<TagName>DebitAccountNumber</TagName>
+			<Content>Debit Account Number</Content>
+			<Value seperator="|" position="0">DebitAccount</Value>
+			<MaskEntity>ACCOUNTID</MaskEntity>
+		</Param>
+		
+		<Param type="Display" mode="Method">
+			<MethodName>getConsumerCode</MethodName>
+		</Param>
+		
+	
+	</REGBILL>
+
+	<CTPY>
+		<Param type="Display" mode="Direct">
+			<TagName>BenfName</TagName>
+			<Content>Beneficiary Name</Content>
+			<Value>BNF_NAME</Value>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>BenfNickname</TagName>
+			<Content>Beneficiary Nickname</Content>
+			<Value>BNF_NICK_NAME</Value>
+		</Param>
+		<Param type="Display" mode="Method">
+			<MethodName>getEntityType</MethodName>
+		</Param>
+		<Param type="Display" mode="Method">
+			<MethodName>getAccessType</MethodName>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>BenfAcNo</TagName>
+			<Content>A/c. No.</Content>
+			<Value>BNF_ACCT_NUMBER</Value>
+			<MaskEntity>ACCOUNTID</MaskEntity>
+		</Param>
+		<Param type="Display" mode="Method">
+			<MethodName>getAccountType</MethodName>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>Currency</TagName>
+			<Content>Currency</Content>
+			<Value>BNF_ACCT_CRN</Value>
+			<CommonCode>CRN</CommonCode>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>Network</TagName>
+			<Content>Network Type</Content>
+			<Value>BNF_NETWORK_TYPE</Value>
+			<CommonCode>PNWK</CommonCode>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>BankName</TagName>
+			<Content>Bank Name</Content>
+			<Value seperator="|" position="0">BankName</Value>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>BranchName</TagName>
+			<Content>Branch Name</Content>
+			<Value seperator="|" position="0">BranchName</Value>
+		</Param>
+
+		<!-- 1024 recon -->
+		<Param type="Display" mode="Direct">
+			<TagName>Routing_Num</TagName>
+			<Content>Routing Number</Content>
+			<Value>Routing_Num</Value>
+		</Param>
+		<Param type="Display" mode="Method">
+			<MethodName>getNotificationDetails</MethodName>
+		</Param>
+	</CTPY>
+
+	<HBK>
+		<Param type="Display" mode="Direct">
+			<TagName>BenfId</TagName>
+			<Content>Beneficiary Id</Content>
+			<Value seperator="|" position="0">BNF_ID_ARRAY</Value>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>BenfName</TagName>
+			<Content>Beneficiary Name</Content>
+			<Value>BNF_NAME</Value>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>BenfNickname</TagName>
+			<Content>Beneficiary Nickname</Content>
+			<Value>BNF_NICK_NAME</Value>
+		</Param>
+		<Param type="Display" mode="Method">
+			<MethodName>getEntityType</MethodName>
+		</Param>
+		<Param type="Display" mode="Method">
+			<MethodName>getAccessType</MethodName>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>BenfAcNo</TagName>
+			<Content>A/c. No.</Content>
+			<Value>BNF_ACCT_NUMBER</Value>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>BankId</TagName>
+			<Content>Bank Identifier</Content>
+			<Value>BANK_IDENTIFIER</Value>
+		</Param>
+		<Param type="Display" mode="Method">
+			<MethodName>getNotificationDetails</MethodName>
+		</Param>
+	</HBK>
+
+	<ABK>
+		<Param type="Display" mode="Direct">
+			<TagName>BenfId</TagName>
+			<Content>Beneficiary Id</Content>
+			<Value seperator="|" position="0">BNF_ID_ARRAY</Value>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>BenfName</TagName>
+			<Content>Beneficiary Name</Content>
+			<Value>BNF_NAME</Value>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>BenfNickname</TagName>
+			<Content>Beneficiary Nickname</Content>
+			<Value>BNF_NICK_NAME</Value>
+		</Param>
+		<Param type="Display" mode="Method">
+			<MethodName>getEntityType</MethodName>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>BenfAcNo</TagName>
+			<Content>A/c. No.</Content>
+			<Value>BNF_ACCT_NUMBER</Value>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>Currency</TagName>
+			<Content>Currency</Content>
+			<Value>BNF_ACCT_CRN</Value>
+			<CommonCode>CRN</CommonCode>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>NetworkId</TagName>
+			<Content>Network</Content>
+			<Value>NETWORK_ID</Value>
+			<CommonCode>PNWK</CommonCode>
+		</Param>
+		<Param type="Display" mode="Method">
+			<MethodName>getAccountType</MethodName>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>BankName</TagName>
+			<Content>Bank Name</Content>
+			<Value>BNF_BANK_NAME</Value>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>BankBranch</TagName>
+			<Content>Bank Branch</Content>
+			<Value>BNF_OTHERBANK_BRANCH</Value>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>BankAddress</TagName>
+			<Content>Bank Address</Content>
+			<Value>BNF_BANK_ADDRESS</Value>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>BankCity</TagName>
+			<Content>Bank City</Content>
+			<Value>BNF_BANK_CITY</Value>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>BankZip</TagName>
+			<Content>Bank Zip</Content>
+			<Value>BNF_BANK_ZIP</Value>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>BankCountry</TagName>
+			<Content>Bank Country</Content>
+			<Value>BNF_BANK_COUNTRY</Value>
+		</Param>
+		<Param type="Display" mode="Method">
+			<MethodName>getNotificationDetails</MethodName>
+		</Param>
+	</ABK>
+
+	<MODSLFSCH>
+		<Param type="Display" mode="Direct">
+			<TagName>ExhRate</TagName>
+			<Content>Exchange Rate</Content>
+			<Value>EXCHANGE_RATE</Value>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>InitorId</TagName>
+			<Content>From A/c.</Content>
+			<Value seperator="|" position="0">DEBIT_ACCOUNT</Value>
+			<MaskEntity>ACCOUNTID</MaskEntity>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>TranId</TagName>
+			<Content>To A/c.</Content>
+			<Value seperator="|" position="0">CREDIT_ACCOUNT</Value>
+			<MaskEntity>ACCOUNTID</MaskEntity>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>TxnCurr</TagName>
+			<Content>Txn. Currency</Content>
+			<Value>TXN_CRN</Value>
+			<CommonCode>CRN</CommonCode>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>Amount</TagName>
+			<Content>Amt.</Content>
+			<Value>ENTRY_AMT</Value>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>TxnDate</TagName>
+			<Content>Txn. Date</Content>
+			<Value>TXN_DATE</Value>
+		</Param>
+		<Param type="Display" mode="Method">
+			<MethodName>getOnHolidays</MethodName>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>Remarks</TagName>
+			<Content>Remarks</Content>
+			<Value>REMARKS</Value>
+		</Param>
+	</MODSLFSCH>
+	<MODTPFSCH>
+	<Param type="Display" mode="Direct">
+			<TagName>ExhRate</TagName>
+			<Content>Exchange Rate</Content>
+			<Value>EXCHANGE_RATE</Value>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>BenfId</TagName>
+			<Content>Beneficiary</Content>
+			<Value seperator="|" position="0">CREDIT_ACCOUNT</Value>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>InitorId</TagName>
+			<Content>From A/c.</Content>
+			<Value seperator="|" position="0">DEBIT_ACCOUNT</Value>
+			<MaskEntity>ACCOUNTID</MaskEntity>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>NetworkId</TagName>
+			<Content>Bank Network Type</Content>
+			<Value>BNF_NETWORK_TYPE</Value>
+			<CommonCode>PNWK</CommonCode>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>TxnDate</TagName>
+			<Content>Txn. Date</Content>
+			<Value>TXN_DATE</Value>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>TxnCurr</TagName>
+			<Content>Txn. Currency</Content>
+			<Value>TXN_CRN</Value>
+			<CommonCode>CRN</CommonCode>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>Amount</TagName>
+			<Content>Amt.</Content>
+			<Value>ENTRY_AMT</Value>
+		</Param>
+		<Param type="Display" mode="Method">
+			<MethodName>getOnHolidays</MethodName>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>Remarks</TagName>
+			<Content>Remarks</Content>
+			<Value>REMARKS</Value>
+		</Param>
+	</MODTPFSCH>
+	<MODSCHBILL>
+		<Param type="Display" mode="Direct">
+			<TagName>BenfId</TagName>
+			<Content>Biller</Content>
+			<Value seperator="#" position="0">CREDIT_ACCOUNT</Value>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>InitorId</TagName>
+			<Content>From A/c.</Content>
+			<Value seperator="|" position="0">DEBIT_ACCOUNT</Value>
+			<MaskEntity>ACCOUNTID</MaskEntity>
+		</Param>		
+		<Param type="Display" mode="Direct">
+			<TagName>TxnDate</TagName>
+			<Content>Txn. Date</Content>
+			<Value>TXN_DATE</Value>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>TxnCurr</TagName>
+			<Content>Txn. Currency</Content>
+			<Value>TXN_CRN</Value>
+			<CommonCode>CRN</CommonCode>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>Amount</TagName>
+			<Content>Amt.</Content>
+			<Value>ENTRY_AMT</Value>
+		</Param>
+		<Param type="Display" mode="Method">
+			<MethodName>getOnHolidays</MethodName>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>Remarks</TagName>
+			<Content>Remarks</Content>
+			<Value>REMARKS</Value>
+		</Param>
+	</MODSCHBILL>
+
+	<MODSLFREC>
+		<Param type="Display" mode="Direct">
+			<TagName>ExhRate</TagName>
+			<Content>Exchange Rate</Content>
+			<Value>EXCHANGE_RATE</Value>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>InitorId</TagName>
+			<Content>From A/c.</Content>
+			<Value seperator="|" position="0">DEBIT_ACCOUNT</Value>
+			<MaskEntity>ACCOUNTID</MaskEntity>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>TranId</TagName>
+			<Content>To A/c.</Content>
+			<Value seperator="|" position="0">CREDIT_ACCOUNT</Value>
+			<MaskEntity>ACCOUNTID</MaskEntity>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>TxnDate</TagName>
+			<Content>Next Installment Date</Content>
+			<Value>TXN_DATE</Value>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>TxnCurr</TagName>
+			<Content>Txn. Currency</Content>
+			<Value>TXN_CRN</Value>
+			<CommonCode>CRN</CommonCode>
+		</Param>
+		<Param type="Display" mode="Method">
+			<MethodName>getRecurringFrequency</MethodName>
+		</Param>
+		<Param type="Display" mode="Method">
+			<MethodName>getNoOfDays</MethodName>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>Installments</TagName>
+			<Content>No. of Installments</Content>
+			<Value>REC_INSTLMNT</Value>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>Amount</TagName>
+			<Content>Amt.</Content>
+			<Value>ENTRY_AMT</Value>
+		</Param>
+		<Param type="Display" mode="Method">
+			<MethodName>getOnHolidays</MethodName>
+		</Param>
+	</MODSLFREC>
+
+	<MODTPFREC>
+	<Param type="Display" mode="Direct">
+			<TagName>ExhRate</TagName>
+			<Content>Exchange Rate</Content>
+			<Value>EXCHANGE_RATE</Value>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>BenfId</TagName>
+			<Content>Beneficiary</Content>
+			<Value seperator="|" position="0">CREDIT_ACCOUNT</Value>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>InitorId</TagName>
+			<Content>From A/c.</Content>
+			<Value seperator="|" position="0">DEBIT_ACCOUNT</Value>
+			<MaskEntity>ACCOUNTID</MaskEntity>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>NetworkId</TagName>
+			<Content>Bank Network Type</Content>
+			<Value>BNF_NETWORK_TYPE</Value>
+			<CommonCode>PNWK</CommonCode>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>TxnDate</TagName>
+			<Content>Next Installment Date</Content>
+			<Value>TXN_DATE</Value>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>TxnCurr</TagName>
+			<Content>Txn. Currency</Content>
+			<Value>TXN_CRN</Value>
+			<CommonCode>CRN</CommonCode>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>Amount</TagName>
+			<Content>Amt.</Content>
+			<Value>ENTRY_AMT</Value>
+		</Param>
+		<Param type="Display" mode="Method">
+			<MethodName>getRecurringFrequency</MethodName>
+		</Param>
+		<Param type="Display" mode="Method">
+			<MethodName>getNoOfDays</MethodName>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>Installments</TagName>
+			<Content>No. of Installments</Content>
+			<Value>REC_INSTLMNT</Value>
+		</Param>
+		<Param type="Display" mode="Method">
+			<MethodName>getOnHolidays</MethodName>
+		</Param>
+
+	</MODTPFREC>
+	<MODRECBILL>
+		<Param type="Display" mode="Direct">
+			<TagName>BenfId</TagName>
+			<Content>Biller</Content>
+			<Value seperator="|" position="0">CREDIT_ACCOUNT</Value>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>InitorId</TagName>
+			<Content>From A/c.</Content>
+			<Value seperator="|" position="0">DEBIT_ACCOUNT</Value>
+			<MaskEntity>ACCOUNTID</MaskEntity>
+		</Param>	
+		<Param type="Display" mode="Direct">
+			<TagName>TxnDate</TagName>
+			<Content>Next Installment Date</Content>
+			<Value>TXN_DATE</Value>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>TxnCurr</TagName>
+			<Content>Txn. Currency</Content>
+			<Value>TXN_CRN</Value>
+			<CommonCode>CRN</CommonCode>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>Amount</TagName>
+			<Content>Amt.</Content>
+			<Value>ENTRY_AMT</Value>
+		</Param>
+		<Param type="Display" mode="Method">
+			<MethodName>getRecurringFrequency</MethodName>
+		</Param>
+		<Param type="Display" mode="Method">
+			<MethodName>getNoOfDays</MethodName>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>Installments</TagName>
+			<Content>No. of Installments</Content>
+			<Value>REC_INSTLMNT</Value>
+		</Param>
+		<Param type="Display" mode="Method">
+			<MethodName>getOnHolidays</MethodName>
+		</Param>
+
+	</MODRECBILL>
+
+	<PRSMTA>
+		<Param type="Display" mode="Direct">
+			<TagName>BillId</TagName>
+			<Content>Bill ID</Content>
+			<Value seperator="|" position="0">BILLER_ID</Value>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>Payee</TagName>
+			<Content>Payee Nickname</Content>
+			<Value seperator="|" position="1">BILLER_ID</Value>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>Amount</TagName>
+			<Content>Bill Amt.</Content>
+			<Value seperator="|" position="3">BILLER_ID</Value>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>InitorId</TagName>
+			<Content>From A/c.</Content>
+			<Value seperator="|" position="0">INITOR_ACCOUNT</Value>
+			<MaskEntity>ACCOUNTID</MaskEntity>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>TxnCurr</TagName>
+			<Content>Txn. Currency</Content>
+			<Value>TXN_CRN</Value>
+			<CommonCode>CRN</CommonCode>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>Remarks</TagName>
+			<Content>Remarks</Content>
+			<Value>ENTRY_REMARKS</Value>
+		</Param>
+		
+		<Param type="Display" mode="Direct">
+			<TagName>TxnDate</TagName>
+			<Content>Txn. Date</Content>
+			<Value>TXN_DATE</Value>
+		</Param>
+
+	</PRSMTA>
+
+	<PRSMTR>
+		<Param type="Display" mode="Direct">
+			<TagName>BillId</TagName>
+			<Content>Bill ID</Content>
+			<Value seperator="|" position="0">BILLER_ID</Value>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>Payee</TagName>
+			<Content>Payee Nickname</Content>
+			<Value seperator="|" position="1">BILLER_ID</Value>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>Amount</TagName>
+			<Content>Bill Amt.</Content>
+			<Value seperator="|" position="3">BILLER_ID</Value>
+		</Param>
+		<Param type="Text">
+			<TagName>Remarks</TagName>
+			<Content>Remarks</Content>
+			<Size>25</Size>
+			<Rqd>False</Rqd>
+		</Param>
+	</PRSMTR>
+
+	<MOBILERECHARGE>
+		<Param type="Display" mode="Direct">
+			<TagName>RecMode</TagName>
+			<Content>Recharge Mode</Content>
+			<Value seperator="|" position="0">RechargeMode</Value>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>DebitAc</TagName>
+			<Content>Debit A/c.</Content>
+			<Value seperator="|" position="0">DebitAcc</Value>
+			<MaskEntity>ACCOUNTID</MaskEntity>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>Provider</TagName>
+			<Content>ServiceProvider</Content>
+			<Value seperator="|" position="0">ServiceProvider</Value>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>Circle</TagName>
+			<Content>Circle</Content>
+			<Value seperator="|" position="0">Circle</Value>
+		</Param>
+		<Param type="Display" mode="Method">
+			<MethodName>getAmount</MethodName>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>MobNo</TagName>
+			<Content>Mobile No.</Content>
+			<Value>Mobno</Value>
+		</Param>
+
+	</MOBILERECHARGE>
+
+	<APPREJTXN>
+		<Param type="Display" mode="Method">
+			<MethodName>getTxnType</MethodName>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>RefId</TagName>
+			<Content>Ref. ID</Content>
+			<Value seperator="|" position="0">Selected_REFID</Value>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>Entries</TagName>
+			<Content>No. of entries</Content>
+			<Value seperator="|" position="1">Selected_REFID</Value>
+		</Param>
+		<Param type="Display" mode="Method">
+			<MethodName>getApprovalAmt</MethodName>
+		</Param>
+	</APPREJTXN>
+
+	<APPREJBILL>
+		<Param type="Display" mode="Direct">
+			<TagName>SubId</TagName>
+			<Content>Biller ID</Content>
+			<Value seperator="|" position="0">Selected_REFID</Value>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>Name</TagName>
+			<Content>Biller Name</Content>
+			<Value seperator="|" position="1">Selected_REFID</Value>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>Nickname</TagName>
+			<Content>Biller Nickname</Content>
+			<Value seperator="|" position="2">Selected_REFID</Value>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>Date</TagName>
+			<Content>Request Date</Content>
+			<Value seperator="|" position="3">Selected_REFID</Value>
+		</Param>
+		<Param type="Text">
+			<TagName>Remarks</TagName>
+			<Content>Remarks</Content>
+			<Size>25</Size>
+			<Rqd>False</Rqd>
+		</Param>
+	</APPREJBILL>
+
+	<APPREJCPTY>
+		<Param type="Display" mode="Direct">
+			<TagName>CptyId</TagName>
+			<Content>Counterparty ID</Content>
+			<Value seperator="|" position="0">Selected_REFID</Value>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>CptyName</TagName>
+			<Content>CounterParty Name</Content>
+			<Value seperator="|" position="1">Selected_REFID</Value>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>CptyNickname</TagName>
+			<Content>CounterParty Nickname</Content>
+			<Value seperator="|" position="2">Selected_REFID</Value>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>Date</TagName>
+			<Content>Request Date</Content>
+			<Value seperator="|" position="3">Selected_REFID</Value>
+		</Param>
+		<Param type="Text">
+			<TagName>Remarks</TagName>
+			<Content>Remarks</Content>
+			<Size>25</Size>
+			<Rqd>False</Rqd>
+		</Param>
+	</APPREJCPTY>
+	<CHK>
+		<Param type="Display" mode="Direct">
+			<TagName>AcId</TagName>
+			<Content>A/c. ID</Content>
+			<Value seperator="|" position="0">AccountID</Value>
+			<MaskEntity>ACCOUNTID</MaskEntity>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>AddrName</TagName>
+			<Content>Addressee Name</Content>
+			<Value>AddresseeName</Value>
+		</Param>
+		<Param type="Display" mode="Method">
+			<MethodName>getAddress</MethodName>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>Cheques</TagName>
+			<Content>No. of Cheques</Content>
+			<Value>Leaves</Value>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>Remarks</TagName>
+			<Content>Remarks</Content>
+			<Value>Remarks</Value>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>DebitAc</TagName>
+			<Content>Debit A/c.</Content>
+			<Value seperator="|" position="0">ChargeAccountID</Value>
+			<MaskEntity>ACCOUNTID</MaskEntity>
+		</Param>
+	</CHK>
+
+	<ACCSTMT>
+		<Param type="Display" mode="Direct">
+			<TagName>AccountID</TagName>
+			<Content>Account Number</Content>
+			<Value seperator="|" position="0">AccountNumber</Value>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>StatementFreq</TagName>
+			<Content>Statement Frequency</Content>
+			<Value>SelectedStatementFreq</Value>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>TXN_DATE</TagName>
+			<Content>Next Statement Date</Content>
+			<Value>SelectedTXN_DATE</Value>
+		</Param>
+			<Param type="Display" mode="Direct">
+			<TagName>Dispatch</TagName>
+			<Content>Dispatch Mode</Content>
+			<Value>SelectedDispatch</Value>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>Email</TagName>
+			<Content>Email</Content>
+			<Value>Email</Value>
+		</Param>
+	</ACCSTMT>
+	<SCR>
+		<Param type="Display" mode="Method">
+			<MethodName>getAccount</MethodName>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>ChqNo</TagName>
+			<Content>Cheque No.</Content>
+			<Value seperator="|" position="0">CHEQUE_NUMBER</Value>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>Reason</TagName>
+			<Content>Reason</Content>
+			<Value>REASON_CODE</Value>
+		</Param>
+	</SCR>
+	<SRS>
+		<Param type="Display" mode="Method">
+			<MethodName>getStatus</MethodName>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>FromDate</TagName>
+			<Content>From Date</Content>
+			<Value>FromDate</Value>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>ToDate</TagName>
+			<Content>To Date</Content>
+			<Value>ToDate</Value>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>RefId</TagName>
+			<Content>Ref. Id</Content>
+			<Value>ReferenceId</Value>
+		</Param>
+		
+	</SRS>
+	<MODSCHPRSBILL>
+		<Param type="Display" mode="Direct">
+			<TagName>InitorId</TagName>
+			<Content>From A/c.</Content>
+			<Value seperator="|" position="0">DEBIT_ACCOUNT</Value>
+			<MaskEntity>ACCOUNTID</MaskEntity>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>TxnDate</TagName>
+			<Content>Txn. Date</Content>
+			<Value>TXN_DATE</Value>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>Amount</TagName>
+			<Content>Amt.</Content>
+			<Value>ENTRY_AMT</Value>
+		</Param>
+		<Param type="Display" mode="Direct">
+			<TagName>Remarks</TagName>
+			<Content>Remarks</Content>
+			<Value>REMARKS</Value>
+		</Param>
+	</MODSCHPRSBILL>
+</TxnAuthParams>

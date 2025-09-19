@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FB_ActivationTab>
+	<tTabTemplates>removetTab</tTabTemplates>
+	<Header>
+		<Combo>
+			<Type>Combo</Type>
+			<Style>FBLoginLogo_Act</Style>
+			<Combolist>
+				<List>
+					<Image1>
+						<Type>Image</Type>
+						<ImgSrc>fbfinacleogo.png</ImgSrc>
+						<AltText>Image</AltText>
+						<DisplayStyle>IMG</DisplayStyle>
+						<Style>FBmainheader_Act</Style> <!-- change the style -->
+					</Image1>
+				</List>
+			</Combolist>
+		</Combo>
+	</Header>
+
+	<Combo>
+		<Type>Combo</Type>
+		<Style>FBHorizontalAlign</Style>
+		<Comlolist>
+			<List>
+				<Display>
+					<Type>Display</Type>
+					<Content>Welcome To Finacle Mobile Banking</Content>
+					<Style>FBHeadingLoginLeft</Style>
+				</Display>
+			</List>
+		</Comlolist>
+	</Combo>
+	<Templates iPhoneThick="tTab" iPhone="tTab" HighEndAjax="tTab"
+		BB="tTab" HighEnd="tTab" Medium="tRss" CHTML6="tRss" Rest="tRss" J2ME="tTab"
+		WML="tLink" />
+	<Menu>
+		<Type>Template</Type>
+		<Style>FBretailTabstyle</Style>
+		<defaultHighlight>Item1</defaultHighlight>
+		<MenuList>
+			<Item1>
+				<URL>Android_Activation_CorpUserAndPassowrdRq.xml</URL>
+				<Content>Activation</Content>
+				<TemplateImages tTab_On_Icon='fbretaillogin1_on.png'
+					tTab_Off_Icon='fbretaillogin1_off.png' />
+			</Item1>
+			<Item2>
+				<URL>FbretLocation</URL>
+				<Content>Locate Us</Content>
+				<TemplateImages tTab_On_Icon='locate_selected.png'
+					tTab_Off_Icon='locate_normal.png' />
+			</Item2>
+			<Item3>
+				<URL>Android_ContactUS&amp;__AUTHENTICATE__=__AUTHENTICATE__&amp;USER_TYPE=1&amp;AUTHENTICATION_REQUEST=True</URL>
+				<Content>Contact Us</Content>
+				<TemplateImages tTab_On_Icon='contact_selected.png'
+					tTab_Off_Icon='contact_normal.png' />
+			</Item3>
+		</MenuList>
+	</Menu>
+
+</FB_ActivationTab>

@@ -1,0 +1,65 @@
+<UpdateRq>
+<LineBreak1>
+            <Type>Line</Type>
+            <Style>clsLine</Style>
+      </LineBreak1>
+      <Combo1>
+            <Type>Combo</Type>
+            <Style>headerBarText</Style>
+
+		<ComboList>
+			<List>
+				<__BACK__>
+                <Type>%Image%</Type>
+               <ImgSrc>backg20x20.png</ImgSrc>
+                <AltText></AltText>
+                <Style>backSuccessIcon</Style>
+				</__BACK__>
+			</List>
+			
+
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Mobile Banking Registration</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+		
+
+
+
+			<List>
+			<LogOut>
+				<Type>Button</Type>
+				<BtnValue>%LOGOUT%</BtnValue>
+				<ScaleFactor>.2</ScaleFactor>
+				<Style>%btnLogOut%</Style>
+				<DisplayType>Submit</DisplayType>
+				<ValidationEnabled>False</ValidationEnabled>
+			</LogOut>
+			</List>
+
+			<List>
+				<__HOME__>
+					<Type>Button</Type>
+					<BtnValue>%HOME%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnHome%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__HOME__>
+			</List>
+		</ComboList>
+	</Combo1>
+	<Header>
+		<Type>Display</Type>
+		<Content>%MSG%</Content>
+	</Header>
+	<Line1>
+		<Type>LineBreak</Type>
+	</Line1>
+	%FLAVORS_SELECTED%
+	%DOWNLOAD_LINK%
+		<SessKey>%SESSKEY%</SessKey>
+</UpdateRq>

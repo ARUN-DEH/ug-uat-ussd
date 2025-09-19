@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_LoginRq_UserPwdPage</pageName>
+        <Header>Panel_LoginRq_UserPwd</Header>
+	<Record>	
+		<Question>What is Panel_LoginRq_UserPwd</Question>
+		<Answer>Panel_LoginRq_UserPwd</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

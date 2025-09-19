@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<XService>
+
+	<response>
+
+		<header>
+
+			<ERRORS>
+
+				<ERROR>
+
+					<ERROR_CODE>0000</ERROR_CODE>
+
+					<ERROR_DESC>Success</ERROR_DESC>
+
+					<ERROR_TYPE>SU</ERROR_TYPE>
+
+				</ERROR>
+
+			</ERRORS>
+
+		</header>
+
+		<body>
+
+			<RCPL>
+
+				<RCPL_REC>List of approved IDs:
+				<CounterPartyListServiceSFG.BNF_NAME_ARRAY>cpt,</CounterPartyListServiceSFG.BNF_NAME_ARRAY>
+				<CounterPartyListServiceSFG.PAYEE_LIST_ID_ARRAY>201</CounterPartyListServiceSFG.PAYEE_LIST_ID_ARRAY>
+				</RCPL_REC>
+
+			</RCPL>
+
+		</body>
+
+	</response>
+
+</XService>

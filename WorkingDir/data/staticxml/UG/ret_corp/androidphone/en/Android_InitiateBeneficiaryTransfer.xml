@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Android_InitiateBeneficiaryTransfer</pageName>
+        <Header>Account Transfer</Header>
+	<Record>	
+		<Question>What is Android_InitiateBeneficiaryTransfer both single and recurring</Question>
+		<Answer>Android_InitiateBeneficiaryTransfer</Answer>		
+	</Record>
+        <Footer>this is help page list the billers</Footer>
+</Help>

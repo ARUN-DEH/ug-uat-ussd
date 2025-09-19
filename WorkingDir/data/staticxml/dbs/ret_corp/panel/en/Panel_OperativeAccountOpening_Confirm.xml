@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_OperativeAccountOpening_ConfirmPage</pageName>
+        <Header>Panel_OperativeAccountOpening_Confirm</Header>
+	<Record>	
+		<Question>What is Panel_OperativeAccountOpening_Confirm</Question>
+		<Answer>Panel_OperativeAccountOpening_Confirm</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

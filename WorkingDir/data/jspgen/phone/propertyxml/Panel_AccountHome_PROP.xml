@@ -1,0 +1,482 @@
+<PANEL_ACCOUNTHOME>
+<PROPFILERECORD>
+	<KEY>EVENT|#document.Panel_AccountHome.master_panel.body_panel.PivotId.Seg5.Seg5_Details.Seg5_Panel.creditpanel.creditcardnovalue_panel_click_anchor|CREDITLIST</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Event</TYPE>
+	<LIST>CreditList</LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR>Panel_CCDetailRq$index</ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_AccountHome.master_panel.body_panel.PivotId.Seg3.Seg3_Details.Seg3_Panel.loanpanel.loan_accountnovalue_panel.loanavailbaldtlsrowonelbl_panel.loanaccbal_lbl|LOANACCTLIST</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>opraccounthome.label.availbal</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST>LoanAcctList</LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_AccountHome.master_panel.body_panel.PivotId.Seg4.SummaryId4.Seg4</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>AccSubMenu.dematacct</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_AccountHome.master_panel.body_panel.PivotId.Seg5.Seg5_Details.Seg5_Panel.creditpanel.creditcardnovalue_panel.creditasofdatedtlsrowonelbl_panel.ccduedate_value|CREDITLIST</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>ValueObject4|asOfDate</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST>CreditList</LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_AccountHome.master_panel.body_panel.PivotId.Seg3.SummaryId3.Seg3</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>AccSubMenu.loanacct</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>HELP|#document.Panel_AccountHome.master_panel.Moduleheaderpanel.module_help_panel.help</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>HELP</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>FAVORITE|#document.Panel_AccountHome.master_panel.Moduleheaderpanel.module_fav_panel.favorite</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>FAVORITE</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_AccountHome.master_panel.body_panel.PivotId.Seg3.Seg3_Details.Seg3_Panel.noloanaccounts_lbl</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION>Y</CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_AccountHome.master_panel.body_panel.PivotId.Seg2.Seg2_Details.Seg2_Panel.depPanel.dep_accountnovalue_panel.depacctypedtlsrowonelbl_panel.dep_accountype_val|DEPOSITACCTLIST</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>ValueObject2|subAccountTypeToDescription</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST>DepositAcctList</LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_AccountHome.master_panel.body_panel.PivotId.Seg2.Seg2_Details.Seg2_Panel.depPanel.dep_accountnovalue_panel.depavailbaldtlsrowonelbl_panel.depaccbal_lbl|DEPOSITACCTLIST</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>opraccounthome.label.availbal</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST>DepositAcctList</LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_AccountHome.master_panel.body_panel.PivotId.Seg1.SummaryId1.Seg1</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>AccSubMenu.opracct</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>EVENT|#document.Panel_AccountHome.master_panel.body_panel.PivotId.Seg2.Seg2_Details.Seg2_Panel.depPanel.dep_accountnovalue_panel_click_anchor|DEPOSITACCTLIST</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Event</TYPE>
+	<LIST>DepositAcctList</LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR>Panel_Dep_Balance_Ministatement$index$ValueObject2|mainAccountType$ValueObject2|accountType$ValueObject2|currencyCode</ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_AccountHome.master_panel.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.oprPanel.accountnovalue_panel.opravailbaldtlsrowonelbl_panel.opraccbal_lbl|OPRACCTLIST</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>opraccounthome.label.availbal</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST>OprAcctList</LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_AccountHome.master_panel.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.oprPanel.accountnovalue_panel.opracctypedtlsrowonelbl_panel.opracctype_lbl|OPRACCTLIST</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>opraccounthome.label.acctType</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST>OprAcctList</LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_AccountHome.master_panel.Moduleheaderpanel.module_panel.moduleheaderlabel</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Acctshome.label.oprmoduleheader</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_AccountHome.master_panel.body_panel.PivotId.Seg2.SummaryId2.Seg2</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>AccSubMenu.depacct</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_AccountHome.master_panel.body_panel.PivotId.Seg5.Seg5_Details.Seg5_Panel.creditpanel.creditcardnovalue_panel.creditasofdatedtlsrowonelbl_panel.ccasofdate_lbl|CREDITLIST</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>ccaccounthome.label.duedate</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST>CreditList</LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_AccountHome.master_panel.body_panel.PivotId.Seg2.Seg2_Details.Seg2_Panel.nodepaccounts_lbl</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION>Y</CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_AccountHome.master_panel.body_panel.PivotId.Seg4.Seg4_Details.Seg4_Panel.dematpanel.demat_accountno_panel.dematacctno_Label|DEMATACCTLIST</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>DEMAT_ACCOUNTS|accNo</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST>DematAcctList</LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>EVENT|#document.Panel_AccountHome.master_panel.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.oprPanel.accountnovalue_panel_click_anchor|OPRACCTLIST</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Event</TYPE>
+	<LIST>OprAcctList</LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR>Panel_OprBalance$index$ValueObject1|mainAccountType$ValueObject1|accountType$ValueObject1|currencyCode</ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_AccountHome.master_panel.body_panel.PivotId.Seg3.Seg3_Details.Seg3_Panel.loanpanel.loan_accountnovalue_panel.loanacctnopanel.loan_accountnum_val|LOANACCTLIST</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>ValueObject3|accountNumber</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST>LoanAcctList</LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_AccountHome.master_panel.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.oprPanel.accountnovalue_panel.opracctypedtlsrowonelbl_panel.opraccountype_val|OPRACCTLIST</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>ValueObject1|subAccountTypeToDescription</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST>OprAcctList</LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_AccountHome.master_panel.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.noopraccounts_lbl</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION>Y</CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_AccountHome.master_panel.body_panel.PivotId.Seg5.Seg5_Details.Seg5_Panel.creditpanel.creditcardnovalue_panel.creditamountduedtlsrowonelbl_panel.amountduebal_lbl|CREDITLIST</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>ccaccounthome.label.amountdue</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST>CreditList</LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_AccountHome.master_panel.body_panel.PivotId.Seg4.Seg4_Details.Seg4_Panel.nodemataccounts_lbl</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION>Y</CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_AccountHome.master_panel.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.oprPanel.accountnovalue_panel.opravailbaldtlsrowonelbl_panel.opraccounbal_val|OPRACCTLIST</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>ValueObject1|accountBalance</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST>OprAcctList</LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_AccountHome.master_panel.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.oprPanel.accountnovalue_panel.opracctnopanel.accountnum_val|OPRACCTLIST</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>ValueObject1|accountNumber</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST>OprAcctList</LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_AccountHome.master_panel.body_panel.PivotId.Seg5.Seg5_Details.Seg5_Panel.creditpanel.creditcardnovalue_panel.creditcardnopanel.creditcard_value|CREDITLIST</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>ValueObject4|cardNo</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST>CreditList</LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_AccountHome.master_panel.body_panel.PivotId.Seg3.Seg3_Details.Seg3_Panel.loanpanel.loan_accountnovalue_panel.loanavailbaldtlsrowonelbl_panel.loan_accountbal_val|LOANACCTLIST</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>ValueObject3|accountBalance</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST>LoanAcctList</LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_AccountHome.master_panel.body_panel.PivotId.Seg5.Seg5_Details.Seg5_Panel.creditpanel.creditcardnovalue_panel.creditamountduedtlsrowonelbl_panel.ccamountdue_value|CREDITLIST</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>ValueObject4|amountDue</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST>CreditList</LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_AccountHome.master_panel.body_panel.PivotId.Seg5.Seg5_Details.Seg5_Panel.nocreditaccounts_lbl</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION>Y</CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>EVENT|#document.Panel_AccountHome.master_panel.body_panel.PivotId.Seg3.Seg3_Details.Seg3_Panel.loanpanel.loan_accountnovalue_panel_click_anchor|LOANACCTLIST</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Event</TYPE>
+	<LIST>LoanAcctList</LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR>Panel_Lon_Balance_Ministatement$index$ValueObject3|mainAccountType$ValueObject3|accountType$ValueObject3|currencyCode</ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INCLUDEJSP|#document.Panel_AccountHome.master_panel.header_panel.header_jsp</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Panel_Header.jsp</VALUE>
+	<TYPE>IncludeJSP</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>EVENT|#document.Panel_AccountHome.master_panel.body_panel.PivotId.Seg4.Seg4_Details.Seg4_Panel.dematpanel_click_anchor|DEMATACCTLIST</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Event</TYPE>
+	<LIST>DematAcctList</LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR>Panel_DematMenu$index</ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_AccountHome.master_panel.body_panel.PivotId.Seg3.Seg3_Details.Seg3_Panel.loanpanel.loan_accountnovalue_panel.loanacctypedtlsrowonelbl_panel.loan_accountype_val|LOANACCTLIST</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>ValueObject3|subAccountTypeToDescription</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST>LoanAcctList</LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_AccountHome.master_panel.body_panel.PivotId.Seg3.Seg3_Details.Seg3_Panel.loanpanel.loan_accountnovalue_panel.loanacctypedtlsrowonelbl_panel.loanacctype_lbl|LOANACCTLIST</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>opraccounthome.label.acctType</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST>LoanAcctList</LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_AccountHome.master_panel.body_panel.PivotId.Seg2.Seg2_Details.Seg2_Panel.depPanel.dep_accountnovalue_panel.depavailbaldtlsrowonelbl_panel.dep_accountbal_val|DEPOSITACCTLIST</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>ValueObject2|accountBalance</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST>DepositAcctList</LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_AccountHome.master_panel.body_panel.PivotId.Seg2.Seg2_Details.Seg2_Panel.depPanel.dep_accountnovalue_panel.depacctnopanel.dep_accountnum_val|DEPOSITACCTLIST</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>ValueObject2|accountNumber</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST>DepositAcctList</LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_AccountHome.master_panel.body_panel.PivotId.Seg2.Seg2_Details.Seg2_Panel.depPanel.dep_accountnovalue_panel.depacctypedtlsrowonelbl_panel.depacctype_lbl|DEPOSITACCTLIST</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>opraccounthome.label.acctType</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST>DepositAcctList</LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_AccountHome.master_panel.body_panel.PivotId.Seg5.SummaryId5.Seg5</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>AccSubMenu.credacct</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+</PANEL_ACCOUNTHOME>

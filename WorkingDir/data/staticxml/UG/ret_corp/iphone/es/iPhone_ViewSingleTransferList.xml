@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>iPhone_ViewSingleTransferList</pageName>
+        <Header>View Transfer Details</Header>
+	<Record>	
+		<Question>What is View Single Transfer List_es</Question>
+		<Answer>List of Single Transfer _es</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

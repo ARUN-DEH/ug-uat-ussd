@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><XService xmlns="http://www.infosys.org/xservice" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.infosys.org/xservice SRCHKResponse.xsd">
+<response>
+<header>
+<ERRORS>
+<ERROR>
+<ERROR_CODE>100680</ERROR_CODE>
+<ERROR_DESC>Your Request  has been successfully submitted</ERROR_DESC>
+<ERROR_TYPE>BC</ERROR_TYPE>
+</ERROR>
+<ERROR><ERROR_CODE>33021</ERROR_CODE><ERROR_DESC>Your Reference Id is : CHK2684.</ERROR_DESC><ERROR_TYPE>BC</ERROR_TYPE></ERROR></ERRORS>
+</header><body><ServiceRequestSFG.CONFIRMATION>Request New Cheque Book
+-----------------------
+
+Account Id			:SBB4
+
+Addressee Name		:h
+	
+Address			:h
+				 h
+				 h
+				 h
+	
+Number of Cheques		:25
+	
+Transaction Remarks		:h
+	
+Debit Service Charge Account	:</ServiceRequestSFG.CONFIRMATION><ServiceRequestSFG.APPROVAL>N</ServiceRequestSFG.APPROVAL><ServiceRequestSFG.REQUESTTYPE>F</ServiceRequestSFG.REQUESTTYPE><ServiceRequestSFG.TRACKERTYPE>B</ServiceRequestSFG.TRACKERTYPE><ServiceRequestSFG.REQUESTMODE>B</ServiceRequestSFG.REQUESTMODE><ServiceRequestSFG.AUTHORIZATION>Y</ServiceRequestSFG.AUTHORIZATION><ServiceRequestSFG.RMAPPROVAL>N</ServiceRequestSFG.RMAPPROVAL><ServiceRequestSFG.REQUESTSTATUS>PEN</ServiceRequestSFG.REQUESTSTATUS><ServiceRequestSFG.USER_TYPE>1</ServiceRequestSFG.USER_TYPE><ServiceRequestSFG.REQUESTSERIALNO>CHK2684</ServiceRequestSFG.REQUESTSERIALNO></body><footer><CODEDESCRIPTION><CODE Name="REQUESTSTATUS" Value="PEN" description="Pending"/><CODE Name="REQUESTTYPE" Value="F" description="Offline"/><CODE Name="TRACKERTYPE" Value="B" description="BOTH"/><CODE Name="REQUESTMODE" Value="B" description="Description not Available"/><CODE Name="AUTHORIZATION" Value="Y" description="Yes"/><CODE Name="RMAPPROVAL" Value="N" description="No"/></CODEDESCRIPTION></footer></response></XService>

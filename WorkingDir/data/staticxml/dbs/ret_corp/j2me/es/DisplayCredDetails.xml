@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Credentials Verification</pageName>
+        <Header>Credentials Verification</Header>
+	<Record>	
+		<Question>What is Credentials Verification_es</Question>
+		<Answer>Credentials Verification_es</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

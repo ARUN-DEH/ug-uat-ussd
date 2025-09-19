@@ -1,0 +1,124 @@
+
+
+<Viewcontainer id="Panel_SelfEnrollmentInquiryStatusConfirmations" styleclass="clsFMBViewcontainer" pagetype="New" left="0" top="0">
+   <Panel id="master_panel" styleclass="clsFMBmasterpanelstyle" showscrollbar="both" sepspacing="0">
+     <Panel id="header_panel" styleclass="clsFMBHeaderPanel" showscrollbar="both">
+       <IncludeJSP styleclass="sample" id="header_jsp"></IncludeJSP>
+       </Panel>
+     <Panel id="module_header_panel" styleclass="clsFMBModuleHeaderPanel" showscrollbar="both">
+       <Panel id="module_header_label_panel" styleclass="clsFMBModuleHeaderLabelPanel" showscrollbar="both" height="20%" width="50%">
+         <Label id="module_header_label" styleclass="clsFMBModuleLabel" textalignment="left" fontcolor="#000000">
+           Inquire Registration Status</Label>
+       </Panel>
+       <Panel id="help_panel" styleclass="clsFMBHelpPanel" showscrollbar="both" height="20%" width="50%">
+         <HELP styleclass="clsFMBHelpPanel" id="help"></HELP>
+         </Panel>
+     </Panel>
+     <Panel id="body_panel" styleclass="clsFMBBodyPanel" showscrollbar="both">
+          <Panel id="requestIdPanel" styleclass="clsFMBRowStyle" showscrollbar="both" >
+         <Panel id="requestIdLabelPanel" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+           <Label id="requestIdLabel" styleclass="clsFMBLabel">
+             Request Id</Label>
+         </Panel>
+         <Panel id="requestIdValuePanel" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+           <Label id="requestIdValue" styleclass="clsFMBLabelMedium" name="nameValue">
+             12345678</Label>
+         </Panel>
+       </Panel>
+       <Panel id="requestTypePanel" styleclass="clsFMBRowStyle" showscrollbar="both" >
+         <Panel id="requestTypeLabelPanel" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+           <Label id="requestTypeLabel" styleclass="clsFMBLabel">
+             Request Type</Label>
+         </Panel>
+         <Panel id="requestTypeValuePanel" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+           <Label id="requestTypeValue" styleclass="clsFMBLabelMedium" name="nameValue">
+             12345678</Label>
+         </Panel>
+       </Panel>
+        <Panel id="requestDatePanel" styleclass="clsFMBRowStyle" showscrollbar="both" >
+         <Panel id="requestDateLabelPanel" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+           <Label id="requestDateLabel" styleclass="clsFMBLabel">
+             Request Date</Label>
+         </Panel>
+         <Panel id="requestDateValuePanel" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+           <Label id="requestDateValue" styleclass="clsFMBLabelMedium" name="nameValue">
+             09-12-2014</Label>
+         </Panel>
+       </Panel>
+       <Panel id="requestStatusPanel" styleclass="clsFMBRowStyle" showscrollbar="both" >
+         <Panel id="requestStatusLabelPanel" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+           <Label id="requestStatusLabel" styleclass="clsFMBLabel">
+             Request Date</Label>
+         </Panel>
+         <Panel id="requestStatusValuePanel" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+           <Label id="requestStatusValue" styleclass="clsFMBLabelMedium" name="nameValue">
+             12345678</Label>
+         </Panel>
+       </Panel>
+       <Label id="nameLabel" styleclass="clsFMBLabel" name="nameLabel">
+             Name</Label>
+       <Panel id="customerIdPanel" styleclass="clsFMBRowStyle" showscrollbar="both" widget-id="FMBAMOUNT_sumalatha_kotturu" width="270">
+         <Panel id="customerIdLabelPanel" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+          <Label id="customerIdLabel" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+            Customer Id</Label>
+        </Panel>
+         <Panel id="customerIdValuePanel" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+           <Label id="customerIdValue" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000" name="customerIdValue">
+             100000</Label>
+         </Panel>
+       </Panel>
+       <Panel id="accountNumberPanel" styleclass="clsFMBRowStyle" showscrollbar="both" widget-id="PPassword_prathamesh_r">
+         <Panel id="accountNumberLabelPanel" styleclass="clsFMBElementStyle1" showscrollbar="both">
+          <Label id="accountNumberLabel" styleclass="clsFMBLabel">
+            Account No</Label>
+        </Panel>
+         <Panel id="accountNumberValuePanel" styleclass="clsFMBElementStyle2" showscrollbar="both">
+          <Label id="accountNumberValue" styleclass="clsFMBLabelMedium" name="accountNumberValue">
+            ACCOUNT NO</Label>
+        </Panel>
+       </Panel>
+       <Panel id="genderPanel" styleclass="clsFMBRowStyle" showscrollbar="both" widget-id="PPassword_prathamesh_r">
+         <Panel id="genderLabelPanel" styleclass="clsFMBElementStyle1" showscrollbar="both">
+          <Label id="genderLabel" styleclass="clsFMBLabel">
+            Gender</Label>
+        </Panel>
+         <Panel id="genderValuePanel" styleclass="clsFMBElementStyle2" showscrollbar="both">
+          <Label id="genderValue" styleclass="clsFMBLabelMedium" name="genderValue">
+            GENDER</Label>
+        </Panel>
+       </Panel>
+       <Panel id="dob_panel" styleclass="clsFMBRowStyle" showscrollbar="both" widget-id="FMBACCOUNTNO_sumalatha_kotturu" width="303" height="321" left="17" top="12">
+         <Panel id="dob_display" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+          <Label id="dob_label" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+            Date of Birth</Label>
+        </Panel>
+         <Panel id="dob_val" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+          <Label id="dateOfBirthValue" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000" name="dateOfBirthValue">
+            19-12-1988</Label>
+        </Panel>
+       </Panel>
+       <Panel id="mobileNumberPanel" styleclass="clsFMBRowStyle" showscrollbar="both" widget-id="PPassword_prathamesh_r">
+         <Panel id="mobileNumberLabelPanel" styleclass="clsFMBElementStyle1" showscrollbar="both">
+          <Label id="mobileNumberLabel" styleclass="clsFMBLabel">
+            Mobile Number</Label>
+        </Panel>
+         <Panel id="mobileNumberValuePanel" styleclass="clsFMBElementStyle2" showscrollbar="both">
+          <Label id="mobileNumberValue" styleclass="clsFMBLabelMedium" name="mobileNumberValue">
+            9900118877</Label>
+        </Panel>
+       </Panel>
+       <Panel id="emailPanel" styleclass="clsFMBRowStyle" showscrollbar="both" widget-id="PPassword_prathamesh_r">
+         <Panel id="emailLabelPanel" styleclass="clsFMBElementStyle1" showscrollbar="both">
+        <Label id="emailLabel" styleclass="clsFMBLabel">
+            Email</Label>
+        </Panel>
+         <Panel id="emailValueLabel" styleclass="clsFMBElementStyle2" showscrollbar="both">
+          <Label id="emailLabelValue" styleclass="clsFMBLabelMedium" name="emailLabelValue">
+            abc@xyz.com</Label>
+        </Panel>
+       </Panel>
+ 		<Label id="buttonPanel" styleclass="clsFMBLabel" name="buttonPanel">
+            Buttons</Label>
+       </Panel>
+   </Panel>
+ </Viewcontainer>

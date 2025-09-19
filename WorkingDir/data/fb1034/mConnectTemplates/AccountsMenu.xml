@@ -1,0 +1,87 @@
+<AccountsMenuRq>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__HOME__>
+					<Type>Button</Type>
+					<BtnValue>%BACK%</BtnValue>
+					<Style>%btnBack%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<ValidationEnabled>False</ValidationEnabled>
+					<DisplayType>Submit</DisplayType>
+				</__HOME__>
+			</List>
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Accounts Menu</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnLogOut%</Style>
+					<ValidationEnabled>False</ValidationEnabled>
+					<DisplayType>Submit</DisplayType>
+				</LogOut>
+			</List>
+			<List>
+				<__HOME__>
+					<Type>Button</Type>
+					<BtnValue>%HOME%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnHome%</Style>
+					<ValidationEnabled>False</ValidationEnabled>
+					<DisplayType>Submit</DisplayType>
+				</__HOME__>
+			</List>
+		</ComboList>
+	</Combo1>
+	<L1>
+		<Type>LineBreak</Type>
+	</L1>
+	<AccountMenuList>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Balance Inquiry</Content>
+		<Style>MainMenuStyle</Style>
+		<URL>BalanceInqRq</URL>
+	</AccountMenuList>
+
+	<AccountMenuList>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Mini Statement</Content>
+		<Style>MainMenuStyle</Style>
+		<URL>MiniStatementRq</URL>
+	</AccountMenuList>
+
+	<AccountMenuList>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Transaction History</Content>
+		<Style>MainMenuStyle</Style>
+		<URL>TranHistoryRq</URL>
+	</AccountMenuList>
+
+	<AccountMenuList>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Cheque Book Inquiry</Content>
+		<Style>MainMenuStyle</Style>
+		<URL>ChequeInqRq</URL>
+	</AccountMenuList>
+
+	<AccountMenuList>
+		<Type>HyperlinkDisplay</Type>
+		<Content>View Credit Card Details</Content>
+		<Style>MainMenuStyle</Style>
+		<URL>CCSummaryUrlRq</URL>
+	</AccountMenuList>
+	<SessKey>%SESSKEY%</SessKey>
+</AccountsMenuRq>

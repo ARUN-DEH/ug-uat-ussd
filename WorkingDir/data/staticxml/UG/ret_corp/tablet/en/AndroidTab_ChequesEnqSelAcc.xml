@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>AndroidTab_ChequesEnqSelAccPage</pageName>
+        <Header>AndroidTab_ChequesEnqSelAcc</Header>
+	<Record>	
+		<Question>What is AndroidTab_ChequesEnqSelAcc</Question>
+		<Answer>AndroidTab_ChequesEnqSelAcc</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

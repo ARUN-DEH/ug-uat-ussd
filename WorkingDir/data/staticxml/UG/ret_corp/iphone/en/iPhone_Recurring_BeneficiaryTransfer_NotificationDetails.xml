@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>DashboardPagea</pageName>
+        <Header>Account Transfer</Header>
+	<Record>	
+		<Question>What is iPhone_Recurring_BeneficiaryTransfer_NotificationDetails.</Question>
+		<Answer>iPhone_Recurring_BeneficiaryTransfer_NotificationDetails.</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

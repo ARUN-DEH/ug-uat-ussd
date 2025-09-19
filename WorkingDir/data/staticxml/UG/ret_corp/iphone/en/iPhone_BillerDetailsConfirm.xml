@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>iPhone_BillerDetailsConfirm</pageName>
+        <Header>Add Biller</Header>
+	<Record>	
+		<Question>What to do</Question>
+		<Answer>Enter txn password to confim a biller</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

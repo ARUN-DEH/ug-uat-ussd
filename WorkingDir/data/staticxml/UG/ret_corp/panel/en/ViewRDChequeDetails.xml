@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>ViewRDChequeDetailsPage</pageName>
+        <Header>ViewRDChequeDetails</Header>
+	<Record>	
+		<Question>What is ViewRDChequeDetails</Question>
+		<Answer>ViewRDChequeDetails</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

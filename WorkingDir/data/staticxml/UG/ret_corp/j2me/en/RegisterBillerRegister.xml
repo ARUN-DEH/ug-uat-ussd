@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>RegisterBillerRegister</pageName>
+        <Header>Add Biller</Header>
+	<Record>	
+		<Question>What is to do</Question>
+		<Answer>Click on any hyperlink to navigate to a module</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

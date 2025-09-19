@@ -1,0 +1,137 @@
+
+<LoginRs>
+
+<Header>
+
+	<Header1>
+
+		<message>
+
+			<Type>Display</Type>
+
+			<Content>Welcome to Finacle Mobile Banking</Content>
+
+			<Style>WFMB</Style>
+
+			<Rqd>True</Rqd>
+
+		</message>
+
+	</Header1>
+
+	<linebreak>
+
+		<Type>LineBreak</Type>
+
+	</linebreak>
+
+	<Type>Combo</Type>
+
+		<ComboList>
+
+			<List>
+
+				<WelcomeNote>
+
+					<Type>Display</Type>
+
+					<Content>Welcome </Content>
+
+				</WelcomeNote>
+
+			</List>
+
+			<List>
+
+				<Space1>
+
+					<Type>Space</Type>
+
+					<Value>&amp;#32;</Value>
+
+				</Space1>
+
+			</List>
+
+			<List>
+
+				<UserName>
+
+					<Type>Display</Type>
+
+					<Content>%USER_FIRST_NAME%</Content>
+
+					<Style>TextInputBox</Style>
+
+				</UserName>
+
+			</List>
+
+		</ComboList>
+
+</Header>
+
+			
+
+			
+
+<Header>
+
+	<Type>Combo</Type>
+
+	<ComboList>
+
+		<List>
+
+			<LastLogin>
+
+				<Type>Display</Type>
+
+				<Content>Last Login Time :</Content>
+
+			</LastLogin>
+
+		</List>
+
+		<List>
+
+			<LastLoginTime>
+
+				<Type>Display</Type>
+
+				<Content>%LAST_LOGIN_TIME%</Content>
+
+			</LastLoginTime>
+
+		</List>
+
+	</ComboList>
+
+</Header>
+
+			
+
+<MBMenuList><linebreak><Type>LineBreak</Type></linebreak><Type>HyperlinkDisplay</Type><Content>Accounts</Content><Style>MainMenuStyle</Style><URL>AccountsUrlRq</URL></MBMenuList>
+
+<MBMenuList><linebreak><Type>LineBreak</Type></linebreak><Type>HyperlinkDisplay</Type><Content>Bills</Content><Style>MainMenuStyle</Style><URL>BillsMainUrlRq</URL></MBMenuList>
+
+<MBMenuList><linebreak><Type>LineBreak</Type></linebreak><Type>HyperlinkDisplay</Type><Content>Bills Support</Content><Style>MainMenuStyle</Style><URL>BillerMainUrlRq</URL></MBMenuList>
+
+<MBMenuList><linebreak><Type>LineBreak</Type></linebreak><Type>HyperlinkDisplay</Type><Content>Transaction</Content><Style>MainMenuStyle</Style><URL>TransactionUrlRq</URL></MBMenuList>
+
+<MBMenuList><linebreak><Type>LineBreak</Type></linebreak><Type>HyperlinkDisplay</Type><Content>Transaction Support</Content><Style>MainMenuStyle</Style><URL>TransactionSupUrlRq</URL></MBMenuList>
+
+<MBMenuList><linebreak><Type>LineBreak</Type></linebreak><Type>HyperlinkDisplay</Type><Content>Requests</Content><Style>MainMenuStyle</Style><URL>newRequestsUrlRq</URL></MBMenuList>
+
+<MBMenuList><linebreak><Type>LineBreak</Type></linebreak><Type>HyperlinkDisplay</Type><Content>Personalization</Content><Style>MainMenuStyle</Style><URL>PersonalizationUrlRq</URL></MBMenuList>
+
+<MBMenuList><linebreak><Type>LineBreak</Type></linebreak><Type>HyperlinkDisplay</Type><Content>Self Auditing</Content><Style>MainMenuStyle</Style><URL>ActInqyUrlRq</URL></MBMenuList>
+
+<MBMenuList><linebreak><Type>LineBreak</Type></linebreak><Type>HyperlinkDisplay</Type><Content>Sign Off</Content><Style>MainMenuStyle</Style><URL>SignOffUrlRq</URL></MBMenuList>
+
+  <!--Added an extra line break for thick client bug fix--> 
+<linebreak><Type>LineBreak</Type></linebreak>
+
+<SessKey>%SESSKEY%</SessKey>
+
+</LoginRs>

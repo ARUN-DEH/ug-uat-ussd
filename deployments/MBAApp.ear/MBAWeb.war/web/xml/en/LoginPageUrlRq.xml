@@ -1,0 +1,51 @@
+<LoginPageUrlRq>
+	<Header>Welcome to PNB Mobile Banking</Header>
+	<message>
+		<Type>Display</Type>
+		<Content>Welcome to Finacle Mobile Banking</Content>
+		<Style>WFMB</Style>
+		<Rqd>True</Rqd>
+	</message>
+	<LineBreak>
+      <Type>LineBreak</Type>
+    </LineBreak>
+	<message>
+		<Type>Display</Type>
+		<Content>Select the type of banking</Content>
+		<Style>Bodytext</Style>
+		<Rqd>True</Rqd>
+	</message>
+	<message>
+		<Type>Display</Type>
+		<Content>from the below links.</Content>
+		<Style>Bodytext</Style>
+		<Rqd>True</Rqd>
+	</message>
+	<linebreak><Type>LineBreak</Type></linebreak>
+	<RetailUser>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Retail m-Banking</Content>
+		<URL>HomePage&amp;MBLocale=en</URL>
+		<Style>MainMenuStyle</Style>
+	</RetailUser>
+	
+	<CorpUser>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Corporate m-Banking</Content>
+		<URL>Thin_SignOnCorpRq&amp;MBLocale=en</URL>
+		<Style>MainMenuStyle</Style>
+	</CorpUser>
+	<LineBreak>
+	      <Type>LineBreak</Type>
+    </LineBreak>
+	<CancelRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Cancel</BtnValue>
+		<Style>CancelButton</Style>
+	</CancelRq>
+	<MBLocale>
+        <Type>HiddenDisplay</Type>
+        <Content>en</Content>
+    </MBLocale>	
+</LoginPageUrlRq>

@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_IMPSTransferInitiatePage</pageName>
+        <Header>Panel_IMPSTransferInitiate</Header>
+	<Record>	
+		<Question>What is Panel_IMPSTransferInitiate</Question>
+		<Answer>Panel_IMPSTransferInitiate</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

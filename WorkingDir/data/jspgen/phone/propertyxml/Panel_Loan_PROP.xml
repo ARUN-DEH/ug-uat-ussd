@@ -1,0 +1,474 @@
+<PANEL_LOAN>
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Loan.master_panel.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.interestmode_panel.dm_value_panel2.lbl_ipm2</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Panel.Label.Cheque</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INPUT|#document.Panel_Loan.master_panel.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.loan_panel.loan_value.USERENTEREDAMOUNT</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Input</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Loan.master_panel.module_header_panel.module_panel.module_label</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Panel.Button.La</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Loan.master_panel.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.date_panel.date_display_panel.date_label</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Panel.Label.Date</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Loan.master_panel.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.loan_panel.loan_amt_panel.loan_label</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Panel.Label.loanamount</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Loan.master_panel.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.acc_panel.acc_display_panel.acc_label</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Panel.Label.AccountNo</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INPUT|#document.Panel_Loan.master_panel.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.interestmode_panel.dm_value_panel2.ipm2</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Input</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE>By Cheque</ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Loan.master_panel.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.payacc_panel.payacc_display.payacc_label</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Panel.Label.AccountNo</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Loan.master_panel.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.intacc_panel.intacc_display.intacc_label</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Panel.Label.AccountNo</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>HELP|#document.Panel_Loan.master_panel.module_header_panel.help_panel.help</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>HELP</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Loan.master_panel.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.dm_panel.dm_value_panel1.lbl_dm1</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Panel.Label.Account</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INPUT|#document.Panel_Loan.master_panel.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.interestmode_panel.interestpay_value.ipm1</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Input</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE>Debit to Account</ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Loan.master_panel.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.dm_panel.dm_label</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Panel.Label.Disbursementmode</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INPUT|#document.Panel_Loan.master_panel.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.paymentmode_panel.payment_value.pm1</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Input</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE>Debit to Account</ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Loan.master_panel.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.purpose_panel.purpose_display.purpose_text</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Panel.Label.Purpose</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INCLUDEJSP|#document.Panel_Loan.master_panel.header_panel.header_jsp</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Panel_Header.jsp</VALUE>
+	<TYPE>IncludeJSP</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>SELECT|#document.Panel_Loan.master_panel.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.intacc_panel.int_acc_value.INT_PAY_ACC</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>ValueObject1$#accountNumber$#accountNumber</VALUE>
+	<TYPE>Select</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+	<EDIT_VAL></EDIT_VAL>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>BUTTON|#document.Panel_Loan.master_panel.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.button_panel.Cancel</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Panel.Button.Cancel</VALUE>
+	<TYPE>Button</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INPUT|#document.Panel_Loan.master_panel.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.pnl_hidden.INTEREST_RATE_VALUE</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>${INTEREST_RATE_VALUE}</VALUE>
+	<TYPE>Input</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE>${INTEREST_RATE_VALUE}</ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INPUT|#document.Panel_Loan.master_panel.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.paymentmode_panel.dm_value_panel2.pm2</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Input</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE>By Cheque</ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Loan.master_panel.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.interestmode_panel.ipm</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Panel.Label.ipm</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Loan.master_panel.body_panel.PivotId.Seg1.SummaryId1.Seg1</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Panel.Label.acl</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Loan.master_panel.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.interest_panel.interest_value.INTEREST_RATE_VALUE_D</KEY>
+	<SCOPE>cache</SCOPE>
+	<VALUE>INTEREST_RATE_VALUE</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Loan.master_panel.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.paymentmode_panel.payment_value.lbl_pm1</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Panel.Label.Account</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>SELECT|#document.Panel_Loan.master_panel.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.acc_panel.acc_value_panel.USERCHOSENACCID_LOAN</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>ValueObject1$#accountNumber$#accountNumber</VALUE>
+	<TYPE>Select</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+	<EDIT_VAL></EDIT_VAL>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>SELECT|#document.Panel_Loan.master_panel.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.currency_panel.currency_value.USERCHOSENCURRENCY</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>ValueObject5$#description|code$#description</VALUE>
+	<TYPE>Select</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+	<EDIT_VAL>defaultValue$#true</EDIT_VAL>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INPUT|#document.Panel_Loan.master_panel.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.dm_panel.dm_value_panel2.rd2</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Input</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE>By Cheque</ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>DATE|#document.Panel_Loan.master_panel.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.date_panel.date_value_panel.LOAN_START_DATE</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>${fn:parseCurrentDateWithFormat(cm, MBPanel_DateFormat)}</VALUE>
+	<TYPE>Date</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INPUT|#document.Panel_Loan.master_panel.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.dm_panel.dm_value_panel1.rd1</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Input</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE>Credit to Account</ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Loan.master_panel.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.interest_panel.rate_display_panel.interest_rate</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Panel.Label.interestrate</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Loan.master_panel.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.repay_panel.repayopts_label</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Panel.Label.repayopts</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>BUTTON|#document.Panel_Loan.master_panel.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.button_panel.Confirm</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Panel.Button.Continue</VALUE>
+	<TYPE>Button</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Loan.master_panel.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.interestmode_panel.interestpay_value.lbl_ipm1</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Panel.Label.Account</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>SELECT|#document.Panel_Loan.master_panel.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.payacc_panel.payacc_value.PRIN_PAY_ACC</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>ValueObject1$#accountNumber$#accountNumber</VALUE>
+	<TYPE>Select</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+	<EDIT_VAL></EDIT_VAL>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INPUT|#document.Panel_Loan.master_panel.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.purpose_panel.purpose_value.PURPOSE</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Input</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Loan.master_panel.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.paymentmode_panel.dm_value_panel2.lbl_pm2</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Panel.Label.Cheque</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Loan.master_panel.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.dm_panel.dm_value_panel2.lbl_dm2</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Panel.Label.Cheque</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Loan.master_panel.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.currency_panel.currency_display_panel.currency_label</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Panel.Label.Currency</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Loan.master_panel.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.paymentmode_panel.payment_label</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Panel.Label.ppm</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+</PANEL_LOAN>

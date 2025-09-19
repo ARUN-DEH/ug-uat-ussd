@@ -1,0 +1,245 @@
+<%@ include file="CommonInclude.jsp" %>
+<Android_BillRejectionSummary>
+
+	<HeaderCustom>
+		<Type>Custom</Type>
+		<DataTypeName>PageHead</DataTypeName>
+		<Data>
+			<Style1>FBHeadingLeft</Style1>
+			<Name>Bill Payment</Name>
+			<HeadIndicator>NotHead</HeadIndicator>
+			<Dummy1>NA</Dummy1>
+			<Dummy2>NA</Dummy2>
+			<Dummy3>NA</Dummy3>
+			<Dummy4>NA</Dummy4>
+			<Dummy5>NA</Dummy5>
+
+			<Icon1>alertson_normal.png</Icon1>
+			<Link1>NoPageLink</Link1>
+
+			<Icon2>statistics_normal.png</Icon2>
+			<Link2>NoPageLink </Link2>
+
+			<Icon3>sale_normal.png</Icon3>
+			<Link3>NoPageLink </Link3>
+
+			<Icon4>favourite_normal.png</Icon4>
+			<Link4>NoPageLink</Link4>
+
+			<Icon5>preferences_normal.png</Icon5>
+			<Link5>NoPageLink</Link5>
+
+			<Himg1>More_icon.png</Himg1>
+			<Hlink1>NoPageLink</Hlink1>
+			<mba:Help/>
+			<Endflg>EndHere</Endflg>
+			<Flg>Y</Flg>
+
+		</Data>
+	</HeaderCustom>
+
+	<DivDataType>
+		<Type>DIVStart</Type>
+		<Style>akhil_fbSearchTransactiondiv</Style>
+		<Value>DivDataType</Value>
+	</DivDataType>
+
+	<Combo3>
+		<Type>Combo</Type>
+		<Style>FBretHorizontalAlign</Style>
+		<ComboList>
+			<List>
+				<Text>
+					<Type>Display</Type>
+					<Content>Biller Name</Content>
+					<Style>FBret_disp11</Style>
+				</Text>
+			</List>
+			<List>
+				<Text>
+					<Type>Display</Type>
+					<Content><mba:out name="BILLER_NAME" object="cache"/></Content>
+					<Style>FBret_disp22</Style>
+				</Text>
+			</List>
+		</ComboList>
+	</Combo3>
+
+	<Line>
+		<Type>Line</Type>
+		<Style>FBret_line</Style>
+	</Line>
+
+	<mba:forEach items="${ValueObject4}" var="consumerCode">
+		
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>FBretHorizontalAlign</Style>
+		<ComboList>
+			<List>
+				<Text>
+					<Type>Display</Type>
+					<Content><mba:out value="${consumerCode.fieldName}"/></Content>
+					<Style>FBret_disp11</Style>
+				</Text>
+			</List>
+			<List>
+				<Text>
+					<Type>Display</Type>
+					<Content><mba:out value="${consumerCode.fieldValue}"/></Content>
+					<Style>FBret_disp22</Style>
+				</Text>
+			</List>
+		</ComboList>
+	</Combo1>
+
+	<Line>
+		<Type>Line</Type>
+		<Style>FBret_line</Style>
+	</Line>
+
+	</mba:forEach>
+
+	<Line>
+		<Type>Line</Type>
+		<Style>FBret_line</Style>
+	</Line>
+
+	<Combo5>
+		<Type>Combo</Type>
+		<Style>FBretHorizontalAlign</Style>
+		<ComboList>
+			<List>
+				<Text>
+					<Type>Display</Type>
+					<Content>Amount</Content>
+					<Style>FBret_disp11</Style>
+				</Text>
+			</List>
+			<List>
+				<Text>
+					<Type>Display</Type>
+					<Content><mba:out name="BilAmtRq" object="cache"/></Content>
+					<Style>FBret_disp22</Style>
+				</Text>
+			</List>
+		</ComboList>
+	</Combo5>
+
+	<Line>
+		<Type>Line</Type>
+		<Style>FBret_line</Style>
+	</Line>
+
+	<Combo6>
+		<Type>Combo</Type>
+		<Style>FBretHorizontalAlign</Style>
+		<ComboList>
+			<List>
+				<Text>
+					<Type>Display</Type>
+					<Content>Date</Content>
+					<Style>FBret_disp11</Style>
+				</Text>
+			</List>
+			<List>
+				<Text>
+					<Type>Display</Type>
+					<Content><mba:out name="DUE_DATE" object="cache"/></Content>
+					<Style>FBret_disp22</Style>
+				</Text>
+			</List>
+		</ComboList>
+	</Combo6>
+
+	<Line>
+		<Type>Line</Type>
+		<Style>FBret_line</Style>
+	</Line>
+
+	<Combo6>
+		<Type>Combo</Type>
+		<Style>combo1Style_Act</Style>
+		<ComboList>
+			<List>
+				<TextRemarks>
+					<Type>Display</Type>
+					<Content>Remarks</Content>  	<!-- added for ticket 673367 . Recon ticket 678126      Style changed -->
+					<Style>Display_Act</Style>
+				</TextRemarks>
+			</List>
+			<List>
+				<TextRemarks>
+					<Type>Text</Type>
+					<Value></Value>
+					<Rqd>True</Rqd>
+					<PlaceHolder></PlaceHolder>
+					<Style>Actext3</Style>
+					<Size>25</Size>
+				</TextRemarks>
+			</List>
+		</ComboList>
+	</Combo6>
+
+	<Line>
+		<Type>Line</Type>
+		<Style>FBret_line</Style>
+	</Line>
+
+	<LineBreak1>
+		<Type>LineBreak</Type>
+	</LineBreak1>
+
+	<mba:authorization/>
+	
+	<LineBreak1>
+		<Type>LineBreak</Type>
+	</LineBreak1>
+	<LineBreak1>
+		<Type>LineBreak</Type>
+	</LineBreak1>
+
+	<ButtonCombo>
+		<Type>Combo</Type>
+		<Style>FBRetailComboStyle</Style>
+		<ComboList>
+			<List>
+				<ButtonCancel>
+					<Type>Button</Type>
+					<DisplayType>Button</DisplayType>
+					<Value>Cancel</Value>
+					<Style>FBcancel_button</Style>
+					<OnClick>Android_PaymentsUrlRq</OnClick>
+				</ButtonCancel>
+
+			</List>
+			<List>
+				<ButtonSubmit>
+					<Type>Button</Type>
+					<DisplayType>Submit</DisplayType>
+					<Value>Submit</Value>
+					<Style>FB_myFBSubmit</Style>
+				</ButtonSubmit>
+			</List>
+		</ComboList>
+	</ButtonCombo>
+	
+	<LineBreak1>
+		<Type>LineBreak</Type>
+	</LineBreak1>
+
+	<DivDataType>
+		<Type>DIVEnd</Type>
+		<Value>DivDataType</Value>
+	</DivDataType>
+
+<SessKey><mba:out name="SESSION_KEY" object="cache"/></SessKey>
+<mba:mbparam/>
+<Back>
+               <Type>Custom</Type>
+				<DataTypeName>CustomBack</DataTypeName>
+              <Data>
+                        <BackRqd>Y</BackRqd>
+              </Data>        
+    </Back>
+</Android_BillRejectionSummary>

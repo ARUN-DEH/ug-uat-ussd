@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Forgot Password</pageName>
+        <Header>Forgot Password</Header>
+	<Record>	
+		<Question>What is Forgot Password here?</Question>
+		<Answer>The user needs to give the user name for which he wants to change the password.</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

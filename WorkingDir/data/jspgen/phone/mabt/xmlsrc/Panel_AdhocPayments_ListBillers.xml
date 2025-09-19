@@ -1,0 +1,40 @@
+
+
+<Viewcontainer id="Panel_AdhocPayments_ListBillers" styleclass="clsFMBViewcontainer" pagetype="New" bgcolor="#FFFFFF" bordercolor="#000000"  left="0" top="0">
+   <Panel id="pnl_master" styleclass="clsFMBmasterpanelstyle" showscrollbar="both" width="305" height="458">
+     <Panel id="header_panel" styleclass="clsFMBHeaderPanel" showscrollbar="none" widget-id="LoggedInHeaderWidget_prathamesh_r" width="100%">
+       <IncludeJSP styleclass="sample" id="INC_HEADER"></IncludeJSP>
+       </Panel>
+     <Panel id="module_header" styleclass="clsFMBModuleHeaderPanel" showscrollbar="both" height="20%" width="50%">
+       <Panel id="pnl_modulelabel" styleclass="clsFMBModulecontentpnl" showscrollbar="both" height="20%" width="50%">
+         <Label id="module_label" styleclass="clsFMBModuleLabel" textalignment="left" fontcolor="#000000">
+           Adhoc Payments</Label>
+       </Panel>
+       <Panel id="pnl_fav" styleclass="clsFMBFavPanel" showscrollbar="both" height="20%" width="50%">
+         <FAVORITE styleclass="clsFMBFavPanel" id="favorite"></FAVORITE>
+         </Panel>
+       <Panel id="pnl_help" styleclass="clsFMBHelpPanel" showscrollbar="both" height="20%" width="50%">
+         <HELP styleclass="clsFMBHelpPanel" id="inc_help"></HELP>
+         </Panel>
+     </Panel>
+     <Panel id="body_panel" styleclass="clsFMBBodyPanel" layout="vertical" showscrollbar="both" width="304" height="466">
+       <Panel id="pnl_btn1" styleclass="clsFMBSearchPanel" showscrollbar="both" width="276" height="281">
+         <Input id="ADHOC_SEARCH_BILLER" styleclass="clsFMBAdhocPaymentsSearchTextbox" name="ADHOC_SEARCH_BILLER" placeholder="Name" type="text" fontsize="16"></Input>
+         <Button id="AdhocPaymentsSearchBillerRq" styleclass="clsFMBButtonPanel33pc" type="submit" name="AdhocPaymentsSearchBillerRq">
+           Go</Button>
+       </Panel>
+       <Panel id="pnl_main" styleclass="clsFMBMainList" showscrollbar="both" height="226" width="293">
+        <Panel id="pnl_buttons" styleclass="clsFMBListPanel" showscrollbar="both" width="276" height="281" list="ValueObject2">
+          <Panel id="pnl_imagelabel1" styleclass="clsFMBListInnerPanel" showscrollbar="both" height="20%" width="50%">
+            <Image id="Image1" styleclass="clsFMBImageList" umeenabled="true" imagesrc="Listing_element_BK.png"></Image>
+            <Label id="lbl_beneficiaryName" styleclass="clsFMBLabelPanel_Menu" textalignment="left" fontcolor="#000000">
+              Label</Label>
+            <Events>
+              <Event type="click" pageid="Panel_AdhocPayments_InitiateTransaction&amp;ADHOC_BILLER=${variable.key}&amp;CREDIT_ACCOUNT=${position.index}" action="anchor"></Event>
+            </Events>
+          </Panel>
+        </Panel>
+      </Panel>
+     </Panel>
+   </Panel>
+ </Viewcontainer>

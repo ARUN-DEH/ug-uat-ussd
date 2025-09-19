@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Requests</pageName>
+        <Header>Requests</Header>
+	<Record>	
+		<Question>What is Requests_es</Question>
+		<Answer>Requests_es</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>IMPS Fund Transfer</pageName>
+        <Header>IMPS Fund Transfer</Header>
+	<Record>	
+		<Question>What is IMPS Fund Transfer</Question>
+		<Answer>IMPS Fund Transfer</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

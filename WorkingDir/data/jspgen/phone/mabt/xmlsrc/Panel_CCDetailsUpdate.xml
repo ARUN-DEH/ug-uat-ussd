@@ -1,0 +1,96 @@
+
+
+<Viewcontainer id="Panel_CCDetails" styleclass="clsFMBViewcontainer" pagetype="update" bgcolor="#FFFFFF" bordercolor="#000000" left="0" top="0">
+   <Panel id="master_panel" styleclass="clsFMBmasterpanelstyle" showscrollbar="both" height="20%" width="50%">
+   <Panel id="header_panel" styleclass="clsFMBHeaderPanel" showscrollbar="both" width="459" height="88">
+       <IncludeJSP styleclass="sample" id="include_jsp"></IncludeJSP>
+       </Panel>
+     <Panel id="Moduleheaderpanel" styleclass="clsFMBModuleHeaderPanel" showscrollbar="both" left="2" top="9" width="450" height="52">
+       <Panel id="module_panel" styleclass="clsFMBModulecontentpnl" showscrollbar="both" height="20%" width="50%">
+         <Label id="moduleheaderlabel" styleclass="clsFMBModuleLabel" textalignment="left" fontcolor="#000000" width="126" height="30">
+           Billing Details</Label>
+       </Panel>
+       <Panel id="module_help_panel" styleclass="clsFMBHelpPanel" showscrollbar="both" height="20%" width="50%">
+         <HELP styleclass="clsFMBHelpPanel" id="help"></HELP>
+         </Panel>
+       
+     </Panel>
+     <Panel id="body_panel" styleclass="clsFMBBodyPanel" vscrollable="true" showscrollbar="both" width="463" height="682">
+      <Panel id="containerPanel" showscrollbar="both" styleclass="clsFMBHorizontalPanel_Nav" height="20%" width="50%">
+        <Label id="leftNav" styleclass="sample" textalignment="left" fontcolor="#000000">
+          Label</Label>
+        <Panel id="middlePanel" styleclass="clsFMBPanel_Middle" showscrollbar="both" height="20%" width="50%">
+          <Panel id="stmntdate_panel" styleclass="clsFMBRowStyle" showscrollbar="both" left="2" top="69" width="449" height="66">
+            <Panel id="stmntdatelbl_panel" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+              <Label id="stmntdate_label" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000" width="132" height="25">
+                Statement Date</Label>
+            </Panel>
+            <Panel id="stmntdatevalue_panel" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+              <Label id="stmntdate_val" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000" height="26" width="198" left="2" top="33">
+                10,01,2011 11:02:23 AM</Label>
+            </Panel>
+          </Panel>
+          <Panel id="amntdue_panel" styleclass="clsFMBRowStyle" showscrollbar="both" left="5" top="147" width="442" height="62">
+            <Panel id="amountduelbl_panel" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+              <Label id="amntdue_label" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000" width="113" height="23">
+                Amount Due</Label>
+            </Panel>
+            <Panel id="amntdue" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+              <Label id="amntdue_val" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000" left="2" top="31" width="95">
+                530.0 USD</Label>
+            </Panel>
+          </Panel>
+          <Panel id="duedate_panel" styleclass="clsFMBRowStyle" showscrollbar="both" left="7" top="217" width="441" height="72">
+            <Panel id="duedatelbl_panel" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+              <Label id="duedate_label" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000" height="25" width="89">
+                Due Date</Label>
+            </Panel>
+            <Panel id="duedatevalue_panel" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+              <Label id="duedate_val" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000" left="2" top="36" width="188">
+                10,11,2011 10:23:12 AM</Label>
+            </Panel>
+          </Panel>
+          <Panel id="avlcreditlimit_panel" styleclass="clsFMBRowStyle" showscrollbar="both" left="7" top="300" width="441" height="59">
+            <Panel id="avlcreditlimitlbl_panel" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+              <Label id="avlcreditlimit_label" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000" width="188" height="27">
+                Available Credit Limit</Label>
+            </Panel>
+            <Panel id="avlcreditlimitvalue_panel" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+              <Label id="avlcreditlimit_val" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000" left="3" top="30" width="99">
+                500.00 USD</Label>
+            </Panel>
+          </Panel>
+          <Panel id="avlcashlimit_panel" styleclass="clsFMBRowStyle" showscrollbar="both" left="7" top="371" width="438" height="68">
+            <Panel id="avlcashlimitlbl_panel" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+              <Label id="avlcashlimit_label" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000" width="171" height="24">
+                Available Cash Limit</Label>
+            </Panel>
+            <Panel id="avlcashlimitvalue_panel" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+              <Label id="avlcashlimit_val" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000" left="3" top="34" width="100">
+                400.00 USD</Label>
+            </Panel>
+          </Panel>
+          <Panel id="rewardpoints_panel" styleclass="clsFMBRowStyle" showscrollbar="both" left="14" top="456" width="429" height="75">
+            <Panel id="rewardpointslbl_panel" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+              <Label id="rewardpoints_label" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000" width="138" height="28">
+                Reward Points</Label>
+            </Panel>
+            <Panel id="rewardpointsvalue_panel" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+              <Label id="rewardpoints_val" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000" left="4" top="37" width="53" height="19">
+                60.0</Label>
+            </Panel>
+          </Panel>
+         
+        </Panel>
+        <Label id="rightNav" styleclass="sample" textalignment="left" fontcolor="#000000">
+          Label</Label>
+      </Panel>
+       <Panel id="button_panel" styleclass="clsFMBButtonPanel" showscrollbar="both" width="425" height="98" left="19" top="564">
+            <Button id="BtnPay" styleclass="clsFMBContinueButton" type="submit" name="BtnPay" height="45" width="300" left="40" top="26">
+              Pay</Button>
+            <Button id="ViewDetails" styleclass="clsFMBContinueButton" type="submit" name="ViewDetails" height="45" width="300">
+              View Card Details</Button>
+          </Panel>
+    </Panel>
+   </Panel>
+   </Viewcontainer>

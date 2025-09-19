@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>AndroidTab_MobileRechargeHomePage</pageName>
+        <Header>AndroidTab_MobileRechargeHome</Header>
+	<Record>	
+		<Question>What is AndroidTab_MobileRechargeHome</Question>
+		<Answer>AndroidTab_MobileRechargeHome</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

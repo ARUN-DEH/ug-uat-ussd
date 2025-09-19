@@ -1,0 +1,72 @@
+
+<J2ME_LocatorMenu_Pwd>	
+
+
+	<message>
+			<Type>Display</Type>
+			<Content>Locator Services</Content>
+			<Style>WFMB</Style>
+	</message>
+	
+		
+		
+	<SearchRadioBtn>
+			<Type>RadioButton</Type>
+			<Title>Select the search mode</Title>
+			<DisplayStyle>OBO</DisplayStyle>
+			<Options>
+			<Option>
+				<Content>ATM NearBy</Content>
+				<Value>ATMNearBy</Value>
+				<Checked>1</Checked>
+				
+			</Option>
+			<Option>
+				<Content>ATM By Location</Content>
+				<Value>ATMLocation</Value>
+				
+			</Option>
+			
+			<Option>
+				<Content>Branch NearBy</Content>
+				<Value>BranchNearBy</Value>		
+				
+			</Option>
+			<Option>
+				<Content>Branch By Location</Content>
+				<Value>BranchLocation</Value>
+				
+			</Option>
+		</Options>
+	</SearchRadioBtn>
+
+
+	<USER_TYPE>
+		<Type>HiddenDisplay</Type>
+		<Content>1</Content>
+	</USER_TYPE>
+	
+	<__AUTHENTICATE__>
+			<Type>Button</Type>
+			<DisplayType>Submit</DisplayType>
+			<ImgSrc>ProceedBtn.png</ImgSrc>
+			<DisplayStyle>IMG</DisplayStyle>
+			<Value>Submit</Value>	
+			<Style>ImageBtn</Style>
+	</__AUTHENTICATE__>
+	
+	<CancelRq>
+			<Type>Button</Type> 
+			<DisplayType>Button</DisplayType>
+			<BtnValue>Back</BtnValue>
+			<Value>Back</Value>
+			<OnClick>SignOnRetRq_OTP</OnClick>
+	</CancelRq>
+	
+	<AUTHENTICATION_REQUEST>
+			<Type>HiddenDisplay</Type>
+			<Content>True</Content>
+	</AUTHENTICATION_REQUEST>
+	
+	
+</J2ME_LocatorMenu_Pwd>

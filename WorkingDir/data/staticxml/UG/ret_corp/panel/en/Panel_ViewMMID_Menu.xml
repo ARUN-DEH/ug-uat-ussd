@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_ViewMMID_MenuPage</pageName>
+        <Header>Panel_ViewMMID_Menu</Header>
+	<Record>	
+		<Question>What is Panel_ViewMMID_Menu</Question>
+		<Answer>Panel_ViewMMID_Menu</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

@@ -1,0 +1,43 @@
+
+<SignOffUrlRq>
+	<line1>
+		<Type>LineBreak</Type>
+	</line1>
+	<Header>
+		<Type>Display</Type>
+		<Content>Click on 'Logout' to confirm your exit  or 'Cancel' to go back to main menu </Content>
+	</Header>
+	<line2>
+		<Type>LineBreak</Type>
+	</line2>
+	<Combo1>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<LogOutRq>
+					<Type>Button</Type>
+					<DisplayType>Submit</DisplayType>
+					<BtnValue>LogOut</BtnValue>
+					<Style>CancelButton</Style>
+				</LogOutRq>
+			</List>
+			<List>
+				<Space>
+					<Type>Space</Type>
+					<Value>
+						&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;
+					</Value>
+				</Space>
+			</List>
+			<List>
+				<CancelRq>
+					<Type>Button</Type>
+					<DisplayType>Submit</DisplayType>
+					<BtnValue>Cancel</BtnValue>
+					<Style>CancelButton</Style>
+				</CancelRq>
+			</List>
+		</ComboList>
+	</Combo1>
+	<SessKey>%SESSKEY%</SessKey>
+</SignOffUrlRq>

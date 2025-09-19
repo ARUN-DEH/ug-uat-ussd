@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Change MPIN</pageName>
+        <Header>Change MPIN</Header>
+	<Record>	
+		<Question>What is Change MPIN_es</Question>
+		<Answer>Change MPIN_es</Answer>		
+	</Record>
+        <Footer>this is help page Change MPIN</Footer>
+</Help>

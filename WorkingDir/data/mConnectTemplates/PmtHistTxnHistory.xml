@@ -1,0 +1,193 @@
+<PmtHistTxnHistory>
+	<Header>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<WelcomeNote>
+					<Type>Display</Type>
+					<Content>%CURRENT_PROFILE_LABEL%</Content>
+					<Style>userNameStyle</Style>
+				</WelcomeNote>
+			</List>
+
+			<List>
+				<Space1>
+					<Type>Space</Type>
+					<Value>&amp;#32;</Value>
+				</Space1>
+			</List>
+
+			<List>
+				<CurrentProfileDisp>
+					%USER_ALIAS_NAME%
+				</CurrentProfileDisp>
+			</List>
+		</ComboList>
+	</Header>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<BtnValue>%BACK%</BtnValue>
+					<Value>%BACK%</Value>
+					<Style>%btnBack%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ScaleFactor>.2</ScaleFactor>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__BACK__>
+			</List>
+
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>%Header_Disp%</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<Value>%LOGOUT%</Value>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnLogOut%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</LogOut>
+			</List>
+<List>
+				
+			   <Help>
+      <Type>Button</Type>
+      <Value>%HELP%</Value>
+      <BtnValue>%HELP%</BtnValue>
+      <Style>%btnhelp%</Style>
+      <ScaleFactor>.2</ScaleFactor>
+      <ValidationEnabled>False</ValidationEnabled>
+      <DisplayType>Submit</DisplayType>
+    </Help>
+</List>
+			<List>
+				<__HOME__>
+					<Type>Button</Type>
+					<BtnValue>%HOME%</BtnValue>
+					<Value>%HOME%</Value>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnHome%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__HOME__>
+			</List>
+
+		</ComboList>
+	</Combo1>
+
+	<l6>
+		<Type>LineBreak</Type>
+	</l6>
+	<!--  Ticket id : 685998 
+		Fix	   : 1.	Modified Style for the UI element seen below the header.
+		
+	-->
+	<Combo4>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+				<Text>
+					<Type>Display</Type>
+					<Content>Txn. Date From</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+				</Text>
+			</List>
+			<List>
+
+				<TXN_DATE_FROM>
+					<Type>Text</Type>
+					<Value>%CURR_DATE%</Value>
+					<Rqd>True</Rqd>
+					<TSize>12</TSize>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+					<InputFieldStyle>txt_large</InputFieldStyle>
+				</TXN_DATE_FROM>
+			</List>
+		</ComboList>
+	</Combo4>
+
+	<Disp>
+		<Type>Display</Type>
+		<Content>%FORMAT%</Content>
+		<Style>clsBodyText</Style>
+
+	</Disp>
+
+	<Line20>
+		<Type>LineBreak</Type>
+	</Line20>
+
+
+	<Combo4>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+				<Text>
+					<Type>Display</Type>
+					<Content>Txn. Date To</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+				</Text>
+			</List>
+			<List>
+
+				<TXN_DATE_TO>
+					<Type>Text</Type>
+					<Value>%CURR_DATE%</Value>
+					<Rqd>True</Rqd>
+					<TSize>12</TSize>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+					<InputFieldStyle>txt_large</InputFieldStyle>
+				</TXN_DATE_TO>
+			</List>
+		</ComboList>
+	</Combo4>
+	<Disp>
+		<Type>Display</Type>
+		<Content>%FORMAT%</Content>
+		<Style>clsBodyText</Style>
+
+	</Disp>
+
+	<Line20>
+		<Type>LineBreak</Type>
+	</Line20>
+
+	<InputRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Ok</BtnValue>
+		<Value>Ok</Value>
+		<Style>selectButton</Style>
+	</InputRq>
+
+	<Line20>
+		<Type>LineBreak</Type>
+	</Line20>
+
+	<SessKey>%SESSKEY%</SessKey>
+
+
+	<helpPage>
+		<Type>HiddenDisplay</Type>
+		<Content>PmtHistTxnHistory</Content>
+	</helpPage>
+</PmtHistTxnHistory>

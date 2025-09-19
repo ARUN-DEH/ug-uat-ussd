@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>iPhone_ViewSelfTransfer</pageName>
+        <Header>View Transfer Details</Header>
+	<Record>	
+		<Question>What is iPhone_ViewSelfTransfer</Question>
+		<Answer>iPhone_ViewSelfTransfer</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

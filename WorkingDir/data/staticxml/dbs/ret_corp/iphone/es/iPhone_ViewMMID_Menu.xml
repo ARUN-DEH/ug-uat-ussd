@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>iPhone_ViewMMID_Menu</pageName>
+        <Header>Register/View MMID</Header>
+	<Record>	
+		<Question>What is iPhone_ViewMMID_Menu_es</Question>
+		<Answer>iPhone_ViewMMID_Menu_es</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

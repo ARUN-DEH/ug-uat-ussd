@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<XService xmlns="http://www.infosys.org/xservice"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://www.infosys.org/xservice BLRDTLResponse.xsd">
+	<response>
+		<header>
+			<ERRORS>
+				<ERROR>
+					<ERROR_CODE>0000</ERROR_CODE>
+					<ERROR_DESC>SUCCESS</ERROR_DESC>
+					<ERROR_TYPE>SU</ERROR_TYPE>
+				</ERROR>
+			</ERRORS>
+		</header>
+		<body>
+			<BillerDetail>
+				<BILLER_ID>115</BILLER_ID>
+				<PAYEE_FORMAT>Mobile Number|10</PAYEE_FORMAT>
+				<CONSUMER_CODE>136990|</CONSUMER_CODE>
+				<ADHOC_FLG>N</ADHOC_FLG>
+				<SUBSCRIPTION_ID>350</SUBSCRIPTION_ID>
+				<BILLER_NAME>BSNL</BILLER_NAME>
+				<BILLER_NICK_NAME>TED26</BILLER_NICK_NAME>
+				<BILLER_TYPE>SB</BILLER_TYPE>
+				<SUBSCRIPTION_START_DATE>
+					17/10/2011 12:00:00 AM
+				</SUBSCRIPTION_START_DATE>
+				<AUTO_PAY_REQUIRED>N</AUTO_PAY_REQUIRED>
+				<AUTO_PAY_MODE></AUTO_PAY_MODE>
+				<AUTO_PAY_LIMIT_AMOUNT>USD|0.0</AUTO_PAY_LIMIT_AMOUNT>
+				<AUTO_PAY_DEBIT_ACCOUNT_NUMBER />
+				<AUTO_PAY_CURRENCY />
+				<AUTO_PAY_BRANCH_ID />
+			</BillerDetail>
+		</body>
+		<footer>
+			<CODEDESCRIPTION />
+		</footer>
+	</response>
+</XService>

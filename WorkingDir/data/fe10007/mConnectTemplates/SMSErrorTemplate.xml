@@ -1,0 +1,10 @@
+<SMSError>
+		<Line1>
+		<Type>LineBreak</Type>
+		</Line1>
+	<New_Header>
+		<Type>Display</Type>
+		<Content>User is not enabled for Mobile Banking.</Content>
+		<Style>BodyText</Style>
+	</New_Header>
+</SMSError>

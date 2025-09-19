@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>AndroidTab_CounterpartyDetailsPage</pageName>
+        <Header>AndroidTab_CounterpartyDetails</Header>
+	<Record>	
+		<Question>What is AndroidTab_CounterpartyDetails</Question>
+		<Answer>AndroidTab_CounterpartyDetails</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

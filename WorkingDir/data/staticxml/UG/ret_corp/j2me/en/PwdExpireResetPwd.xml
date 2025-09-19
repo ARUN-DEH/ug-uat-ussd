@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Force Password Change</pageName>
+        <Header>Force Password Change</Header>
+	<Record>	
+		<Question>What is Force Password Change</Question>
+		<Answer>Force Password Change</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

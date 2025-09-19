@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+<title>Untitled</title>
+<!--Srikanth_Dyapa_Using google maps--><script type="text/javascript" src="http://maps.google.com/maps/api/js?v=3&amp;sensor=false"></script>
+<script type="text/javascript" src="dojo/dojo.js" data-dojo-config="'parseOnLoad':true,'async':true,'packages':[{'name':'gridx','location':'../gridx'},{'name':'clipart','location':'../../clipart'},{'name':'maqettaSamples','location':'../../../samples'},{'name':'maqettaTemplates','location':'../../../templates'},{'name':'maqetta','location':'../../maqetta'},{'name':'shapes','location':'../../shapes'},{'name':'widgets','location':'../../custom'}],'themeMap':[['Android','',['themes/android/android.css']],['BlackBerry','',['themes/blackberry/blackberry.css']],['iPad','',['themes/ipad/ipad.css']],['iPhone','',['themes/iphone/iphone.css']],['.*','',['themes/iphone/iphone.css']]],'mblThemeFiles':[],'mblLoadCompatPattern':''"></script>
+<script type="text/javascript">
+require([
+  "dijit/dijit",
+  "dojo/parser",
+  "maqetta/space",
+  "maqetta/AppStates",
+  "dojox/mobile",
+  "dojox/mobile/deviceTheme",
+  "dojox/mobile/compat",
+  "dojox/mobile/Viewcontainer",
+  "dojox/mobile/Panel"
+]);
+</script>
+<style>@import "themes/claro/claro.css";@import "app.css";
+</style>
+<script type="text/javascript" src="app.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no"></meta>
+</head>
+<body class="claro" data-maq-device="iphone" data-maq-flow-layout="true" data-maq-comptype="mobile" data-maq-ws="collapse" id="myapp" data-maq-appstates="{}">
+ <div data-dojo-type="dojox.mobile.Viewcontainer" id="Panel_AdhocPayments_ListBillers" styleclass="clsFMBViewcontainer" pagetype="New" style="border-color: #000000; background-color: #FFFFFF; overflow: auto; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box; position: absolute; z-index: 900; left: 0px; top: 0px; ">
+   <div data-dojo-type="dojox.mobile.Panel" id="pnl_master" styleclass="clsFMBmasterpanelstyle" layout="none" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box; width: 305px; height: 458.00000762939453px;" showscrollbar="both">
+     <div data-dojo-type="dojox.mobile.Panel" id="header_panel" styleclass="clsFMBHeaderPanel" layout="none" showscrollbar="none" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box; width: 100%;" widget-id="LoggedInHeaderWidget_prathamesh_r">
+       <Custom dvwidget="html.custom" id="INC_HEADER" datatypename="IncludeJSP" name-valuepair="styleclass=sample" style="outline-width: 1px; outline-style: dotted; outline-color: #808080; width: 322px; height: 34px; left: 9px; top: 10px;" widget-id="IncludeJSPWidget_prathamesh_r"></Custom>
+     </div>
+     <div data-dojo-type="dojox.mobile.Panel" id="module_header" styleclass="clsFMBModuleHeaderPanel" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both">
+       <div data-dojo-type="dojox.mobile.Panel" id="pnl_modulelabel" styleclass="clsFMBModulecontentpnl" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both">
+         <Label dvwidget="html.label" id="module_label" styleclass="clsFMBModuleLabel" style="color:#000000; white-space:normal; word-wrap:break-word; text-align:left; overflow:hidden;">
+           Adhoc Payments</Label>
+       </div>
+       <div data-dojo-type="dojox.mobile.Panel" id="pnl_fav" styleclass="clsFMBFavPanel" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both">
+         <Custom dvwidget="html.custom" id="favorite" datatypename="FAVORITE" name-valuepair="styleclass=clsFMBFavPanel" style="outline-width: 1px; outline-style: dotted; outline-color: #808080; height: 103px; left: 28px; top: 27px; width: 343px;" widget-id="Help_divey_chandra"></Custom>
+       </div>
+       <div data-dojo-type="dojox.mobile.Panel" id="pnl_help" styleclass="clsFMBHelpPanel" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both">
+         <Custom dvwidget="html.custom" id="inc_help" datatypename="HELP" name-valuepair="styleclass=clsFMBHelpPanel" style="outline-width: 1px; outline-style: dotted; outline-color: #808080; height: 103px; left: 28px; top: 27px; width: 343px;" widget-id="Help_divey_chandra"></Custom>
+       </div>
+     </div>
+     <div data-dojo-type="dojox.mobile.Panel" id="body_panel" styleclass="clsFMBBodyPanel" layout="vertical" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box; width: 304px; height: 466px;" showscrollbar="both">
+       <div data-dojo-type="dojox.mobile.Panel" id="pnl_btn1" styleclass="clsFMBSearchPanel" layout="none" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box; width: 276px; height: 281.16666412353516px;" showscrollbar="both">
+         <Input dvwidget="html.text" id="ADHOC_SEARCH_BILLER" styleclass="clsFMBPasswordTextbox_OTP" name="ADHOC_SEARCH_BILLER" placeholder="Name" style="font-size:16px; box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" type="text"></Input>
+         <Button dvwidget="html.button" id="AdhocPaymentsSearchBillerRq" styleclass="clsFMBButtonPanel33pc" type="submit" name="AdhocPaymentsSearchBillerRq" style="background-size:100% 100%; background-position: center;overflow:hidden;">
+           Go</Button>
+       </div>
+       <div data-dojo-type="dojox.mobile.Panel" id="pnl_main" styleclass="clsFMBMainList" layout="none" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box; height: 226.18518829345703px; width: 293.00001525878906px;" showscrollbar="both">
+        <div data-dojo-type="dojox.mobile.Panel" id="pnl_buttons" styleclass="clsFMBListPanel" name-valuepair="list=ValueObject2" layout="none" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box; width: 276px; height: 281.16666412353516px;" showscrollbar="both">
+          <div data-dojo-type="dojox.mobile.Panel" id="pnl_imagelabel1" styleclass="clsFMBListInnerPanel" layout="none" eventclick="anchor" pageid="Panel_AdhocPayments_InitiateTransaction&amp;ADHOC_BILLER=123&amp;CREDIT_ACCOUNT=1" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both">
+            <Image dvwidget="html.img" id="Image1" styleclass="clsFMBImageList" umeenabled="true" src="Listing_element_BK.png"></Image>
+            <Label dvwidget="html.label" id="lbl_beneficiaryName" styleclass="clsFMBLabelPanel_Menu" style="color:#000000; white-space:normal; word-wrap:break-word; text-align:left; overflow:hidden;">
+              Label</Label>
+          </div>
+        </div>
+      </div>
+     </div>
+   </div>
+ </div>
+</body>
+</html>

@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_RecurringPaymentDetailPage</pageName>
+        <Header>Panel_RecurringPaymentDetail</Header>
+	<Record>	
+		<Question>What is Panel_RecurringPaymentDetail</Question>
+		<Answer>Panel_RecurringPaymentDetail</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

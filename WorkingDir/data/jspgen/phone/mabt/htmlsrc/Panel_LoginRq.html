@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+<title>Untitled</title>
+<!--Srikanth_Dyapa_Using google maps--><script type="text/javascript" src="http://maps.google.com/maps/api/js?v=3&amp;sensor=false"></script>
+<script type="text/javascript" data-dojo-config="'parseOnLoad':true,'async':true,'packages':[{'name':'gridx','location':'../gridx'},{'name':'clipart','location':'../../clipart'},{'name':'maqettaSamples','location':'../../../samples'},{'name':'maqettaTemplates','location':'../../../templates'},{'name':'maqetta','location':'../../maqetta'},{'name':'shapes','location':'../../shapes'},{'name':'widgets','location':'../../custom'}],'themeMap':[['Android','',['themes/android/android.css']],['BlackBerry','',['themes/blackberry/blackberry.css']],['iPad','',['themes/ipad/ipad.css']],['iPhone','',['themes/iphone/iphone.css']],['.*','',['themes/iphone/iphone.css']]],'mblThemeFiles':[],'mblLoadCompatPattern':''" src="lib/dojo/dojo/dojo.js"></script>
+<script type="text/javascript">
+require([
+  "dijit/dijit",
+  "dojo/parser",
+  "maqetta/space",
+  "maqetta/AppStates",
+  "dojox/mobile",
+  "dojox/mobile/deviceTheme",
+  "dojox/mobile/compat",
+  "dojox/mobile/Viewcontainer",
+  "dojox/mobile/Panel"
+]);
+</script>
+<style>@import "themes/claro/claro.css";@import "app.css";
+</style>
+<script type="text/javascript" src="app.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no"></meta>
+</head>
+<body class="claro" data-maq-device="android_340x480" data-maq-flow-layout="true" data-maq-comptype="mobile" data-maq-ws="collapse" id="myapp" data-maq-appstates="{}">
+ <div data-dojo-type="dojox.mobile.Viewcontainer" id="Panel_LoginRq" styleclass="clsFMBViewContainer" sepspacing="0" style="overflow: auto; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box; position: absolute; z-index: 900;" pagetype="New">
+  <div data-dojo-type="dojox.mobile.Panel" id="master_panel" styleclass="clsFMBmasterpanelstyle" layout="none" sepspacing="0" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box;" showscrollbar="both">
+    <div data-dojo-type="dojox.mobile.Panel" id="header_panel" styleclass="clsFMBHeaderPanel" layout="none" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box;" showscrollbar="both">
+     <Custom dvwidget="html.custom" id="headerjsp" datatypename="IncludeJSP" style="outline-width: 1px; outline-style: dotted; outline-color: #808080; height: 31px; width: 301px; left: 10px; top: 194px;" widget-id="IncludeJSP_divey_chandra" name-valuepair="styleclass=sample"></Custom>
+   </div>
+    <div data-dojo-type="dojox.mobile.Panel" id="moduleheaderpanel" styleclass="clsFMBModuleHeaderPanel" layout="none" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box;" showscrollbar="both">
+     <div data-dojo-type="dojox.mobile.Panel" id="module_panel" styleclass="clsFMBModulecontentpnl" layout="none" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box;" showscrollbar="both">
+      <Label dvwidget="html.label" id="module_label" styleclass="clsFMBModuleLabel" style="white-space: normal; word-wrap: break-word; overflow: hidden;">
+        ModuleLabel</Label>
+    </div>
+   </div>
+    <div data-dojo-type="dojox.mobile.Panel" id="bodypanel" styleclass="clsFMBBodyPanel" layout="none" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box;" showscrollbar="both">
+      <div data-dojo-type="dojox.mobile.Panel" id="Username_panel" styleclass="clsFMBRowStyle" layout="vertical" style="white-space: nowrap; background-size: 100% 100%; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box;" showscrollbar="both" widget-id="PUsername_prathamesh_r">
+        <div data-dojo-type="dojox.mobile.Panel" id="panel1" styleclass="clsFMBElementStyle1" layout="none" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box;" showscrollbar="both">
+         <Label dvwidget="html.label" id="usernamelabel" styleclass="clsFMBLabel" style="white-space: normal; word-wrap: break-word; overflow: hidden;">
+           Username</Label>
+       </div>
+        <div data-dojo-type="dojox.mobile.Panel" id="panel2" styleclass="clsFMBElementStyle2" layout="none" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box;" showscrollbar="both">
+         <Input dvwidget="html.text" id="CorpId" styleclass="clsFMBTextbox" style="box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box;" type="text" name="CorpId"></Input>
+       </div>
+      </div>
+      <div data-dojo-type="dojox.mobile.Panel" id="password_pa" styleclass="clsFMBRowStyle" layout="none" style="white-space: nowrap; background-size: 100% 100%; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box;" showscrollbar="both" widget-id="PPassword_prathamesh_r">
+        <div data-dojo-type="dojox.mobile.Panel" id="panel3" styleclass="clsFMBElementStyle1" layout="none" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box;" showscrollbar="both">
+         <Label dvwidget="html.label" id="Password" styleclass="clsFMBLabel" style="white-space: normal; word-wrap: break-word; overflow: hidden;">
+           MPin</Label>
+       </div>
+        <div data-dojo-type="dojox.mobile.Panel" id="panel4" styleclass="clsFMBElementStyle2" layout="none" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box;" showscrollbar="both">
+         <Input dvwidget="html.password" id="OTP" styleclass="clsFMBPasswordTextbox" style="-moz-box-sizing: border-box; -webkit-box-sizing: border-box;" type="password" name="OTP"></Input>
+       </div>
+      </div>
+      <div data-dojo-type="dojox.mobile.Panel" id="panel_twobutton" styleclass="clsFMBFormTwoButton" layout="none" style="white-space: nowrap; background-size: 100% 100%; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box;" showscrollbar="both" widget-id="FMBFormTwoButton_sivanagaraju_k">
+        <Input dvwidget="html.checkbox" id="remember_username" styleclass="clsFMBCheckbox" name="remember_username" value="Remember Username" checked="true" style="font-size: 16px;" type="checkbox"></Input>
+        <Button dvwidget="html.button" id="__AUTHENTICATE__" styleclass="clsFMBContinueButton" type="submit" name="__AUTHENTICATE__" style="background-size: 100% 100%; background-position: center; overflow: hidden; type: button;">
+          Go</Button>
+      </div>
+      <hr dvwidget="html.hr" id="line1" styleclass="clsFMBLineStyle"></hr>
+      <div data-dojo-type="dojox.mobile.Panel" id="forgot_mpin_panel" styleclass="clsFMBButtonSmallPanel" layout="none" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box;" showscrollbar="both">
+       <Label dvwidget="html.label" id="forgot_mpin_label" styleclass="clsFMBLabel" style="white-space: normal; word-wrap: break-word; overflow: hidden;">
+     Forgot MPin</Label>
+       <div data-dojo-type="dojox.mobile.Panel" id="arrow1" layout="none" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box;" showscrollbar="both" styleclass="clsFMBRightArrowPanel">
+        <Image dvwidget="html.img" id="header_image1" umeenabled="true" src="ic_right_arrow.png" styleclass="clsFMBRightArrowImage"></Image>
+      </div>
+     </div>
+      <hr dvwidget="html.hr" id="line2" styleclass="clsFMBLineStyle"></hr>
+      <div data-dojo-type="dojox.mobile.Panel" id="forgot_password_panel" styleclass="clsFMBButtonSmallPanel" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both">
+       <Label dvwidget="html.label" id="forgot_password_label" styleclass="clsFMBLabel" style="white-space: normal; word-wrap: break-word; overflow: hidden;">
+       Forgot MPin</Label>
+       <div data-dojo-type="dojox.mobile.Panel" id="arrow2" styleclass="clsFMBRightArrowPanel" layout="none" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box;" showscrollbar="both">
+        <Image dvwidget="html.img" id="header_image2" styleclass="clsFMBRightArrowImage" umeenabled="true" src="ic_right_arrow.png"></Image>
+      </div>
+     </div>
+      <hr dvwidget="html.hr" id="line3" styleclass="clsFMBLineStyle"></hr>
+      <div data-dojo-type="dojox.mobile.Panel" id="actiavte_panel" styleclass="clsFMBButtonSmallPanel" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both">
+      <Label dvwidget="html.label" id="actiavte_label" styleclass="clsFMBLabel" style="white-space: normal; word-wrap: break-word; overflow: hidden;">
+        Activate</Label>
+        <div data-dojo-type="dojox.mobile.Panel" id="arrow3" styleclass="clsFMBRightArrowPanel" layout="none" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box;" showscrollbar="both">
+         <Image dvwidget="html.img" id="header_image3" styleclass="clsFMBRightArrowImage" umeenabled="true" src="ic_right_arrow.png"></Image>
+       </div>
+      </div>
+      <hr dvwidget="html.hr" id="line4" styleclass="clsFMBLineStyle"></hr>
+      <div data-dojo-type="dojox.mobile.Panel" id="inquire_status_panel" styleclass="clsFMBButtonSmallPanel" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both">
+      <Label dvwidget="html.label" id="inquire_status_label" styleclass="clsFMBLabel" style="white-space: normal; word-wrap: break-word; overflow: hidden;">
+        Inquire registration Status</Label>
+      <div data-dojo-type="dojox.mobile.Panel" id="arrow4" styleclass="clsFMBRightArrowPanel" layout="none" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box;" showscrollbar="both">
+         <Image dvwidget="html.img" id="header_image4" styleclass="clsFMBRightArrowImage" umeenabled="true" src="ic_right_arrow.png"></Image>
+       </div>
+      </div>
+      <hr dvwidget="html.hr" id="line5" styleclass="clsFMBLineStyle"></hr>
+      <div data-dojo-type="dojox.mobile.Panel" id="button_panel" styleclass="clsFMBFormTwoButton" layout="none" style="white-space: nowrap; background-size: 100% 100%; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box;" showscrollbar="both" widget-id="FMBFormTwoButton_sivanagaraju_k">
+     <Button dvwidget="html.button" id="register" styleclass="clsFMBRegisterButton" type="submit" name="register" style="background-size: 100% 100%; background-position: center; overflow: hidden; type: button;">
+         Register</Button>
+     </div>
+      <hr dvwidget="html.hr" id="line6" styleclass="clsFMBLineStyle"></hr>
+    </div>
+    <div data-dojo-type="dojox.mobile.Panel" id="hiddeninputs" styleclass="abc" layout="none" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box;" showscrollbar="both">
+<Input dvwidget="html.text" id="USER_TYPE" styleclass="abc" name-valuepair="name=USER_TYPE" value="1" style="box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box;" type="text" hide="1"></Input>
+      <Input dvwidget="html.text" id="MBLocale" styleclass="abc" name-valuepair="name=MBLocale" value="en" style="box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box;" type="text" hide="1"></Input>
+      <Input dvwidget="html.text" id="AUTHENTICATION_REQUEST" styleclass="abc" name-valuepair="name=AUTHENTICATION_REQUEST" value="True" style="box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box;" type="text" hide="1"></Input>
+      <Input dvwidget="html.text" id="__AUTHENTICATE" styleclass="abc" name-valuepair="name=__AUTHENTICATE__" value="1" style="box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box;" type="text" hide="1"></Input>
+      <Input dvwidget="html.text" id="Language" styleclass="abc" name-valuepair="name=Language" value="en" style="box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box;" type="text" hide="1"></Input>
+      </div>
+    </div>
+</div>
+</body>
+</html>

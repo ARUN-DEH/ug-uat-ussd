@@ -1,0 +1,11 @@
+<Help>
+    	<pageName>LinkCreditCardConfirm</pageName>
+        <Header>Link Credit Card</Header>
+	<Record>	
+		<Question>What is Link Credit Card Confirmation page?</Question>
+		<Answer>This is confirmation page displaying all the required details provided by user for linking credit card.</Answer>		
+	</Record>
+	
+        <Footer>This is help page</Footer>
+</Help>
+

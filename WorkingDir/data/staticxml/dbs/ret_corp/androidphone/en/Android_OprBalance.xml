@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Android_OprBalance</pageName>
+        	<Header>Account Details</Header>
+	<Record>
+		<Question> </Question>
+		<Answer> </Answer>		
+	</Record>
+        <Footer></Footer>
+</Help>

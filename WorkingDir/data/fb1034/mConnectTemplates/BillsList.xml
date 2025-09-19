@@ -1,0 +1,93 @@
+  <BillsMenuRq>
+
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<BtnValue>%BACK%</BtnValue>
+					<Style>%btnBack%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__BACK__>
+			</List>
+			
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Bills</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+			
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnLogOut%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</LogOut>
+			</List>
+			
+			<List>
+				<__HOME__>
+					<Type>Button</Type>
+					<BtnValue>%HOME%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnHome%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__HOME__>
+			</List>
+			
+		</ComboList>
+	</Combo1>
+	
+	<L1>
+		<Type>LineBreak</Type>
+	</L1>
+	
+	<PaymentRq>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Payment</Content>
+		<Style>MainMenuStyle</Style>
+		<URL>PaymentRq</URL>
+	</PaymentRq>
+	
+	<BillPaymentRq>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Schedule Payment</Content>
+		<Style>MainMenuStyle</Style>
+		<URL>BillPaymentRq</URL>
+	</BillPaymentRq>
+
+	<BillPresentmentRq>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Pending Bills</Content>
+		<Style>MainMenuStyle</Style>
+		<URL>BillPresentmentRq</URL>
+	</BillPresentmentRq>
+
+	<BillViewRejectedRq>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Rejected</Content>
+		<Style>MainMenuStyle</Style>
+		<URL>BillViewRejectedRq</URL>
+	</BillViewRejectedRq>
+
+	<RegisterBillerRq>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Register Biller</Content>
+		<Style>MainMenuStyle</Style>
+		<URL>BillsSupportLinkRq</URL>
+	</RegisterBillerRq>
+	
+
+	<SessKey>%SESSKEY%</SessKey>
+</BillsMenuRq>
+

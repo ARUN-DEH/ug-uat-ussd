@@ -1,0 +1,31 @@
+		<DownloadRq>
+		<Header>
+		<Type>Display</Type>
+		<Content>
+		Kindly click on below link to download the application in your mobile
+		</Content>
+		</Header>		
+		<MobileClientLink>
+		<Type>
+		HyperlinkDisplay
+		</Type>
+		<Content>
+			CorpMbankingGPRS.Jad
+		</Content>
+		<URL>
+		%PERSONALIZEURL%
+		</URL>		
+		</MobileClientLink>
+		<MainMenuRq>
+		<Type>
+		Button
+		</Type>
+		<DisplayType>
+		Button
+		</DisplayType>
+		<BtnValue>
+		Main Menu
+		</BtnValue>
+		</MainMenuRq>
+		<SessKey>%SESSKEY%</SessKey>
+		</DownloadRq>

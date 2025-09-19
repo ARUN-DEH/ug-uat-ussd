@@ -1,0 +1,244 @@
+<PANEL_ADHOCTRANSFERS_BENEFICIARYBANKDETAILS>
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_AdhocTransfers_BeneficiaryBankDetails.pnl_master.body_panel.lbl_submodule</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Transfer.BeneficiaryBankDetailsLabel</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>DATE|#document.Panel_AdhocTransfers_BeneficiaryBankDetails.pnl_master.body_panel.pnl_Date.pnl_seg1date.TXN_DATE</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>${fn:parseCurrentDateWithFormat(cm, MBPanel_DateFormat)}</VALUE>
+	<TYPE>Date</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INPUT|#document.Panel_AdhocTransfers_BeneficiaryBankDetails.pnl_master.body_panel.pnl_Remarks.pnl_seg1remarks.REMARKS</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Input</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INPUT|#document.Panel_AdhocTransfers_BeneficiaryBankDetails.pnl_master.body_panel.pnl_Amount.pnl_seg1amt.ENTRY_AMT</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Input</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>HELP|#document.Panel_AdhocTransfers_BeneficiaryBankDetails.pnl_master.module_header.pnl_help.help</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>HELP</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_AdhocTransfers_BeneficiaryBankDetails.pnl_master.body_panel.pnl_currency.pnllbl_currency.lbl_currency</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Payment.BillPayment.CurrencyLabel</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>SELECT|#document.Panel_AdhocTransfers_BeneficiaryBankDetails.pnl_master.body_panel.pnl_currency.pnl_seg1currency.TXN_CRN</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>ValueObject4$#code$#description</VALUE>
+	<TYPE>Select</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+	<EDIT_VAL>defaultValue$#true</EDIT_VAL>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_AdhocTransfers_BeneficiaryBankDetails.pnl_master.body_panel.pnl_Amount.pnllbl_amt.lbl_amount</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Payment.BillPayment.AmountLabel</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>BUTTON|#document.Panel_AdhocTransfers_BeneficiaryBankDetails.pnl_master.body_panel.pnl_buttons.AdhocTransfersPaymentConfirmationDetailsRq</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Payment.BillPayment.ContinueButton</VALUE>
+	<TYPE>Button</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_AdhocTransfers_BeneficiaryBankDetails.pnl_master.body_panel.pnl_RoutingNum.pnllbl_RoutingNum.lbl_RoutingNum</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>TransfersAdhoc.BeneficiaryRoutingNo</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>BUTTON|#document.Panel_AdhocTransfers_BeneficiaryBankDetails.pnl_master.body_panel.pnl_buttons.CancelRq</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Payment.BillPayment.CancelButton</VALUE>
+	<TYPE>Button</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_AdhocTransfers_BeneficiaryBankDetails.pnl_master.body_panel.pnl_beneficiarychkbox.lbl_checkbox</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Transfer.AddtoBeneficiaryListLabel</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_AdhocTransfers_BeneficiaryBankDetails.pnl_master.body_panel.pnl_Date.pnllbl_date.lbl_date</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Payment.BillPayment.DateLabel</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>SELECT|#document.Panel_AdhocTransfers_BeneficiaryBankDetails.pnl_master.body_panel.pbl_BankDetails.pnl_bank.BankName</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>ValueObject10$#institutionNames$#institutionNames</VALUE>
+	<TYPE>Select</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+	<EDIT_VAL></EDIT_VAL>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_AdhocTransfers_BeneficiaryBankDetails.pnl_master.module_header.pnl_modulelabel.module_label</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Transfer.AdhocTransferLabel</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_AdhocTransfers_BeneficiaryBankDetails.pnl_master.body_panel.pbl_BankDetails.pnllbl_bank.lbl_bank</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Transfer.BankLabel</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_AdhocTransfers_BeneficiaryBankDetails.pnl_master.body_panel.pnl_Remarks.pnllbl_remarks.lbl_remarks</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Payment.BillPayment.RemarkLabel</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INPUT|#document.Panel_AdhocTransfers_BeneficiaryBankDetails.pnl_master.body_panel.pnl_beneficiarychkbox.ADD_BENEFICIARY</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Input</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INCLUDEJSP|#document.Panel_AdhocTransfers_BeneficiaryBankDetails.pnl_master.header_panel.INC_HEADER</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Panel_Header.jsp</VALUE>
+	<TYPE>IncludeJSP</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INPUT|#document.Panel_AdhocTransfers_BeneficiaryBankDetails.pnl_master.body_panel.pnl_RoutingNum.pnl_InputRoutingNum.Routing_Num</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Input</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+</PANEL_ADHOCTRANSFERS_BENEFICIARYBANKDETAILS>

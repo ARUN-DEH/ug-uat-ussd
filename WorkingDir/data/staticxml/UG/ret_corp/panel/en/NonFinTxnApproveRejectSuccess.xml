@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>NonFinTxnApproveRejectSuccessPage</pageName>
+        <Header>NonFinTxnApproveRejectSuccess</Header>
+	<Record>	
+		<Question>What is NonFinTxnApproveRejectSuccess</Question>
+		<Answer>NonFinTxnApproveRejectSuccess</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

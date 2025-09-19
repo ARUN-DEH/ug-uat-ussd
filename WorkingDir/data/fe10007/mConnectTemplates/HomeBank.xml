@@ -1,0 +1,149 @@
+
+<AddHomeCounterparty>
+	 <BNF_NAME> 
+		 <Type>Text</Type> 
+		 <Title>Name :</Title> 
+		 <Size>25</Size> 
+		 <Value></Value> 
+		 <Rqd>True</Rqd> 
+		 <Style>BodyText</Style> 
+	 </BNF_NAME> 
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+	 <BNF_NICK_NAME> 
+		 <Type>Text</Type> 
+		 <Title>NickName :</Title> 
+		 <Size>25</Size> 
+		 <Value></Value> 
+		 <Rqd>True</Rqd> 
+		 <Style>BodyText</Style> 
+	 </BNF_NICK_NAME> 
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+	 <BNF_ENTITY_TYPE> 
+	 <Type>Options</Type> 
+	 <Style>BodyText</Style> 
+	 <Title>EntityType :</Title> 
+	 <Rqd>True</Rqd> 
+	 <Options> 
+		 <Option> 
+		 <Content>Select</Content> 
+		 <Value>-1</Value> 
+		 </Option> 
+		 <Option> 
+		 <Content>Corporate Creditor</Content> 
+		 <Value>CC</Value> 
+		 </Option> 				
+		 <Option> 
+		 <Content>Corporate Debtor</Content> 
+		 <Value>CD</Value> 
+		 </Option> 
+		 <Option> 
+		 <Content>Corporate Both</Content> 
+		 <Value>CB</Value> 
+		 </Option> 
+		 <Option> 
+		 <Content>Retail Creditor</Content> 
+		 <Value>RC</Value> 
+		 </Option> 
+		 <Option> 
+		 <Content>Retail Debtor</Content> 
+		 <Value>RD</Value> 
+		 </Option> 
+		 <Option> 
+		 <Content>Retail Both</Content> 
+		 <Value>RB</Value> 
+		 </Option> 
+	 </Options> 
+	 </BNF_ENTITY_TYPE> 
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+	 <BNF_ACCT_NUMBER> 
+		 <Type>Text</Type> 
+		 <Title>AccountNumber :</Title> 
+		 <Size>25</Size> 
+		 <Value></Value> 
+		 <Rqd>True</Rqd> 
+		 <Style>BodyText</Style> 
+	 </BNF_ACCT_NUMBER> 
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+	 <BNF_HOMEBANK_BRANCH> 
+		 <Type>Options</Type> 	
+		 <Style>BodyText</Style> 	
+		 <Title>BankBranch :</Title> 
+		 <Rqd>True</Rqd> 
+			 <Options> 
+				 <Option> 
+				 <Content>Select</Content> 
+				 <Value>0</Value> 
+				 </Option> 
+				 <BNF_HOMEBANK_BRANCH_LOOP> 
+					 <Option> 
+					 <Content>%BRANCHNAME%</Content> 
+					 <Value>%BRANCHID%</Value> 		
+					 </Option> 
+				</BNF_HOMEBANK_BRANCH_LOOP> 
+			 </Options> 
+	 </BNF_HOMEBANK_BRANCH> 
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+	 <USER_ID> 
+		 <Type>Text</Type> 
+		 <Title>UserID :</Title> 
+		 <Size>25</Size> 
+		 <Value></Value> 
+		 <Rqd>True</Rqd> 
+		 <Style>BodyText</Style> 
+	 </USER_ID> 
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+	 <TRANSACTION_PASSWORD> 
+		 <Type>Password</Type> 
+		 <Title>Transaction Password :</Title> 
+		 <Size>25</Size> 
+		 <Rqd>True</Rqd> 
+		 <Style>BodyText</Style> 
+	 </TRANSACTION_PASSWORD> 
+	<Line9>
+		<Type>LineBreak</Type>
+	</Line9>
+	<Combo1>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+	 <AddHomeBnfConfrm> 
+		 <Type>Button</Type> 
+		 <DisplayType>Submit</DisplayType> 
+		 <BtnValue>Submit</BtnValue> 
+					<Style>CancelButton</Style>
+	 </AddHomeBnfConfrm> 
+			</List>
+			<List>
+				<Space>
+					<Type>Space</Type>
+					<Value>
+						&amp;amp;#160;&amp;amp;#160;&amp;amp;#160;&amp;amp;#160;&amp;amp;#160;&amp;amp;#160;
+					</Value>
+				</Space>
+			</List>
+			<List>
+	 <Back> 
+		 <Type>Button</Type> 
+		 <DisplayType>Submit</DisplayType> 
+		 <BtnValue>Back</BtnValue> 
+					<Style>CancelButton</Style>
+		 <ValidationEnabled>False</ValidationEnabled> 
+	 </Back> 
+			</List>
+		</ComboList>
+	</Combo1>
+	<SessKey>%SESSKEY%</SessKey>
+	
+	 </AddHomeCounterparty>

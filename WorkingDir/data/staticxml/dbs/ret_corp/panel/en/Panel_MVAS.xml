@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_MVASPage</pageName>
+        <Header>Panel_MVAS</Header>
+	<Record>	
+		<Question>What is Panel_MVAS</Question>
+		<Answer>Panel_MVAS</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

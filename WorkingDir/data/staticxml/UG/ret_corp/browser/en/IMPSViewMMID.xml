@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>View MMID</pageName>
+        <Header>View MMID</Header>
+	<Record>	
+		<Question>What is View MMID</Question>
+		<Answer>View MMID</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

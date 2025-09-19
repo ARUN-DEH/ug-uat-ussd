@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Response>
+	<text>BRANCHLIST</text>
+	<errCode />
+	<scenarioCode>01</scenarioCode>
+	<sessionDestroyflag>false</sessionDestroyflag>
+	<serviceResponse>
+		<BRANCHLIST>
+			<branch>
+				<branchCode>2555</branchCode>
+				<branchName>Lira Branch</branchName>
+			</branch>
+			<branch>
+				<branchCode>2654</branchCode>
+				<branchName>Arua Branch</branchName>
+			</branch>
+		</BRANCHLIST>
+	</serviceResponse>
+</Response>

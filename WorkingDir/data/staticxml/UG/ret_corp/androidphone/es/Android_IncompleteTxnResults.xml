@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>View Transfer Details</pageName>
+        <Header>View Transfer Details</Header>
+	<Record>	
+		<Question>What is View Transfer Details_es</Question>
+		<Answer>View Transfer Details_es</Answer>		
+	</Record>
+        <Footer>this is help page list the billers</Footer>
+</Help>

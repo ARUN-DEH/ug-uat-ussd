@@ -1,0 +1,146 @@
+<PANEL_SELFENROLLACCOUNTSELECTIONS>
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_SelfEnrollAccountSelections.master_panel.body_panel.ministmnttbl.headerDataPanel.accountStatusDatalblpnl.statusData|SELF_ENROLL_ACCOUNT_LIST</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>SELF_ENROLL_ACCOUNT_LIST|statusAcc</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST>SELF_ENROLL_ACCOUNT_LIST</LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INPUT|#document.Panel_SelfEnrollAccountSelections.master_panel.body_panel.ministmnttbl.headerLabelPanel.Account_Selection_Chkbox_Header</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Input</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_SelfEnrollAccountSelections.master_panel.body_panel.ministmnttbl.headerDataPanel.accountNoDatalblpnl.accountNumberData|SELF_ENROLL_ACCOUNT_LIST</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>SELF_ENROLL_ACCOUNT_LIST|accountNumber</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST>SELF_ENROLL_ACCOUNT_LIST</LIST>
+	<MASK>ACCOUNTID</MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INCLUDEJSP|#document.Panel_SelfEnrollAccountSelections.master_panel.header_panel.header_jsp</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Panel_Header.jsp</VALUE>
+	<TYPE>IncludeJSP</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_SelfEnrollAccountSelections.master_panel.body_panel.buttonspanel</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION>Y</CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_SelfEnrollAccountSelections.master_panel.body_panel.ministmnttbl.headerDataPanel.accountTypeDatalblpnl.accountTypeData|SELF_ENROLL_ACCOUNT_LIST</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>SELF_ENROLL_ACCOUNT_LIST|accountType</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST>SELF_ENROLL_ACCOUNT_LIST</LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_SelfEnrollAccountSelections.master_panel.body_panel.ministmnttbl.headerLabelPanel.accountTypeheaderlblpnl.accountTypeHeader</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Selfenroll.accType</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_SelfEnrollAccountSelections.master_panel.body_panel.ministmnttbl.headerLabelPanel.accountStatusheaderlblpnl.statusHeader</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Selfenroll.status</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_SelfEnrollAccountSelections.master_panel.body_panel.selectmessagepanel.selectmessage</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Selfenroll.msg.register</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_SelfEnrollAccountSelections.master_panel.module_header_panel.module_label</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Selfenroll.accnSlection</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_SelfEnrollAccountSelections.master_panel.body_panel.ministmnttbl.headerLabelPanel.accountNoheaderlblpnl.accountNumberHeader</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Panel.Selfenroll.accNo</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INPUT|#document.Panel_SelfEnrollAccountSelections.master_panel.body_panel.ministmnttbl.headerDataPanel.Account_Selection_Chkbox_Row|SELF_ENROLL_ACCOUNT_LIST</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Input</TYPE>
+	<LIST>SELF_ENROLL_ACCOUNT_LIST</LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+</PANEL_SELFENROLLACCOUNTSELECTIONS>

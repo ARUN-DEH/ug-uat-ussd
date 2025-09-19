@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_InquireRegistrationStatusOTP</pageName>
+        <Header>Panel_InquireRegistrationStatusOTP</Header>
+	<Record>	
+		<Question>What is Panel_InquireRegistrationStatusOTP</Question>
+		<Answer>this is  Panel_InquireRegistrationStatusOTP page. </Answer>		
+	</Record>
+        <Footer>this is help page Panel_InquireRegistrationStatusOTP</Footer>
+</Help>

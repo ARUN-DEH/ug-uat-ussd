@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_OperativePage</pageName>
+        <Header>Panel_Operative</Header>
+	<Record>	
+		<Question>What is Panel_Operative</Question>
+		<Answer>Panel_Operative</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

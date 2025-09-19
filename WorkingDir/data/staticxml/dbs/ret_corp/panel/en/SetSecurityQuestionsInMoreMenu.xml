@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>SetSecurityQuestionsInMoreMenuPage</pageName>
+        <Header>SetSecurityQuestionsInMoreMenu</Header>
+	<Record>	
+		<Question>What is SetSecurityQuestionsInMoreMenu</Question>
+		<Answer>SetSecurityQuestionsInMoreMenu</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

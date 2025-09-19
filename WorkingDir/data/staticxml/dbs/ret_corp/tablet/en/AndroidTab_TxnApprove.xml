@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>AndroidTab_TxnApprovePage</pageName>
+        <Header>AndroidTab_TxnApprove</Header>
+	<Record>	
+		<Question>What is AndroidTab_TxnApprove</Question>
+		<Answer>AndroidTab_TxnApprove</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

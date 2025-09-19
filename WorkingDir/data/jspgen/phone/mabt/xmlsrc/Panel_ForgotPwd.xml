@@ -1,0 +1,43 @@
+
+
+<Viewcontainer id="Panel_ForgotPwd" pagetype="New" styleclass="clsFMBViewcontainer" bgcolor="#FFFFFF" bordercolor="#000000" left="0" top="0">
+  <Panel id="master_panel" styleclass="clsFMBmasterpanelstyle" showscrollbar="none">
+ <Panel id="header_panel" styleclass="clsFMBHeaderPanel" showscrollbar="both">
+    <IncludeJSP styleclass="sample" id="headerjsp"></IncludeJSP>
+    </Panel>
+ <Panel id="module_panel" styleclass="clsFMBModuleHeaderPanel" showscrollbar="both">
+ <Panel id="module_panel" styleclass="clsFMBModulecontentpnl" >
+   <Label id="module_label" styleclass="clsFMBModuleLabel" textalignment="left" fontcolor="#000000">
+   
+   Forgot Password</Label>
+    </Panel>
+  <Panel id="help_panel" styleclass="clsFMBHelpPanel" >
+       <HELP styleclass="clsFMBHelpPanel" id="help"></HELP>
+      </Panel>  
+
+
+   </Panel>
+ <Panel id="body_panel" showscrollbar="both" styleclass="clsFMBBodyPanel">
+  <Panel id="username_panel" styleclass="clsFMBRowStyle" layout="vertical" showscrollbar="both" widget-id="PUsername_prathamesh_r">
+<Panel id="panellabel" styleclass="clsFMBElementStyle1" showscrollbar="both">
+ <Label id="username_label" styleclass="clsFMBLabel">
+     UserName</Label>
+   </Panel>
+  <Panel id="panelinput" styleclass="clsFMBElementStyle2" showscrollbar="both">
+    <Input id="CorpId" styleclass="clsFMBTextbox" type="text" name="CorpId"></Input>
+  </Panel>
+</Panel>
+  <Panel id="button_panel" styleclass="clsFMBButtonPanel" showscrollbar="both" widget-id="FMBFormTwoButton_sivanagaraju_k">
+    <Button id="CancelRq" styleclass="clsFMBButtonCancel" name="CancelRq" type="button"></Button>
+    <Button id="__AUTHENTICATE_" styleclass="clsFMBContinueButton" name="__AUTHENTICATE__" type="button"></Button>
+  </Panel>
+</Panel>
+</Panel>
+  <Panel id="hiddeninputs" showscrollbar="both" styleclass="sample">
+   <Input id="USER_TYPE" styleclass="sample" value="1" type="text" widget-id="HiddenInputsWidget_prathamesh_r" hidden="1" name="USER_TYPE" ></Input>
+   <Input id="MBLocale"  styleclass="sample" value="en" type="text" hidden="1" name="MBLocale" ></Input>
+   <Input id="AUTHENTICATION_REQUEST" styleclass="sample" value="True" type="text" hidden="1" name="AUTHENTICATION_REQUEST" ></Input>
+   <Input id="__AUTHENTICATE__" styleclass="sample" value="1" type="text" hidden="1" name="__AUTHENTICATE__" ></Input>
+   <Input id="Language" styleclass="sample" value="en" type="text" hidden="1" name="Language" ></Input>
+ </Panel>
+</Viewcontainer>

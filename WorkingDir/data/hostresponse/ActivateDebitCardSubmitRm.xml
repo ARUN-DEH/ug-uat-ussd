@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ADP_INITIATE_SUBMIT_TO_RMResponse
+      xmlns="http://www.infosys.com/response/ADP_INITIATE_SUBMIT_TO_RM"
+      xmlns:ft="http://www.infosys.com/response/footer"
+      xmlns:hd="http://www.infosys.com/response/header"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.infosys.com/response/ADP_INITIATE_SUBMIT_TO_RM ADP_INITIATE_SUBMIT_TO_RMResponse.xsd">
+      <hd:header>
+            <hd:STATUS>
+                  <hd:MESSAGE>
+                        <hd:MESSAGE_CODE>104790</hd:MESSAGE_CODE>
+                        <hd:MESSAGE_DESC>
+                              Your Request is submitted successfully. Reference ID
+                              is 15050
+                        </hd:MESSAGE_DESC>
+                        <hd:MESSAGE_TYPE>BC</hd:MESSAGE_TYPE>
+                  </hd:MESSAGE>
+            </hd:STATUS>
+      </hd:header>
+      <ADP_INITIATE_SUBMIT_TO_RM>
+            <FORM_REQUEST_TXN_ID>15050</FORM_REQUEST_TXN_ID>
+            <FORM_REQ_STATE>PEN</FORM_REQ_STATE>
+            <RQST_STATUS />
+            <RM_REMARKS />
+            <SRVCHG_ACCID />
+            <CARDNUMBER>000123456</CARDNUMBER>
+            <PIN_NUMBER>uqqt</PIN_NUMBER>
+            <REMARKS />
+            <INITIALACCOUNTID>R1_SB8</INITIALACCOUNTID>
+            <TXN_TYPE>ODL</TXN_TYPE>
+            <REQSTID>ADP</REQSTID>
+            <REQUESTTYPE>B</REQUESTTYPE>
+            <TRACKERTYPE />
+            <AUTHORIZATION>Y</AUTHORIZATION>
+            <RMAPPROVAL>N</RMAPPROVAL>
+            <USER_TYPE>1</USER_TYPE>
+            <REQUEST_MODE />
+            <CUST_ID />
+            <RESP_CODE />
+            <NO_RM_DAEMON_TRIES>0</NO_RM_DAEMON_TRIES>
+            <PRODUCT_ID>FINACLECORE</PRODUCT_ID>
+            <BACKEND_REF_ID />
+            <BRANCH_ID />
+            <ENABLED_ONLINE>Y</ENABLED_ONLINE>
+            <CARDNUMBER_LIST />
+            <SELECTED_CARDNUMBER />
+      </ADP_INITIATE_SUBMIT_TO_RM>
+      <ft:footer>
+            <ft:CODEDESCRIPTION />
+      </ft:footer>
+</ADP_INITIATE_SUBMIT_TO_RMResponse>

@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_ServiceRqsPage</pageName>
+        <Header>Panel_ServiceRqs</Header>
+	<Record>	
+		<Question>What is Panel_ServiceRqs</Question>
+		<Answer>Panel_ServiceRqs</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

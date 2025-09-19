@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>DashboardPagea</pageName>
+        <Header>Account Transfer</Header>
+	<Record>	
+		<Question>What is iPhone_InitiateSelfFundsTransfer_es</Question>
+		<Answer>iPhone_InitiateSelfFundsTransfer_es</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

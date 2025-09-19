@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Manage Biller</pageName>
+        <Header>Manage Biller</Header>
+	<Record>	
+		<Question>What is Manage Biller</Question>
+		<Answer>Manage Biller</Answer>		
+	</Record>
+        <Footer>this is help page list the billers</Footer>
+</Help>

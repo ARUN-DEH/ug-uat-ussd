@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>AndroidTab_TransfersCCPaySingle</pageName>
+        <Header>AndroidTab_TransfersCCPaySingle</Header>
+	<Record>	
+		<Question>What is AndroidTab_TransfersCCPaySingle</Question>
+		<Answer>AndroidTab_TransfersCCPaySingle</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

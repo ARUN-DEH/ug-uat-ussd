@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Account Statement Request</pageName>
+        <Header>Account Statement Request</Header>
+	<Record>	
+		<Question>What is Account Statement Request</Question>
+		<Answer>Account Statement Request</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

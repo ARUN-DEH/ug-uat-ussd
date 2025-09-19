@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_MobileRechargeConfirmPage</pageName>
+        <Header>Panel_MobileRechargeConfirm</Header>
+	<Record>	
+		<Question>What is Panel_MobileRechargeConfirm</Question>
+		<Answer>Panel_MobileRechargeConfirm</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

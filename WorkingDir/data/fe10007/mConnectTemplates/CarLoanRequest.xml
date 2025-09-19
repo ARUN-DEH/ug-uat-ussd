@@ -1,0 +1,24 @@
+<RequestLinksRq>
+<LineBreak><Type>LineBreak</Type></LineBreak>
+  <NEWRQST>
+    <RESPONSE>
+      <REQUESTSLIST>
+        <REQUEST>
+          <RequestType>
+            <Type>HyperlinkDisplay</Type>
+            <Content>Car Loan</Content>
+            <URL>LOR</URL>
+          </RequestType>
+        </REQUEST>
+      </REQUESTSLIST>
+    </RESPONSE>
+  </NEWRQST>
+  <LineBreak><Type>LineBreak</Type></LineBreak>
+  <SessKey>%SESSKEY%</SessKey>
+  <CancelRq>
+    <Type>Button</Type>
+    <DisplayType>Submit</DisplayType>
+    <BtnValue>Back</BtnValue>
+    <Style>CancelButton</Style>
+  </CancelRq>
+</RequestLinksRq>

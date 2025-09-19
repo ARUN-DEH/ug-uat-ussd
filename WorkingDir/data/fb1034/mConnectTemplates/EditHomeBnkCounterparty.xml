@@ -1,0 +1,150 @@
+<EditHomeCounterpartyRq>
+ <LineBreak1>
+            <Type>Line</Type>
+            <Style>clsLine</Style>
+      </LineBreak1>
+      <Combo1>
+            <Type>Combo</Type>
+            <Style>headerBarText</Style>
+
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<BtnValue>%BACK%</BtnValue>
+					<Style>%btnBack%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<ValidationEnabled>False</ValidationEnabled>
+					<DisplayType>Submit</DisplayType>
+				</__BACK__>
+			</List>
+			
+
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Modify Counterparty</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+		
+
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<Style>%btnLogOut%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<ValidationEnabled>False</ValidationEnabled>
+					<DisplayType>Submit</DisplayType>
+				</LogOut>
+			</List>
+
+			<List>
+				<__HOME__>
+					<Type>Button</Type>
+					<BtnValue>%HOME%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnHome%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__HOME__>
+			</List>
+
+
+		</ComboList>
+	</Combo1>
+	<Header>
+		<Type>Display</Type>
+		<Content>Beneficiary ID:%BNF_ID%</Content>
+	</Header>
+	<Line1>
+		<Type>LineBreak</Type>
+	</Line1>
+	<BNF_ID>
+		<Type>HiddenDisplay</Type>
+		<Content>%BNF_ID%</Content>
+	</BNF_ID>
+
+	<BNF_NAME>
+		<Type>Text</Type>
+		<Title>Name :</Title>
+		<Size>25</Size>
+		<Value>%BNF_NAME%</Value>
+		<Rqd>True</Rqd>
+		<Style>BodyText</Style>
+	</BNF_NAME>				
+	<Line2>
+    	<Type>LineBreak</Type>
+	</Line2>
+
+	<BNF_NICK_NAME>
+		<Type>Text</Type>
+		<Title>Nick Name :</Title>
+		<Size>25</Size>
+		<Value>%BNF_NICKNAME%</Value>
+		<Rqd>True</Rqd>
+		<Style>BodyText</Style>
+	</BNF_NICK_NAME>
+	<Line3>
+    	<Type>LineBreak</Type>
+	</Line3>
+
+	<BNF_ENTITY_TYPE> 
+	 <Type>Options</Type> 
+	 <Style>BodyText</Style> 
+	 <Title>Entity Type :</Title> 
+	 <Rqd>True</Rqd> 
+	 <Options> 
+		 <Option> 
+		 <Content>Select</Content> 
+		 <Value>-1</Value> 
+		 </Option> 
+		 %ENTITY_TYPE%
+	 </Options> 
+	 </BNF_ENTITY_TYPE> 
+	<Line4>
+    	<Type>LineBreak</Type>
+	</Line4>
+
+	<BNF_ACCT_NUMBER>
+		<Type>Text</Type>
+		<Title>A/c. No. :</Title>
+		<Size>25</Size>
+		<Value>%BNF_ACCT_NO%</Value>
+		<Rqd>True</Rqd>
+		<Style>BodyText</Style>
+	</BNF_ACCT_NUMBER>
+	<Line5>
+    	<Type>LineBreak</Type>
+	</Line5>
+    	
+	<BANK_IDENTIFIER>
+		<Type>Text</Type>
+		<Title>Bank Identifier :</Title>
+		<Size>25</Size>
+		<Value>%BANK_IDENTIFIER%</Value>
+		<Rqd>True</Rqd>
+		<Style>BodyText</Style>
+	</BANK_IDENTIFIER>
+<Line6>
+		<Type>LineBreak</Type>
+	</Line6>
+	<Counterparty_Type>
+		<Type>HiddenDisplay</Type>
+		<Content>%CounterpartyType%</Content>
+	</Counterparty_Type>
+	
+	<UpdateHome>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Update</BtnValue>
+		<Style>selectButton</Style>
+	</UpdateHome>
+	<HiddenHead>
+		<Type>HiddenDisplay</Type>
+		<Content>Modify Counterparty</Content>
+	</HiddenHead>
+	<SessKey>%SESSKEY%</SessKey>
+		
+</EditHomeCounterpartyRq>

@@ -1,0 +1,91 @@
+<LoadRs>
+	<ProcessingDate>
+		<Type>Text</Type>
+		<Title>Processing Date :</Title>
+		<Value>%PROCESSDATE%</Value>
+		<Size>25</Size>
+		<Rqd>True</Rqd>
+	</ProcessingDate>
+	<New_Header>
+		<Type>Display</Type>
+		<Content>(DD/MM/YYYY)</Content>
+	</New_Header>
+	<ProcessingDate>
+		<Style>TextInputBox</Style>
+	</ProcessingDate>
+	<MinAmount>
+		<Type>Text</Type>
+		<Title>Minimum Opening Amount :</Title>
+		<Size>25</Size>
+		<Rqd>True</Rqd>
+		<Style>TextInputBox</Style>
+	</MinAmount>
+	<SelectCurrency>
+		<Type>Options</Type>
+		<Rqd>True</Rqd>
+		<Title>Select Currency :</Title>
+		<Options>
+			<Option>
+				<Content>Select</Content>
+				<Value>-1</Value>
+			</Option>
+			%CURRENCYLIST%
+		</Options>
+	</SelectCurrency>
+	<SelectAcid>
+		<Type>Options</Type>
+		<Rqd>True</Rqd>
+		<Title>Account Id :</Title>
+		<Options>
+			<Option>
+				<Content>Select</Content>
+				<Value>-1</Value>
+			</Option>
+			<ACCOUNTLIST>
+				<Option>
+					<Content>%ACCOUNTID%</Content>
+					<Value>%ACCOUNTID%</Value>
+				</Option>
+			</ACCOUNTLIST>
+		</Options>
+	</SelectAcid>
+	<DrChargeAcid>
+		<Type>Options</Type>
+		<Title>Debit Charge Account :</Title>
+		<Options>
+			<Option>
+				<Content>Select</Content>
+				<Value>-1</Value>
+			</Option>
+			<ACCOUNTNEWLIST>
+				<Option>
+					<Content>%ACCOUNTNEWID%</Content>
+					<Value>%ACCOUNTNEWID%</Value>
+				</Option>
+			</ACCOUNTNEWLIST>
+		</Options>
+	</DrChargeAcid>
+	<Remarks>
+		<Type>Text</Type>
+		<Title>Remarks :</Title>
+		<Size>25</Size>
+		<Rqd>False</Rqd>
+		<Style>TextInputBox</Style>
+	</Remarks>
+	<SessKey>%SESSKEY%</SessKey>
+	<REQUESTID>
+		<Type>HiddenDisplay</Type>
+		<Content>ACO</Content>
+	</REQUESTID>
+	<SubmitOfflineRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Submit Offline</BtnValue>
+	</SubmitOfflineRq>
+	<CancelRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Cancel</BtnValue>
+		<ValidationEnabled>False</ValidationEnabled>
+	</CancelRq>
+</LoadRs>

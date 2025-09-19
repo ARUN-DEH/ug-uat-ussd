@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>AndroidTab_InquireRegistrationStatusCredit</pageName>
+        <Header>AndroidTab_InquireRegistrationStatusCredit</Header>
+	<Record>	
+		<Question>What is AndroidTab_InquireRegistrationStatusCredit</Question>
+		<Answer>AndroidTab_InquireRegistrationStatusCredit</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

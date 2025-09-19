@@ -1,0 +1,90 @@
+<GenSMSOTP>
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>			
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Generate SMS OTP</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+			<List>
+				<Help>
+			      <Type>Button</Type>
+			      <Value></Value>
+			      <BtnValue></BtnValue>
+			      <Style>btnhelp</Style>
+			      <ScaleFactor>.2</ScaleFactor>
+			      <ValidationEnabled>False</ValidationEnabled>
+			      <DisplayType>Submit</DisplayType>
+			    </Help>
+			</List>
+		
+		</ComboList>
+	</Combo1>
+
+	<l5>
+		<Type>LineBreak</Type>
+	</l5>
+
+	<GenSMSOTPDisplay>
+		<Type>Display</Type>
+		<Content>An OTP has been sent to the registered mobile number. Click OK to enter the OTP.</Content>
+		<Style>PwdExpDisplay</Style>
+	</GenSMSOTPDisplay>
+
+	<Line20>
+		<Type>LineBreak</Type>
+	</Line20>
+
+	<Type>Combo</Type>
+	<ComboList>
+		<List>
+			<__BACK__>
+				<Type>Button</Type>
+				<DisplayType>Submit</DisplayType>
+				<Value>OK</Value>
+				<Style>selectButton</Style>
+			</__BACK__>
+		</List>
+		
+		<List>
+			<Space>
+				<Type>Space</Type>
+				<Value>&amp;#160&amp;#160&amp;#160&amp;#160&amp;#160&amp;#160
+				</Value>
+			</Space>
+		</List>
+
+		<List>
+			<Space>
+				<Type>Space</Type>
+				<Value>&amp;#160&amp;#160&amp;#160&amp;#160&amp;#160&amp;#160
+				</Value>
+			</Space>
+		</List>
+
+	</ComboList>
+
+    <USER_TYPE>
+		<Type>HiddenDisplay</Type>
+		<Content>1</Content>
+	</USER_TYPE>
+	
+	<MBLocale>
+		<Type>HiddenDisplay</Type>
+		<Content>%LOCALE%</Content>
+	</MBLocale>
+	
+	<helpPage>
+				
+				<Type>HiddenDisplay</Type>
+				
+				<Content>FrgtPwdOtpMsg</Content>
+				
+</helpPage>
+	<SessKey>%SESSKEY%</SessKey>
+
+</GenSMSOTP>

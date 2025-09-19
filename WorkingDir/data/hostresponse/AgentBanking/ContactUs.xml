@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Response>
+<text>Bank contact us information</text>
+<errCode />
+<scenarioCode>01</scenarioCode>
+<sessionDestroyFlag>True</sessionDestroyFlag>
+<serviceResponse>
+<HELP>
+<phone>123-4567-896</phone>
+<email>contact.us@stanbic.za</email>
+</HELP>
+</serviceResponse>
+</Response>

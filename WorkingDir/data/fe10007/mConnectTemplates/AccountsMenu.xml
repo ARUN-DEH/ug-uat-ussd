@@ -1,0 +1,50 @@
+<AccountsMenuRq>
+<L1>
+<Type>LineBreak</Type>
+</L1>
+<AccountMenuList>
+<Type>HyperlinkDisplay</Type>
+<Content>Balance Inquiry</Content>
+<Style>MainMenuStyle</Style>
+<URL>BalanceInqRq</URL>
+</AccountMenuList>
+<LineBreak2>
+<Type>LineBreak</Type>
+</LineBreak2>
+<AccountMenuList>
+<Type>HyperlinkDisplay</Type>
+<Content>Mini Statement</Content>
+<Style>MainMenuStyle</Style>
+<URL>MiniStatementRq</URL>
+</AccountMenuList>
+<LineBreak4><Type>LineBreak</Type></LineBreak4>
+<AccountMenuList>
+<Type>HyperlinkDisplay</Type>
+<Content>Transaction History</Content>
+<Style>MainMenuStyle</Style>
+<URL>TranHistoryRq</URL>
+</AccountMenuList>
+<LineBreak6>
+<Type>LineBreak</Type></LineBreak6>
+<AccountMenuList>
+<Type>HyperlinkDisplay</Type>
+<Content>Cheque Book Inquiry</Content>
+<Style>MainMenuStyle</Style>
+<URL>ChequeInqRq</URL>
+</AccountMenuList>
+<LineBreak8><Type>LineBreak</Type></LineBreak8>
+<AccountMenuList>
+<Type>HyperlinkDisplay</Type>
+<Content>View Credit Card Details</Content>
+<Style>MainMenuStyle</Style>
+<URL>CCSummaryUrlRq</URL>
+</AccountMenuList>
+<LineBreak10><Type>LineBreak</Type></LineBreak10>
+<CancelRq>
+<Type>Button</Type>
+<DisplayType>Submit</DisplayType>
+<BtnValue>Back</BtnValue>
+<Style>CancelButton</Style>
+</CancelRq>
+<SessKey>%SESSKEY%</SessKey>
+</AccountsMenuRq>

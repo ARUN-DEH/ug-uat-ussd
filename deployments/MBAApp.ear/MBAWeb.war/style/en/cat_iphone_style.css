@@ -1,0 +1,84 @@
+/*To avoid auto adjust of text size in landscape*/
+body {
+    -webkit-user-select: none;
+    -webkit-text-size-adjust: none;
+}
+
+
+
+
+	#mt_jalert_overlay { /** overlay **/ 
+		 position:fixed;
+		 z-index:99999;
+		 background: -moz-radial-gradient(center, ellipse cover, rgba(0, 0, 0, 0.1) 0%, rgba(0, 0, 0, 0.5) 100%); 
+		 background: -webkit-gradient(radial, 50% 60%, 50, 50% 60%, 200, from(rgba(0, 0, 0, 0.1)), to(rgba(0, 0, 0, 0.5))); 
+		 background: -webkit-radial-gradient(center, ellipse cover, rgba(0, 0, 0, 0.1) 0%,rgba(0, 0, 0, 0.5) 100%); 
+		 background: -o-radial-gradient(center, ellipse cover, rgba(0, 0, 0, 0.1) 0%, rgba(0, 0, 0, 0.5) 100%); 
+		 left: 0;
+		 top: 0;
+		 width: 100%;
+	}
+
+	#mt_jalert {  /** main container **/
+		width: 262px;
+		opacity: 0.85;
+		border: 2px solid #bbc0cc;
+		border-top: 2px solid #ffffff;
+		border-radius: 10px;
+		background: -moz-linear-gradient(top, #4f85bb 0%, #00144d 100%);
+		background: -webkit-gradient(radial, 131 -972, 967, 131 -972, 1000, from(rgba(255, 255, 255, 0.8)), color-stop(0.95, rgba(255, 255, 255, 0.3)), to(rgba(255, 255, 255, 0.0))) #00144d;
+		-webkit-box-shadow: 0 5px 5px #444;
+		padding: 5px 5px 6px 5px;
+		text-align: center;
+	}
+
+
+	#mt_jalert_cnt {	 /** msg container **/
+		color: white;
+		font: 16px Helvetica;
+		text-shadow: rgba(0, 0, 0, 1) 0 -1px;
+		margin: 35px 0 10px 0;
+		padding: 0 10px;
+	}
+
+
+	#mt_jalert_fot input { /** button styles **/
+		display:block;
+		outline:none;
+		width:100%;
+		height: 42px;
+		margin: 15px 10px 0 0;
+		background: -moz-linear-gradient(top, #b5bac8 0%, #7b859d 50%, #586482 50%, #707a95 100%);
+		background: -webkit-gradient(linear, center top, center bottom, from(#b5bac8), color-stop(0.5, #7b859d), color-stop(0.5, #586482), to(#707a95)) #79839c;
+		border: 1px solid #202b47;
+		border-radius: 5px;
+		-webkit-box-shadow: 0 1px #525e7e, inset 0 1px #dbdde4;
+		color: white;
+		font: bold 18px Helvetica;
+		text-shadow: rgba(0, 0, 0, 1.0) 0 -1px;
+		position: relative;
+		white-space: nowrap;
+		overflow: hidden;
+		text-overflow: ellipsis;
+	}
+
+	#mt_jalert_fot input:active { /** button styles when active **/	
+		 border: 1px solid #1a2541;
+		-webkit-box-shadow: 0 1px #4c5878, inset 0 1px #959db0;
+		 background: -webkit-gradient(linear, center top, center bottom, from(#8089a0), color-stop(0.5, #424f71), color-stop(0.5, #23325a), to(#2c3a60)) #3e4b6e;
+	}
+
+	/*** Alert Transition ***/
+	div#mt_jalert { 
+		 -webkit-animation-duration:400ms;
+		 -webkit-animation-name:pop;
+		 -webkit-animation-timing-function:ease-in-out;
+	 }
+	 
+	 @-webkit-keyframes pop {
+		  0%{-webkit-transform:scale3d(0.5, 0.5, 1)}
+		  45%{-webkit-transform:scale3d(1.07, 1.07, 1)}
+		  70%{-webkit-transform:scale3d(0.95, 0.95, 1)}
+		  100%{-webkit-transform:scale3d(1, 1, 1)}
+	 }
+ 

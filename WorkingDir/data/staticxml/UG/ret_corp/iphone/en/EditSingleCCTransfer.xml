@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>EditSingleCCTransfer</pageName>
+        <Header>Edit page for editing the transfer</Header>
+	<Record>	
+		<Question></Question>
+		<Answer></Answer>		
+	</Record>
+        <Footer>this is help page of edit transfer</Footer>
+</Help>

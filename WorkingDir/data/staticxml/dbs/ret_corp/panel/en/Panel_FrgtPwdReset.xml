@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_FrgtPwdResetPage</pageName>
+        <Header>Panel_FrgtPwdReset</Header>
+	<Record>	
+		<Question>What is Panel_FrgtPwdReset</Question>
+		<Answer>Panel_FrgtPwdReset</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

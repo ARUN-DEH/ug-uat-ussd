@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Response>
+<text>Lead Registered Successfully. SMS sent to
+customer.</text>
+<errCode />
+<scenarioCode>01</scenarioCode>
+<sessionDestroyFlag>True</sessionDestroyFlag>
+<serviceResponse>
+<INITIATELOAN>
+<transactionId>651406405</transactionId>
+</INITIATELOAN>
+</serviceResponse>
+</Response>

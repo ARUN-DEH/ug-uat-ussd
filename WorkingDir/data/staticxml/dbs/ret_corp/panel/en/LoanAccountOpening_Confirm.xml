@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>LoanAccountOpening_ConfirmPage</pageName>
+        <Header>LoanAccountOpening_Confirm</Header>
+	<Record>	
+		<Question>What is LoanAccountOpening_Confirm</Question>
+		<Answer>LoanAccountOpening_Confirm</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

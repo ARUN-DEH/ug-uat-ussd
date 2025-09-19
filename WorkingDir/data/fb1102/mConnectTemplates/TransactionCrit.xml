@@ -1,0 +1,168 @@
+<QueryRq>
+<Header>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<WelcomeNote>
+					<Type>Display</Type>
+					<Content>%CURRENT_PROFILE_LABEL%</Content>
+					<Style>userNameStyle</Style>
+				</WelcomeNote>
+			</List>
+
+			<List>
+				<Space1>
+					<Type>Space</Type>
+					<Value>&amp;#32;</Value>
+				</Space1>
+			</List>
+
+			<List>
+				<CurrentProfileDisp>
+					%USER_ALIAS_NAME%
+				</CurrentProfileDisp>
+			</List>
+		</ComboList>
+	</Header>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<BtnValue>%BACK%</BtnValue>
+					<Value>%BACK%</Value>
+					<Style>%btnBack%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__BACK__>
+			</List>
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Transaction History</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<Value>%LOGOUT%</Value>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnLogOut%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</LogOut>
+			</List>
+			<List>
+							
+			   <Help>
+      <Type>Button</Type>
+      <Value>%HELP%</Value>
+      <BtnValue>%HELP%</BtnValue>
+      <Style>%btnhelp%</Style>
+      <ScaleFactor>.2</ScaleFactor>
+      <ValidationEnabled>False</ValidationEnabled>
+      <DisplayType>Submit</DisplayType>
+    </Help>
+</List>
+			<List>%iconBtn%</List>
+		</ComboList>
+	</Combo1>
+	
+	<line8>
+		<Type>LineBreak</Type>
+	</line8>
+		%BREADCRUM%
+
+	<!--  Ticket id : 685998 
+		Fix	   : 1.	Modified Style for the UI element seen below the header, 
+		for drop down along with Style added BlockStyle and InputFieldStyle.  
+	-->
+
+
+	<Header>
+		<Type>Display</Type>
+		<Content>Query on :</Content>
+		<Style>clsBodyText</Style>
+	</Header>
+
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+	%FILTERING_FIELDS%
+
+
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+	<Combo4>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+				<Text>
+					<Type>Display</Type>
+					<Content>Txn. Type</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+				</Text>
+			</List>
+			<List>
+				<TxnType>
+					<Type>Options</Type>
+					<Rqd>True</Rqd>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+					<InputFieldStyle>dropdown_large</InputFieldStyle>
+					<Options>
+						<Option>
+							<Content>Select</Content>
+							<Value>-1</Value>
+						</Option>
+						%TYPE%
+					</Options>
+
+				</TxnType>
+			</List>
+		</ComboList>
+	</Combo4>
+	<ACCOUNT_ID>
+		<Type>HiddenDisplay</Type>
+		<Content>%ACCID%</Content>
+	</ACCOUNT_ID>
+	<MAIN_ACCOUNT_TYPE>
+		<Type>HiddenDisplay</Type>
+		<Content>%MACCTYPE%</Content>
+	</MAIN_ACCOUNT_TYPE>
+
+	<ACCOUNT_TYPE>
+		<Type>HiddenDisplay</Type>
+		<Content>%ACCTYPE%</Content>
+	</ACCOUNT_TYPE>
+
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+				<FullStmtInqRq>
+					<Type>Button</Type>
+					<DisplayType>Submit</DisplayType>
+					<BtnValue>Full Statement</BtnValue>
+		<Value>Full Statement</Value>
+					<Style>selectButton</Style>
+				</FullStmtInqRq>
+
+	<SessKey>%SESSKEY%</SessKey>
+
+    <helpPage>
+      <Type>HiddenDisplay</Type>
+      <Content>TransactionCrit</Content>
+     </helpPage>
+</QueryRq>

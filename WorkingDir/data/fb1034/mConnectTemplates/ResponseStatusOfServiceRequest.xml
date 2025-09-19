@@ -1,0 +1,197 @@
+<SubmitRs>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<BtnValue>%BACK%</BtnValue>
+					<Style>%btnBack%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__BACK__>
+			</List>
+
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Check status of requests</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnLogOut%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</LogOut>
+
+			</List>
+
+			<List>
+				<__HOME__>
+					<Type>Button</Type>
+					<BtnValue>%HOME%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnHome%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__HOME__>
+			</List>
+
+		</ComboList>
+	</Combo1>
+
+	<Line>
+		<Type>LineBreak</Type>
+	</Line>
+
+
+	<TEST>
+		<StatusHeader>
+			<s1>
+				<Type>Combo</Type>
+				<ComboList>
+					<List>
+						<Header>
+							<Type>Display</Type>
+							<Content>Ref. ID:</Content>
+							<Style>BodytextCol1</Style>
+						</Header>
+					</List>
+
+					<List>
+						<H>
+							<Type>Display</Type>
+							<Content>%REF_ID%</Content>
+							<Style>BodytextCol2</Style>
+						</H>
+					</List>
+				</ComboList>
+			</s1>
+
+			<s2>
+				<Type>Combo</Type>
+				<ComboList>
+					<List>
+						<Header>
+							<Type>Display</Type>
+							<Content>Request Description:</Content>
+							<Style>BodytextCol1</Style>
+						</Header>
+					</List>
+
+					<List>
+						<H>
+							<Type>Display</Type>
+							<Content>%REQ_DESC%</Content>
+							<Style>BodytextCol2</Style>
+						</H>
+					</List>
+				</ComboList>
+			</s2>
+
+			<s3>
+				<Type>Combo</Type>
+				<ComboList>
+					<List>
+						<Header>
+							<Type>Display</Type>
+							<Content>Request Mode:</Content>
+							<Style>BodytextCol1</Style>
+						</Header>
+					</List>
+
+					<List>
+						<H>
+							<Type>Display</Type>
+							<Content>%REQ_MODE%</Content>
+							<Style>BodytextCol2</Style>
+						</H>
+					</List>
+				</ComboList>
+			</s3>
+
+			<s4>
+				<Type>Combo</Type>
+				<ComboList>
+					<List>
+						<Header>
+							<Type>Display</Type>
+							<Content>Request Date:</Content>
+							<Style>BodytextCol1</Style>
+						</Header>
+					</List>
+
+					<List>
+						<H>
+							<Type>Display</Type>
+							<Content>%REQ_DATE%</Content>
+							<Style>BodytextCol2</Style>
+						</H>
+					</List>
+				</ComboList>
+			</s4>
+			<s5>
+				<Type>Combo</Type>
+				<ComboList>
+					<List>
+						<Header>
+							<Type>Display</Type>
+							<Content>Enterer Name:</Content>
+							<Style>BodytextCol1</Style>
+						</Header>
+					</List>
+
+					<List>
+						<H>
+							<Type>Display</Type>
+							<Content>%ENTERER_NAME%</Content>
+							<Style>BodytextCol2</Style>
+						</H>
+					</List>
+				</ComboList>
+			</s5>
+			<s6>
+				<Type>Combo</Type>
+				<ComboList>
+					<List>
+						<Header>
+							<Type>Display</Type>
+							<Content>Request Status:</Content>
+							<Style>BodytextCol1</Style>
+						</Header>
+					</List>
+
+					<List>
+						<H>
+							<Type>Display</Type>
+							<Content>%REQ_STATUS%</Content>
+							<Style>BodytextCol2</Style>
+						</H>
+					</List>
+				</ComboList>
+			</s6>
+			<LineBreak1>
+				<Type>Line</Type>
+				<Style>DBLine</Style>
+			</LineBreak1>
+		</StatusHeader>
+	</TEST>
+
+
+
+	<SessKey>%SESSKEY%</SessKey>
+
+</SubmitRs>

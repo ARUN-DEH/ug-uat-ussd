@@ -1,0 +1,79 @@
+<iPhone_LogOutTabRq>
+    
+    <Templates WP7="tTab" iPhoneThick="tTab" iPhone="tTab" HighEndAjax="tTab" BB="tTab" HighEnd="tTab" Medium="tTab" CHTML6="tTab" Rest="tTab" J2ME="tTab" WML="tTab" />
+    <Menu>
+        <Type>Template</Type>
+        <defaultHighlight>LoginPage</defaultHighlight>
+        <a href="iPhone_LoginRq"></a>
+        
+        <row>
+            
+            <LoginPage>
+                <Content>Login</Content>
+                <URL>iPhone_LoginRq.xml</URL>
+                <TemplateImages
+                tImages_Icon="login_normal.png" tImage_ScaleFactor="" tImage_Width="" tImage_Height=""
+                tRss_Icon="login_normal.png" tRss_ScaleFactor="" tRss_Width="" tRss_Height=""
+                tTile_Icon="login_normal.png" tTile_ScaleFactor=".3" tTile_Width="" tTile_Height=""
+                tTab_On_Icon="login_normal.png"
+                tTab_Off_Icon="login_normal.png" tTab_Off_ScaleFactor=".1" tTab_Off_Width="" tTab_Off_Height=""
+                iNav_Icon="login_normal.png" iNav_ScaleFactor="" iNav_Width="" iNav_Height=""
+                tBground_Icon="login_normal.png" tBground_ScaleFactor="" tBground_Width="" tBground_Height=""
+				/>
+            </LoginPage>
+            
+            <LocateUsPage>
+                <Content>Locate Us</Content>
+                <URL>iPhoneLocateUsURL&amp;__AUTHENTICATE__=True&amp;USER_TYPE=1&amp;AUTHENTICATION_REQUEST=True</URL>
+                <TemplateImages
+                tImages_Icon="locate_normal.png" tImage_ScaleFactor="" tImage_Width="" tImage_Height=""
+                tRss_Icon="locate_normal.png" tRss_ScaleFactor="" tRss_Width="" tRss_Height=""
+                tTile_Icon="locate_normal.png" tTile_ScaleFactor=".3" tTile_Width="" tTile_Height=""
+                tTab_On_Icon="locate_normal.png"
+                tTab_Off_Icon="locate_normal.png" tTab_Off_ScaleFactor=".1" tTab_Off_Width="" tTab_Off_Height=""
+                iNav_Icon="locate_normal.png" iNav_ScaleFactor="" iNav_Width="" iNav_Height=""
+                tBground_Icon="locate_normal.png" tBground_ScaleFactor="" tBground_Width="" tBground_Height=""
+				/>
+            </LocateUsPage>
+            
+            <ContactUsPage>
+                <Content>Contact Us</Content>
+                <URL>IPhone_ContactUS&amp;__AUTHENTICATE__=__AUTHENTICATE__&amp;USER_TYPE=1&amp;AUTHENTICATION_REQUEST=True</URL>
+                <TemplateImages
+                tImages_Icon="contact_normal.png" tImage_ScaleFactor="" tImage_Width="" tImage_Height=""
+                tRss_Icon="contact_normal.png" tRss_ScaleFactor="" tRss_Width="" tRss_Height=""
+                tTile_Icon="contact_normal.png" tTile_ScaleFactor=".3" tTile_Width="" tTile_Height=""
+                tTab_On_Icon="contact_normal.png"
+                tTab_Off_Icon="contact_normal.png" tTab_Off_ScaleFactor=".1" tTab_Off_Width="" tTab_Off_Height=""
+                iNav_Icon="contact_normal.png" iNav_ScaleFactor="" iNav_Width="" iNav_Height=""
+                tBground_Icon="contact_normal.png" tBground_ScaleFactor="" tBground_Width="" tBground_Height=""
+                
+				/>
+            </ContactUsPage>
+  
+      <LanguagePage>
+                  <Content>Language</Content>
+                          <!-- <URL>iPhone_Language.xml</URL> -->
+                           <URL>LanguageSelectPage_Login&amp;__AUTHENTICATE__=__AUTHENTICATE__&amp;USER_TYPE=1&amp;AUTHENTICATION_REQUEST=True&amp;LOGIN_TYPE=Pwd</URL>
+                            
+                            <TemplateImages
+                  tImages_Icon="LanguageIcon.png" tImage_ScaleFactor="" tImage_Width="" tImage_Height=""
+                  tRss_Icon="LanguageIcon.png" tRss_ScaleFactor="" tRss_Width="" tRss_Height=""
+                  tTile_Icon="LanguageIcon.png" tTile_ScaleFactor=".3" tTile_Width="" tTile_Height=""
+                  tTab_On_Icon="LanguageIcon.png"
+                  tTab_Off_Icon="LanguageIcon.png" tTab_Off_ScaleFactor=".1" tTab_Off_Width="" tTab_Off_Height=""
+                  iNav_Icon="LanguageIcon.png" iNav_ScaleFactor="" iNav_Width="" iNav_Height=""
+                  tBground_Icon="LanguageIcon.png" tBground_ScaleFactor="" tBground_Width="" tBground_Height=""
+                  
+  				/>
+            </LanguagePage>
+        </row>
+        
+    </Menu>
+     <PUBLICKEY_CUSTOM>
+		<Type>Custom</Type>
+		<DataTypeName>PUBLICKEY_CUSTOM</DataTypeName>
+		<Data>		
+		</Data>
+</PUBLICKEY_CUSTOM>
+</iPhone_LogOutTabRq>

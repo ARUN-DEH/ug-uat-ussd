@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Forgot_esPassword_es</pageName>
+        <Header>Forgot_esPassword_es</Header>
+	<Record>	
+		<Question>What is this screen about_es?</Question>
+		<Answer>Please enter the OTP recieved to proceed _es</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

@@ -1,0 +1,49 @@
+<Thick_DeactivateRq>
+	
+	<message>
+		<Type>Display</Type>
+		<Content>Deactivation</Content>
+		<Style>WFMB</Style>
+		<Rqd>True</Rqd>
+	</message>
+	<List>
+				
+			   <Help>
+      <Type>Button</Type>
+      <Value>%HELP%</Value>
+      <BtnValue>%HELP%</BtnValue>
+      <Style>%btnhelp%</Style>
+      <ScaleFactor>.2</ScaleFactor>
+      <ValidationEnabled>False</ValidationEnabled>
+      <DisplayType>Submit</DisplayType>
+    </Help>
+</List>
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<message>
+		<Type>Display</Type>
+		<Content>Do you really want to deactivate your application?</Content>
+	</message>
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<deactivate>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Deactivate</BtnValue>
+		<Value>Deactivate</Value>
+	</deactivate>
+	<__BACK__>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Back</BtnValue>
+		<Value>Back</Value>
+	</__BACK__>
+	<SessKey>%SESSKEY%</SessKey>
+
+    <helpPage>
+      <Type>HiddenDisplay</Type>
+      <Content>Thick_DeactivateRq</Content>
+     </helpPage>
+</Thick_DeactivateRq>

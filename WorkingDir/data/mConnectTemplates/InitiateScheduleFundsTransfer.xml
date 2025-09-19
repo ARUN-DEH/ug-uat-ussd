@@ -1,0 +1,329 @@
+<TransferUrlRq>
+	<JavaScriptFile>breadcrumb.js</JavaScriptFile>
+	<LoadScript></LoadScript>
+	<Header>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<WelcomeNote>
+					<Type>Display</Type>
+					<Content>%CURRENT_PROFILE_LABEL%</Content>
+					<Style>userNameStyle</Style>
+				</WelcomeNote>
+			</List>
+
+			<List>
+				<Space1>
+					<Type>Space</Type>
+					<Value>&amp;#32;</Value>
+				</Space1>
+			</List>
+
+			<List>
+				<CurrentProfileDisp>%USER_ALIAS_NAME%</CurrentProfileDisp>
+			</List>
+		</ComboList>
+	</Header>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<Value>%BACK%</Value>
+					<BtnValue>%BACK%</BtnValue>
+					<Style>%btnBack%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<ValidationEnabled>False</ValidationEnabled>
+					<DisplayType>Submit</DisplayType>
+				</__BACK__>
+			</List>
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Schedule Self Fund Transfer</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<Value>%LOGOUT%</Value>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<Style>%btnLogOut%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<ValidationEnabled>False</ValidationEnabled>
+					<DisplayType>Submit</DisplayType>
+				</LogOut>
+			</List>
+			<List>
+				
+			   <Help>
+      <Type>Button</Type>
+      <Value>%HELP%</Value>
+      <BtnValue>%HELP%</BtnValue>
+      <Style>%btnhelp%</Style>
+      <ScaleFactor>.2</ScaleFactor>
+      <ValidationEnabled>False</ValidationEnabled>
+      <DisplayType>Submit</DisplayType>
+    </Help>
+</List>
+			<List>%FAVORITES%</List>
+
+			<List>%ButtonDisplay%</List>
+		</ComboList>
+	</Combo1>
+
+	<line7>
+		<Type>LineBreak</Type>
+	</line7>
+
+	%BREADCRUMB_DISPLAY%
+
+	<line7>
+		<Type>LineBreak</Type>
+	</line7>
+
+	%FromAccountDisplay%
+
+
+
+<line7>
+		<Type>LineBreak</Type>
+</line7>
+
+%FREQUENCY_TYPE%
+
+
+
+
+	
+	<line7>
+			<Type>LineBreak</Type>
+	</line7>
+	<!-- recon : 1024SUP ; Ticket 685998 : Styling Issue Fixes -->
+
+	<Combo4>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+				<Text>
+					<Type>Display</Type>
+					<Content>To A/c No.</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+				</Text>
+			</List>
+			<List>
+	<CREDIT_ACCOUNT>
+		<Type>Options</Type>
+		<Rqd>True</Rqd>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+					<InputFieldStyle>dropdown_large</InputFieldStyle>
+		<Options>
+			<Option>
+				<Content>Select</Content>
+				<Value>-1</Value>
+			</Option>
+
+			%TRAN_CP_ENTITY_ID_DATA%
+		</Options>
+	</CREDIT_ACCOUNT>
+			</List>
+		</ComboList>
+	</Combo4>
+
+	<line8>
+		<Type>LineBreak</Type>
+	</line8>
+
+	<Combo4>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+				<Text>
+					<Type>Display</Type>
+					<Content>Currency</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+				</Text>
+			</List>
+			<List>
+				<TXN_CRN>
+					<Type>Options</Type>
+					<Rqd>True</Rqd>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+					<InputFieldStyle>dropdown_large</InputFieldStyle>
+		<Options>
+			<Option>
+				<Content>Select</Content>
+				<Value>-1</Value>
+			</Option>
+			%CURRENCYLIST%
+
+		</Options>
+	</TXN_CRN>
+			</List>
+		</ComboList>
+	</Combo4>
+
+	<Line4>
+		<Type>LineBreak</Type>
+	</Line4>
+
+	<Combo4>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+				<Text>
+					<Type>Display</Type>
+					<Content>Amt.</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+
+				</Text>
+			</List>
+			<List>
+	<ENTRY_AMT>
+		<Type>Number</Type>
+		<Value>%AMOUNT%</Value>
+		<Size>16</Size>
+		<Rqd>True</Rqd>
+					<Style>DecimalField</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+					<InputFieldStyle>txt_large</InputFieldStyle>
+	</ENTRY_AMT>
+			</List>
+		</ComboList>
+	</Combo4>
+
+	<Line3>
+		<Type>LineBreak</Type>
+	</Line3>
+
+	<Combo4>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+				<Text>
+					<Type>Display</Type>
+					<Content>Txn. Date</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+
+				</Text>
+			</List>
+			<List>
+	<TXN_DATE>
+		<Type>Text</Type>
+					<Value>%CURR_DATE%</Value>
+					<Rqd>True</Rqd>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+					<InputFieldStyle>txt_large</InputFieldStyle>
+	</TXN_DATE>
+			</List>
+		</ComboList>
+	</Combo4>
+	<Disp>
+		<Type>Display</Type>
+		<Content>%FORMAT%</Content>
+		<Style>clsBodyText</Style>
+		<BlockStyle>SCBodytextCol1</BlockStyle>
+	</Disp>
+	<Line3>
+		<Type>LineBreak</Type>
+	</Line3>
+
+	<Combo4>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+				<Text>
+					<Type>Display</Type>
+					<Content>On Holidays</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+				</Text>
+			</List>
+			<List>
+	<HOL_CRIT>
+		<Type>Options</Type>
+		<Rqd>False</Rqd>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+					<InputFieldStyle>dropdown_large</InputFieldStyle>
+		<Options>%HOLIDAY_CRITERIA%</Options>
+	</HOL_CRIT>
+			</List>
+		</ComboList>
+	</Combo4>
+	<Line30>
+		<Type>LineBreak</Type>
+	</Line30>
+
+
+	<Combo4>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+				<Text>
+					<Type>Display</Type>
+					<Content>Remarks</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+				</Text>
+			</List>
+			<List>
+	<REMARKS>
+		<Type>Text</Type>
+		<Value>%REMARKS%</Value>
+		<Size>25</Size>
+		<Rqd>False</Rqd>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+					<InputFieldStyle>txt_large</InputFieldStyle>
+	</REMARKS>
+			</List>
+		</ComboList>
+	</Combo4>
+
+	<Line5>
+		<Type>LineBreak</Type>
+	</Line5>
+
+	<TransferRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<Value>Next</Value>
+		<BtnValue>Next</BtnValue>
+		<Style>selectButton</Style>
+	</TransferRq>
+
+	<Line20>
+		<Type>LineBreak</Type>
+	</Line20>
+
+	%HIDDEN_ACT%
+
+	<HiddenHead>
+		<Type>HiddenDisplay</Type>
+		<Content>Schedule Self Fund Transfer</Content>
+	</HiddenHead>
+
+	<SessKey>%SESSKEY%</SessKey>
+
+    <helpPage>
+      <Type>HiddenDisplay</Type>
+      <Content>InitiateScheduleFundsTransfer</Content>
+     </helpPage>
+</TransferUrlRq>
+

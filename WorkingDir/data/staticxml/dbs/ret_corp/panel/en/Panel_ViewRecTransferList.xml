@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_ViewRecTransferListPage</pageName>
+        <Header>Panel_ViewRecTransferList</Header>
+	<Record>	
+		<Question>What is Panel_ViewRecTransferList</Question>
+		<Answer>Panel_ViewRecTransferList</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

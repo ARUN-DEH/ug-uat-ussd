@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>AndroidTab_AddBillerDetailsViewPage</pageName>
+        <Header>AndroidTab_AddBillerDetailsView</Header>
+	<Record>	
+		<Question>What is AndroidTab_AddBillerDetailsView</Question>
+		<Answer>AndroidTab_AddBillerDetailsView</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

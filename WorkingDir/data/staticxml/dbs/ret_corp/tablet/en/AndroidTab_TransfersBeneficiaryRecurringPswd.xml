@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>AndroidTab_TransfersBeneficiaryRecurringPswdPage</pageName>
+        <Header>AndroidTab_TransfersBeneficiaryRecurringPswd</Header>
+	<Record>	
+		<Question>What is AndroidTab_TransfersBeneficiaryRecurringPswd</Question>
+		<Answer>AndroidTab_TransfersBeneficiaryRecurringPswd</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

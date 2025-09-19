@@ -1,0 +1,57 @@
+
+
+<Viewcontainer id="Panel_TransactionMenu" pagetype="New" styleclass="clsFMBViewcontainer" bgcolor="#FFFFFF" bordercolor="#000000" left="0" top="0">
+  <Panel id="pnl_master" styleclass="clsFMBmasterpanelstyle" showscrollbar="both" height="20%" width="50%">
+    <Panel id="header_panel" styleclass="clsFMBHeaderPanel" showscrollbar="both" width="303" height="51">
+      <IncludeJSP styleclass="sample" id="INC_HEADER"></IncludeJSP>
+      </Panel>
+    <Panel id="module_header" styleclass="clsFMBModuleHeaderPanel" showscrollbar="both" height="20%" width="50%">
+      <Panel id="pnl_modulelabel" styleclass="clsFMBModulecontentpnl" showscrollbar="both" height="20%" width="50%">
+        <Label id="module_label" styleclass="clsFMBModuleLabel" textalignment="left" fontcolor="#000000">
+          Transfers</Label>
+      </Panel>
+      <Panel id="pnl_help" styleclass="clsFMBHelpPanel" showscrollbar="both" height="20%" width="50%">
+       <HELP styleclass="clsFMBHelpPanel" id="help"></HELP>
+       </Panel>
+    </Panel>
+    <Panel id="body_panel" styleclass="clsFMBBodyPanel" showscrollbar="both" height="401" width="305">
+      <Panel id="pnl_btn0" styleclass="clsFMBVerticalPanel_buttons" showscrollbar="both" height="20%" width="50%">
+        <Button id="Button_00" styleclass="clsFMBListButtons" name="Button_00" type="button" height="45" width="300" anchor="Panel_InitiateSelfFundsTransfer&amp;menuId=SLFT">
+          Account Transfer</Button>
+      </Panel>
+      <Panel id="pnl_btn1" styleclass="clsFMBVerticalPanel_buttons" showscrollbar="both" height="20%" width="50%">
+        <Button id="Button_01" styleclass="clsFMBListButtons" name="Button_01" type="button" height="45" width="300" anchor="Panel_InitiateBeneficiaryTransfer&amp;menuId=TPFT">
+          Beneficiary</Button>
+      </Panel>
+      <Panel id="pnl_btn2" styleclass="clsFMBVerticalPanel_buttons" showscrollbar="both" height="20%" width="50%">
+        <Button id="Button_2" styleclass="clsFMBListButtons" name="Button_2" type="button" height="45" width="300" anchor="CreditCardPaymentInitiation&amp;menuId=CCPY">
+          Credit Cards</Button>
+      </Panel>
+      <Panel id="pnl_btn3" styleclass="clsFMBVerticalPanel_buttons" showscrollbar="both" height="20%" width="50%">
+        <Button id="Button_3" styleclass="clsFMBListButtons" name="Button_3" type="button" height="45" width="300" anchor="Panel_AdhocTransfers_BeneficiaryDetails&amp;menuId=ADPAY">
+          Adhoc Transfer</Button>
+      </Panel>
+      <Panel id="pnl_btn4" styleclass="clsFMBVerticalPanel_buttons" showscrollbar="both" height="20%" width="50%">
+        <Button id="Button_04" styleclass="clsFMBListButtons" name="Button_04" type="button" height="45" width="300" anchor="Panel_ViewSelfTransfer&amp;menuId=VSCHFT">
+          Self</Button>
+      </Panel>
+      <Panel id="pnl_btn5" styleclass="clsFMBVerticalPanel_buttons" showscrollbar="both" height="20%" width="50%">
+        <Button id="Button_05" styleclass="clsFMBListButtons" name="Button_05" type="button" height="45" width="300" anchor="Panel_ViewOtherTransfer&amp;menuId=VOSCFT">
+          To Other</Button>
+      </Panel>
+      <Panel id="pnl_btn6" styleclass="clsFMBVerticalPanel_buttons" showscrollbar="both" height="20%" width="50%">
+        <Button id="Button_06" styleclass="clsFMBListButtons" name="Button_1" type="button" height="45" width="300" anchor="ViewCreditCardTransfer&amp;menuId=VCCFT">
+          To Credit Card</Button>
+      </Panel>
+      <Panel id="pnl_btn7" styleclass="clsFMBVerticalPanel_buttons" showscrollbar="both" height="20%" width="50%">
+        <Button id="Button_07" styleclass="clsFMBListButtons" name="Button_07" type="button" height="45" width="300" anchor="Panel_IncompleteCompleteTxnCriteria&amp;menuId=VTXCRT">
+          Incomplete/Complete</Button>
+      </Panel>
+   
+      <Panel id="pnl_btn9" styleclass="clsFMBVerticalPanel_buttons" showscrollbar="both" height="20%" width="50%">
+        <Button id="Button_09" styleclass="clsFMBListButtons" name="Button_00" type="button" height="45" width="300" anchor="Panel_RegisteredBeneficiaryList&amp;menuId=MANCP">
+          Manage Beneficiary</Button>
+      </Panel>
+    </Panel>
+  </Panel>
+</Viewcontainer>

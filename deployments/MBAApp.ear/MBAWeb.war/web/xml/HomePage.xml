@@ -1,0 +1,77 @@
+<HomePage>
+	<MCon_Ads name="ContextBasedAd_1" height= "height" width="width" scalefactor="90"></MCon_Ads>
+	<Header>Welcome to Finacle Mobile Banking</Header>
+	<message>
+		<Type>Display</Type>
+		<Content>Welcome to Finacle Mobile Banking</Content>
+		<Style>WFMB</Style>
+		<Rqd>True</Rqd>
+	</message>
+	<LineBreak>
+      <Type>LineBreak</Type>
+    </LineBreak>
+   <Language>
+        <Type>Combo</Type>
+        <ComboList>
+            <List>
+               <Link>
+                <Type>Display</Type>
+                <Content>English</Content>
+                <Style>Language_Selected</Style>
+               </Link>               
+            </List>
+            <List>
+            <Space><Type>Space</Type><Value>&amp;#160;</Value></Space>
+            </List>
+            <List>
+                <Link>
+                    <Type>HyperlinkDisplay</Type>
+                    <Content>Hindi(Ã Â¤Â¹Ã Â¤Â¿Ã Â¤Â¨Ã Â¥Â?Ã Â¤Â¢Ã Â¥Â)</Content>
+                    <URL>Welcomepage_Hindi&amp;MBLocale=hi</URL>
+                    <Style>Language</Style>
+                </Link>
+             </List>
+            <List>
+           	  <Space><Type>Space</Type><Value>&amp;#160;</Value></Space>
+            </List>
+             <List>
+                <Link>
+                    <Type>HyperlinkDisplay</Type>
+                    <Content>Arabic(ÃÂ§ÃÂÃÂ¹ÃÂ±ÃÂ¨ÃÂÃÂ©)</Content>
+                    <URL>Welcomepage_Arabic&amp;MBLocale=ar</URL>
+                    <Style>Language</Style>
+                </Link>
+            </List>
+        </ComboList>
+    </Language>
+    <LineBreak>
+      <Type>LineBreak</Type>
+    </LineBreak>
+    <!--<message>
+        <Type>Display</Type>
+        <Content>About the Bank</Content>
+        <Style>AboutBank_Head</Style>
+        <Rqd>True</Rqd>
+    </message>-->   
+    <message>
+        <Type>Display</Type>
+        <Content>Select</Content>
+        <Style>AboutBank_Head</Style>
+        <Rqd>True</Rqd>
+    </message>
+    <RetailUser>
+        <Type>HyperlinkDisplay</Type>
+        <Content>Retail Banking</Content>
+        <URL>Thin_RetBankRq&amp;MBLocale=en</URL>
+        <Style>NormalBarStyle</Style>
+    </RetailUser>
+     <LineBreak>
+      <Type>LineBreak</Type>
+    </LineBreak>
+    <CorpUser>
+        <Type>HyperlinkDisplay</Type>
+        <Content>Corporate Banking</Content>
+        <URL>Thin_CorpBankRq&amp;MBLocale=en</URL>
+        <Style>NormalBarStyle</Style>
+    </CorpUser>
+</HomePage>

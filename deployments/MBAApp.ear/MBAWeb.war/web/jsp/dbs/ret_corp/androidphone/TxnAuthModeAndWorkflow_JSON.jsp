@@ -1,0 +1,136 @@
+<%@ include file="CommonInclude.jsp" %>
+{
+<mba:if test="${NORULES eq 'N'}">
+	"ruleAuthority":[{
+					"rules":[
+				<mba:forEach items="${WFRULE}" var="rule" varStatus="position">
+						{
+							"ruleId":"<mba:out value="${rule.ruleId}"/>",							
+							"ruleValue":"<mba:out value="${rule.ruleAuthority}"/>",
+							"noOfApprovers":"<mba:out value="${rule.noOfApprovers}"/>",
+							"followHierarchy":"<mba:out value="${rule.followHierarchyFlag}"/>"
+						}${!position.last ? ',' : ''}										
+				</mba:forEach>
+				]
+			}],
+			
+	<mba:set var="selectedRule" value="${WFRULE[0]}"></mba:set>		
+					
+	"userRoleDetails":[
+	<mba:forEach items="${ROLE_DETAILS}" var="roleDetails" varStatus="rowCounter">
+	<mba:choose>
+				<mba:when test='${rowCounter.last}'>
+				{
+			<mba:choose>
+				<mba:when test="${selectedRule.followHierarchyFlag eq 'Y'}">					
+					"roleDetailDesc":"<mba:out value="${roleDetails[0].roleDesc}" />",
+				</mba:when>
+				 <mba:otherwise>
+				 	"roleDetailDesc":"Select User",
+				 	"selectUser":"Select User",
+				 </mba:otherwise>
+			</mba:choose>
+			"userRole":[
+				{
+					"userId":"ALL",
+				 	"userRoleDesc":"ALL ROLE",
+				  	"userIdValue":"ALL"
+				},
+			<mba:forEach items="${roleDetails}" var="role" varStatus="position">
+			<mba:choose>
+				<mba:when test='${position.last}'>
+				{
+			<mba:choose>
+				<mba:when test="${selectedRule.followHierarchyFlag eq 'Y'}">
+					"userId":"<mba:out value="${role.userId}"/>",
+				</mba:when>
+				 <mba:otherwise>
+				 	"userId":"<mba:out value="${role.userId}-${role.roleDesc}"/>",
+				 	"userRoleDesc":"<mba:out value="${role.roleDesc}"/>",
+				 </mba:otherwise>
+			</mba:choose>
+				  	"userIdValue":"<mba:out value="${role.userId}"/>"
+				}
+				</mba:when>
+				<mba:otherwise>
+				{
+			<mba:choose>
+				<mba:when test="${selectedRule.followHierarchyFlag eq 'Y'}">
+					"userId":"<mba:out value="${role.userId}"/>",
+				</mba:when>
+				 <mba:otherwise>
+				 	"userId":"<mba:out value="${role.userId}-${role.roleDesc}"/>",
+				 	"userRoleDesc":"<mba:out value="${role.roleDesc}"/>",
+				 </mba:otherwise>
+			</mba:choose>
+				  	"userIdValue":"<mba:out value="${role.userId}"/>"
+				},
+				</mba:otherwise>				
+				</mba:choose>
+			</mba:forEach>
+			]
+				}
+				</mba:when>
+				<mba:otherwise>
+				{
+					
+			<mba:choose>
+				<mba:when test="${selectedRule.followHierarchyFlag eq 'Y'}">					
+					"roleDetailDesc":"<mba:out value="${roleDetails[0].roleDesc}" />",
+				</mba:when>
+				 <mba:otherwise>
+				 	"roleDetailDesc":"Select User",
+				 	"selectUser":"Select User",
+				 </mba:otherwise>
+			</mba:choose>
+			
+			"userRole":[
+				{
+					"userId":"ALL",
+				 	"userRoleDesc":"ALL ROLE",
+				  	"userIdValue":"ALL"
+				},
+			<mba:forEach items="${roleDetails}" var="role" varStatus="position">
+			<mba:choose>
+				<mba:when test='${position.last}'>
+				{
+			<mba:choose>
+				<mba:when test="${selectedRule.followHierarchyFlag eq 'Y'}">
+					"userId":"<mba:out value="${role.userId}"/>",
+				</mba:when>
+				 <mba:otherwise>
+				 	"userId":"<mba:out value="${role.userId}-${role.roleDesc}"/>",
+				 	"userRoleDesc":"<mba:out value="${role.roleDesc}"/>",
+				 </mba:otherwise>
+			</mba:choose>
+				  	"userIdValue":"<mba:out value="${role.userId}"/>"
+				}
+				</mba:when>
+				<mba:otherwise>
+				{
+					<mba:choose>
+				<mba:when test="${selectedRule.followHierarchyFlag eq 'Y'}">
+					"userId":"<mba:out value="${role.userId}"/>",
+				</mba:when>
+				 <mba:otherwise>
+				 	"userId":"<mba:out value="${role.userId}-${role.roleDesc}"/>",
+				 	"userRoleDesc":"<mba:out value="${role.roleDesc}"/>",
+				 </mba:otherwise>
+					</mba:choose>
+				  	"userIdValue":"<mba:out value="${role.userId}"/>"
+				},
+				</mba:otherwise>				
+				</mba:choose>
+			</mba:forEach>
+			]
+				},
+				</mba:otherwise>				
+				</mba:choose>
+			</mba:forEach>
+			],
+</mba:if>				
+"auth":"<mba:authorization/>",
+<jsp:include page="Android_SecAuthModeDisplay_JSON.jsp"></jsp:include>
+"sessKey":"<mba:out name="SESSION_KEY" object="cache" />",
+"mbParam":"<mba:mbparam />"
+}

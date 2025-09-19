@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>AndroidTab_ServiceCreditCardChangeLimitDetailPage</pageName>
+        <Header>AndroidTab_ServiceCreditCardChangeLimitDetail</Header>
+	<Record>	
+		<Question>What is AndroidTab_ServiceCreditCardChangeLimitDetail</Question>
+		<Answer>AndroidTab_ServiceCreditCardChangeLimitDetail</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

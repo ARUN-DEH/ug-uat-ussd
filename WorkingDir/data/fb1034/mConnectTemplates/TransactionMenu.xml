@@ -1,0 +1,99 @@
+<TransactionUrlRq>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+
+
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<BtnValue>%BACK%</BtnValue>
+					<Style>%btnBack%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__BACK__>
+			</List>
+
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Transaction Menu</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnLogOut%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</LogOut>
+			</List>
+
+			<List>
+				<__HOME__>
+					<Type>Button</Type>
+					<BtnValue>%HOME%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnHome%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__HOME__>
+			</List>
+
+		</ComboList>
+	</Combo1>
+	
+	<line7>
+		<Type>LineBreak</Type>
+	</line7>
+
+	<TransferRq>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Self Fund Transfer</Content>
+		<Style>MainMenuStyle</Style>
+		<URL>SelfTransferUrlRq</URL>
+	</TransferRq>
+	
+	<CounterPartyRq>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Third Party Transfer</Content>
+		<Style>MainMenuStyle</Style>
+		<URL>CounterPartyUrlRq</URL>
+	</CounterPartyRq>
+	
+	<ScheduleSelfRq>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Schedule Self Fund Transfer</Content>
+		<Style>MainMenuStyle</Style>
+		<URL>TransferUrlRq</URL>
+	</ScheduleSelfRq>
+	
+	<ScheduleThirdRq>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Schedule Third Party Transfer</Content>
+		<Style>MainMenuStyle</Style>
+		<URL>SelectCounterPartyUrlRq</URL>
+	</ScheduleThirdRq>
+	
+
+	<ScheduleThirdRq1>
+		<Type>HyperlinkDisplay</Type>
+		<Content>IMPS</Content>
+		<Style>MainMenuStyle</Style>
+		<URL>IMPSMenuRq</URL>
+	</ScheduleThirdRq1>
+
+	
+
+	<SessKey>%SESSKEY%</SessKey>
+</TransactionUrlRq>

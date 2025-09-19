@@ -1,0 +1,164 @@
+<CCTxnQueryRq>
+
+<ACCOUNTNAME>
+	<Type>Combo</Type>
+      <ComboList>
+       <Style>Combo</Style>
+         <List>
+          <CARDNUMBER_VALUE>         
+             <Type>Display</Type> 
+              <Content>ACCOUNT NAME:</Content>                
+              <Style>Bodytext</Style>
+           </CARDNUMBER_VALUE >                 
+           <CARDNUMBER_VALUE >
+                <Type>Display</Type>
+                <Content>%ACCOUNTNAME%</Content> 
+                <Style>Bodytext</Style>
+           </CARDNUMBER_VALUE >
+          </List>
+        </ComboList>
+    </ACCOUNTNAME>
+    
+   <ACCOUNTNO>
+	<Type>Combo</Type>
+      <ComboList>
+       <Style>Combo</Style>
+         <List>
+          <CARDNUMBER_VALUE>         
+             <Type>Display</Type> 
+              <Content>ACCOUNT NO:</Content>                
+              <Style>Bodytext</Style>
+           </CARDNUMBER_VALUE >                 
+           <CARDNUMBER_VALUE >
+                <Type>Display</Type>
+                <Content>%ACCOUNTNO%</Content> 
+                <Style>Bodytext</Style>
+           </CARDNUMBER_VALUE >
+          </List>
+        </ComboList>
+    </ACCOUNTNO>
+
+	<Header>
+		<Type>Display</Type>
+		<Content>
+			*************************************
+		</Content>
+	</Header>
+	<DETAILS><Header>
+		<Type>Display</Type>
+		<Content>
+			*************************************
+		</Content>
+	</Header>
+	<TXNNO>
+	<Type>Combo</Type>
+      <ComboList>
+       <Style>Combo</Style>
+         <List>
+          <CARDNUMBER_VALUE>         
+             <Type>Display</Type> 
+              <Content>Transaction Number:</Content>                
+              <Style>Bodytext</Style>
+           </CARDNUMBER_VALUE >                 
+           <CARDNUMBER_VALUE >
+                <Type>Display</Type>
+                <Content>%TXNNUMBER%</Content> 
+                <Style>Bodytext</Style>
+           </CARDNUMBER_VALUE >
+          </List>
+        </ComboList>
+    </TXNNO>
+    
+    <TXN_DATE>
+	<Type>Combo</Type>
+      <ComboList>
+       <Style>Combo</Style>
+         <List>
+          <CARDNUMBER_VALUE>         
+             <Type>Display</Type> 
+              <Content>Transaction Date:</Content>                
+              <Style>Bodytext</Style>
+           </CARDNUMBER_VALUE >                 
+           <CARDNUMBER_VALUE >
+                <Type>Display</Type>
+                <Content>%TXNDATE%</Content> 
+                <Style>Bodytext</Style>
+           </CARDNUMBER_VALUE >
+          </List>
+        </ComboList>
+    </TXN_DATE>
+    
+ <TXN_CURRENCY>
+	<Type>Combo</Type>
+      <ComboList>
+       <Style>Combo</Style>
+         <List>
+          <CARDNUMBER_VALUE>         
+             <Type>Display</Type> 
+              <Content>Original Currency:</Content>                
+              <Style>Bodytext</Style>
+           </CARDNUMBER_VALUE >                 
+           <CARDNUMBER_VALUE >
+                <Type>Display</Type>
+                <Content>%TXNCURRENCY%</Content> 
+                <Style>Bodytext</Style>
+           </CARDNUMBER_VALUE >
+          </List>
+        </ComboList>
+    </TXN_CURRENCY>
+
+ <ORG_AMOUNT>
+	<Type>Combo</Type>
+      <ComboList>
+       <Style>Combo</Style>
+         <List>
+          <CARDNUMBER_VALUE>         
+             <Type>Display</Type> 
+              <Content>Original Amount:</Content>                
+              <Style>Bodytext</Style>
+           </CARDNUMBER_VALUE >                 
+           <CARDNUMBER_VALUE >
+                <Type>Display</Type>
+                <Content>%TXNAMOUNT%</Content> 
+                <Style>Bodytext</Style>
+           </CARDNUMBER_VALUE >
+          </List>
+        </ComboList>
+    </ORG_AMOUNT>
+
+ <TXN_REMARKS>
+	<Type>Combo</Type>
+      <ComboList>
+       <Style>Combo</Style>
+         <List>
+          <CARDNUMBER_VALUE>         
+             <Type>Display</Type> 
+              <Content>Transaction Remarks:</Content>                
+              <Style>Bodytext</Style>
+           </CARDNUMBER_VALUE >                 
+           <CARDNUMBER_VALUE >
+                <Type>Display</Type>
+                <Content>%TXNREMARKS%</Content> 
+                <Style>Bodytext</Style>
+           </CARDNUMBER_VALUE >
+          </List>
+        </ComboList>
+    </TXN_REMARKS>
+
+	<Header>
+		<Type>Display</Type>
+		<Content>
+			*************************************
+		</Content>
+	</Header></DETAILS>
+	<Line1>
+		<Type>LineBreak</Type>
+	</Line1>
+	<BackUrlRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Back</BtnValue>
+		<Style>CancelButton</Style>
+	</BackUrlRq>
+	<SessKey>%SESSKEY%</SessKey>
+</CCTxnQueryRq>

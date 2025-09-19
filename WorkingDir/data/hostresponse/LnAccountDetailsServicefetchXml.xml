@@ -1,0 +1,28 @@
+
+<?xml version='1.0' encoding='UTF-8'?><RLADT><Header><ERRORS>
+<ERROR_TYPE>SU</ERROR_TYPE><ERROR_CODE>
+0000</ERROR_CODE><ERROR_DESC>invalid accont id</ERROR_DESC></ERRORS></Header><RESPONSE> 
+<LnAccountDetailsSFG.ACCOUNT_ID>GOUSB1</LnAccountDetailsSFG.ACCOUNT_ID> 
+<LnAccountDetailsSFG.ACCOUNT_NIC_NAME>CIF1</LnAccountDetailsSFG.ACCOUNT_NIC_NAME> 
+<LnAccountDetailsSFG.ACCOUNT_NAME>D CIF</LnAccountDetailsSFG.ACCOUNT_NAME>  
+<LnAccountDetailsSFG.ACCOUNT_TYPE>SBA</LnAccountDetailsSFG.ACCOUNT_TYPE> 
+<LnAccountDetailsSFG.BRANCH_DESC>102</LnAccountDetailsSFG.BRANCH_DESC> 
+<LnAccountDetailsSFG.ACCOUNT_CAT>SBGEN</LnAccountDetailsSFG.ACCOUNT_CAT> 
+<LnAccountDetailsSFG.ACCOUNT_STATUS>007</LnAccountDetailsSFG.ACCOUNT_STATUS> 
+<LnAccountDetailsSFG.AC_OPN_DT>26-06-2001 00:00:00</LnAccountDetailsSFG.AC_OPN_DT> 
+<LnAccountDetailsSFG.CRN_CODE>USD</LnAccountDetailsSFG.CRN_CODE><LnAccountDetailsSFG.IS_PRIMARY_ACCOUNT/> 
+<LnAccountDetailsSFG.SANCTION_LIMIT>USD|0.0</LnAccountDetailsSFG.SANCTION_LIMIT> 
+<LnAccountDetailsSFG.ACCRUED_INTEREST>|0.0</LnAccountDetailsSFG.ACCRUED_INTEREST> 
+<LnAccountDetailsSFG.CUST_ID>CIF1</LnAccountDetailsSFG.CUST_ID><LnAccountDetailsSFG.CUST_NAME>CIF1</LnAccountDetailsSFG.CUST_NAME> 
+<LnAccountDetailsSFG.MODE_OF_OPERATION/><LnAccountDetailsSFG.JOINT_AC_HOLDER_1/> 
+<LnAccountDetailsSFG.JOINT_AC_HOLDER_2/><LnAccountDetailsSFG.JOINT_AC_HOLDER_3/> 
+<LnAccountDetailsSFG.DRAWING_POWER>USD|0.0</LnAccountDetailsSFG.DRAWING_POWER> 
+<LnAccountDetailsSFG.ACCOUNT_BAL>|0.0</LnAccountDetailsSFG.ACCOUNT_BAL> 
+<LnAccountDetailsSFG.LEDGER_BAL>USD|4667200.29</LnAccountDetailsSFG.LEDGER_BAL> 
+<LnAccountDetailsSFG.AVAILABLE_BAL>USD|4666930.29</LnAccountDetailsSFG.AVAILABLE_BAL> 
+<LnAccountDetailsSFG.FLOAT_BAL>USD|0.0</LnAccountDetailsSFG.FLOAT_BAL> 
+<LnAccountDetailsSFG.EFFECTIVE_BAL>USD|4666930.29</LnAccountDetailsSFG.EFFECTIVE_BAL> 
+<LnAccountDetailsSFG.LIEN_BAL>USD|270.0</LnAccountDetailsSFG.LIEN_BAL> 
+<LnAccountDetailsSFG.UNCLEAR_BAL>USD|0.0</LnAccountDetailsSFG.UNCLEAR_BAL> 
+<LnAccountDetailsSFG.OTHER_BAL>USD|0.0</LnAccountDetailsSFG.OTHER_BAL> 
+<LnAccountDetailsSFG.MAIN_ACCOUNT_TYPE/><LnAccountDetailsSFG.ERR_CODE>0</LnAccountDetailsSFG.ERR_CODE></RESPONSE></RLADT>

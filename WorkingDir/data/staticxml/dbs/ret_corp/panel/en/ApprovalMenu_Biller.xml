@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>ApprovalMenu_BillerPage</pageName>
+        <Header>ApprovalMenu_Biller</Header>
+	<Record>	
+		<Question>What is ApprovalMenu_Biller</Question>
+		<Answer>ApprovalMenu_Biller</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

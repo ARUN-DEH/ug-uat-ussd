@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>AndroidTab_TransfersBeneficiaryDisplayPage</pageName>
+        <Header>AndroidTab_TransfersBeneficiaryDisplay</Header>
+	<Record>	
+		<Question>What is AndroidTab_TransfersBeneficiaryDisplay</Question>
+		<Answer>AndroidTab_TransfersBeneficiaryDisplay</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

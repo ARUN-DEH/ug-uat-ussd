@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_MapViewPage</pageName>
+        <Header>Panel_MapView</Header>
+	<Record>	
+		<Question>What is Panel_MapView</Question>
+		<Answer>Panel_MapView</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

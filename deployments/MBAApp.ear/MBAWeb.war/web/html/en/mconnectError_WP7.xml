@@ -1,0 +1,17 @@
+<mconnectErrorWP7>
+	<DisplayDataType1>
+		<Type>Display</Type>
+		<Content>Server error</Content>
+	</DisplayDataType1>
+	<LineBreak>
+	  <Type>LineBreak</Type> 
+	</LineBreak>
+	<DisplayDataType2>
+		<Type>Display</Type>
+		<Content>We are sorry for the inconvenience !!! </Content>
+	</DisplayDataType2>
+	<DisplayDataType3>
+		<Type>Display</Type>
+		<Content>An error has occured, please try again later.. </Content>
+	</DisplayDataType3>
+</mconnectErrorWP7>

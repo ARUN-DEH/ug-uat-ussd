@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_InquireRegistrationStatusAuthorization</pageName>
+        <Header>Panel_InquireRegistrationStatusAuthorization</Header>
+	<Record>	
+		<Question>What is Panel_InquireRegistrationStatusAuthorization</Question>
+		<Answer>this is  Panel_InquireRegistrationStatusAuthorization page. </Answer>		
+	</Record>
+        <Footer>this is help page Panel_InquireRegistrationStatusAuthorization</Footer>
+</Help>

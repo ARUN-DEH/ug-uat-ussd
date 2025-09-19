@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>DeactivateDevice_SuccessActivatePage</pageName>
+        <Header>DeactivateDevice_SuccessActivate</Header>
+	<Record>	
+		<Question>What is DeactivateDevice_SuccessActivate</Question>
+		<Answer>DeactivateDevice_SuccessActivate</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

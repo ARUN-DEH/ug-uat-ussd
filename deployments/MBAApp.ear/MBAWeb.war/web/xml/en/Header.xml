@@ -1,0 +1,8 @@
+<Header>
+	<title>MobileBanking</title>
+	<ApplicationHeader>
+		<Type>Image</Type>
+		<ImgSrc>header.png</ImgSrc>
+		<AltText>Investec</AltText>
+	</ApplicationHeader>
+</Header>

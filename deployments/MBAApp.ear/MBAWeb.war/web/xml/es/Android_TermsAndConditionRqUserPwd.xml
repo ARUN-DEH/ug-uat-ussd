@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Android_TermsAndConditionRqUserPwd>
+
+	<Header>
+		<Combo>
+			<Type>Combo</Type>
+			<Style>FBLoginLogo_Act</Style>
+			<Combolist>
+				<List>
+					<Image1>
+						<Type>Image</Type>
+						<ImgSrc>fbfinacleogo.png</ImgSrc>
+						<AltText>Image</AltText>
+						<DisplayStyle>IMG</DisplayStyle>
+						<Style>FBmainheader_Act</Style> <!-- change the style -->
+					</Image1>
+				</List>
+			</Combolist>
+		</Combo>
+	</Header>
+
+	<Combo>
+		<Type>Combo</Type>
+		<Style>FBHorizontalAlign</Style>
+		<Comlolist>
+			<List>
+				<Display>
+					<Type>Display</Type>
+					<Content>Welcome To Finacle Mobile Banking_es</Content>
+					<Style>FBHeadingLoginLeft</Style>
+				</Display>
+			</List>			
+		</Comlolist>
+	</Combo>
+
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+
+	<Text>
+		<Type>Display</Type>
+		<Content>Accept Terms and Conditions_es</Content>
+		<Style>CenterBoldDis</Style>
+	</Text>
+
+	<DivDataType>
+		<Type>DIVStart</Type>
+		<Style>FBActiDiv</Style>
+		<Value>DivDataType</Value>
+	</DivDataType>
+
+	<Text>
+		<Type>Display</Type>
+		<Content>Please read these Terms carefully:_es</Content>
+		<Style>RightParaBoldDis</Style>
+	</Text>
+
+	<Text>
+		<Type>Display</Type>
+		<Content>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut nec ligula eros. Cras ut rhoncus purus. In hac habitasse platea dictumst. Aliquam faucibus dui at mauris interdum iaculis. Phasellus egestas iaculis odio, a pharetra justo accumsan vel. Ut non posuere tellus. Nullam id lectus non metus viverra tempor id id ipsum. Vivamus at erat ipsum, sed ullamcorper dui. In venenatis ligula a libero tempor vel vehicula felis egestas. In lacinia sapien porttitor libero venenatis viverra. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed vitae gravida nisl. Pellentesque malesuada, lectus vitae imperdiet placerat, velit neque vehicula leo, in consequat turpis nisl facilisis elit. Aliquam venenatis elit sed libero euismod vel lobortis metus pharetra. Vivamus eu elit vel mauris suscipit molestie. Aenean non enim mauris, condimentum rhoncus arcu.</Content>
+		<Style>RightParaDis</Style>
+	</Text>
+
+
+	<DivDataType>
+		<Type>DIVEnd</Type>
+		<Value>DivDataType</Value>
+	</DivDataType>
+
+	<ButtonCombo>
+		<Type>Combo</Type>
+		<Style>FBRetailComboStyle</Style>
+		<ComboList>
+			<List>
+				<ButtonConfirm>
+					<Type>Button</Type>
+					<DisplayType>Button</DisplayType>
+					<Value>I Accept_es</Value>
+					<Style>FBWrapButton</Style>
+					<OnClick>Android_LoginTabRqUserPwd.xml</OnClick>
+				</ButtonConfirm>
+			</List>
+			<List>
+				<PreviousButton>
+					<Type>Button</Type>
+					<DisplayType>Button</DisplayType>
+					<Value>Reject_es</Value>
+					<Style>FBcancel_button</Style>
+					<OnClick>Android_LoginSelectRqUserPwd.xml</OnClick>
+				</PreviousButton>
+			</List>
+		</ComboList>
+	</ButtonCombo>
+	<Back>
+		               <Type>Custom</Type>
+						<DataTypeName>CustomBack</DataTypeName>
+		              <Data>
+		                        <BackRqd>Y</BackRqd>
+		              </Data>        
+    </Back>
+</Android_TermsAndConditionRqUserPwd>

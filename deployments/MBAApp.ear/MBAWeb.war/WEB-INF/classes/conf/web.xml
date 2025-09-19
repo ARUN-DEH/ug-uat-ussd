@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="http://java.sun.com/xml/ns/j2ee" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	id="WebApp_9" version="2.4"
+	xsi:schemaLocation="http://java.sun.com/xml/ns/j2ee http://java.sun.com/xml/ns/j2ee/web-app_2_4.xsd">
+	<display-name>Welcome to Mobile Banking</display-name>
+	<description>Welcome to Mobile Banking</description>
+	<context-param>
+		<param-name>PARAMETER_ENCODING</param-name>
+		<param-value>UTF-8</param-value>
+	</context-param>
+	<jsp-config>
+		<jsp-property-group>
+			<url-pattern>*.jsp</url-pattern>
+			<scripting-invalid>false</scripting-invalid>
+		</jsp-property-group>
+	</jsp-config>
+	<!-- To enable URL rewriting in JBOSS alone uncomment the same. The below entry is not supported in WAS -->
+	<!-- <session-config>
+		<session-timeout>2</session-timeout>
+		<tracking-mode>URL</tracking-mode>
+	</session-config> -->
+	<error-page>
+		<error-code>404</error-code>
+		<location>/404.html</location>
+	</error-page>
+	<servlet>
+		<servlet-name>AuthenticationController</servlet-name>
+		<servlet-class>com.infosys.mba.framework.controller.AuthenticationController</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>AuthenticationController</servlet-name>
+		<url-pattern>/AuthenticationController</url-pattern>
+	</servlet-mapping>
+	<servlet>
+		<servlet-name>MbaController</servlet-name>
+		<servlet-class>com.infosys.mba.framework.controller.MbaServletController</servlet-class>
+		<load-on-startup>0</load-on-startup>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>MbaController</servlet-name>
+		<url-pattern>/MbaServletController</url-pattern>
+	</servlet-mapping>
+	<servlet>
+		<servlet-name>MbaStartupServlet</servlet-name>
+		<servlet-class>com.infosys.mba.framework.startup.MbaStartupServlet</servlet-class>
+		<load-on-startup>0</load-on-startup>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>MbaStartupServlet</servlet-name>
+		<url-pattern>/MbaStartupServlet</url-pattern>
+	</servlet-mapping>
+	<servlet>
+		<servlet-name>MbRequestConfigHandler</servlet-name>
+		<servlet-class>com.infosys.mba.framework.controller.MbRequestConfigHandler</servlet-class>
+		<load-on-startup>0</load-on-startup>
+	</servlet>
+	<servlet>
+		<servlet-name>SMSServletController</servlet-name>
+		<servlet-class>com.inm.mba.framework.sms.SMSServletController</servlet-class>
+		<load-on-startup>1</load-on-startup>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>SMSServletController</servlet-name>
+		<url-pattern>/SMSServletController</url-pattern>
+	</servlet-mapping>
+	<servlet>
+		<description />
+		<display-name>USSDServletController</display-name>
+		<servlet-name>USSDServletController</servlet-name>
+		<servlet-class>com.inm.mba.framework.ussd.USSDServletController</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>USSDServletController</servlet-name>
+		<url-pattern>/USSDServletController</url-pattern>
+	</servlet-mapping>
+	<servlet>
+		<description>This is used to process the requests for images</description>
+		<display-name>CMSMBController</display-name>
+		<servlet-name>CMSMBController</servlet-name>
+		<servlet-class>com.infosys.mba.framework.controller.CMSMBController</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>CMSMBController</servlet-name>
+		<url-pattern>/CMSDOC</url-pattern>
+	</servlet-mapping>
+	<servlet>
+		<description />
+		<display-name>FMBServlet</display-name>
+		<servlet-name>FMBServlet</servlet-name>
+		<servlet-class>com.infosys.mba.framework.controller.FMBServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>FMBServlet</servlet-name>
+		<url-pattern>/FMBServlet</url-pattern>
+	</servlet-mapping>
+	<filter>
+		<filter-name>requestFilter</filter-name>
+		<filter-class>com.infosys.mba.framework.controller.RequestXSSFilter</filter-class>
+		<init-param>
+			<param-name>DEFAULT_FILTER_ACTION</param-name>
+			<!-- Valid values are CHAR_ESCAPE,SHOW_ERROR and REMOVE_XSS_PROCEED -->
+			<param-value>REMOVE_XSS_PROCEED</param-value>
+		</init-param>
+	</filter>
+	<filter-mapping>
+		<filter-name>requestFilter</filter-name>
+		<url-pattern>/FMB</url-pattern>
+	</filter-mapping>
+	<!-- <filter>
+		<filter-name>compressionFilter</filter-name>
+		<filter-class>com.infosys.mba.framework.filter.CompressionFilter</filter-class>
+		<init-param>
+			<param-name>compressionThreshold</param-name>
+			<param-value>2000</param-value>
+		</init-param>
+	</filter>
+	<filter-mapping>
+		<filter-name>compressionFilter</filter-name>
+		<url-pattern>/*</url-pattern>
+	</filter-mapping> -->
+</web-app>

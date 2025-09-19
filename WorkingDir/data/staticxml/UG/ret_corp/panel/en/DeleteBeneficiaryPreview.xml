@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>DeleteBeneficiaryPreviewPage</pageName>
+        <Header>DeleteBeneficiaryPreview</Header>
+	<Record>	
+		<Question>What is DeleteBeneficiaryPreview</Question>
+		<Answer>DeleteBeneficiaryPreview</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

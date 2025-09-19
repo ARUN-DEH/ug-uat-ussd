@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>iPhone_BillerAddResult</pageName>
+        <Header>Add Biller</Header>
+	<Record>	
+		<Question>What to do_es</Question>
+		<Answer>Click on Ok to go to Payment menu_es</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

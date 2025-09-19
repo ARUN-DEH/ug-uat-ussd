@@ -1,0 +1,144 @@
+<SearchListRq>
+	<Header>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<WelcomeNote>
+					<Type>Display</Type>
+					<Content>%CURRENT_PROFILE_LABEL%</Content>
+					<Style>userNameStyle</Style>
+				</WelcomeNote>
+			</List>
+
+			<List>
+				<Space1>
+					<Type>Space</Type>
+					<Value>&amp;#32;</Value>
+				</Space1>
+			</List>
+
+			<List>
+				<CurrentProfileDisp>%USER_ALIAS_NAME%</CurrentProfileDisp>
+			</List>
+		</ComboList>
+	</Header>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<BtnValue>%BACK%</BtnValue>
+					<Value>%BACK%</Value>
+					<Style>%btnBack%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__BACK__>
+
+			</List>
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Approvals</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<Value>%LOGOUT%</Value>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnLogOut%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</LogOut>
+
+			</List>
+			<List>
+							
+			   <Help>
+      <Type>Button</Type>
+      <Value>%HELP%</Value>
+      <BtnValue>%HELP%</BtnValue>
+      <Style>%btnhelp%</Style>
+      <ScaleFactor>.2</ScaleFactor>
+      <ValidationEnabled>False</ValidationEnabled>
+      <DisplayType>Submit</DisplayType>
+    </Help>
+</List>
+			<List>
+				<__HOME__>
+					<Type>Button</Type>
+					<BtnValue>%HOME%</BtnValue>
+					<Value>%HOME%</Value>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnHome%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__HOME__>
+
+			</List>
+		</ComboList>
+	</Combo1>
+	<!--changed the combo1 for tab view purpose -->
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+	<Combo2>
+		<Type>Combo</Type>
+		<ComboList>
+			%TABS% </ComboList>
+	</Combo2>
+	<!--
+		<SampleDivStart> <Type>DIVStart</Type> <Value>TotalAmt</Value>
+		</SampleDivStart> <message> <Type>Display</Type> <Content></Content>
+		<Style>TotalAmt</Style> </message> <SampleDivEnd> <Type>DIVEnd</Type>
+		</SampleDivEnd>
+	-->
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+	<TransactionType>
+		<Title>Txn. Type:</Title>
+		<Type>RadioButton</Type>
+		<Options>%TXN_TYPE%</Options>
+		<Rqd>True</Rqd>
+		<Style>BodyText</Style>
+		<DisplayStyle>C</DisplayStyle>
+	</TransactionType>
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+	<!--
+		<TransactionStatus> <Title>Transaction Status:</Title>
+		<Type>RadioButton</Type> <Options>%TXN_STATUS%</Options>
+		<Style>BodyText</Style> <DisplayStyle>OBO</DisplayStyle>
+		</TransactionStatus> <linebreak> <Type>LineBreak</Type> </linebreak>
+		<MyRole> <Title>My Role:</Title> <Type>RadioButton</Type>
+		<Options>%MY_ROLE%</Options> <Style>BodyText</Style>
+		<DisplayStyle>OBO</DisplayStyle> </MyRole> <linebreak>
+		<Type>LineBreak</Type> </linebreak>
+	-->
+	<SearchList>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Search</BtnValue>
+		<Value>Search</Value>
+		<Style>selectButton</Style>
+	</SearchList>
+
+	<SessKey>%SESSKEY%</SessKey>
+
+
+    <helpPage>
+      <Type>HiddenDisplay</Type>
+      <Content>CritFinTxn</Content>
+     </helpPage>
+</SearchListRq>

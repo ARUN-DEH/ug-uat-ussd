@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>AndroidTab_BeneficiaryHomeSubmitPage</pageName>
+        <Header>AndroidTab_BeneficiaryHomeSubmit</Header>
+	<Record>	
+		<Question>What is AndroidTab_BeneficiaryHomeSubmit</Question>
+		<Answer>AndroidTab_BeneficiaryHomeSubmit</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

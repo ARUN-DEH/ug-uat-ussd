@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>DashboardPagea</pageName>
+        <Header>Account Details</Header>
+	<Record>	
+		<Question>What is iPhone_Ministatement</Question>
+		<Answer>iPhone_Ministatement</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

@@ -1,0 +1,147 @@
+<PayRq>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<BTNBACK>
+					<Type>Button</Type>
+					<BtnValue>%BACK%</BtnValue>
+					<Style>%btnBack%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<ValidationEnabled>False</ValidationEnabled>
+					<DisplayType>Submit</DisplayType>
+				</BTNBACK>
+
+			</List>
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Schedule Bill Payment</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<Style>%btnLogOut%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<ValidationEnabled>False</ValidationEnabled>
+					<DisplayType>Submit</DisplayType>
+				</LogOut>
+			</List>
+			<List>
+				%ButtonDisplay% </List>
+		</ComboList>
+	</Combo1>
+
+	<line7>
+		<Type>LineBreak</Type>
+	</line7>
+	<BillerNickName>
+		<Type>Text</Type>
+		<Title>Biller Nick Name</Title>
+		<Value></Value>
+		<Size>25</Size>
+		<Style>Bodytext</Style>
+	</BillerNickName>
+	<line7>
+		<Type>LineBreak</Type>
+	</line7>
+	<BillerName>
+		<Type>Text</Type>
+		<Title>Biller Name</Title>
+		<Value></Value>
+		<Size>25</Size>
+		<Style>Bodytext</Style>
+	</BillerName>
+	<Search>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Search</BtnValue>
+		<Style>selectButton</Style>
+	</Search>
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+
+	<Header>
+		<Type>Display</Type>
+		<Content>List of Biller's Nick Names</Content>
+		<Style>Bodytext</Style>
+	</Header>
+
+	<CounterpartyDisplayTable border="0">
+		<Type>Table</Type>
+		<BNF_TD_HEAD>
+			<Type>THeader</Type>
+			<Column1>
+				<Style>counterPartyColumn1</Style>
+				<BENF_ID>
+					<Type>Display</Type>
+					<Content></Content>
+
+				</BENF_ID>
+			</Column1>
+
+			<Column2>
+				<Style>counterPartyColumn2</Style>
+				<BNFName>
+					<Type>Display</Type>
+					<Content></Content>
+
+				</BNFName>
+			</Column2>
+		</BNF_TD_HEAD>
+
+		<BILLERSLIST>
+			<BNNIFICIARYS_DATA>
+
+				<Column1>
+					<Style>counterPartyColumn1</Style>
+					<BILL_ID>
+						<Type>RadioButton</Type>
+						<Options>
+							<Option>
+								<Value>%BENF_NICKNAME%|%SUBSCRIPTION_ID%</Value>
+								<Checked>%SELECTED%</Checked>
+							</Option>
+						</Options>
+					</BILL_ID>
+				</Column1>
+
+				<Column2>
+					<Style>counterPartyColumn2</Style>
+					<BNFName>
+						<Type>Display</Type>
+						<Content>%BENF_NICKNAME%</Content>
+
+					</BNFName>
+				</Column2>
+
+			</BNNIFICIARYS_DATA>
+		</BILLERSLIST>
+	</CounterpartyDisplayTable>
+
+
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+
+	<ContinueTransferRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Continue</BtnValue>
+		<Style>selectButton</Style>
+	</ContinueTransferRq>
+
+
+
+	<SessKey>%SESSKEY%</SessKey>
+</PayRq>

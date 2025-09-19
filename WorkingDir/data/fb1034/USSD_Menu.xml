@@ -1,0 +1,520 @@
+<?xml version="1.0" ?>
+<MenuTree xmlns="http://www.infosys.org/xservice"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="http://www.infosys.org/xservice USSD.xsd">
+
+	<!--
+		Common screens tag contains the list of map values for common screens
+		like Main menu. This can be extended to add Help or any other common
+		pages in future.
+	-->
+	
+	<CommonActions>
+		<Action>
+			<Map>99</Map>
+			<NextScreenId>90</NextScreenId>
+		</Action>
+		<Action>
+			<Map>66</Map>
+			<NextScreenId>+1</NextScreenId>
+		</Action>
+		<Action>
+			<Map>44</Map>
+			<NextScreenId>-1</NextScreenId>
+		</Action>
+	</CommonActions>
+	
+	<!--  Log in  -->
+	
+	<Screen>
+		<Id>1</Id>
+		<Receivable>
+			<ReceivableName>password</ReceivableName>
+			<Type>value</Type>
+			<ValidatePattern>[0-9]{4}</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>0</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<TextTemplates>
+			<Success>Please Enter the USSD PIN </Success>
+			<Error>.</Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>2</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	
+<!-- Main Menu -->
+
+<Screen>
+		<Id>2</Id>
+		<Receivable>
+			<ReceivableName></ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1-9]</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>1</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<UserOptions>1,2,3,4</UserOptions>
+		<Services>
+			<Service>
+				<ServiceName>USSDLOGIN</ServiceName>
+				<Parameters>password</Parameters>
+				<ResponseHandler>
+					<ResponseHandlerName>com.infosys.mba.framework.ussd.AuthenticateResponseHandler</ResponseHandlerName>
+				</ResponseHandler>
+			</Service>
+		</Services> 
+		<TextTemplates>
+			<Success>1.Balance Inquiry 2.Mini Statement 3.Self Funds Transfer 4.Log Off</Success>
+			<Error> </Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>1</Map>
+				<NextScreenId>3</NextScreenId>
+			</Action>
+			<Action>
+				<Map>2</Map>
+				<NextScreenId>7</NextScreenId>
+			</Action>
+			<Action>
+				<Map>3</Map>
+				<NextScreenId>10</NextScreenId>
+			</Action>
+			<Action>
+				<Map>4</Map>
+				<NextScreenId>16</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	
+	<Screen>
+		<Id>90</Id>
+		<Receivable>
+			<ReceivableName></ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1-9]</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>1</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<UserOptions>1,2,3,4</UserOptions>
+		<TextTemplates>
+			<Success>1.Balance Inquiry 2.Mini Statement 3.Self Funds Transfer 4.Log Off</Success>
+			<Error> </Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>1</Map>
+				<NextScreenId>3</NextScreenId>
+			</Action>
+			<Action>
+				<Map>2</Map>
+				<NextScreenId>7</NextScreenId>
+			</Action>
+			<Action>
+				<Map>3</Map>
+				<NextScreenId>10</NextScreenId>
+			</Action>
+			<Action>
+				<Map>4</Map>
+				<NextScreenId>16</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	
+<!-- Balance Enquiry -->
+
+	<Screen>
+		<Id>3</Id>
+		<Receivable>
+			<ReceivableName>accType</ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1-3]</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>2</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<UserOptions>OPR,DEP,LON</UserOptions>
+		<TextTemplates>
+			<Success>Please Choose an Account Type 1.Operative 2.Deposit 3.Loan 99.Main Menu</Success>
+			<Error>Press 99 For Main Menu</Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>1</Map>
+				<NextScreenId>4</NextScreenId>
+			</Action>
+			<Action>
+				<Map>2</Map>
+				<NextScreenId>4</NextScreenId>
+			</Action>
+			<Action>
+				<Map>3</Map>
+				<NextScreenId>4</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	
+	<Screen>
+		<Id>4</Id>
+		<Receivable>
+			<ReceivableName>accId</ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1-9]</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>3</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>BAYACCT</ServiceName>
+				<Parameters>accType</Parameters>
+				<ResponseHandler>
+					<ResponseHandlerName>com.infosys.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+					<MaskableFields>AccountId</MaskableFields>
+					<UserOptionKey>AccountId</UserOptionKey>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>Please Choose an Account: ||$counter$.$AccountId$|| 99.Main Menu</Success>
+			<Error>Press 99.For Main Menu</Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>5</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	
+		<Screen>
+		<Id>5</Id>
+		<Receivable>
+			<ReceivableName></ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1,99]</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>4</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>DUMMYSERVICE</ServiceName>
+				<Parameters></Parameters>
+				<ResponseHandler>
+					<ResponseHandlerName>com.infosys.mba.framework.ussd.ConfirmationScreenResponseHandler</ResponseHandlerName>
+					<MaskableFields>accId</MaskableFields>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>The Account you have selected is: %accId%. Press 1.Proceed 2.Back 99.MainMenu </Success>
+			<Error>Press 99.For Main Menu</Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>1</Map>
+				<NextScreenId>6</NextScreenId>
+			</Action>
+			<Action>
+				<Map>2</Map>
+				<NextScreenId>4</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	
+	<Screen>
+		<Id>6</Id>
+		<PrevScreenId>5</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>BAYBAL</ServiceName>
+				<Parameters>accId</Parameters>
+				<ResponseHandler>
+					<ResponseHandlerName>com.infosys.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+					<MaskableFields>AccountId</MaskableFields>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>Your account balance is ||$Balance$||.99.Main Menu</Success>
+			<Error>Press 99 For Main Menu</Error>
+		</TextTemplates>
+		<EndOfUsecase>True</EndOfUsecase>
+	</Screen>
+	
+	<!--  mini Statement -->
+	
+	<Screen>
+		<Id>7</Id>
+		<Receivable>
+			<ReceivableName>accId</ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1-9]</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>2</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>BAYACCT%20OPR</ServiceName>
+				<ResponseHandler>
+					<ResponseHandlerName>com.infosys.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+					<MaskableFields>AccountId</MaskableFields>
+					<UserOptionKey>AccountId</UserOptionKey>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>Please Choose an Account: ||$counter$.$AccountId$||. 99.Main Menu </Success>
+			<Error>Press 99.For Main Menu</Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>8</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	
+		<Screen>
+		<Id>8</Id>
+		<Receivable>
+			<ReceivableName></ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1,99]</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>7</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>DUMMYSERVICE</ServiceName>
+				<Parameters></Parameters>
+				<ResponseHandler>
+					<ResponseHandlerName>com.infosys.mba.framework.ussd.ConfirmationScreenResponseHandler</ResponseHandlerName>
+					<MaskableFields>accId</MaskableFields>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>The Account you have selected is: %accId%. Press 1.Proceed 2.Back 99.MainMenu </Success>
+			<Error>Press 99.For Main Menu</Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>1</Map>
+				<NextScreenId>9</NextScreenId>
+			</Action>
+			<Action>
+				<Map>2</Map>
+				<NextScreenId>7</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	
+	<Screen>
+		<Id>9</Id>
+		<PrevScreenId>8</PrevScreenId>
+		<RecordsPerPage>5</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>MINITRAN</ServiceName>
+				<Parameters>accId</Parameters>
+				<ResponseHandler>
+					<ResponseHandlerName>com.infosys.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>Your Latest Transactions are: ||$Type$, $Amount$, $Date$||. 99.Main Menu</Success>
+			<Error>Press 99.For Main Menu</Error>	
+		</TextTemplates>
+		<EndOfUsecase>True</EndOfUsecase>
+	</Screen>
+	<!-- Self Funds Transfer -->
+	
+	<Screen>
+		<Id>10</Id>
+		<Receivable>
+			<ReceivableName>fromAccId</ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1-9]</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>2</PrevScreenId> 
+		<RecordsPerPage>0</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>FRMACT</ServiceName>
+				<ResponseHandler>
+					<ResponseHandlerName>com.infosys.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+					<MaskableFields>AccountId</MaskableFields>
+					<UserOptionKey>AccountId</UserOptionKey>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>Please Choose a FROM Account: ||$counter$.$AccountId$||. 99.Main Menu </Success>
+			<Error>Press 99.For Main Menu</Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>11</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	
+	<Screen>
+		<Id>11</Id>
+		<Receivable>
+			<ReceivableName>toAccId</ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1-9]</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>10</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>FRMACT</ServiceName>
+				<ResponseHandler>
+					<ResponseHandlerName>com.infosys.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+					<MaskableFields>AccountId</MaskableFields>
+					<UserOptionKey>AccountId</UserOptionKey>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>Please Choose a TO Account: ||$counter$.$AccountId$||. 99.Main Menu </Success>
+			<Error>Press 99.For Main Menu</Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>12</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	
+	<Screen>
+		<Id>12</Id>
+		<Receivable>
+			<ReceivableName>amount</ReceivableName>
+			<Type>value</Type>
+			<ValidatePattern>(?!^0*$)(?!^0*\.0*$)^\d{1,15}(\.\d{1,3})?$</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>11</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<TextTemplates>
+			<Success>Please Enter the Amount</Success>
+			<Error>Press 99.For Main Menu</Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>13</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	
+	<Screen>
+		<Id>13</Id>
+		<Receivable>
+			<ReceivableName></ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1,99]</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>12</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>DUMMYSERVICE</ServiceName>
+				<Parameters></Parameters>
+				<ResponseHandler>
+					<ResponseHandlerName>com.infosys.mba.framework.ussd.ConfirmationScreenResponseHandler</ResponseHandlerName>
+					<MaskableFields>fromAccId,toAccId</MaskableFields>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>You have selected FROM account: %fromAccId%,TO account: %toAccId%, Amount: %amount%. Press 1.Proceed 2.Back 99.MainMenu </Success>
+			<Error>Press 99.For Main Menu</Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>1</Map>
+				<NextScreenId>14</NextScreenId>
+			</Action>
+			<Action>
+				<Map>2</Map>
+				<NextScreenId>10</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	
+	<Screen>
+		<Id>14</Id>
+		<Receivable>
+			<ReceivableName>txnPassword</ReceivableName>
+			<Type>value</Type>
+			<ValidatePattern>[a-zA-Z0-9#]*</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>13</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<TextTemplates>
+			<Success>Please Enter the Transaction Password </Success>
+			<Error>Press 99.For Main Menu</Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>15</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	
+	
+	<Screen>
+		<Id>15</Id>
+		<PrevScreenId>14</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>BAYFT</ServiceName>
+				<Parameters>fromAccId,toAccId,amount,txnPassword</Parameters>
+				<ResponseHandler>
+					<ResponseHandlerName>com.infosys.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>Funds Transferred Successfully. Reference No:|| $Reference Id$|| 99.Main Menu</Success>
+			<Error>Press 99.For Main Menu</Error>	
+		</TextTemplates>
+		<EndOfUsecase>True</EndOfUsecase>
+	</Screen>
+	
+	<!-- Log Off -->
+	<Screen>
+		<Id>16</Id>
+		<PrevScreenId>2</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage> 
+		<Services>
+			<Service>
+				<ServiceName>USSDLOGOFF</ServiceName>
+				<Parameters></Parameters>
+				<ResponseHandler>
+					<ResponseHandlerName>com.infosys.mba.framework.ussd.LogOffResponseHandler</ResponseHandlerName>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>You have Successfully logged off.</Success>
+			<Error>Press 99.For Main Menu</Error>	
+		</TextTemplates>
+		<EndOfUsecase>True</EndOfUsecase>
+		
+	</Screen>
+	
+</MenuTree>

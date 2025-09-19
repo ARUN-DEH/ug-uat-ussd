@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_InitiateSingleRecurringPaymentsViewPage</pageName>
+        <Header>Panel_InitiateSingleRecurringPaymentsView</Header>
+	<Record>	
+		<Question>What is Panel_InitiateSingleRecurringPaymentsView</Question>
+		<Answer>Panel_InitiateSingleRecurringPaymentsView</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

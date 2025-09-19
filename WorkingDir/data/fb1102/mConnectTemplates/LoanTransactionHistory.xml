@@ -1,0 +1,345 @@
+<FullStmtInqRq>
+<Header>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<WelcomeNote>
+					<Type>Display</Type>
+					<Content>%CURRENT_PROFILE_LABEL%</Content>
+					<Style>userNameStyle</Style>
+				</WelcomeNote>
+			</List>
+
+			<List>
+				<Space1>
+					<Type>Space</Type>
+					<Value>&amp;#32;</Value>
+				</Space1>
+			</List>
+
+			<List>
+				<CurrentProfileDisp>
+					%USER_ALIAS_NAME%
+				</CurrentProfileDisp>
+			</List>
+		</ComboList>
+	</Header>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<BtnValue>%BACK%</BtnValue>
+					<Value>%BACK%</Value>
+					<Style>%btnBack%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__BACK__>
+			</List>
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Transaction History</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<Value>%LOGOUT%</Value>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnLogOut%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</LogOut>
+			</List>
+			<List>
+							
+			   <Help>
+      <Type>Button</Type>
+      <Value>%HELP%</Value>
+      <BtnValue>%HELP%</BtnValue>
+      <Style>%btnhelp%</Style>
+      <ScaleFactor>.2</ScaleFactor>
+      <ValidationEnabled>False</ValidationEnabled>
+      <DisplayType>Submit</DisplayType>
+    </Help>
+</List>
+			<List>%iconBtn%</List>
+		</ComboList>
+	</Combo1>
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+	<s1>
+				<Type>Combo</Type>
+				<ComboList>
+					<List>
+						<Header>
+							<Type>Display</Type>
+							<Content>Account Id</Content>
+							<Style>BodytextCol1</Style>
+						</Header>
+					</List>
+					<List>
+						<H>
+							<Type>Display</Type>
+							<Content>%AC_ID%</Content>
+							<Style>BodytextCol2</Style>
+						</H>
+					</List>
+				</ComboList>
+			</s1>
+<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+	<s1>
+				<Type>Combo</Type>
+				<ComboList>
+					<List>
+						<Header>
+							<Type>Display</Type>
+							<Content>Available Balance:</Content>
+							<Style>BodytextCol1</Style>
+						</Header>
+					</List>
+					<List>
+						<H>
+							<Type>Display</Type>
+							<Content>%account_bal%</Content>
+							<Style>BodytextCol2</Style>
+						</H>
+					</List>
+				</ComboList>
+			</s1>
+			<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+	%NO_TRASACTION_MSG%
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+	<!--  Ticket id : 685998 
+		Fix	   : 1.	Modified Style for the UI element seen below the header.  
+	-->
+
+	<TRANS>
+		<TransactionHeader>
+
+			<s1>
+				<Type>Combo</Type>
+				<ComboList>
+					<List>
+						<Header>
+							<Type>HyperlinkDisplay</Type>
+							<Content>Amount</Content>
+							<URL>THTranDetailsRq&amp;TRAN_VAL=%VALUE%</URL>
+							<Style>HyperTable</Style>
+						</Header>
+					</List>
+					<List>
+						<H>
+							<Type>HyperlinkDisplay</Type>
+							<Content>%AMOUNT%</Content>
+							<URL>THTranDetailsRq&amp;TRAN_VAL=%VALUE%</URL>
+							<Style>HyperTable</Style>
+						</H>
+					</List>
+				</ComboList>
+			</s1>
+
+			<s2>
+				<Type>Combo</Type>
+				<ComboList>
+					<List>
+						<Header>
+							<Type>HyperlinkDisplay</Type>
+							<Content>Txn. Type</Content>
+							<URL>THTranDetailsRq&amp;TRAN_VAL=%VALUE%</URL>
+							<Style>HyperTable</Style>
+						</Header>
+					</List>
+					<List>
+						<H1>
+							<Type>HyperlinkDisplay</Type>
+							<Content>%TYPE%</Content>
+							<URL>THTranDetailsRq&amp;TRAN_VAL=%VALUE%</URL>
+							<Style>HyperTable</Style>
+						</H1>
+					</List>
+				</ComboList>
+			</s2>
+
+			<s3>
+				<Type>Combo</Type>
+				<ComboList>
+					<List>
+						<Header>
+							<Type>HyperlinkDisplay</Type>
+							<Content>Txn. Date</Content>
+							<URL>THTranDetailsRq&amp;TRAN_VAL=%VALUE%</URL>
+							<Style>HyperTable</Style>
+						</Header>
+					</List>
+					<List>
+						<H>
+							<Type>HyperlinkDisplay</Type>
+							<Content>%TXNDATE%</Content>
+							<URL>THTranDetailsRq&amp;TRAN_VAL=%VALUE%</URL>
+							<Style>HyperTable</Style>
+						</H>
+					</List>
+				</ComboList>
+			</s3>
+
+			<s4>
+				<Type>Combo</Type>
+				<ComboList>
+					<List>
+						<Header>
+							<Type>HyperlinkDisplay</Type>
+							<Content>Txn. Remarks</Content>
+							<URL>THTranDetailsRq&amp;TRAN_VAL=%VALUE%</URL>
+							<Style>HyperTable</Style>
+						</Header>
+					</List>
+					<List>
+						<H>
+							<Type>HyperlinkDisplay</Type>
+							<Content>%REMARKS%</Content>
+							<URL>THTranDetailsRq&amp;TRAN_VAL=%VALUE%</URL>
+							<Style>HyperTable</Style>
+						</H>
+					</List>
+				</ComboList>
+			</s4>
+
+			<s5>
+				<Type>Combo</Type>
+				<ComboList>
+					<List>
+						<Header>
+							<Type>HyperlinkDisplay</Type>
+							<Content>Last Available Balance</Content>
+							<URL>THTranDetailsRq&amp;TRAN_VAL=%VALUE%</URL>
+							<Style>HyperTable</Style>
+						</Header>
+					</List>
+					<List>
+						<H>
+							<Type>HyperlinkDisplay</Type>
+							<Content>%LAST_AVAILABLE_BALANCE%</Content>
+							<URL>THTranDetailsRq&amp;TRAN_VAL=%VALUE%</URL>
+							<Style>HyperTable</Style>
+						</H>
+					</List>
+				</ComboList>
+			</s5>
+			<LineBreak1>
+				<Type>Line</Type>
+				<Style>clsLine</Style>
+			</LineBreak1>
+		</TransactionHeader>
+		<!-- MBK_009.8 : Trandetails enhancement - Browser-J2ME-BB - Modified - End -->
+	</TRANS>
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+		<Combo7>
+		<Type>Combo</Type>
+		<ComboList>
+					<List>
+						%PREV_LINK%
+					</List>
+					<List>
+					%NEXT_LINK%
+					</List>
+				</ComboList>
+			</Combo7>
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+	<SampleDivStart>
+		<Type>DIVStart</Type>
+		<Value>successLinkBar</Value>
+	</SampleDivStart>
+	<message>
+		<Type>Display</Type>
+		<Content>You may like to browse other related services</Content>
+	</message>
+	<SampleDivEnd>
+		<Type>DIVEnd</Type>
+	</SampleDivEnd>
+	<MENU_ID id='ROACT,COACT,RDACT,CDACT,RLACT,CLACT'>
+		<AccountMenuList>
+			<Type>HyperlinkDisplay</Type>
+			<Content>%Balance Inquiry%</Content>
+			<URL>BalanceInqRq&amp;BBIDN=MM&amp;menuId=BALINQ</URL>
+			<Style>TabStyle</Style>
+		</AccountMenuList>
+	</MENU_ID>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+
+	<MENU_ID id='ROACT,COACT'>
+		<AccountMenuList>
+			<Type>HyperlinkDisplay</Type>
+			<Content>Mini Statement</Content>
+			<URL>MiniStatementRq&amp;BBIDN=MM&amp;menuId=MINIST</URL>
+			<Style>TabStyle</Style>
+		</AccountMenuList>
+	</MENU_ID>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+
+	<MENU_ID id='RSREQ,CSREQ'>
+		<AccountMenuList>
+			<Type>HyperlinkDisplay</Type>
+			<Content>Cheque Book Inquiry</Content>
+			<URL>ChequeInqRq&amp;BBIDN=MM&amp;menuId=CHQINQ</URL>
+			<Style>TabStyle</Style>
+		</AccountMenuList>
+	</MENU_ID>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+
+	<MENU_ID id='RCCARD,CCCARD'>
+		<AccountMenuList>
+			<Type>HyperlinkDisplay</Type>
+			<Content>%View Credit Card Details%</Content>
+			<URL>CCSummaryUrlRq&amp;BBIDN=MM&amp;menuId=ACCARD</URL>
+			<Style>TabStyle</Style>
+		</AccountMenuList>
+	</MENU_ID>
+	<SessKey>%SESSKEY%</SessKey>
+
+
+	<helpPage>
+		<Type>HiddenDisplay</Type>
+		<Content>LoanTransactionHistory</Content>
+	</helpPage>
+</FullStmtInqRq>

@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_AccountStatement_CnfPage</pageName>
+        <Header>Panel_AccountStatement_Cnf</Header>
+	<Record>	
+		<Question>What is Panel_AccountStatement_Cnf</Question>
+		<Answer>Panel_AccountStatement_Cnf</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

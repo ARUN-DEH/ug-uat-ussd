@@ -1,0 +1,134 @@
+
+
+<Viewcontainer id="FixedDeposit_OpenConfirm" styleclass="clsFMBViewcontainer" pagetype="New" left="0" top="0">
+  <Panel id="master_panel" styleclass="clsFMBmasterpanelstyle" showscrollbar="both" sepspacing="0">
+    <Panel id="header_panel" styleclass="clsFMBHeaderPanel" showscrollbar="both">
+     <IncludeJSP styleclass="sample" id="header_jsp"></IncludeJSP>
+     </Panel>
+    <Panel id="module_header_panel" styleclass="clsFMBModuleHeaderPanel" showscrollbar="both">
+	<Panel id="module_panel" styleclass="clsFMBModulecontentpnl" >
+     <Label id="FDO" styleclass="clsFMBModuleLabel" textalignment="left" fontcolor="#000000">
+       Open Fixed Deposit</Label>
+	    </Panel>
+  <Panel id="help_panel" styleclass="clsFMBHelpPanel" >
+       <HELP styleclass="clsFMBHelpPanel" id="help"></HELP>
+      </Panel>  
+
+   </Panel>
+    <Panel id="body_panel" styleclass="clsFMBBodyPanel" showscrollbar="both">
+      <Panel id="dep_amount_panel" styleclass="clsFMBRowStyle" showscrollbar="both" widget-id="FMBDATE_sumalatha_kotturu">
+        <Panel id="amount_display" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+         <Label id="amount_displ" styleclass="clsFMBLabel">
+           Deposit Amount</Label>
+       </Panel>
+        <Panel id="amount_val" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+         <Label id="AMOUNTDISPLAY" styleclass="clsFMBLabelMedium" name="AMOUNTDISPLAY">
+           1000</Label>
+       </Panel>
+      </Panel>
+      <Panel id="period_panel" styleclass="clsFMBRowStyle" showscrollbar="both" widget-id="FMBAMOUNT_sumalatha_kotturu" width="270">
+        <Panel id="period_display" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+         <Label id="period_disp" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+           Period</Label>
+       </Panel>
+        <Panel id="period_value" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+         <Label id="PeriodDISPLAY" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000" name="PeriodDISPLAY">
+           Months Days</Label>
+       </Panel>
+      </Panel>
+      <Panel id="acc_panel" styleclass="clsFMBRowStyle" showscrollbar="both" widget-id="FMBACCOUNTNO_sumalatha_kotturu" width="303" height="321" left="17" top="12">
+        <Panel id="acc_display" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+       <Label id="account" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+           Account No.</Label>
+       </Panel>
+        <Panel id="acc_value" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+         <Label id="Debit_AccountDISPLAY" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000" name="Debit_AccountDISPLAY">
+           Account</Label>
+       </Panel>
+      </Panel>
+      <Panel id="date_panel" styleclass="clsFMBRowStyle" showscrollbar="both" widget-id="FMBSELECTCURRENCYDROPDOWN_sumalatha_kotturu" height="20%" width="303">
+        <Panel id="date_display" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+         <Label id="date" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+           Date</Label>
+       </Panel>
+        <Panel id="date_value" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+         <Label id="DATEDISPLAY" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000" name="DATEDISPLAY">
+           DATEDISPLAY</Label>
+       </Panel>
+      </Panel>
+      <Panel id="id_panel" styleclass="clsFMBRowStyle" showscrollbar="both" widget-id="FMBSELECTCURRENCYDROPDOWN_sumalatha_kotturu" height="20%" width="303">
+        <Panel id="id_display" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+         <Label id="id" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+           Identification Number</Label>
+       </Panel>
+        <Panel id="id_value" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+         <Label id="IDNODISPLAY" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000" name="IDNODISPLAY">
+           Identification Number</Label>
+       </Panel>
+      </Panel>
+      <Panel id="branch_name" styleclass="clsFMBRowStyle" showscrollbar="both" widget-id="FMBUSERNAME_prathamesh_r">
+        <Panel id="branch_display" styleclass="clsFMBElementStyle1" showscrollbar="both">
+<Label id="branch" styleclass="clsFMBLabel">
+           Branch</Label>
+       </Panel>
+        <Panel id="branch_val" styleclass="clsFMBElementStyle2" showscrollbar="both">
+         <Label id="BranchDISPLAY" styleclass="clsFMBLabelMedium" name="BranchDISPLAY">
+           ICICI</Label>
+       </Panel>
+      </Panel>
+      <Panel id="taxop_panel" styleclass="clsFMBRowStyle" showscrollbar="both" widget-id="FMBUSERNAME_prathamesh_r">
+        <Panel id="tax_display" styleclass="clsFMBElementStyle1" showscrollbar="both">
+       <Label id="taxop" styleclass="clsFMBLabel">
+           Address</Label>
+       </Panel>
+        <Panel id="tax_panel" styleclass="clsFMBElementStyle2" showscrollbar="both">
+         <Label id="TaxOperativeDisplay" styleclass="clsFMBLabelMedium" name="TaxOperativeDisplay">
+           Address</Label>
+       </Panel>
+      </Panel>
+      <Panel id="rrinstruction_panel" styleclass="clsFMBRowStyle" showscrollbar="both" height="20%" width="50%">
+       <Label id="rr_value" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000">
+         Renew / Redeem Instructions</Label>
+     </Panel>
+      <Panel id="tpt_panel" styleclass="clsFMBRowStyle" showscrollbar="both" widget-id="PPassword_prathamesh_r">
+        <Panel id="tpt_display" styleclass="clsFMBElementStyle1" showscrollbar="both">
+        <Label id="tpt_label" styleclass="clsFMBLabel">
+            Transfer Proceeds To</Label>
+        </Panel>
+        <Panel id="tpt_value" styleclass="clsFMBElementStyle2" showscrollbar="both">
+         <Label id="TRANSFERTYPEDISPLAY" styleclass="clsFMBLabelMedium" name="TRANSFERTYPEDISPLAY"></Label>
+       </Panel>
+      </Panel>
+      <Panel id="principal_maturity" styleclass="clsFMBRowStyle" showscrollbar="both" widget-id="PPassword_prathamesh_r">
+        <Panel id="pm_display" styleclass="clsFMBElementStyle1" showscrollbar="both">
+         <Label id="principle_label" styleclass="clsFMBLabel">
+           Principle Maturity</Label>
+       </Panel>
+        <Panel id="pm_value" styleclass="clsFMBElementStyle2" showscrollbar="both">
+         <Label id="PrincipalMaturityDISPLAY" styleclass="clsFMBLabelMedium" name="PrincipalMaturityDISPLAY">
+           Principal Maturity</Label>
+       </Panel>
+      </Panel>
+      <Panel id="interest_panel" styleclass="clsFMBRowStyle" showscrollbar="both" height="20%" width="50%">
+        <Label id="interest_label" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000">
+          Interest Instructions</Label>
+      </Panel>
+      <Panel id="inflowoutflowpanel" styleclass="clsFMBRowStyle" showscrollbar="both" widget-id="PPassword_prathamesh_r">
+      <Panel id="inflow_panel" styleclass="clsFMBElementStyle1" showscrollbar="both">
+       <Label id="INSTRUCTION_TYPE" styleclass="clsFMBLabel">
+           INSTRUCTION_TYPE</Label>
+       </Panel>
+        <Panel id="inflowoutflowvalue" styleclass="clsFMBElementStyle2" showscrollbar="both">
+          <Label id="InOutflowDISPLAY" styleclass="clsFMBLabelMedium" name="InOutflowDISPLAY">
+            Country</Label>
+        </Panel>
+      </Panel>
+      <Panel id="auth_panel" styleclass="clsFMBAuthPanel" showscrollbar="both" height="20%" width="50%">
+        <AUTHORIZATION styleclass="clsFMBAuthPanel" id="auth"></AUTHORIZATION>
+        </Panel>
+      <Panel id="button_panel" styleclass="clsFMBFormTwoButton" showscrollbar="both" widget-id="FMBFormTwoButton_sivanagaraju_k">
+        <Label id="button_label" styleclass="clsFMBLabel" name="button_label"></Label>
+      </Panel>
+    </Panel>
+  </Panel>
+</Viewcontainer>

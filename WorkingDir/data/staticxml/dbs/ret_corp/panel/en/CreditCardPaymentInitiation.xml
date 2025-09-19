@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>CreditCardPaymentInitiationPage</pageName>
+        <Header>CreditCardPaymentInitiation</Header>
+	<Record>	
+		<Question>What is CreditCardPaymentInitiation</Question>
+		<Answer>CreditCardPaymentInitiation</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

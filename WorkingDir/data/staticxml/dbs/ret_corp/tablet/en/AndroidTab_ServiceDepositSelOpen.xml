@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>AndroidTab_ServiceDepositSelOpenPage</pageName>
+        <Header>AndroidTab_ServiceDepositSelOpen</Header>
+	<Record>	
+		<Question>What is AndroidTab_ServiceDepositSelOpen</Question>
+		<Answer>AndroidTab_ServiceDepositSelOpen</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

@@ -1,0 +1,126 @@
+<ScheduledInfoRq>
+
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<BtnValue>%BACK%</BtnValue>
+					<Style>%btnBack%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ScaleFactor>.2</ScaleFactor>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__BACK__>
+			</List>
+
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>View Scheduled Txns</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnLogOut%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</LogOut>
+			</List>
+
+			<List>
+				<__HOME__>
+					<Type>Button</Type>
+					<BtnValue>%HOME%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnHome%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__HOME__>
+			</List>
+
+		</ComboList>
+	</Combo1>
+
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<INITOR_ID>
+		<Type>Options</Type>
+		<Rqd>True</Rqd>
+		<Title>From A/c No. </Title>
+		<Style>Bodytext</Style>
+		<Options>
+			<Option>
+				<Content>Select</Content>
+				<Value>-1</Value>
+			</Option>
+			%INITOR_ID_DATA%
+		</Options>
+	</INITOR_ID>
+	<l6>
+		<Type>LineBreak</Type>
+	</l6>
+
+	<TXN_DATE_FROM>
+		<Type>Text</Type>
+		<Title>Txn. Date From</Title>
+		<Style>Bodytext</Style>
+		<Value>%CURR_DATE%</Value>		
+		<Rqd>True</Rqd>
+		<Style>Bodytext</Style>
+	</TXN_DATE_FROM>
+
+	<Disp>
+		<Type>Display</Type>
+		<Content>%FORMAT%</Content>
+		<Style>Bodytext</Style>
+	</Disp>
+
+	<Line20>
+		<Type>LineBreak</Type>
+	</Line20>
+
+	<TXN_DATE_TO>
+		<Type>Text</Type>
+		<Title>Txn. Date To</Title>
+		<Style>Bodytext</Style>
+		<Value>%CURR_DATE%</Value>		
+		<Rqd>True</Rqd>
+		<Style>Bodytext</Style>
+	</TXN_DATE_TO>
+
+	<Disp>
+		<Type>Display</Type>
+		<Content>%FORMAT%</Content>
+		<Style>Bodytext</Style>
+	</Disp>
+
+	<Line20>
+		<Type>LineBreak</Type>
+	</Line20>
+	
+	<InputRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Ok</BtnValue>
+		<Style>selectButton</Style>
+	</InputRq>
+	
+	<Line20>
+		<Type>LineBreak</Type>
+	</Line20>
+	
+	<SessKey>%SESSKEY%</SessKey>
+
+</ScheduledInfoRq>

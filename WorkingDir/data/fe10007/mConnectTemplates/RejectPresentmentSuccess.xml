@@ -1,0 +1,26 @@
+<RejectBillDetRq>
+  <Success>
+    <Type>Combo</Type>
+	<Style>BodyText</Style>
+    <ComboList>
+      <Style>Combo</Style>
+      <List>
+        <REFERENCE_NO_VALUE>
+          <Type>Display</Type>
+          <Content>The Request has been submitted successfully.The Refernce Number is </Content>
+        </REFERENCE_NO_VALUE>
+        <REFERENCE_NO_VALUE >
+          <Type>Display</Type>
+          <Content>%REFERENCE_NO%</Content>
+        </REFERENCE_NO_VALUE>
+      </List>
+    </ComboList>
+  </Success>
+  <OkRq>
+  <Type>Button</Type>
+  <DisplayType>Submit</DisplayType>
+  <BtnValue>Home</BtnValue>
+  <Style>CancelButton</Style>
+  </OkRq>
+  <SessKey>%SESSKEY%</SessKey>
+</RejectBillDetRq>

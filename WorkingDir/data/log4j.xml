@@ -1,0 +1,340 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE log4j:configuration SYSTEM "log4j.dtd">
+
+<log4j:configuration xmlns:log4j="http://jakarta.apache.org/log4j/" debug="false">
+	
+	<appender name="NTEA"
+		class="com.infosys.archs.logging.log4j.appender.NTAppender">
+		<param name="source" value="MBA_MessageLog"/>
+		<layout class="org.apache.log4j.SimpleLayout"/>
+	</appender>
+	
+	<appender name="RFatalFile" class="org.apache.log4j.rolling.RollingFileAppender">
+		<rollingPolicy class="org.apache.log4j.rolling.TimeBasedRollingPolicy">
+			<param name="ActiveFileName" value=".//log//MBA_fatal.log" />
+			<param name="FileNamePattern" value=".//log//MBA_fatal.%d{yyyy-MM-dd-HH-mm}.%i.log.gz" />
+		</rollingPolicy>
+		<triggeringPolicy class="org.apache.log4j.rolling.SizeBasedTriggeringPolicy">
+			<param name="MaxFileSize" value="4194304" />
+		</triggeringPolicy>
+		<layout class="org.apache.log4j.SimpleLayout"/>
+	</appender>
+	
+	<appender name="RErrorFile" class="org.apache.log4j.rolling.RollingFileAppender">
+		<rollingPolicy class="org.apache.log4j.rolling.TimeBasedRollingPolicy">
+			<param name="ActiveFileName" value=".//log//MBA_error.log" />
+			<param name="FileNamePattern" value=".//log//MBA_error.%d{yyyy-MM-dd-HH-mm}.%i.log.gz" />
+		</rollingPolicy>
+		<triggeringPolicy class="org.apache.log4j.rolling.SizeBasedTriggeringPolicy">
+			<param name="MaxFileSize" value="4194304" />
+		</triggeringPolicy>
+		<layout class="org.apache.log4j.SimpleLayout"/>
+	</appender>
+	
+	<appender name="RErrorFile024" class="org.apache.log4j.rolling.RollingFileAppender">
+		<rollingPolicy class="org.apache.log4j.rolling.TimeBasedRollingPolicy">
+			<param name="ActiveFileName" value=".//log//024//MBA_error.log" />
+			<param name="FileNamePattern" value=".//log//024//MBA_error.%d{yyyy-MM-dd-HH-mm}.%i.log.gz" />
+		</rollingPolicy>
+		<triggeringPolicy class="org.apache.log4j.rolling.SizeBasedTriggeringPolicy">
+			<param name="MaxFileSize" value="4194304" />
+		</triggeringPolicy>
+		<layout class="org.apache.log4j.SimpleLayout"/>
+	</appender>
+	<appender name="RErrorFileDBS" class="org.apache.log4j.rolling.RollingFileAppender">
+		<rollingPolicy class="org.apache.log4j.rolling.TimeBasedRollingPolicy">
+			<param name="ActiveFileName" value=".//log//DBS//MBA_error.log" />
+			<param name="FileNamePattern" value=".//log//DBS//MBA_error.%d{yyyy-MM-dd-HH-mm}.%i.log.gz" />
+		</rollingPolicy>
+		<triggeringPolicy class="org.apache.log4j.rolling.SizeBasedTriggeringPolicy">
+			<param name="MaxFileSize" value="4194304" />
+		</triggeringPolicy>
+		<layout class="org.apache.log4j.SimpleLayout"/>
+	</appender>
+	
+	
+    <appender name="RMessageFile" class="org.apache.log4j.rolling.RollingFileAppender">
+		<rollingPolicy class="org.apache.log4j.rolling.TimeBasedRollingPolicy">
+			<param name="ActiveFileName" value=".//log//MBA_message.log" />
+			<param name="FileNamePattern" value=".//log//MBA_message.%d{yyyy-MM-dd-HH-mm}.%i.log.gz" />
+		</rollingPolicy>
+		<triggeringPolicy class="org.apache.log4j.rolling.SizeBasedTriggeringPolicy">
+			<param name="MaxFileSize" value="4194304" />
+		</triggeringPolicy>
+		<layout class="org.apache.log4j.SimpleLayout"/>
+	</appender>
+	
+	 <appender name="RConfirmationFile" class="org.apache.log4j.rolling.RollingFileAppender">
+		<rollingPolicy class="org.apache.log4j.rolling.TimeBasedRollingPolicy">
+			<param name="ActiveFileName" value=".//log//MBA_confirmation.log" />
+			<param name="FileNamePattern" value=".//log//MBA_confirmation.%d{yyyy-MM-dd-HH-mm}.%i.log.gz" />
+		</rollingPolicy>
+		<triggeringPolicy class="org.apache.log4j.rolling.SizeBasedTriggeringPolicy">
+			<param name="MaxFileSize" value="4194304" />
+		</triggeringPolicy>
+		<layout class="org.apache.log4j.SimpleLayout"/>
+	</appender>
+		
+	<appender name="RDebugFile" class="org.apache.log4j.rolling.RollingFileAppender">
+		<rollingPolicy class="org.apache.log4j.rolling.TimeBasedRollingPolicy">
+			<param name="ActiveFileName" value=".//log//MBA_debug.log" />
+			<param name="FileNamePattern" value=".//log//MBA_debug.%d{yyyy-MM-dd-HH-mm}.%i.log.gz" />
+		</rollingPolicy>
+		<triggeringPolicy class="org.apache.log4j.rolling.SizeBasedTriggeringPolicy">
+			<param name="MaxFileSize" value="4194304" />
+		</triggeringPolicy>
+		<layout class="org.apache.log4j.SimpleLayout"/>
+	</appender>
+	
+	<appender name="RDebugFile024" class="org.apache.log4j.rolling.RollingFileAppender">
+		<rollingPolicy class="org.apache.log4j.rolling.TimeBasedRollingPolicy">
+			<param name="ActiveFileName" value=".//log//024//MBA_debug.log" />
+			<param name="FileNamePattern" value=".//log//024//MBA_debug.%d{yyyy-MM-dd-HH-mm}.%i.log.gz" />
+		</rollingPolicy>
+		<triggeringPolicy class="org.apache.log4j.rolling.SizeBasedTriggeringPolicy">
+			<param name="MaxFileSize" value="4194304" />
+		</triggeringPolicy>
+		<layout class="org.apache.log4j.SimpleLayout"/>
+	</appender>
+	<appender name="RDebugFileDBS" class="org.apache.log4j.rolling.RollingFileAppender">
+		<rollingPolicy class="org.apache.log4j.rolling.TimeBasedRollingPolicy">
+			<param name="ActiveFileName" value=".//log//DBS//MBA_debug.log" />
+			<param name="FileNamePattern" value=".//log//DBS//MBA_debug.%d{yyyy-MM-dd-HH-mm}.%i.log.gz" />
+		</rollingPolicy>
+		<triggeringPolicy class="org.apache.log4j.rolling.SizeBasedTriggeringPolicy">
+			<param name="MaxFileSize" value="4194304" />
+		</triggeringPolicy>
+		<layout class="org.apache.log4j.SimpleLayout"/>
+	</appender>
+	
+	<appender name="RTroubleshootFile" class="org.apache.log4j.rolling.RollingFileAppender">
+		<rollingPolicy class="org.apache.log4j.rolling.TimeBasedRollingPolicy">
+			<param name="ActiveFileName" value=".//log//MBA_troubleshoot.log" />
+			<param name="FileNamePattern" value=".//log//MBA_troubleshoot.%d{yyyy-MM-dd-HH-mm}.%i.log.gz" />
+		</rollingPolicy>
+		<triggeringPolicy class="org.apache.log4j.rolling.SizeBasedTriggeringPolicy">
+			<param name="MaxFileSize" value="4194304" />
+		</triggeringPolicy>
+		<layout class="org.apache.log4j.SimpleLayout"/>
+	</appender>
+	
+	<appender name="RTroubleshootFile024" class="org.apache.log4j.rolling.RollingFileAppender">
+		<rollingPolicy class="org.apache.log4j.rolling.TimeBasedRollingPolicy">
+			<param name="ActiveFileName" value=".//log//024//MBA_troubleshoot.log" />
+			<param name="FileNamePattern" value=".//log//024//MBA_troubleshoot.%d{yyyy-MM-dd-HH-mm}.%i.log.gz" />
+		</rollingPolicy>
+		<triggeringPolicy class="org.apache.log4j.rolling.SizeBasedTriggeringPolicy">
+			<param name="MaxFileSize" value="4194304" />
+		</triggeringPolicy>
+		<layout class="org.apache.log4j.SimpleLayout"/>
+	</appender>
+	<appender name="RTroubleshootFileDBS" class="org.apache.log4j.rolling.RollingFileAppender">
+		<rollingPolicy class="org.apache.log4j.rolling.TimeBasedRollingPolicy">
+			<param name="ActiveFileName" value=".//log//DBS//MBA_troubleshoot.log" />
+			<param name="FileNamePattern" value=".//log//DBS//MBA_troubleshoot.%d{yyyy-MM-dd-HH-mm}.%i.log.gz" />
+		</rollingPolicy>
+		<triggeringPolicy class="org.apache.log4j.rolling.SizeBasedTriggeringPolicy">
+			<param name="MaxFileSize" value="4194304" />
+		</triggeringPolicy>
+		<layout class="org.apache.log4j.SimpleLayout"/>
+	</appender>
+
+	<appender name="RHostMessageFile" class="org.apache.log4j.rolling.RollingFileAppender">
+		<rollingPolicy class="org.apache.log4j.rolling.TimeBasedRollingPolicy">
+			<param name="ActiveFileName" value=".//log//MBA_hif.log" />
+			<param name="FileNamePattern" value=".//log//MBA_hif.%d{yyyy-MM-dd-HH-mm}.%i.log.gz" />
+		</rollingPolicy>
+		<triggeringPolicy class="org.apache.log4j.rolling.SizeBasedTriggeringPolicy">
+			<param name="MaxFileSize" value="4194304" />
+		</triggeringPolicy>
+		<layout class="org.apache.log4j.SimpleLayout"/>
+	</appender>
+
+	<appender name="RHostMessageFile" class="org.apache.log4j.RollingFileAppender">
+		<param name="File" value=".//log//MBA_hif.log"/>
+		<param name="MaxFileSize" value="4MB"/>		
+    	<param name="MaxBackupIndex" value="10"/>
+		<layout class="org.apache.log4j.SimpleLayout"/>
+	</appender>
+
+	<!-- <appender name="RPerformanceInfoFile" class="org.apache.log4j.DailyRollingFileAppender">
+		<param name="File" value=".//log//MBA_PerformanceInfo.log"/>
+		<param name="DatePattern" value="'.'yyyy-MM-dd"/>
+		<layout class="org.apache.log4j.SimpleLayout"/>
+	</appender> -->
+	
+	<appender name="RPerformanceInfoFile" class="org.apache.log4j.DailyRollingFileAppender">
+                <param name="File" value=".//log//MBA_PerformanceInfo.csv"/>
+                <param name="DatePattern" value="'.'yyyy-MM-dd"/>
+                <layout class="org.apache.log4j.EnhancedPatternLayout">
+                     <param name="ConversionPattern" value="%m%n"/>
+                </layout>
+     </appender>
+     
+     <!-- TOL-952597 - INFO level logger - Start-->
+     <appender name="RInfoFile" class="org.apache.log4j.RollingFileAppender">
+        <rollingPolicy class="org.apache.log4j.rolling.TimeBasedRollingPolicy">
+			<param name="ActiveFileName" value=".//log//MBA_info.log" />
+			<param name="FileNamePattern" value=".//log//MBA_info.%d{yyyy-MM-dd-HH-mm}.%i.log.gz" />
+		</rollingPolicy>
+		<triggeringPolicy class="org.apache.log4j.rolling.SizeBasedTriggeringPolicy">
+			<param name="MaxFileSize" value="4194304" />
+		</triggeringPolicy>
+		<layout class="org.apache.log4j.SimpleLayout"/>
+     </appender>
+     
+     <appender name="RInfoFile024" class="org.apache.log4j.RollingFileAppender">
+        <rollingPolicy class="org.apache.log4j.rolling.TimeBasedRollingPolicy">
+			<param name="ActiveFileName" value=".//log//024//MBA_info.log" />
+			<param name="FileNamePattern" value=".//log//024//MBA_info.%d{yyyy-MM-dd-HH-mm}.%i.log.gz" />
+		</rollingPolicy>
+		<triggeringPolicy class="org.apache.log4j.rolling.SizeBasedTriggeringPolicy">
+			<param name="MaxFileSize" value="4194304" />
+		</triggeringPolicy>
+		<layout class="org.apache.log4j.SimpleLayout"/>
+    </appender>
+    
+    <appender name="RInfoFileDBS" class="org.apache.log4j.RollingFileAppender">
+       <rollingPolicy class="org.apache.log4j.rolling.TimeBasedRollingPolicy">
+			<param name="ActiveFileName" value=".//log//DBS//MBA_info.log" />
+			<param name="FileNamePattern" value=".//log//DBS//MBA_info.%d{yyyy-MM-dd-HH-mm}.%i.log.gz" />
+		</rollingPolicy>
+		<triggeringPolicy class="org.apache.log4j.rolling.SizeBasedTriggeringPolicy">
+			<param name="MaxFileSize" value="4194304" />
+		</triggeringPolicy>
+		<layout class="org.apache.log4j.SimpleLayout"/>
+    </appender>
+    <!-- TOL-952597 - INFO level logger - End-->
+    
+
+	<!--<appender name="FinacleAgentAppender" class="com.infosys.feba.framework.common.logging.log4j.appender.FinacleAgentAppender">
+		<param name="port" value="11001"/>
+		<param name="log" value="..//log//FinacleAgentClientLog.log"/>
+		<param name="severity" value="ERROR"/>
+		<param name="className" value="com.infosys.mba.framework.common.logging.FinacleAgentLogging"/>
+	</appender>-->
+		
+	<appender name="ConsoleAppender" class="org.apache.log4j.ConsoleAppender">
+		<layout class="org.apache.log4j.PatternLayout"/>
+	</appender>
+	
+	<logger name="MBAFatalLogger" additivity="true">
+		<!-- level value="fatal"/ -->
+		<appender-ref ref="FinacleAgentAppender"/>
+		<!-- <appender-ref ref="ConsoleAppender"/>  -->
+		<appender-ref ref="RFatalFile"/>
+	</logger>
+	
+	<logger name="MBAErrorLogger" additivity="true">
+		<!-- level value="error"/ -->
+		<!-- appender-ref ref="NTEA"/ -->
+		<!-- <appender-ref ref="ConsoleAppender"/> -->
+		<appender-ref ref="FinacleAgentAppender"/>
+		<appender-ref ref="RErrorFile"/>
+	</logger>
+	
+    <logger name="MBAErrorLogger024" additivity="true">
+        <!-- level value="error"/ -->
+        <!-- appender-ref ref="NTEA"/ -->
+        <!-- <appender-ref ref="ConsoleAppender"/> -->
+        <appender-ref ref="FinacleAgentAppender"/>
+        <appender-ref ref="RErrorFile024"/>
+    </logger>
+    
+    <logger name="MBAErrorLoggerDBS" additivity="true">
+        <!-- level value="error"/ -->
+        <!-- appender-ref ref="NTEA"/ -->
+        <!-- <appender-ref ref="ConsoleAppender"/> -->
+        <appender-ref ref="FinacleAgentAppender"/>
+        <appender-ref ref="RErrorFileDBS"/>
+    </logger>
+    
+	<logger name="MBAMessageLogger" additivity="true">
+		<!-- level value="warn"/ -->
+		<!-- appender-ref ref="NTEA"/ -->
+		<!-- <appender-ref ref="ConsoleAppender"/> -->
+		<appender-ref ref="RMessageFile"/>
+	</logger>
+	
+	<logger name="MBAHostMessageLogger" additivity="true">
+		<level value="info"/>
+		<!-- appender-ref ref="NTEA"/ -->
+		<!-- <appender-ref ref="ConsoleAppender"/> -->
+		<appender-ref ref="RHostMessageFile"/>
+	</logger>
+	
+	<logger name="MBAConfirmationLogger" additivity="true">
+		<!-- level value="info"/ -->
+		<!-- appender-ref ref="NTEA"/ -->
+		<!-- <appender-ref ref="ConsoleAppender"/> -->
+		<appender-ref ref="RConfirmationFile"/>
+	</logger>
+	
+	<logger name="MBADebugLogger" additivity="true">
+		<!-- level value="debug"/ -->
+		<!-- appender-ref ref="NTEA"/ -->
+		<!--  <appender-ref ref="ConsoleAppender"/> -->
+		<appender-ref ref="RDebugFile"/>
+	</logger>
+    
+    <logger name="MBADebugLogger024" additivity="true">
+        <!-- level value="debug"/ -->
+        <!-- appender-ref ref="NTEA"/ -->
+        <!--  <appender-ref ref="ConsoleAppender"/> -->
+        <appender-ref ref="RDebugFile024"/>
+    </logger>
+    
+    <logger name="MBADebugLoggerDBS" additivity="true">
+        <!-- level value="debug"/ -->
+        <!-- appender-ref ref="NTEA"/ -->
+        <!--  <appender-ref ref="ConsoleAppender"/> -->
+        <appender-ref ref="RDebugFileDBS"/>
+    </logger>
+    
+	<logger name="MBATroubleshootLogger" additivity="true">
+		<!-- level value="debug"/ -->
+		<!-- appender-ref ref="NTEA"/ -->
+		<!--  <appender-ref ref="ConsoleAppender"/> -->
+		<appender-ref ref="RTroubleshootFile"/>
+	</logger>	
+	
+    <logger name="MBATroubleshootLoggerDBS" additivity="true">
+        <!-- level value="debug"/ -->
+        <!-- appender-ref ref="NTEA"/ -->
+        <!--  <appender-ref ref="ConsoleAppender"/> -->
+        <appender-ref ref="RTroubleshootFileDBS"/>
+    </logger>
+    
+    <logger name="MBATroubleshootLogger024" additivity="true">
+        <!-- level value="debug"/ -->
+        <!-- appender-ref ref="NTEA"/ -->
+        <!--  <appender-ref ref="ConsoleAppender"/> -->
+        <appender-ref ref="RTroubleshootFile024"/>
+    </logger>
+    
+	<logger name="MBAPerformanceInfoLogger" additivity="true">
+
+		<level value="info"/>
+		<!-- appender-ref ref="NTEA"/ -->
+		<!-- <appender-ref ref="ConsoleAppender"/> -->
+		<appender-ref ref="RPerformanceInfoFile"/>
+	</logger>
+	
+	<!-- TOL-952597 - INFO level logger - Start-->
+	<logger name="MBAInfoLogger" additivity="true">
+		<level value="info"/>
+		<appender-ref ref="RInfoFile"/>
+	</logger>
+	<logger name="MBAInfoLogger024" additivity="true">
+		<level value="info"/>
+		<appender-ref ref="RInfoFile024"/>
+	</logger>
+	<logger name="MBAInfoLoggerDBS" additivity="true">
+		<level value="info"/>
+		<appender-ref ref="RInfoFileDBS"/>
+	</logger>
+	<!-- TOL-952597 - INFO level logger - End-->
+	<root>
+		<priority value="debug"/>
+	</root>
+</log4j:configuration>

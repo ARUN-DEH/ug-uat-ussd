@@ -1,0 +1,86 @@
+<Viewcontainer id="RegisteredBillerDetails" styleclass="clsFMBViewcontainer" pagetype="New" bgcolor="#FFFFFF" bordercolor="#000000" left="0" top="0">
+   <Panel id="master_panel" styleclass="clsFMBmasterpanelstyle" showscrollbar="both" width="347" height="1" left="2" top="724">
+     <Panel id="header_panel" styleclass="clsFMBHeaderPanel" showscrollbar="both" width="460" height="71">
+       <IncludeJSP styleclass="sample" id="header_jsp">
+       Panel_header.jsp
+</IncludeJSP>
+       </Panel>
+     <Panel id="Moduleheaderpanel" styleclass="clsFMBModuleHeaderPanel" showscrollbar="both" width="451" height="65">
+       <Panel id="module_panel" styleclass="clsFMBModulecontentpnl" showscrollbar="both" height="20%" width="50%">
+         <Label id="moduleheaderlabel" styleclass="clsFMBModuleLabel" textalignment="left" fontcolor="#000000" left="2" top="2" width="141" height="26">
+           Biller</Label>
+       </Panel>
+       <Panel id="module_help_panel" styleclass="clsFMBHelpPanel" showscrollbar="both" height="20%" width="50%">
+         <HELP styleclass="clsFMBHelpPanel" id="help"></HELP>
+         </Panel>
+     </Panel>
+     <Panel id="body_panel" styleclass="clsFMBBodyPanel" vscrollable="true" showscrollbar="both" width="457" height="698">
+       <Panel id="billerid_panel" styleclass="clsFMBRowStyle" showscrollbar="both" left="2" top="77" width="451" height="84">
+         <Panel id="billerid_lbl_panel" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+           <Label id="billerid_lbl" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+             Biller ID</Label>
+         </Panel>
+         <Panel id="billerid_val_panel" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+           <Label id="billerid_val" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000" left="2" top="30" width="152" height="24">
+             111</Label>
+         </Panel>
+       </Panel>
+       <Panel id="billername_panel" styleclass="clsFMBRowStyle" showscrollbar="both" height="20%" width="50%">
+         <Panel id="billername_lbl_panel" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+           <Label id="billername_lbl" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+             Biller Name</Label>
+         </Panel>
+         <Panel id="billername_val_panel" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+           <Label id="billername_val" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000">
+             Label</Label>
+         </Panel>
+       </Panel>
+       <Panel id="bnickname_panel" styleclass="clsFMBRowStyle" showscrollbar="both" height="20%" width="50%">
+         <Panel id="bnickname_lbl_panel" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+           <Label id="bnickname_lbl" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+             Biller Nickname</Label>
+         </Panel>
+         <Panel id="bnickname_val_panel" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+           <Label id="bnickname_val" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000">
+             detail</Label>
+         </Panel>
+       </Panel>
+       <Panel id="reqtype_panel" styleclass="clsFMBRowStyle" showscrollbar="both" width="437" height="74" left="6" top="263">
+         <Panel id="reqtype_lbl_panel" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+           <Label id="reqtype_lbl" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000" left="6" top="15" width="105" height="26">
+             Request Type</Label>
+         </Panel>
+         <Panel id="reqtype_val_panel" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+           <Label id="reqtype_val" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000" left="12" top="50" width="76">
+             4</Label>
+         </Panel>
+       </Panel>
+       <Panel id="reqby_panel" styleclass="clsFMBRowStyle" showscrollbar="both" left="2" top="551" width="429" height="72">
+         <Panel id="reqby_lbl_panel" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+           <Label id="reqby_lbl" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+             Requested by</Label>
+         </Panel>
+         <Panel id="reqby_val_panel" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+           <Label id="reqby_val" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000" left="7" top="27" width="71" height="26">
+             12121</Label>
+         </Panel>
+       </Panel>
+       <Panel id="reqdate_panel" styleclass="clsFMBRowStyle" showscrollbar="both" left="4" top="176" width="439" height="131">
+         <Panel id="reqdate_lbl_panel" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+           <Label id="reqdate_lbl" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000" width="118" height="28">
+             Requested Date</Label>
+         </Panel>
+         <Panel id="reqdate_val_panel" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+           <Label id="reqdate_val" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000" left="10" top="34" width="71" height="23">
+             12-09-2014</Label>
+         </Panel>
+       </Panel>
+       <Panel id="btn_panel" styleclass="clsFMBButtonPanel" showscrollbar="both" height="20%" width="50%">
+         <Button id="ContinueRejectRq" styleclass="clsFMBButtonCancel" type="submit" name="ContinueRejectRq">
+       Reject</Button>
+         <Button id="ContinueApproveRq" styleclass="clsFMBContinueButton" type="submit" name="ContinueApproveRq">
+           Approve</Button>
+       </Panel>
+     </Panel>
+   </Panel>
+ </Viewcontainer>

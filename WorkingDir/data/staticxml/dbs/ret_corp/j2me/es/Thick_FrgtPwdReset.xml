@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Forgot_Password_es</pageName>
+        <Header>Forgot_Password_es</Header>
+	<Record>	
+		<Question>What is Forgot_Password_es?</Question>
+		<Answer>Please enter the login /transaction password and submit to set the password _es</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

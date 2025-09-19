@@ -1,0 +1,88 @@
+<SubmitRs>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>%Image%</Type>
+					<ImgSrc>backg20x20.png</ImgSrc>
+					<AltText></AltText>
+					<Style>backSuccessIcon</Style>
+				</__BACK__>
+			</List>
+
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>New Chequebook request</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnLogOut%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</LogOut>
+			</List>
+
+			<List>
+				<HOMETAG>
+					<Type>Button</Type>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%HOMESTYLE%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+					<BtnValue>%HOME%</BtnValue>
+				</HOMETAG>
+			</List>
+
+		</ComboList>
+	</Combo1>
+
+	<Line>
+		<Type>LineBreak</Type>
+	</Line>
+
+	<TEST>
+		<Header>
+			<Type>Display</Type>
+			<Content>%ERR%</Content>
+		</Header>
+	</TEST>
+
+	<Line1>
+		<Type>LineBreak</Type>
+	</Line1>
+
+	<SessKey>%SESSKEY%</SessKey>
+
+	<SampleDivStart>
+		<Type>DIVStart</Type>
+		<Value>successLinkBar</Value>
+	</SampleDivStart>
+	<message>
+		<Type>Display</Type>
+		<Content>You may like to browse other related services</Content>
+	</message>
+	<SampleDivEnd>
+		<Type>DIVEnd</Type>
+	</SampleDivEnd>
+	<LoanAc>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Stop cheque</Content>
+		<URL>SCR</URL>
+		<Style>TabStyle</Style>
+	</LoanAc>
+
+</SubmitRs>

@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>AndroidTab_TransfersSinglePage</pageName>
+        <Header>AndroidTab_TransfersSingle</Header>
+	<Record>	
+		<Question>What is AndroidTab_TransfersSingle</Question>
+		<Answer>AndroidTab_TransfersSingle</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

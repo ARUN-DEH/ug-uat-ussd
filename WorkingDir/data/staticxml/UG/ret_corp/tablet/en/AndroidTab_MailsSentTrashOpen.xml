@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>AndroidTab_MailsSentTrashOpen</pageName>
+        <Header>AndroidTab_MailsSentTrashOpen</Header>
+	<Record>	
+		<Question>What is AndroidTab_MailsSentTrashOpen</Question>
+		<Answer>AndroidTab_MailsSentTrashOpen</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

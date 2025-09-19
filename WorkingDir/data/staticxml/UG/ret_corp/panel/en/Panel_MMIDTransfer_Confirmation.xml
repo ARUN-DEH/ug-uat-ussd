@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_MMIDTransfer_ConfirmationPage</pageName>
+        <Header>Panel_MMIDTransfer_Confirmation</Header>
+	<Record>	
+		<Question>What is Panel_MMIDTransfer_Confirmation</Question>
+		<Answer>Panel_MMIDTransfer_Confirmation</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

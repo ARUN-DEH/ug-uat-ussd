@@ -1,0 +1,17 @@
+<mconnectLicenseErrorWP7>
+	<DisplayDataType1>
+		<Type>Display</Type>
+		<Content>Server error</Content>
+	</DisplayDataType1>
+	<LineBreak>
+	  <Type>LineBreak</Type> 
+	</LineBreak>
+	<DisplayDataType2>
+		<Type>Display</Type>
+		<Content>Request Cannot be Processed due to the error code IMC_G01_001_VALIDATE.</Content>
+	</DisplayDataType2>
+	<DisplayDataType3>
+		<Type>Display</Type>
+		<Content>Please contact System support.</Content>
+	</DisplayDataType3>
+</mconnectLicenseErrorWP7>

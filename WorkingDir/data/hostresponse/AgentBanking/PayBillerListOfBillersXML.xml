@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Response>
+	<text>BILLERLIST</text>
+	<errCode />
+	<scenarioCode>01</scenarioCode>
+	<sessionDestroyflag>false</sessionDestroyflag>
+	<serviceResponse>
+		<BILLERLIST>
+			<biller>
+				<billerName>EB</billerName>
+				<billerId>16314</billerId>
+				<billerCategory>Electricity</billerCategory>
+			</biller>
+			<biller>
+				<billerName>AIRTELSELFCARE</billerName>
+				<billerId>16338</billerId>
+				<billerCategory>ECOMM</billerCategory>
+			</biller>
+		</BILLERLIST>
+	</serviceResponse>
+</Response>

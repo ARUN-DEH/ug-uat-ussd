@@ -1,0 +1,91 @@
+<LoginRs>
+<Header>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<WelcomeNote>
+					<Type>Display</Type>
+					<Content>%CURRENT_PROFILE_LABEL%</Content>
+					<Style>userNameStyle</Style>
+				</WelcomeNote>
+			</List>
+
+			<List>
+				<Space1>
+					<Type>Space</Type>
+					<Value>&amp;#32;</Value>
+				</Space1>
+			</List>
+
+			<List>
+				<CurrentProfileDisp>%USER_ALIAS_NAME%</CurrentProfileDisp>
+			</List>
+		</ComboList>
+	</Header>
+		<LineBreak1>
+			<Type>Line</Type>
+			<Style>clsLine</Style>
+		</LineBreak1>
+
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Main Menu</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<Value>%LOGOUT%</Value>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnLogOut%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</LogOut>
+			</List>
+			<List>
+										
+			     <Help>
+			      <Type>Button</Type>
+			      <Value>%HELP%</Value>
+			      <BtnValue>%HELP%</BtnValue>
+			      <Style>%btnhelp%</Style>
+			      <ScaleFactor>.2</ScaleFactor>
+			      <ValidationEnabled>False</ValidationEnabled>
+			      <DisplayType>Submit</DisplayType>
+			    </Help>
+			</List>
+			<List>
+				<dashBoard>
+					<Type>Button</Type>
+					<Value>%DASHBOARD%</Value>
+					<BtnValue>%DASHBOARD%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnDashboard%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</dashBoard>
+			</List>
+		</ComboList>
+	</Combo1>
+
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+  	%DYNAMIC_MAIN_MENU%
+		
+	<SessKey>%SESSKEY%</SessKey>
+	
+	<helpPage>
+      <Type>HiddenDisplay</Type>
+      <Content>MainMenu</Content>
+  </helpPage>
+    
+</LoginRs>

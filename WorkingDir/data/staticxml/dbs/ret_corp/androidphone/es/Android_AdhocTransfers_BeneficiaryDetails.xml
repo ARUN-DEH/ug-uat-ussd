@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Adhoc_Bill_Payment_list_billers</pageName>
+        <Header>Adhoc Transfer</Header>
+	<Record>	
+		<Question>What is Adhoc Bill Payment List Billers_es</Question>
+		<Answer>Adhoc Bill Payment Confirm_es</Answer>		
+	</Record>
+        <Footer>this is help page list the billers</Footer>
+</Help>

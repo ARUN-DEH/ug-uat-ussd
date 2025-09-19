@@ -1,0 +1,171 @@
+<FullStmtInqRq>
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+	
+	<ACCOUNTNO>
+	<Type>Combo</Type>
+      <ComboList>
+       <Style>Combo</Style>
+         <List>
+          <CARDNUMBER_VALUE>         
+             <Type>Display</Type> 
+              <Content>Account ID:</Content>                
+              <Style>Bodytext</Style>
+           </CARDNUMBER_VALUE >                 
+           <CARDNUMBER_VALUE >
+                <Type>Display</Type>
+                <Content>%ACCOUNTID%</Content> 
+                <Style>Bodytext</Style>
+           </CARDNUMBER_VALUE >
+          </List>
+        </ComboList>
+    </ACCOUNTNO>
+
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+	
+	<SYS_DATE>
+	<Type>Combo</Type>
+      <ComboList>
+       <Style>Combo</Style>
+         <List>
+          <CARDNUMBER_VALUE>         
+             <Type>Display</Type> 
+              <Content>Status as on :</Content>                
+              <Style>Bodytext</Style>
+           </CARDNUMBER_VALUE >                 
+           <CARDNUMBER_VALUE >
+                <Type>Display</Type>
+                <Content>%SYSDATE%</Content> 
+                <Style>Bodytext</Style>
+           </CARDNUMBER_VALUE >
+          </List>
+        </ComboList>
+    </SYS_DATE>
+	
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+	<Header>
+		<Type>Display</Type>
+		<Content>
+			*************************************
+		</Content>
+	</Header>
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+	<TRANSACTIONHISTORYDETAIL>
+	
+	<TXN_AMOUNT>
+	<Type>Combo</Type>
+      <ComboList>
+       <Style>Combo</Style>
+         <List>
+          <CARDNUMBER_VALUE>         
+             <Type>Display</Type> 
+              <Content>Amount:</Content>                
+              <Style>Bodytext</Style>
+           </CARDNUMBER_VALUE >                 
+           <CARDNUMBER_VALUE >
+                <Type>Display</Type>
+                <Content>%AMOUNT%</Content> 
+                <Style>Bodytext</Style>
+           </CARDNUMBER_VALUE >
+          </List>
+        </ComboList>
+    </TXN_AMOUNT>
+    
+    <TXN_AMOUNT_TYPE>
+	<Type>Combo</Type>
+      <ComboList>
+       <Style>Combo</Style>
+         <List>
+          <CARDNUMBER_VALUE>         
+             <Type>Display</Type> 
+              <Content>Amount Type:</Content>                
+              <Style>Bodytext</Style>
+           </CARDNUMBER_VALUE >                 
+           <CARDNUMBER_VALUE >
+                <Type>Display</Type>
+                <Content>%AMOUNTTYPE%</Content> 
+                <Style>Bodytext</Style>
+           </CARDNUMBER_VALUE >
+          </List>
+        </ComboList>
+    </TXN_AMOUNT_TYPE>
+        
+   <TXN_DATE>
+	<Type>Combo</Type>
+      <ComboList>
+       <Style>Combo</Style>
+         <List>
+          <CARDNUMBER_VALUE>         
+             <Type>Display</Type> 
+              <Content>Transaction Date:</Content>                
+              <Style>Bodytext</Style>
+           </CARDNUMBER_VALUE >                 
+           <CARDNUMBER_VALUE >
+                <Type>Display</Type>
+                <Content>%TXNDATE%</Content> 
+                <Style>Bodytext</Style>
+           </CARDNUMBER_VALUE >
+          </List>
+        </ComboList>
+    </TXN_DATE>
+    
+     <TXN_REMARKS>
+	<Type>Combo</Type>
+      <ComboList>
+       <Style>Combo</Style>
+         <List>
+          <CARDNUMBER_VALUE>         
+             <Type>Display</Type> 
+              <Content>Transaction Remarks:</Content>                
+              <Style>Bodytext</Style>
+           </CARDNUMBER_VALUE >                 
+           <CARDNUMBER_VALUE >
+                <Type>Display</Type>
+                <Content>%REMARKS%</Content> 
+                <Style>Bodytext</Style>
+           </CARDNUMBER_VALUE >
+          </List>
+        </ComboList>
+    </TXN_REMARKS>
+    	
+	<CHEQUE_NO>
+	<Type>Combo</Type>
+      <ComboList>
+       <Style>Combo</Style>
+         <List>
+          <CARDNUMBER_VALUE>         
+             <Type>Display</Type> 
+              <Content>ChequeNumber:</Content>                
+              <Style>Bodytext</Style>
+           </CARDNUMBER_VALUE >                 
+           <CARDNUMBER_VALUE >
+                <Type>Display</Type>
+                <Content>%CHEQUENO%</Content> 
+                <Style>Bodytext</Style>
+           </CARDNUMBER_VALUE >
+          </List>
+        </ComboList>
+    </CHEQUE_NO>
+	<Header>
+		<Type>Display</Type>
+		<Content>*************************************</Content>
+	</Header>
+	</TRANSACTIONHISTORYDETAIL>
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+	<CancelRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Cancel</BtnValue>
+		<Style>CancelButton</Style>
+	</CancelRq>
+	<SessKey>%SESSKEY%</SessKey>
+</FullStmtInqRq>

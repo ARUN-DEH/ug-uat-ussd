@@ -1,0 +1,187 @@
+<QueryRq>
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+	<Header>
+		<Type>Display</Type>
+		<Content>
+			Query on :
+		</Content>
+	</Header>
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+	<txnSrcLatestNoOfTxns>
+		<Type>Text</Type>
+		<Title>Latest Number of transactions</Title>
+		<Value></Value>
+		<Size>25</Size>
+		<Rqd>False</Rqd>
+		<Style>TextInputBox</Style>
+	</txnSrcLatestNoOfTxns>
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+	<Header>
+		<Type>Display</Type>
+		<Content>
+			********* (OR) *********
+		</Content>
+	</Header>
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+	<Header>
+		<Type>Display</Type>
+		<Content>
+			NOTE: If you have entered the 'Latest Number of transactions', please ignore all the below fields
+		</Content>
+	</Header>
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+	<Header>
+		<Type>Display</Type>
+		<Content>
+			Transaction Date :
+		</Content>
+	</Header>
+	<txnSrcFromDate>
+		<Type>Text</Type>
+		<Title>From date</Title>
+		<Size>12</Size>
+		<Rqd>True</Rqd>
+		<Style>TextInputBox</Style>
+		<Value>%SYSDATE%</Value>
+	</txnSrcFromDate>
+	<Header>
+		<Type>Display</Type>
+		<Content>
+			(dd/MM/yyyy)
+		</Content>
+	</Header>
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+	<txnSrcToDate>
+		<Type>Text</Type>
+		<Title>To date</Title>
+		<Size>12</Size>
+		<Rqd>True</Rqd>
+		<Style>TextInputBox</Style>
+		<Value>%SYSDATE%</Value>
+	</txnSrcToDate>
+	<Header>
+		<Type>Display</Type>
+		<Content>
+			(dd/MM/yyyy)
+		</Content>
+	</Header>
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+	<txnSrcMinAmt>
+		<Type>Text</Type>
+		<Title>From Amount</Title>
+		<Value></Value>
+		<Size>25</Size>
+		<Rqd>False</Rqd>
+		<Style>TextInputBox</Style>
+	</txnSrcMinAmt>
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+	<txnSrcMaxAmt>
+		<Type>Text</Type>
+		<Title>To Amount</Title>
+		<Value></Value>
+		<Size>25</Size>
+		<Rqd>False</Rqd>
+		<Style>TextInputBox</Style>
+	</txnSrcMaxAmt>
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+	<txnSrchBeginChkNo>
+		<Type>Text</Type>
+		<Title>Begin Cheque Number</Title>
+		<Value></Value>
+		<Size>25</Size>
+		<Rqd>False</Rqd>
+		<Style>TextInputBox</Style>
+	</txnSrchBeginChkNo>
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+	<txnSrchEndChkNo>
+		<Type>Text</Type>
+		<Title>End Cheque Number</Title>
+		<Value></Value>
+		<Size>25</Size>
+		<Rqd>False</Rqd>
+		<Style>TextInputBox</Style>
+	</txnSrchEndChkNo>
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+	<TxnType>
+		<Type>Options</Type>
+		<Title>Transaction Type</Title>
+		<Style>TextInputBox</Style>
+		<Options>
+			<Option>
+				<Content>Both Cr and Dr</Content>
+				<Value>All</Value>
+			</Option>
+			<Option>
+				<Content>Credit Only</Content>
+				<Value>04</Value>
+			</Option>
+			<Option>
+				<Content>Debit Only</Content>
+				<Value>05</Value>
+			</Option>
+		</Options>
+	</TxnType>
+	<AccountID>
+		<Type>HiddenDisplay</Type>
+		<Content>%ACCOUNTID%</Content>
+	</AccountID>
+	<MainAccountType>
+		<Type>HiddenDisplay</Type>
+		<Content>%MAINACCOUNTTYPE%</Content>
+	</MainAccountType>
+	<SubAccountType>
+		<Type>HiddenDisplay</Type>
+		<Content>%ACCOUNTTYPE%</Content>
+	</SubAccountType>
+	<SessKey>%SESSKEY%</SessKey>
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+	<Type>Combo</Type>
+	<ComboList>
+		<List>
+			<FullStmtInqRq>
+				<Type>Button</Type>
+				<DisplayType>Submit</DisplayType>
+				<BtnValue>FullStatement</BtnValue>
+				<Style>SelectButton_Big</Style>
+			</FullStmtInqRq>
+		</List>
+		<List>
+			<Space>
+				<Type>Space</Type>
+				<Value>&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;</Value>
+			</Space>
+		</List>
+		<List>
+			<CancelRq>
+				<Type>Button</Type>
+				<DisplayType>Submit</DisplayType>
+				<BtnValue>Cancel</BtnValue>
+				<Style>CancelButton</Style>
+			</CancelRq>
+		</List>
+	</ComboList>
+</QueryRq>

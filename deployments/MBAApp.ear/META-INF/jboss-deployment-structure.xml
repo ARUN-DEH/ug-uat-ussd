@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jboss-deployment-structure>
+  <deployment>
+    <dependencies>
+      <module name="sun.jdk" />
+      <module name="javax.servlet.api" />
+      <module name="org.apache.xerces" export="true" />
+      <module name="MBAApp.ejb" />
+	  <module name="org.jboss.remote-naming" export="true"/>
+      <module name="org.jboss.marshalling" export="true"/> 
+    </dependencies>
+    <exclusions>
+      <!-- <module name="org.apache.log4j"/> -->
+      <module name="org.apache.logging.log4j.api" />
+      <module name="org.jboss.log4j.logmanager" />
+    </exclusions>
+  </deployment>
+  <sub-deployment name="MBAWeb.war">
+    <exclusions>
+      <!--	<module name="org.apache.log4j"/> -->
+      <module name="org.apache.logging.log4j.api" />
+      <module name="org.jboss.log4j.logmanager" />
+    </exclusions>
+  </sub-deployment>
+</jboss-deployment-structure>

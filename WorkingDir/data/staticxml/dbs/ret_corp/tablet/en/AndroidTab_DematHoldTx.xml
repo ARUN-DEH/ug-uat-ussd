@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>AndroidTab_DematHoldTxPage</pageName>
+        <Header>AndroidTab_DematHoldTx</Header>
+	<Record>	
+		<Question>What is AndroidTab_DematHoldTx</Question>
+		<Answer>AndroidTab_DematHoldTx</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

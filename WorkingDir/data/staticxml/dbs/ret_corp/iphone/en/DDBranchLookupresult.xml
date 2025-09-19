@@ -1,0 +1,13 @@
+<Help>
+    	<pageName>DDBranchLookupresult</pageName>
+        <Header>Branch Look Up</Header>
+	<Record>	
+		<Question>What is Branch Look Up Search Result ?</Question>
+		<Answer>Branch details are displayed based on user provided inputs</Answer>		
+	</Record>
+	
+        <Footer>This is help page</Footer>
+</Help>
+
+
+

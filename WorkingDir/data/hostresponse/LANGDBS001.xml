@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<XService xmlns="http://www.infosys.org/xservice" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.infosys.org/xservice GETAPPResponse.xsd">
+	<response>
+		<header>
+			<ERRORS>
+				<ERROR>
+					<ERROR_CODE>0000</ERROR_CODE>
+					<ERROR_DESC>SUCCESS</ERROR_DESC>
+				</ERROR>
+			</ERRORS>
+		</header>
+		<body>
+			<ApplicationDataSFG.REFRESH_TIME>03-09-2110 00:54:24</ApplicationDataSFG.REFRESH_TIME>
+			<PRPMCODE/>
+			<LANGCODE>
+				<LANGCODE_REC>
+					<ApplicationDataSFG.LANG_CODE>en</ApplicationDataSFG.LANG_CODE>
+					<ApplicationDataSFG.LANG_COUNTRY_CODE>US</ApplicationDataSFG.LANG_COUNTRY_CODE>
+					<ApplicationDataSFG.LANG_VARIANT_CODE/>
+					<ApplicationDataSFG.CHAR_SET>UTF-8</ApplicationDataSFG.CHAR_SET>
+					<ApplicationDataSFG.LANG_ID_DESC>US English</ApplicationDataSFG.LANG_ID_DESC>
+				</LANGCODE_REC>
+			</LANGCODE>
+			<COMMONCODE/>
+		</body>
+		<footer>
+			<CODEDESCRIPTION/>
+		</footer>
+	</response>
+</XService>

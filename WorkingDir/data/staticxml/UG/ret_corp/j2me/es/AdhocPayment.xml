@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Adhoc Beneficiary Payment</pageName>
+        <Header>Adhoc Beneficiary Payment</Header>
+	<Record>	
+		<Question>What is Adhoc Beneficiary Payment_es</Question>
+		<Answer>Adhoc Beneficiary Payment_es</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

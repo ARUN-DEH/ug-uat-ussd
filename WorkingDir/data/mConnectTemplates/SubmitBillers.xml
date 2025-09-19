@@ -1,0 +1,86 @@
+<REGISTERBILLERRQ>
+
+<BILLER_NAME1>
+ <Type>Combo</Type>
+    <ComboList>
+        <Style>Combo</Style>
+        <List>     
+<DEMO>		
+             <Type>Display</Type> 
+             <Content>Biller Name:</Content>                
+             <Style>Bodytext</Style>            
+      </DEMO>	
+	  <DEMO>	
+             <Type>Display</Type>
+             <Content>%BNF_NAME%</Content> 
+             <Style>Bodytext</Style>
+     </DEMO>	
+        </List>
+    </ComboList>
+</BILLER_NAME1>
+
+<BILLER_NICK_NAME>
+	<Type>Text</Type> 
+	  <Title>NickName :</Title> 
+	  <Value>  </Value > 
+	  <Size>25</Size> 
+	  <TSize>10</TSize>
+	  <Rqd>True</Rqd>
+</BILLER_NICK_NAME>
+
+<CONSUMER_CODE>
+	   <Type>Text</Type> 
+	  <Title>Consumer Code:</Title> 
+	  <Value>  </Value > 
+	  <Size>25</Size> 
+	  <TSize>10</TSize>
+	  <Rqd>True</Rqd>
+</CONSUMER_CODE>
+
+<USER_ID>
+	    <Type>Text</Type> 
+	  <Title>User ID :</Title> 
+	  <Value>  </Value > 
+	  <Size>25</Size> 
+	  <TSize>10</TSize>
+	  <Rqd>True</Rqd>
+</USER_ID>
+
+<TRANSACTION_PASSWORD>
+ <Type>Password</Type> 
+  <Title>Password</Title> 
+  <Size>8</Size> 
+ <TSize>10</TSize> 
+ <Rqd>True</Rqd> 
+</TRANSACTION_PASSWORD>
+ 
+
+		
+<SessKey>%SESSKEY%</SessKey>
+	<Combo1>
+		<Type>Combo</Type> 
+		<ComboList>
+			<List>
+				<BillerDetailsSubmitRq>
+					<Type>Button</Type> 
+					<DisplayType>Submit</DisplayType> 
+					<BtnValue>Submit</BtnValue> 
+				</BillerDetailsSubmitRq>
+			</List>
+			<List>
+				<Space>
+					<Type>Space</Type> 
+					<Value>&#160;&#160;&#160;&#160;&#160;&#160;</Value> 
+				</Space>
+			</List>
+			<List>
+				<BillerDetailsCancelRq>
+					<Type>Button</Type> 
+					<DisplayType>Submit</DisplayType> 
+					<BtnValue>Back</BtnValue> 
+					<ValidationEnabled>False</ValidationEnabled> 
+				</BillerDetailsCancelRq>			
+			</List>
+		</ComboList>
+	</Combo1>
+</REGISTERBILLERRQ>

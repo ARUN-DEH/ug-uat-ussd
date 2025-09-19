@@ -1,0 +1,39 @@
+
+<StaticLocalePage>
+
+<Tag>
+		<Type>Display</Type>
+		<Content>This is to check the functionality of mConnect to pick locale specific static XML. 
+		You should see the Content below as per the locale selected</Content>	
+	</Tag>
+ 
+	
+	 <Language3>
+			<Type>Display</Type>
+			<Content>عَرَبيْ 		-Language is Arabic</Content>  
+	        <Style>Bodytext</Style>
+	</Language3>
+	
+
+
+</StaticLocalePage>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

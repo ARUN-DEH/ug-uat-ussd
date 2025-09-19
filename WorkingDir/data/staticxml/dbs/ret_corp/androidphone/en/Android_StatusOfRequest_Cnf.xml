@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Status Of Requests</pageName>
+        <Header>Status Of Requests</Header>
+	<Record>	
+		<Question>What is Status Of Requests</Question>
+		<Answer>Status Of Requests</Answer>		
+	</Record>
+        <Footer>this is help page list the billers</Footer>
+</Help>

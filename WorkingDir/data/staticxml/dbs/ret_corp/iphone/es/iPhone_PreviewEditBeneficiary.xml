@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>DashboardPagea</pageName>
+        <Header>Edit Beneficiary</Header>
+	<Record>	
+		<Question>What is iPhone_PreviewEditBeneficiary_es</Question>
+		<Answer>iPhone_PreviewEditBeneficiary._es</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

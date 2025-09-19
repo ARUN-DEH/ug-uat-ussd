@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>ForgotTxnPwd</pageName>
+        	<Header>Forgot Transaction Password</Header>
+	<Record>
+		<Question>Test</Question>
+		<Answer>TestAnswer</Answer>		
+	</Record>
+        <Footer></Footer>
+</Help>

@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>TxnRejectPage</pageName>
+        <Header>TxnReject</Header>
+	<Record>	
+		<Question>What is TxnReject</Question>
+		<Answer>TxnReject</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

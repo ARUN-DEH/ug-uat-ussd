@@ -1,0 +1,125 @@
+<LoadRs>
+
+<ProcessingDate>
+		<Type>Text</Type>
+		<Title>Processing Date :</Title>
+		<Value>%PROCESSDATE%</Value>
+		<Size>25</Size>
+		<Rqd>True</Rqd>
+	</ProcessingDate>
+	<New_Header>
+            <Type>Display</Type>          
+            <Content>%ACT_USER_DATE_FORMAT%</Content> 
+            <Style>BodyText</Style>
+      </New_Header>
+	<Line1>
+		<Type>LineBreak</Type>
+	</Line1>
+	<MinAmount>
+		<Type>Text</Type>
+		<Title>Minimum Opening Amount :</Title>
+		<Size>25</Size>
+		<Rqd>True</Rqd>
+	</MinAmount>
+	<Line1>
+		<Type>LineBreak</Type>
+	</Line1>
+	<SelectCurrency>
+		<Type>Options</Type>
+		<Rqd>True</Rqd>
+		<Title>Select Currency :</Title>
+		<Options>
+			<Option>
+				<Content>Select</Content>
+				<Value>-1</Value>
+			</Option>
+			%CURRENCYLIST%
+		</Options>
+	</SelectCurrency>
+	<Line1>
+		<Type>LineBreak</Type>
+	</Line1>
+	<SelectAcid>
+		<Type>Options</Type>
+		<Rqd>True</Rqd>
+		<Title>Account Id :</Title>
+		<Options>
+			<Option>
+				<Content>Select</Content>
+				<Value>-1</Value>
+			</Option>
+			<ACCOUNTLIST>
+				<Option>
+					<Content>%ACCOUNTID%</Content>
+					<Value>%ACCOUNTID%</Value>
+				</Option>
+			</ACCOUNTLIST>
+		</Options>
+	</SelectAcid>
+	<Line1>
+		<Type>LineBreak</Type>
+	</Line1>
+	<DrChargeAcid>
+		<Type>Options</Type>
+		<Title>Debit Charge Account :</Title>
+		<Options>
+			<Option>
+				<Content>Select</Content>
+				<Value>-1</Value>
+			</Option>
+			<ACCOUNTNEWLIST>
+				<Option>
+					<Content>%ACCOUNTNEWID%</Content>
+					<Value>%ACCOUNTNEWID%</Value>
+				</Option>
+			</ACCOUNTNEWLIST>
+		</Options>
+	</DrChargeAcid>
+	<Line1>
+		<Type>LineBreak</Type>
+	</Line1>
+	<Remarks>
+		<Type>Text</Type>
+		<Title>Remarks :</Title>
+		<Size>25</Size>
+		<Rqd>False</Rqd>
+	</Remarks>
+	<SessKey>%SESSKEY%</SessKey>
+	<REQUESTID>
+		<Type>HiddenDisplay</Type>
+		<Content>ACO</Content>
+	</REQUESTID>
+	<Line1>
+		<Type>LineBreak</Type>
+	</Line1>
+	<Combo1>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<SubmitOfflineRq>
+					<Type>Button</Type>
+					<DisplayType>Submit</DisplayType>
+					<BtnValue>Submit Offline</BtnValue>
+					<Style>SelectButton</Style>
+				</SubmitOfflineRq>
+			</List>
+			<List>
+				<Space>
+					<Type>Space</Type>
+					<Value>
+						&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;
+					</Value>
+				</Space>
+			</List>
+			<List>
+				<CancelRq>
+					<Type>Button</Type>
+					<DisplayType>Submit</DisplayType>
+					<BtnValue>Back</BtnValue>
+					<ValidationEnabled>False</ValidationEnabled>
+					<Style>CancelButton</Style>
+				</CancelRq>
+			</List>
+		</ComboList>
+	</Combo1>
+</LoadRs>

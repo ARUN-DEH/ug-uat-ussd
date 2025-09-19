@@ -1,0 +1,174 @@
+  <BillsMenuRq>
+<Header>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<WelcomeNote>
+					<Type>Display</Type>
+					<Content>%CURRENT_PROFILE_LABEL%</Content>
+					<Style>userNameStyle</Style>
+				</WelcomeNote>
+			</List>
+
+			<List>
+				<Space1>
+					<Type>Space</Type>
+					<Value>&amp;#32;</Value>
+				</Space1>
+			</List>
+
+			<List>
+				<CurrentProfileDisp>%USER_ALIAS_NAME%</CurrentProfileDisp>
+			</List>
+		</ComboList>
+	</Header>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<Value>%BACK%</Value>
+					<BtnValue>%BACK%</BtnValue>
+					<Style>%btnBack%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__BACK__>
+			</List>
+			
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Bills</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+			
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<Value>%LOGOUT%</Value>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnLogOut%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</LogOut>
+			</List>
+			
+			<List>
+				
+			   <Help>
+      <Type>Button</Type>
+      <Value>%HELP%</Value>
+      <BtnValue>%HELP%</BtnValue>
+      <Style>%btnhelp%</Style>
+      <ScaleFactor>.2</ScaleFactor>
+      <ValidationEnabled>False</ValidationEnabled>
+      <DisplayType>Submit</DisplayType>
+    </Help>
+</List>
+			
+			<List>
+				<__HOME__>
+					<Type>Button</Type>
+					<Value>%HOME%</Value>
+					<BtnValue>%HOME%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnHome%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__HOME__>
+			</List>
+			
+		</ComboList>
+	</Combo1>
+	
+	<L1>
+		<Type>LineBreak</Type>
+	</L1>
+	<MENU_ID id='RINPMT,CINPMT'>
+	<AdhocBillPayment>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Adhoc Bill Payment</Content>
+		<URL>AdhocBillerRq&amp;menuId=ADBPAY</URL>
+		<Style>MainMenuStyle</Style>
+		</AdhocBillPayment>
+	</MENU_ID>
+	
+	<MENU_ID id='RINPMT,CINPMT'>
+	<PaymentRq>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Payment</Content>
+		<Style>MainMenuStyle</Style>
+		<URL>PaymentRq&amp;menuId=BILPAY</URL>
+	</PaymentRq>
+	</MENU_ID>
+	
+	<MENU_ID id='RINPMT,CINPMT'>
+	<BillPaymentRq>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Schedule Payment</Content>
+		<Style>MainMenuStyle</Style>
+		<URL>BillPaymentRq&amp;menuId=SBLPAY</URL>
+	</BillPaymentRq>
+	</MENU_ID>
+
+	<MENU_ID id='RMANB,CMANB'>
+	<BillPresentmentRq>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Pending Bills</Content>
+		<Style>MainMenuStyle</Style>
+		<URL>BillPresentmentRq&amp;menuId=PRTBPY</URL>
+	</BillPresentmentRq>
+	</MENU_ID>
+
+	<MENU_ID id='RMANB,CMANB'>
+	<BillViewRejectedRq>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Rejected</Content>
+		<Style>MainMenuStyle</Style>
+		<URL>BillViewRejectedRq&amp;menuId=REJBPY</URL>
+	</BillViewRejectedRq>
+	</MENU_ID>
+	
+	<MENU_ID id='RMANB,CMANB'>
+	<RegisterBillerRq>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Add Biller</Content>
+		<Style>MainMenuStyle</Style>
+		<URL>BillsSupportLinkRq&amp;menuId=ADDBIL</URL>
+	</RegisterBillerRq>
+	</MENU_ID>
+	
+	<MENU_ID id='RMANB,CMANB'>
+	<ManageBillerRqURL>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Manage Biller</Content>
+		<Style>MainMenuStyle</Style>
+		<URL>ManageBillerRqURL&amp;menuId=MODBIL</URL>
+	</ManageBillerRqURL>
+	</MENU_ID>
+	<MENU_ID id='IMPSPM'>
+	<IMPSMerchantPaymentURL>
+		<Type>HyperlinkDisplay</Type>
+		<Content>IMPS Merchant Payment</Content>
+		<Style>MainMenuStyle</Style>
+		<URL>IMPSMerchantPaymentEnterDetails&amp;menuId=IMPSPM</URL>
+	</IMPSMerchantPaymentURL>
+	</MENU_ID>
+
+	<SessKey>%SESSKEY%</SessKey>
+
+    <helpPage>
+      <Type>HiddenDisplay</Type>
+      <Content>BillsList</Content>
+     </helpPage>
+</BillsMenuRq>
+

@@ -1,0 +1,129 @@
+<Ota_SSOSignOnRetRq>
+	<Header>Welcome to Finacle Mobile Banking</Header>
+	<message>
+		<Type>Display</Type>
+		<Content>Welcome to Finacle Mobile Banking</Content>
+		<Style>WFMB</Style>
+		<Rqd>True</Rqd>
+	</message>
+	<LineBreak>
+      <Type>LineBreak</Type>
+    </LineBreak>
+	<CorpId>
+		<Type>Text</Type>
+		<Title>User Id</Title>
+		<Value></Value>
+		<Size>25</Size>
+		<Rqd>True</Rqd>
+		<Style>TextInputBox</Style>
+	</CorpId>
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<PassWord>
+		<Type>Password</Type>
+		<Title>Login Password</Title>
+		<Value></Value>
+		<Size>25</Size>
+		<Rqd>True</Rqd>
+		<Style>TextInputBox</Style>		
+	</PassWord>
+<!--
+	<Language>
+		<Type>Options</Type>
+		<Title>Language:</Title>
+		<Options>
+			<Option>
+				<Content>US English</Content>
+				<Value>001</Value>
+			</Option>
+			<Option>
+				<Content>Hindi</Content>
+				<Value>002</Value>
+			</Option>
+			<Option>
+				<Content>Russian</Content>
+				<Value>003</Value>
+			</Option>
+		</Options>
+	</Language>
+          -->
+	<!-- Changed for MB10.1 login requirement ** Start -->
+	<!-- <CorporateSignonMPin>
+	   		  <Type>Password</Type> 
+	   		  <Title>mPIN</Title> 
+	   		  <Value></Value>
+	   		  <Size>6</Size> 
+	   		  <Rqd>False</Rqd> 
+	   		  <Style>TextInputBox</Style> 
+	   		  
+	</CorporateSignonMPin>
+	      
+	      <CorporateSignonPasscode>
+	   		  <Type>Password</Type> 
+	   		  <Title>PassCode</Title> 
+	   		  <Value></Value>
+	   		  <Size>12</Size> 
+	   		  <Rqd>False</Rqd> 
+	   		  <Style>TextInputBox</Style> 
+	   		  
+	      </CorporateSignonPasscode>
+	   	  
+	   	<LoginMode>
+	   		<Type>RadioButton</Type>
+	   		<DisplayStyle>OBO</DisplayStyle>
+	   		<Title>Choose Login Mode </Title>
+	   		<Options>
+	   		<Option>
+	   		<Content>Login using MobiToken</Content>
+	   		<Value>M</Value>
+	   		</Option>
+	   		<Option>
+	   		<Content>Login using Password</Content>
+	   		<Value>N</Value>
+	   		</Option>
+	   		</Options>
+	</LoginMode> -->
+	<!-- Changed for MB10.1 login requirement ** End-->
+	<LineBreak>
+	<Type>LineBreak</Type>
+	</LineBreak>
+	<Type>Combo</Type> 
+	<ComboList>
+	<List>
+	<__AUTHENTICATE__>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Login</BtnValue>
+		<Style>CancelButton</Style>		
+	</__AUTHENTICATE__>
+	</List>
+	<List>
+	 <Space>
+	  <Type>Space</Type>
+	    <Value>&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;</Value>
+	 </Space>
+	</List>
+	<List>
+	<SignOnRetCancelRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Cancel</BtnValue>
+		<ValidationEnabled>False</ValidationEnabled>
+		<Style>CancelButton</Style>		
+	</SignOnRetCancelRq>
+	</List>
+	</ComboList>
+	<USER_TYPE>
+		<Type>HiddenDisplay</Type>
+		<Content>1</Content>
+	</USER_TYPE>
+	<MBLocale>
+       <Type>HiddenDisplay</Type>
+       <Content>en</Content>
+    </MBLocale>
+	<SSOLOGIN>
+		<Type>HiddenDisplay</Type>
+		<Content>SSOLOGIN</Content>
+	</SSOLOGIN>
+</Ota_SSOSignOnRetRq>

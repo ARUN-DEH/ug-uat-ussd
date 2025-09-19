@@ -1,0 +1,24 @@
+a:link {
+	text-decoration: underline;
+	color: black;
+	font-weight: bold;
+}
+
+a:visited {
+	text-decoration: underline;
+	color: black;
+	font-weight: bold;
+}
+
+a:active {
+	text-decoration: underline;
+	color: black;
+	font-weight: bold;
+}
+
+a:hover {
+	text-decoration: underline;
+	color: #860000;
+	font-weight: bold;
+	background-color: #ffd9b3
+}

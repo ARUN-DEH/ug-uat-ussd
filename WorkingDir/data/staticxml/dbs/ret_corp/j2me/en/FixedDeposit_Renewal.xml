@@ -1,0 +1,10 @@
+<Help>
+    	<pageName>FixedDeposit_Renewal</pageName>
+        <Header>Renew Fixed Deposit</Header>
+	<Record>	
+		<Question>What is FD renewal</Question>
+		<Answer>You can extend the FD period</Answer>		
+	</Record>
+	
+        <Footer>this is help page</Footer>
+</Help>

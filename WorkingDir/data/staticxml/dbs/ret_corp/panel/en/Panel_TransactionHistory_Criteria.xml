@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_TransactionHistory_CriteriaPage</pageName>
+        <Header>Panel_TransactionHistory_Criteria</Header>
+	<Record>	
+		<Question>What is Panel_TransactionHistory_Criteria</Question>
+		<Answer>Panel_TransactionHistory_Criteria</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

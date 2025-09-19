@@ -1,0 +1,197 @@
+<FullStmtInqRq>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<BtnValue>%BACK%</BtnValue>
+					<Style>%btnBack%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__BACK__>
+			</List>
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Transaction History</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnLogOut%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</LogOut>
+			</List>
+			<List>
+				%iconBtn% </List>
+		</ComboList>
+	</Combo1>
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+	<TRANS>
+		<TransactionHeader>
+
+			<s1>
+				<Type>Combo</Type>
+				<ComboList>
+					<List>
+						<Header>
+							<Type>Display</Type>
+							<Content>Amount.</Content>
+							<Style>BodytextCol1</Style>
+						</Header>
+					</List>
+					<List>
+						<H>
+							<Type>Display</Type>
+							<Content>%AMOUNT%</Content>
+							<Style>BodytextCol2</Style>
+						</H>
+					</List>
+				</ComboList>
+			</s1>
+
+			<s2>
+				<Type>Combo</Type>
+				<ComboList>
+					<List>
+						<Header>
+							<Type>Display</Type>
+							<Content>Amount Type.</Content>
+							<Style>BodytextCol1</Style>
+						</Header>
+					</List>
+					<List>
+						<H>
+							<Type>Display</Type>
+							<Content>%TYPE%</Content>
+							<Style>BodytextCol2</Style>
+						</H>
+					</List>
+				</ComboList>
+			</s2>
+
+			<s3>
+				<Type>Combo</Type>
+				<ComboList>
+					<List>
+						<Header>
+							<Type>Display</Type>
+							<Content>Txn. Date.</Content>
+							<Style>BodytextCol1</Style>
+						</Header>
+					</List>
+					<List>
+						<H>
+							<Type>Display</Type>
+							<Content>%TXNDATE%</Content>
+							<Style>BodytextCol2</Style>
+						</H>
+					</List>
+				</ComboList>
+			</s3>
+
+			<s3>
+				<Type>Combo</Type>
+				<ComboList>
+					<List>
+						<Header>
+							<Type>Display</Type>
+							<Content>Txn. Remarks.</Content>
+							<Style>BodytextCol1</Style>
+						</Header>
+					</List>
+					<List>
+						<H>
+							<Type>Display</Type>
+							<Content>%TxnRemark%</Content>
+							<Style>BodytextCol2</Style>
+						</H>
+					</List>
+				</ComboList>
+			</s3>
+			<LineBreak1>
+				<Type>Line</Type>
+				<Style>clsLine</Style>
+			</LineBreak1>
+		</TransactionHeader>
+	</TRANS>
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+	<SampleDivStart>
+		<Type>DIVStart</Type>
+		<Value>successLinkBar</Value>
+	</SampleDivStart>
+	<message>
+		<Type>Display</Type>
+		<Content>You may like to browse other related services</Content>
+	</message>
+	<SampleDivEnd>
+		<Type>DIVEnd</Type>
+	</SampleDivEnd>
+	<AccountMenuList>
+		<Type>HyperlinkDisplay</Type>
+		<Content>%Balance Inquiry%</Content>
+		<URL>BalanceInqRq</URL>
+		<Style>TabStyle</Style>
+	</AccountMenuList>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<AccountMenuList>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Mini Statement</Content>
+		<URL>%MiniStatementRq%</URL>
+		<Style>TabStyle</Style>
+	</AccountMenuList>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<AccountMenuList>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Cheque Book Inquiry</Content>
+		<URL>%ChequeInqRq%</URL>
+		<Style>TabStyle</Style>
+	</AccountMenuList>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<AccountMenuList>
+		<Type>HyperlinkDisplay</Type>
+		<Content>%View Credit Card Details%</Content>
+		<URL>CCSummaryUrlRq</URL>
+		<Style>TabStyle</Style>
+	</AccountMenuList>
+
+
+	<SessKey>%SESSKEY%</SessKey>
+
+</FullStmtInqRq>

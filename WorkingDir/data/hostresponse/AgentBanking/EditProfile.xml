@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Response>
+<text>View User</text>
+<errCode />
+<scenarioCode>01</scenarioCode>
+<sessionDestroyFlag>true</sessionDestroyFlag>
+<serviceResponse>
+<VIEWUSER>
+<parentId>24158</parentId>
+<firstName>George</firstName>
+<lastName>Mathew</lastName>
+<mobile>9966558877</mobile>
+<identityType>SSN</identityType>
+<identityNo>112-333-
+2332</identityNo>
+<email>abc@za.com</email>
+<role>Cashier</role>
+<currency>ZAR</currency>
+<minTxnAmt>100</minTxnAmt>
+<maxTxnAmt>1000</maxTxnAmt>
+<!-- Transaction wise periodic limits collection -->
+<transLimits>
+<CRLimit>1000</CRLimit>
+<DRLimit>1000</DRLimit>
+<tranType>Cash Deposit</tranType>
+<frequency>Daily</frequency>
+</transLimits>
+<transLimits>
+<CRLimit>1000</CRLimit>
+<DRLimit>1000</DRLimit>
+<tranType>Cash Withdrawal</tranType>
+<frequency>Daily</frequency>
+</transLimits>
+<!-- Allowed transactions collection -->
+<allocatedTxns>
+<optionId>CD</optionId>
+<description>Cash Deposit</description>
+</allocatedTxns>
+<allocatedTxns>
+<optionId>CW</optionId>
+<description>Cash Withdrawal</description>
+</allocatedTxns>
+</VIEWUSER>
+</serviceResponse>
+</Response>

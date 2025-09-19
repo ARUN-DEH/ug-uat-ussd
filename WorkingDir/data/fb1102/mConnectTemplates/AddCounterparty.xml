@@ -1,0 +1,469 @@
+<AddCounterparty>
+<Header>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<WelcomeNote>
+					<Type>Display</Type>
+					<Content>%CURRENT_PROFILE_LABEL%</Content>
+					<Style>userNameStyle</Style>
+				</WelcomeNote>
+			</List>
+
+			<List>
+				<Space1>
+					<Type>Space</Type>
+					<Value>&amp;#32;</Value>
+				</Space1>
+			</List>
+
+			<List>
+				<CurrentProfileDisp>%USER_ALIAS_NAME%</CurrentProfileDisp>
+			</List>
+		</ComboList>
+	</Header>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<Value>%BACK%</Value>
+					<BtnValue>%BACK%</BtnValue>
+					<Style>%btnBack%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__BACK__>
+			</List>
+
+
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Add Counterparty</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<Value>%LOGOUT%</Value>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<Style>%btnLogOut%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<ValidationEnabled>False</ValidationEnabled>
+					<DisplayType>Submit</DisplayType>
+				</LogOut>
+			</List>
+<List>
+				
+			   <Help>
+      <Type>Button</Type>
+      <Value>%HELP%</Value>
+      <BtnValue>%HELP%</BtnValue>
+      <Style>%btnhelp%</Style>
+      <ScaleFactor>.2</ScaleFactor>
+      <ValidationEnabled>False</ValidationEnabled>
+      <DisplayType>Submit</DisplayType>
+    </Help>
+</List>
+			<List>
+				<__HOME__>
+					<Type>Button</Type>
+					<Value>%HOME%</Value>
+					<BtnValue>%HOME%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnHome%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__HOME__>
+			</List>
+<List>%FAVORITES%</List>
+		</ComboList>
+	</Combo1>
+	%SUBHEADER%
+	<Combo2>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<Tab>
+					<Type>Button</Type>
+					<DisplayType>Submit</DisplayType>
+					<Style>%style1%</Style>
+					<Value>Home Bank</Value>
+					<BtnValue>Home Bank</BtnValue>
+					<ValidationEnabled>False</ValidationEnabled>
+				</Tab>
+			</List>
+
+			<List>
+				<Tab>
+					<Type>Button</Type>
+					<DisplayType>Submit</DisplayType>
+					<Style>%style2%</Style>
+					<Value>Other Bank</Value>
+					<BtnValue>Other Bank</BtnValue>
+					<ValidationEnabled>False</ValidationEnabled>
+				</Tab>
+			</List>
+			<!--<List>
+				<AddIMPS>
+					<Type>Button</Type>
+					<DisplayType>Submit</DisplayType>
+					<Style>RequestTabs</Style>
+					<Value>IMPS</Value>
+					<BtnValue>IMPS</BtnValue>
+					<ValidationEnabled>False</ValidationEnabled>
+				</AddIMPS>
+			</List>-->
+			%IMPS%
+		</ComboList>
+	</Combo2>
+	<BNF_NAME>
+		<Type>Text</Type>
+		<Title>Name</Title>
+		<Size>25</Size>
+		<Value/>
+		<Rqd>True</Rqd>
+		<Style>BodyText</Style>
+	</BNF_NAME>
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+	<BNF_NICK_NAME>
+		<Type>Text</Type>
+		<Title>Nick Name</Title>
+		<Size>25</Size>
+		<Value/>
+		<Rqd>True</Rqd>
+		<Style>BodyText</Style>
+	</BNF_NICK_NAME>
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+	<BNF_ENTITY_TYPE>
+		<Type>Options</Type>
+		<Style>BodyText</Style>
+		<Title>Entity Type</Title>
+		<Rqd>True</Rqd>
+		<Options>
+			<Option>
+				<Content>Select</Content>
+				<Value>-1</Value>
+			</Option>
+			%ENTITY_TYPE%
+		</Options>
+	</BNF_ENTITY_TYPE>
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+	%BNF_ACCESS_TYPE%
+	<BNF_ACCT_NUMBER>
+		<Type>Text</Type>
+		<Title>A/c. No.</Title>
+		<Size>25</Size>
+		<Value/>
+		<Rqd>True</Rqd>
+		<Style>BodyText</Style>
+	</BNF_ACCT_NUMBER>
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+	%ADDITIONAL_FIELDS%
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+	<BenifDetails>
+       	<Type>Display</Type>
+        <Content>Beneficiary Details:</Content> 
+        <Style>Bodytext</Style>
+    </BenifDetails>
+           
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+	
+	<BenfDetails>
+	<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<NOTIFICATION_CHANNEL>
+					<Type>Display</Type>
+					<Content>Channel</Content>
+					<Style>BodyText</Style>
+				</NOTIFICATION_CHANNEL>
+			</List>
+			<List>
+			<Space1>
+			<Type>Space</Type>
+			<Value>&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;</Value>
+			</Space1>
+			</List>
+			<List>
+				<NOTIFICATION_ADDRESS>
+					<Type>Display</Type>
+					<Content>Address</Content>
+					<Style>BodyText</Style>
+				</NOTIFICATION_ADDRESS>
+			</List>
+		</ComboList>
+	</BenfDetails>
+	
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+	
+	<BenfDetails1>
+	<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<NOTIFICATION_CHANNEL1>
+					<Type>Options</Type>
+					<Options>
+						<Option>
+							<Content>Select</Content>
+							<Value>Select</Value>
+						</Option>
+						%NOTIFICATION_CHANNEL%
+					</Options>
+					<Style>BodytextCol1</Style>
+				</NOTIFICATION_CHANNEL1>
+			</List>
+			<List>
+			<Space1>
+			<Type>Space</Type>
+			<Value>&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;</Value>
+			</Space1>
+			</List>
+			
+			<List>
+				<NOTIFICATION_ADDRESS1>
+					<Type>Text</Type>
+					<Size>30</Size>
+					<Value/>
+					<Rqd>False</Rqd>
+					<Style>BodytextCol2</Style>
+				</NOTIFICATION_ADDRESS1>
+			</List>
+		</ComboList>
+	</BenfDetails1>
+	
+	
+	<BenfDetails2>
+	<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<NOTIFICATION_CHANNEL2>
+					<Type>Options</Type>
+					<Options>
+						<Option>
+							<Content>Select</Content>
+							<Value>Select</Value>
+						</Option>
+						%NOTIFICATION_CHANNEL%
+					</Options>
+					<Style>BodytextCol1</Style>
+				</NOTIFICATION_CHANNEL2>
+			</List>
+			<List>
+			<Space1>
+			<Type>Space</Type>
+			<Value>&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;</Value>
+			</Space1>
+			</List>
+			
+			<List>
+				<NOTIFICATION_ADDRESS2>
+					<Type>Text</Type>
+					<Size>30</Size>
+					<Value/>
+					<Rqd>False</Rqd>
+					<Style>BodytextCol2</Style>
+				</NOTIFICATION_ADDRESS2>
+			</List>
+		</ComboList>
+	</BenfDetails2>
+			
+	
+	<BenfDetails3>
+	<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<NOTIFICATION_CHANNEL3>
+					<Type>Options</Type>
+					<Options>
+						<Option>
+							<Content>Select</Content>
+							<Value>Select</Value>
+						</Option>
+						%NOTIFICATION_CHANNEL%
+					</Options>
+					<Style>BodytextCol1</Style>
+				</NOTIFICATION_CHANNEL3>
+			</List>
+			<List>
+			<Space1>
+			<Type>Space</Type>
+			<Value>&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;</Value>
+			</Space1>
+			</List>
+			
+			<List>
+				<NOTIFICATION_ADDRESS3>
+					<Type>Text</Type>
+					<Size>30</Size>
+					<Value/>
+					<Rqd>False</Rqd>
+					<Style>BodytextCol2</Style>
+				</NOTIFICATION_ADDRESS3>
+			</List>
+		</ComboList>
+	</BenfDetails3>
+	
+	<BenfDetails4>
+	<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<NOTIFICATION_CHANNEL4>
+					<Type>Options</Type>
+					<Options>
+						<Option>
+							<Content>Select</Content>
+							<Value>Select</Value>
+						</Option>
+						%NOTIFICATION_CHANNEL%
+					</Options>
+					<Style>BodytextCol1</Style>
+				</NOTIFICATION_CHANNEL4>
+			</List>
+			<List>
+			<Space1>
+			<Type>Space</Type>
+			<Value>&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;</Value>
+			</Space1>
+			</List>
+			
+			<List>
+				<NOTIFICATION_ADDRESS4>
+					<Type>Text</Type>
+					<Size>30</Size>
+					<Value/>
+					<Rqd>False</Rqd>
+					<Style>BodytextCol2</Style>
+				</NOTIFICATION_ADDRESS4>
+			</List>
+		</ComboList>
+	</BenfDetails4>
+	
+	<BenfDetails5>
+	<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<NOTIFICATION_CHANNEL5>
+					<Type>Options</Type>
+					<Options>
+						<Option>
+							<Content>Select</Content>
+							<Value>Select</Value>
+						</Option>
+						%NOTIFICATION_CHANNEL%
+					</Options>
+					<Style>BodytextCol1</Style>
+				</NOTIFICATION_CHANNEL5>
+			</List>
+			<List>
+			<Space1>
+			<Type>Space</Type>
+			<Value>&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;</Value>
+			</Space1>
+			</List>
+			
+			<List>
+				<NOTIFICATION_ADDRESS5>
+					<Type>Text</Type>
+					<Size>30</Size>
+					<Value/>
+					<Rqd>False</Rqd>
+					<Style>BodytextCol2</Style>
+				</NOTIFICATION_ADDRESS5>
+			</List>
+		</ComboList>
+	</BenfDetails5>
+	
+	<BenfDetails6>
+	<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<NOTIFICATION_CHANNEL6>
+					<Type>Options</Type>
+					<Options>
+						<Option>
+							<Content>Select</Content>
+							<Value>Select</Value>
+						</Option>
+						%NOTIFICATION_CHANNEL%
+					</Options>
+					<Style>BodytextCol1</Style>
+				</NOTIFICATION_CHANNEL6>
+			</List>
+			<List>
+			<Space1>
+			<Type>Space</Type>
+			<Value>&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;</Value>
+			</Space1>
+			</List>
+			
+			<List>
+				<NOTIFICATION_ADDRESS6>
+					<Type>Text</Type>
+					<Size>30</Size>
+					<Value/>
+					<Rqd>False</Rqd>
+					<Style>BodytextCol2</Style>
+				</NOTIFICATION_ADDRESS6>
+			</List>
+		</ComboList>
+	</BenfDetails6>
+		
+	
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+	<AddHomeBnfConfrm>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<Value>Proceed</Value>
+		<BtnValue>Proceed</BtnValue>
+		<Style>selectButton</Style>
+	</AddHomeBnfConfrm>
+
+	<Tab_Value>
+		<Type>HiddenDisplay</Type>
+		<Content>%CounterpartyType%</Content>
+	</Tab_Value>
+
+	<HiddenHead>
+		<Type>HiddenDisplay</Type>
+		<Content>Add Counterparty</Content>
+	</HiddenHead>
+
+
+	<SessKey>%SESSKEY%</SessKey>
+
+
+
+    <helpPage>
+      <Type>HiddenDisplay</Type>
+      <Content>AddCounterparty</Content>
+     </helpPage>
+</AddCounterparty>

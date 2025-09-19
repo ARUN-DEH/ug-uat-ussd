@@ -1,0 +1,61 @@
+<?xml version="1.0"?>
+<BatchConfig>
+	<!--Params which are available globally to all batches   -->
+	<Params id = "FrameworkParams">
+		<Param name = "DATA_DIVIDER"	value = "com.infosys.feba.framework.batch.impl.BatchDataDivider" />
+		<Param name = "BATCH_REGISTRY"	value = "com.infosys.ebanking.batch.EBBatchRegistry" />
+		<Param name = "EB_BATCH_CONTEXT"	value = "com.infosys.ebanking.batch.context.EBBatchContext" />
+		<Param name = "CONTEXT_ADAPTOR_FACTORY"	value = "com.infosys.ebanking.batch.context.EBBatchContextAdaptor" />
+		<Param name = "BATCH_AUTHENTICATION_IMPL"	value = "com.infosys.ebanking.batch.BatchOperatorAuthentication" />
+	</Params>
+	<Params id = "GlobalParams">
+		<Param name = "GENERIC_REPORT_FORMAT"		value = "PDF" />		
+		<Param name = "GENERIC_REPORT_OUTPUT_PATH"	value = "D:/FEBA/FebaWS/WorkingDirectory/reports/batches/" />
+		<Param name = "BANK_ID"				value = "DBS" />
+		<Param name = "PRINCIPAL_LANG_ID"	value = "001" />
+		<Param name = "APPLICATION_ID"		value = "BWY" />
+		<Param name = "ACCESS_CHANNEL_ID"	value = "I" />
+		<Param name = "DEPLOYMENT_TYPE"		value = "SINGLE" />
+		<Param name = "NUM_THREAD"			value = "3" />
+		<Param name = "QUEUE_SIZE"			value = "30" />
+	</Params>
+	<Params id = "BWIDRPT">
+		<Param name = "REPORT_FORMAT"		value = "PDF" />
+		<Param name = "REPORT_OUTPUT_PATH" 	value = "D:/FEBA/FebaWS/WorkingDirectory/reports/batches/" />
+		<Param name = "NO_OF_RECORDS_PER_CHUNK" 	value = "4" />
+	</Params>
+	<Params id = "STATE_CODE_UPLD">
+		<Param name = "INPUT_FILE_NAME"		value = "D:/FEBA/FebaWS/EBankingBatch/input/upload.txt" />
+		<Param name = "REPORT_OUTPUT_PATH" 	value = "D:/FEBA/FebaWS/WorkingDirectory/reports/batches/" />
+		<Param name = "NO_OF_RECORDS_PER_CHUNK" 	value = "4" />
+	</Params>
+	<Params id = "PROCSCHLD">
+		<Param name = "NO_OF_RECORDS_PER_CHUNK" 	value = "4" />
+		<Param name = "DEFAULT_TIME" 	value = "1900-01-01 00:00:00.000000000" />		
+	</Params>	
+	<Params id = "MKPMTS">
+		<Param name = "NO_OF_RECORDS_PER_CHUNK" 	value = "1" />		
+	</Params>	
+
+	<Params id = "BILLSUPLOAD">
+		  <Param name = "INPUT_FILE_NAME"           value = "D:\FEBAWorkspace\EB-Batches\input\BillsUpload.txt" />
+	</Params> 
+    <Params id = "SETTLEMENT">
+            <Param name = "NO_OF_RECORDS_PER_CHUNK"   value = "4" />
+            <Param name = "MAX_RETRY_ATTEMPTS" value = "3" />
+            <Param name = "USD"     value = "BankId=ABNAAE|BranchId=00000|Acid=FDO-39" />
+            <Param name = "INR"     value = "BankId=ABNAAE|BranchId=00000|Acid=FDO-38" />
+    </Params>   
+    <Params id = "TXNREVERSAL">
+            <Param name = "NO_OF_RECORDS_PER_CHUNK"   value = "4" />
+            <Param name = "MAX_RETRY_ATTEMPTS" value = "3" />
+            <Param name = "REPORT_ADDNL_TITLE_REP" value = "REPOST_MODE" />
+            <Param name = "REPORT_ADDNL_TITLE_" value = "REPOST_MODE" />
+            <Param name = "REPORT_ADDNL_TITLE_REV" value = "REVERSAL_MODE" />
+    </Params>
+    
+	<Params id = "PROCESSBILL">
+	    <Param name = "NO_OF_RECORDS_PER_CHUNK"   value = "4" />
+	</Params>    
+</BatchConfig>
+

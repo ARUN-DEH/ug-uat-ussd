@@ -1,0 +1,207 @@
+<TxnRoleDisplay>
+	<Header>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<WelcomeNote>
+					<Type>Display</Type>
+					<Content>%CURRENT_PROFILE_LABEL%</Content>
+					<Style>userNameStyle</Style>
+				</WelcomeNote>
+			</List>
+
+			<List>
+				<Space1>
+					<Type>Space</Type>
+					<Value>&amp;#32;</Value>
+				</Space1>
+			</List>
+
+			<List>
+				<CurrentProfileDisp>%USER_ALIAS_NAME%</CurrentProfileDisp>
+			</List>
+		</ComboList>
+	</Header>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<BtnValue>%BACK%</BtnValue>
+					<Value>%BACK%</Value>
+					<Style>%btnBack%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__BACK__>
+
+			</List>
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Approvals</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<Value>%LOGOUT%</Value>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnLogOut%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</LogOut>
+
+			</List>
+			<List>
+							
+			   <Help>
+      <Type>Button</Type>
+      <Value>%HELP%</Value>
+      <BtnValue>%HELP%</BtnValue>
+      <Style>%btnhelp%</Style>
+      <ScaleFactor>.2</ScaleFactor>
+      <ValidationEnabled>False</ValidationEnabled>
+      <DisplayType>Submit</DisplayType>
+    </Help>
+</List>
+			<List>
+				<__HOME__>
+					<Type>Button</Type>
+					<BtnValue>%HOME%</BtnValue>
+					<Value>%HOME%</Value>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnHome%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__HOME__>
+
+			</List>
+		</ComboList>
+	</Combo1>
+
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+	<Combo2>
+		<Type>Combo</Type>
+		<ComboList>
+			%TABS% </ComboList>
+	</Combo2>
+
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+	<Rule>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<RULE_VALUE>
+					<Type>Display</Type>
+					<Content>Rule</Content>
+					<Style>BodytextCol1</Style>
+				</RULE_VALUE>
+			</List>
+			<List>
+				<RULE_VALUE>
+					<Type>Display</Type>
+					<Content>%RULE%</Content>
+					<Style>BodytextCol2</Style>
+				</RULE_VALUE>
+			</List>
+		</ComboList>
+	</Rule>
+
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+	<Hierarchy>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<Hierarchy_VALUE>
+					<Type>Display</Type>
+					<Content>Follow Hierarchy</Content>
+					<Style>BodytextCol1</Style>
+				</Hierarchy_VALUE>
+			</List>
+			<List>
+				<Hierarchy_VALUE>
+					<Type>Display</Type>
+					<Content>%FOLLOW%</Content>
+					<Style>BodytextCol2</Style>
+				</Hierarchy_VALUE>
+			</List>
+		</ComboList>
+	</Hierarchy>
+	
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+	<AppHistory>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<AppHist>
+					<Type>Display</Type>
+					<Content>Initiator/Approvers</Content>
+					<Style>BodytextCol1</Style>
+				</AppHist>
+			</List>
+			<List>
+				<AppHistValue>
+					<Type>Display</Type>
+					<Content>%APPHISTORY%</Content>
+					<Style>BodytextCol2</Style>
+				</AppHistValue>
+			</List>
+		</ComboList>
+	</AppHistory>
+
+
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+	%ROLELIST%
+
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+	<RemarksText>
+		<Style>BodyText</Style>
+		<Type>Text</Type>
+		<Title>Remarks</Title>
+		<Size>25</Size>
+		<Rqd>%RQD%</Rqd>
+	</RemarksText>
+	<AppRejBtn>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>%BTNVALUE%</BtnValue>
+		<Value>%BTNVALUE%</Value>
+		<Style>selectButton</Style>
+	</AppRejBtn>
+	<HiddenHead>
+		<Type>HiddenDisplay</Type>
+		<Content>Approvals</Content>
+	</HiddenHead>
+
+	<SessKey>%SESSKEY%</SessKey>
+
+    <helpPage>
+      <Type>HiddenDisplay</Type>
+      <Content>TxnRoleDisplay</Content>
+     </helpPage>
+</TxnRoleDisplay>

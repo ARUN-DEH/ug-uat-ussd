@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>AndroidTab_PaymentIFSCPswdPage</pageName>
+        <Header>AndroidTab_PaymentIFSCPswd</Header>
+	<Record>	
+		<Question>What is AndroidTab_PaymentIFSCPswd</Question>
+		<Answer>AndroidTab_PaymentIFSCPswd</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

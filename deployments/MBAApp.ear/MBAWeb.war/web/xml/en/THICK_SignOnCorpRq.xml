@@ -1,0 +1,40 @@
+<SignOnCorpRq>
+  <Header>Welcome to PNB Mobile Banking</Header> 
+ <CorpId>
+  <Type>Text</Type> 
+  <Title>Enter Corporate Id</Title> 
+  <Size>25</Size> 
+  <Value /> 
+  <Rqd>true</Rqd> 
+  </CorpId>
+ <UserId>
+  <Type>Text</Type> 
+  <Title>Enter User Id</Title> 
+  <Size>25</Size> 
+  <Value /> 
+  <Rqd>true</Rqd> 
+  </UserId>
+ <SMSPassWord>
+  <Type>Password</Type> 
+  <Title>Enter SMS Password</Title> 
+  <Size>25</Size> 
+  <Value /> 
+  <Rqd>true</Rqd> 
+  </SMSPassWord>
+ <PIN>
+  <Type>Password</Type> 
+  <Title>Secure Pin</Title> 
+  <Size>4</Size> 
+  <Value /> 
+  <Rqd>true</Rqd> 
+  </PIN>
+ <LoginRq>
+  <Type>Button</Type> 
+  <DisplayType>Submit</DisplayType>
+  <BtnValue>Login</BtnValue> 
+  </LoginRq>
+ <UserType>
+  <Type>HiddenDisplay</Type> 
+  <Content>2</Content> 
+  </UserType>
+ </SignOnCorpRq>

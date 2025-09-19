@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>DashboardPagea</pageName>
+        <Header>Transaction status</Header>
+	<Record>	
+		<Question>What is iPhone_Dep_Balance_Ministatement</Question>
+		<Answer>iPhone_Dep_Balance_Ministatement</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

@@ -1,0 +1,68 @@
+		
+		<DownloadUrlRq>
+		
+		<Header>
+		<Type>Display</Type>
+		<Content>
+		Download Mobile Banking Client Options
+
+		</Content>
+
+		</Header>
+
+		<Header>
+		<Type>Display</Type>
+		<Content>
+		Kindly click on the link below to download the mobile client
+
+		</Content>
+
+		</Header>
+
+		<line7><Type>LineBreak</Type></line7>
+		<ThickGPRSLink>
+
+
+		<Type>
+		HyperlinkDisplay
+
+		</Type>
+
+		<Content>
+		J2ME Thick Client(GPRS)
+
+		</Content>
+
+
+		<URL>
+		ThickGPRSUrlRq
+
+		</URL>
+		</ThickGPRSLink>
+
+		<line7><Type>LineBreak</Type></line7>
+
+		<MainMenuRq>
+
+		<Type>
+		Button
+
+		</Type>
+
+		<DisplayType>
+		Submit
+
+		</DisplayType>
+
+
+		<BtnValue>
+		Main Menu
+
+		</BtnValue>
+		  <Style>SelectButton_Big</Style>
+		</MainMenuRq>
+
+		<SessKey>%SESSKEY%</SessKey>
+		
+		</DownloadUrlRq>
+			

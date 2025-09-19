@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_SelfEnrollAccountSelections</pageName>
+        <Header>Panel_SelfEnrollAccountSelections</Header>
+	<Record>	
+		<Question>What is Panel_SelfEnrollAccountSelections</Question>
+		<Answer>this is  Panel_SelfEnrollAccountSelections page. </Answer>		
+	</Record>
+        <Footer>this is help page Panel_SelfEnrollAccountSelections</Footer>
+</Help>

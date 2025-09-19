@@ -1,0 +1,28 @@
+<iPhone_VersionError>
+
+    <NavigationHeader>
+        <Type>Navigation</Type>
+        <Title></Title>
+        <ImgSrc>Finacle_Logo.png</ImgSrc>
+        <Style>PageTypeAlert</Style>
+    </NavigationHeader> 
+    
+     <EBErrorAlert>
+                <Type>Dialog</Type> 
+                <Title></Title>
+                <Style></Style>  
+                <Message>
+                    <Type>Display</Type>
+                    <Content>$VERSION_ERROR_MESSAGE$</Content>
+                    <Style>dialogText</Style>
+                </Message>
+                
+                <EBErrorButton>
+                    <Type>Button</Type> 
+                    <DisplayType>DialogButton</DisplayType> 
+                    <Value>Ok</Value>
+                    <Target Action="Dismiss"></Target>
+                </EBErrorButton>
+            </EBErrorAlert> 
+
+</iPhone_VersionError>

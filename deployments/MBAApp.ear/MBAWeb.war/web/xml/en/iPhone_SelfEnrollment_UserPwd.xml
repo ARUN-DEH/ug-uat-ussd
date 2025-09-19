@@ -1,0 +1,149 @@
+<iPhone_SelfEnrollment_UserPwd>
+    
+    <NavigationHeader>
+        <Type>Navigation</Type>
+        <Title></Title>
+        <ImgSrc>Finacle_Logo.png</ImgSrc>
+        <Style></Style>
+    </NavigationHeader> 
+    
+    <BackButton>
+        <Type>Button</Type>
+        <DisplayType>NavigationButton</DisplayType>
+        <Alignment>Left</Alignment> 
+        <Title>Back</Title>
+        <ImgSrc>back.png</ImgSrc>
+        <Target Action="Cancel">iPhone_LoginSelect</Target>
+        <Style>10.2.1_LogoutButtonStyle_Back</Style>
+    </BackButton>
+    
+    <DashBoard_MainHeader>
+        <Type>Image</Type>
+        <ImgSrc>tobbar_bg.png</ImgSrc>
+        <AltText></AltText>
+        <Style>FMB_10.2.1_LoginPage_Welcomeheader</Style>
+    </DashBoard_MainHeader>
+    
+    <DashBoard_MainHeaderDisplay>
+        <Type>Display</Type>
+        <Content>Welcome to Finacle Mobile Banking</Content>
+        <Style>FMB_10.2.1_LoginPage_WelcomeDisplay</Style>
+    </DashBoard_MainHeaderDisplay>
+    
+        <HelpButton>
+                <Type>Button</Type>
+                <DisplayType>Image</DisplayType>
+                <Style>FMB_10.2.1_LoginPage_SwitchUserButton_two</Style>
+                <ImgSrc>faq_btn.png</ImgSrc>
+                <Target Action="New">NonLoggedInnContextHelp_Android_Iphone&amp;helpPage=iPhone_SelfEnrollment_UserPwd&amp;__AUTHENTICATE__=true&amp;USER_TYPE=1&amp;AUTHENTICATION_REQUEST=True</Target>
+    </HelpButton>
+    
+
+    <TwinLabelRedBGGenericView border="1">
+        <Type>Table</Type>
+        <Style></Style>
+        <Mode View="GenericView" X="0" Y="50" Width="300" Height="300"/>
+        <Canvas>
+            <Frame X="10" Y="35" Width="300" Height="300" Style=""/>
+            <Column1>
+ 
+                
+                 
+                <BackgroundButton>
+                    <Type>Image</Type>
+                    <ImgSrc>bg1.png</ImgSrc>
+                    <AltText></AltText>
+                    <Style>FMB_10.2.1_LoginPage_BackgroundImage</Style>
+                    <Frame X="0" Y="0" Width="300" Height="260" />
+                </BackgroundButton>
+                
+               <DisplayLabel>
+                    <Type>Display</Type>
+		        	<Content>User is already registered to mobile banking channel. Please click below to login with your credentials</Content>
+                    <Style>10.2.1_TransactionList_HeaderLabel</Style>
+                    <Frame X="10" Y="-20" Width="285" Height="120"/>
+                </DisplayLabel>
+                
+                
+                <DateRangeDisplay>
+                    <Type>Display</Type>
+                    <Content>Username</Content>
+                    <Style>10.2.1_TransactionList_HeaderLabel</Style>
+                    <Frame X="15" Y="70" Width="100" Height="30" />
+                </DateRangeDisplay>
+                
+                <CorpId>
+                    <Type>Text</Type>
+                    <Title></Title>
+                    <Value></Value>
+                    <Placeholder></Placeholder>
+                    <Size></Size>
+                    <Rqd>True</Rqd>
+                    <Style></Style>
+                    <Frame X="9" Y="97" Width="185" Height="30" />
+                </CorpId>
+                
+                <login_MPIN>
+                    <Type>Display</Type>
+                    <Content>Password</Content>
+                    <Style>10.2.1_TransactionList_HeaderLabel</Style>
+                    <Frame X="15" Y="133" Width="90" Height="30" />
+                </login_MPIN>
+                
+                  <PassWord>
+		        <Type>Password</Type>
+		        <Title></Title>
+		        <Value></Value>
+		        <Placeholder></Placeholder>
+		        <Size></Size>
+		        <Rqd>True</Rqd>
+		        <Style>FMB_10.2.1_LoginPage_GenericViewPassword_New</Style>
+		        <Frame X="9" Y="160" Width="185" Height="30" />
+    		</PassWord>
+                
+                <Already_Ebanking_Register>
+                    <Type>Button</Type>
+                    <DisplayType>Image</DisplayType>
+                    <Value>Register</Value>                      
+                    <Style>FMB_10.2.1_LoginPage_ResetMPINButton</Style>
+                    <ImgSrc>blueButtonRechargeMobile.png</ImgSrc>
+                    <Target Action="Submit"></Target>
+                    <Frame X="110" Y="215" Width="70" Height="32" />
+                </Already_Ebanking_Register>
+    
+  
+       
+    
+          </Column1>
+        </Canvas>
+    </TwinLabelRedBGGenericView>
+
+   <TermandConditionAccepted>
+        <Type>Custom</Type> 
+		<DataTypeName>AccountOne</DataTypeName> 
+		<Data> 
+        <AvailableBalance></AvailableBalance>
+        </Data>         
+    </TermandConditionAccepted>
+
+    <USER_TYPE>
+		<Type>HiddenDisplay</Type>
+		<Content>1</Content>
+	</USER_TYPE>
+	<Language>
+		<Type>HiddenDisplay</Type>
+		<Content>en</Content>
+	</Language>
+	
+	<AUTHENTICATION_REQUEST>
+		<Type>HiddenDisplay</Type>
+		<Content>True</Content>
+	</AUTHENTICATION_REQUEST>
+	
+	<__AUTHENTICATE__>
+		<Type>HiddenDisplay</Type>
+		<Content>__AUTHENTICATE__</Content>
+	</__AUTHENTICATE__>
+	
+    
+</iPhone_SelfEnrollment_UserPwd>

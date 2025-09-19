@@ -1,0 +1,63 @@
+<LoadRs>
+	<CreditCard>
+		<Type>Options</Type>
+		<Rqd>True</Rqd>
+		<Title>Card Number :</Title>
+		<Options>
+			<Option>
+				<Content>Select</Content>
+				<Value>-1</Value>
+			</Option>
+			<CCACCOUNTLIST><Option>
+				<Content>%CREDITCARDNUMBER%</Content>
+				<Value>%CREDITCARDNUMBER%</Value>
+			</Option></CCACCOUNTLIST>
+		</Options>
+	</CreditCard>
+	<Line1>
+		<Type>LineBreak</Type>
+	</Line1>
+	<Remarks>
+		<Type>Text</Type>
+		<Title>Remarks :</Title>
+		<Size>25</Size>
+		<Rqd>False</Rqd>
+		
+	</Remarks>
+	<Line2>
+		<Type>LineBreak</Type>
+	</Line2>
+	<SessKey>%SESSKEY%</SessKey>
+	<REQUESTID>
+		<Type>HiddenDisplay</Type>
+		<Content>NAP</Content>
+	</REQUESTID>
+	<Combo1>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<SubmitOfflineRq>
+					<Type>Button</Type>
+					<DisplayType>Submit</DisplayType>
+					<BtnValue>Submit Offline</BtnValue>
+					<Style>SelectButton</Style>
+				</SubmitOfflineRq>
+			</List>
+			<List>
+				<Space>
+					<Type>Space</Type>
+					<Value>&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;</Value>
+				</Space>
+			</List>
+			<List>
+				<CancelRq>
+					<Type>Button</Type>
+					<DisplayType>Submit</DisplayType>
+					<BtnValue>Back</BtnValue>
+					<ValidationEnabled>False</ValidationEnabled>
+					<Style>CancelButton</Style>
+				</CancelRq>
+			</List>
+		</ComboList>
+	</Combo1>
+</LoadRs>

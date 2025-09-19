@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_BillerDetailsEntryPage</pageName>
+        <Header>Panel_BillerDetailsEntry</Header>
+	<Record>	
+		<Question>What is Panel_BillerDetailsEntry</Question>
+		<Answer>Panel_BillerDetailsEntry</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

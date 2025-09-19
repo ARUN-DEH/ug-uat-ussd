@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_DashboardPageUSERPWDPage</pageName>
+        <Header>Panel_DashboardPageUSERPWD</Header>
+	<Record>	
+		<Question>What is Panel_DashboardPageUSERPWD</Question>
+		<Answer>Panel_DashboardPageUSERPWD</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

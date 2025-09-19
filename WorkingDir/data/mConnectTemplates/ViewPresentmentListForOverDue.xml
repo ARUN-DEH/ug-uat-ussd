@@ -1,0 +1,314 @@
+<PresBillViewRq>
+	<Header>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<WelcomeNote>
+					<Type>Display</Type>
+					<Content>%CURRENT_PROFILE_LABEL%</Content>
+					<Style>userNameStyle</Style>
+				</WelcomeNote>
+			</List>
+
+			<List>
+				<Space1>
+					<Type>Space</Type>
+					<Value>&amp;#32;</Value>
+				</Space1>
+			</List>
+
+			<List>
+				<CurrentProfileDisp>
+					%USER_ALIAS_NAME%
+				</CurrentProfileDisp>
+			</List>
+		</ComboList>
+	</Header>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<Value>%BACK%</Value>
+					<BtnValue>%BACK%</BtnValue>
+					<Style>%btnBack%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__BACK__>
+			</List>
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Pending Bills</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<Value>%LOGOUT%</Value>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnLogOut%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</LogOut>
+			</List>
+			<List>
+				<__HOME__>
+					<Type>Button</Type>
+					<Value>%HOME%</Value>
+					<BtnValue>%HOME%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnHome%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__HOME__>
+			</List>
+		</ComboList>
+	</Combo1>
+
+	<line8>
+		<Type>LineBreak</Type>
+	</line8>
+	<Page>
+		<Combo1>
+			<Type>Combo</Type>
+			<Style>breadcrumbBar</Style>
+			<ComboList>
+				<List>
+					<Step1>
+						<Type>HyperlinkDisplay</Type>
+						<Content>Step1</Content>
+						<URL>Step_1</URL>
+						<Style>breadcrumbTextLink</Style>
+					</Step1>
+				</List>
+				<List>
+					<Image1>
+						<Type>Image</Type>
+						<ImgSrc>default_iNav_INAVIcon.png</ImgSrc>
+						<AltText>>></AltText>
+						<Style>breadcrumbActiveText</Style>
+					</Image1>
+				</List>
+				<List>
+					<Step1>
+						<Type>Display</Type>
+						<Content>Step2</Content>
+						<Style>breadcrumbActiveText</Style>
+					</Step1>
+				</List>
+         </ComboList>
+		</Combo1>
+
+	</Page>
+
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+
+	<Bill_ID_ARRAY>
+		<Type>Combo</Type>
+		<ComboList>
+			<Style>Combo</Style>
+			<List>
+				<Bill_ID_VALUE>
+					<Type>Display</Type>
+					<Content>Bill ID</Content>
+					<Style>BodytextCol1</Style>
+				</Bill_ID_VALUE>
+			</List>
+			<List>
+				<Bill_ID_VALUE>
+					<Type>Display</Type>
+					<Content>%REF_NO%</Content>
+					<Style>BodytextCol2</Style>
+				</Bill_ID_VALUE>
+			</List>
+		</ComboList>
+	</Bill_ID_ARRAY>
+
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+	<BILL_NICK_NAME_ARRAY>
+		<Type>Combo</Type>
+		<ComboList>
+			<Style>Combo</Style>
+			<List>
+				<BILL_NICK_NAME_VALUE>
+					<Type>Display</Type>
+					<!--					Prathamesh -->
+					<Content>Biller Nick Name</Content>
+					<Style>BodytextCol1</Style>
+				</BILL_NICK_NAME_VALUE>
+			</List>
+			<List>
+				<BILL_NICK_NAME_VALUE>
+					<Type>Display</Type>
+					<Content>%NICK_NAME%</Content>
+					<Style>BodytextCol2</Style>
+				</BILL_NICK_NAME_VALUE>
+			</List>
+		</ComboList>
+	</BILL_NICK_NAME_ARRAY>
+
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+	<BILL_AMT_ARRAY>
+		<Type>Combo</Type>
+		<ComboList>
+			<Style>Combo</Style>
+			<List>
+				<BILL_AMT_VALUE>
+					<Type>Display</Type>
+					<Content>Bill Amt.</Content>
+					<Style>BodytextCol1</Style>
+				</BILL_AMT_VALUE>
+			</List>
+			<List>
+				<BILL_AMT_VALUE>
+					<Type>Display</Type>
+					<Content>%BILL_AMT%</Content>
+					<Style>BodytextCol2</Style>
+				</BILL_AMT_VALUE>
+			</List>
+		</ComboList>
+	</BILL_AMT_ARRAY>
+
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+	<BILL_DATE_ARRAY>
+		<Type>Combo</Type>
+		<ComboList>
+			<Style>Combo</Style>
+			<List>
+				<BILL_DATE_VALUE>
+					<Type>Display</Type>
+					<Content>Bill Date</Content>
+					<Style>BodytextCol1</Style>
+				</BILL_DATE_VALUE>
+			</List>
+			<List>
+				<BILL_DATE_VALUE>
+					<Type>Display</Type>
+					<Content>%BILL_DATE%</Content>
+					<Style>BodytextCol2</Style>
+				</BILL_DATE_VALUE>
+			</List>
+		</ComboList>
+	</BILL_DATE_ARRAY>
+
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+	<BILL_DUE_DATE_ARRAY>
+		<Type>Combo</Type>
+		<ComboList>
+			<Style>Combo</Style>
+			<List>
+				<BILL_DATE_VALUE>
+					<Type>Display</Type>
+					<Content>Bill Due Date</Content>
+					<Style>BodytextCol1</Style>
+				</BILL_DATE_VALUE>
+			</List>
+			<List>
+				<BILL_DATE_VALUE>
+					<Type>Display</Type>
+					<Content>%BILL_DUE_DATE%</Content>
+					<Style>BodytextCol2</Style>
+				</BILL_DATE_VALUE>
+			</List>
+		</ComboList>
+	</BILL_DUE_DATE_ARRAY>
+
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+	<BILL_EXP_DATE_ARRAY>
+		<Type>Combo</Type>
+		<ComboList>
+			<Style>Combo</Style>
+			<List>
+				<BILL_EXP_DATE_VALUE>
+					<Type>Display</Type>
+					<Content>Bill Exp. Date</Content>
+					<Style>BodytextCol1</Style>
+				</BILL_EXP_DATE_VALUE>
+			</List>
+			<List>
+				<BILL_EXP_DATE_VALUE>
+					<Type>Display</Type>
+					<Content>%BILL_EXP_DATE%</Content>
+					<Style>BodytextCol2</Style>
+				</BILL_EXP_DATE_VALUE>
+			</List>
+		</ComboList>
+	</BILL_EXP_DATE_ARRAY>
+
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+	<BnfNameRq>
+		<Type>HiddenDisplay</Type>
+		<Content>%BNF_NICKNAME%</Content>
+	</BnfNameRq>
+
+	<BilRefNoRq>
+		<Type>HiddenDisplay</Type>
+		<Content>%PAYEE_LIST_ID%</Content>
+	</BilRefNoRq>
+
+	<BilIdRq>
+		<Type>HiddenDisplay</Type>
+		<Content>%REF_NO%</Content>
+	</BilIdRq>
+
+	<BilAmtRq>
+		<Type>HiddenDisplay</Type>
+		<Content>%BILL_ACTUAL_AMT%</Content>
+	</BilAmtRq>
+
+	<HostBillerID>
+		<Type>HiddenDisplay</Type>
+		<Content>%HOSTID%|%PAYMENTID%</Content>
+	</HostBillerID>
+
+
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+
+
+
+
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+	<HiddenHead>
+		<Type>HiddenDisplay</Type>
+		<Content>Pending Bills</Content>
+	</HiddenHead>
+
+	<SessKey>%SESSKEY%</SessKey>
+
+</PresBillViewRq>

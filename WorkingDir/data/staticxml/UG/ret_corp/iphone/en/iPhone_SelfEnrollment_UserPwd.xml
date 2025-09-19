@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>iPhone_SelfEnrollment_UserPwd</pageName>
+        <Header>iPhone_SelfEnrollment_UserPwd</Header>
+	<Record>	
+		<Question>What is iPhone_SelfEnrollment_UserPwd</Question>
+		<Answer>iPhone_SelfEnrollment_UserPwd</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

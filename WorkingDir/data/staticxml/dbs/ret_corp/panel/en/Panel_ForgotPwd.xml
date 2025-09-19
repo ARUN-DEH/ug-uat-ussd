@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_ForgotPwdPage</pageName>
+        <Header>Panel_ForgotPwd</Header>
+	<Record>	
+		<Question>What is Panel_ForgotPwd</Question>
+		<Answer>Panel_ForgotPwd</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

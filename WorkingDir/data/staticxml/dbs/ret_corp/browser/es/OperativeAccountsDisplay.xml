@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>DashboardPage</pageName>
+        <Header>Operative Accounts</Header>
+	<Record>	
+		<Question>What is OperativeAccounts_es</Question>
+		<Answer>Operative Accounts_es</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

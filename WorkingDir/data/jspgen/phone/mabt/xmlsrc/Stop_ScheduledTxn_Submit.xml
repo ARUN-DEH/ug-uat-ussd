@@ -1,0 +1,38 @@
+
+
+<Viewcontainer id="Stop_ScheduledTxn_Submit" styleclass="clsFMBViewcontainer" pagetype="New" bgcolor="#FFFFFF" bordercolor="#000000" bgimagesrc="marker_default.png" left="0" top="0">
+   <Panel id="pnl_master" styleclass="clsFMBmasterpanelstyle" showscrollbar="both" width="307" height="469">
+     <Panel id="header_panel" styleclass="clsFMBHeaderPanel" showscrollbar="none" widget-id="LoggedInHeaderWidget_prathamesh_r" width="100%">
+       <IncludeJSP styleclass="sample" id="INC_HEADER"></IncludeJSP>
+       </Panel>
+     <Panel id="module_header" styleclass="clsFMBModuleHeaderPanel" showscrollbar="both" height="20%" width="301">
+      <Panel id="pnl_modullabel" styleclass="clsFMBModulecontentpnl" showscrollbar="both" height="20%" width="295">
+       <Label id="module_label" styleclass="clsFMBModuleLabel" textalignment="left" fontcolor="#000000">
+         Stop Scheduled Transaction</Label>
+     </Panel>
+    </Panel>
+     <Panel id="body_panel" styleclass="clsFMBBodyPanel" layout="vertical" showscrollbar="both" width="304" height="404">
+       <Panel id="pnl_due" styleclass="clsFMBCheckBoxPanel" showscrollbar="both" height="20%" width="50%" hidden="0" left="10" top="86">
+        <Label id="Label_due" styleclass="clsFMBElementStyle2" textalignment="left" fontcolor="#000000">
+          Immediate payment due on</Label>
+      </Panel>
+       <Panel id="pnl_remarks" showscrollbar="both" styleclass="clsFMBRowStyle" height="20%" width="50%">
+         <Panel id="pnl_message" styleclass="clsFMBElementStyle1" showscrollbar="both" left="2" top="56" width="300" height="20">
+          <Label id="lbl_Message" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+            Remarks</Label>
+        </Panel>
+         <Panel id="pnl_remvalue" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+           <Input id="Remarks" styleclass="clsFMBRemarksTextbox" name="Remarks" maxlength="25" type="text" height="45" width="300" fontsize="16" border="1"></Input>
+         </Panel>
+       </Panel>
+       <Panel id="module_auth_panel" styleclass="clsFMBAuthPanel" showscrollbar="both" height="20%" left="120" top="8" width="198">
+       <AUTHORIZATION styleclass="clsFMBAuthPanel" id="atuh"></AUTHORIZATION>
+       </Panel>
+       <Panel id="pnl_btns" styleclass="clsFMBFormTwoButton" showscrollbar="both" widget-id="FMBFORMTWOBUTTONS_sumalatha_kotturu" width="274" height="109" left="15" top="267">
+         <Button id="Button" styleclass="clsFMBCancelButton" name="Button" height="45" width="300" anchor="Panel_TransactionMenu">
+           Cancel</Button>
+         <Button id="ConfirmRq" styleclass="clsFMBContinueButton" name="ConfirmRq" type="submit" height="45" width="300"></Button>
+         </Panel>
+     </Panel>
+   </Panel>
+ </Viewcontainer>

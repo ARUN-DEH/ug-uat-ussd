@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_SelfAudit_InquiryDetailsPage</pageName>
+        <Header>Panel_SelfAudit_InquiryDetails</Header>
+	<Record>	
+		<Question>What is Panel_SelfAudit_InquiryDetails</Question>
+		<Answer>Panel_SelfAudit_InquiryDetails</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

@@ -1,0 +1,216 @@
+<ApproveRqNew>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<BtnValue>%BACK%</BtnValue>
+					<Value>%BACK%</Value>
+					<Style>%btnBack%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__BACK__>
+
+			</List>
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Approvals</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<Value>%LOGOUT%</Value>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnLogOut%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</LogOut>
+
+			</List>
+			<List>
+							
+			   <Help>
+      <Type>Button</Type>
+      <Value>%HELP%</Value>
+      <BtnValue>%HELP%</BtnValue>
+      <Style>%btnhelp%</Style>
+      <ScaleFactor>.2</ScaleFactor>
+      <ValidationEnabled>False</ValidationEnabled>
+      <DisplayType>Submit</DisplayType>
+    </Help>
+</List>
+			<List>
+				<__HOME__>
+					<Type>Button</Type>
+					<BtnValue>%HOME%</BtnValue>
+					<Value>%HOME%</Value>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnHome%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__HOME__>
+
+			</List>
+		</ComboList>
+	</Combo1>
+	
+	<!--
+		<Header> <Type>Combo</Type> <ComboList> <List> <LastLogin>
+		<Type>Display</Type> <Content>Last Login Time :</Content>
+		<Style>LastLoginStyle</Style> </LastLogin> </List> <List>
+		<LastLoginTime> <Type>Display</Type>
+		<Content>%LAST_LOGIN_TIME%</Content> <Style>LastLoginStyle</Style>
+		</LastLoginTime> </List> </ComboList> </Header>
+	-->
+	<!--
+		<LineBreak1> <Type>Line</Type> <Style>clsLine</Style>
+		<BlockStyle>clsBlockStyle</BlockStyle> </LineBreak1> <SampleDivStart>
+		<Type>DIVStart</Type> <Value>page_style</Value> </SampleDivStart>
+	-->
+
+
+	<!--changed the combo1 for tab view purpose -->
+	<Combo1>
+		<Type>Combo</Type>
+		<ComboList>
+			%TABS%
+		</ComboList>
+	</Combo1>
+	<!--
+		<SampleDivStart> <Type>DIVStart</Type> <Value>TotalAmt</Value>
+		</SampleDivStart> <message> <Type>Display</Type> <Content>Total
+		Balance in %accountType% A/C: Rs.%totalAmount%</Content>
+		<Style>TotalAmt</Style> </message> <SampleDivEnd> <Type>DIVEnd</Type>
+		</SampleDivEnd>
+	-->
+	<!--
+		<AccountsDisplayTable> <Type>Table</Type>
+		<Style>AccountsDisplayTableStyle</Style> <AccountsHeader>
+		<Type>THeader</Type> <Column1> <db_acc2> <Type>Display</Type>
+		<Content>Account ID</Content> <Style>userNameStyle</Style> </db_acc2>
+		</Column1> <Column2> <db_acc3> <Type>Display</Type> <Content>Account
+		Balance</Content> <Style>userNameStyle</Style> </db_acc3> </Column2>
+		</AccountsHeader> <ACCOUNT_DETAIL> <ACCOUNTS> <Column1>
+		<DB_ACCOUNT_ID> <Type>Button</Type> <DisplayType>Submit</DisplayType>
+		<BtnValue>%account%</BtnValue>
+		<ValidationEnabled>False</ValidationEnabled> <Align>center</Align>
+		<Style>HyperButton</Style> </DB_ACCOUNT_ID> </Column1> <Column2>
+		<amount> <Type>Display</Type> <Content>%Balance%</Content> </amount>
+		</Column2> </ACCOUNTS> </ACCOUNT_DETAIL> </AccountsDisplayTable>
+
+		<SampleDivEnd> <Type>DIVEnd</Type> </SampleDivEnd> <linebreak>
+		<Type>LineBreak</Type> </linebreak>
+	-->
+	<!--
+		<ApprovalsDisplayTable border="1"> <Type>Table</Type>
+		<ApprovalsHeader> <Type>THeader</Type> <Column1> <app1>
+		<Type>Display</Type> <Content>Select a Reference ID:*</Content>
+		</app1> </Column1> <Column2> <app2> <Type>Display</Type>
+		<Content>Reference ID</Content> </app2> </Column2> <Column3> <app3>
+		<Type>Display</Type> <Content>Transaction Type</Content> </app3>
+		</Column3> <Column4> <app4> <Type>Display</Type> <Content>Transaction
+		Status</Content> </app4> </Column4> <Column5> <app5>
+		<Type>Display</Type> <Content>Transaction Date</Content> </app5>
+		</Column5> <Column6> <app6> <Type>Display</Type>
+		<Content>Currency</Content> </app6> </Column6> <Column7> <app7>
+		<Type>Display</Type> <Content>Total Amount</Content> </app7>
+		</Column7> </ApprovalsHeader> <APPROVAL_DATA> <APPROVALS> <Column1>
+		<app1> <Type>RadioButton</Type> <Options> <Option>
+		<Value>%REFID%|%TXN_TYPE%</Value> </Option> </Options> <Rqd>True</Rqd>
+		</app1> </Column1> <Column2> <app2> <Type>Display</Type>
+		<Content>%REFID%</Content> </app2> </Column2> <Column3> <app3>
+		<Type>Display</Type> <Content>%TXN_TYPE%</Content> </app3> </Column3>
+		<Column4> <app4> <Type>Display</Type> <Content>%TXN_STATUS%</Content>
+		</app4> </Column4> <Column5> <app5> <Type>Display</Type>
+		<Content>%TXN_DATE%</Content> </app5> </Column5> <Column6> <app6>
+		<Type>Display</Type> <Content>%CRN%</Content> </app6> </Column6>
+		<Column7> <app7> <Type>Display</Type> <Content>%TOT_AMT%</Content>
+		</app7> </Column7> </APPROVALS> </APPROVAL_DATA>
+
+		</ApprovalsDisplayTable> <linebreak> <Type>LineBreak</Type>
+		</linebreak> <Combo2> <Type>Combo</Type> <ComboList> <List> <Reject>
+		<Type>Button</Type> <DisplayType>Submit</DisplayType>
+		<BtnValue>Reject</BtnValue>
+		<ValidationEnabled>False</ValidationEnabled>
+		<Style>selectButton</Style> </Reject> </List> <List> <Space>
+		<Type>Space</Type> <Value>&#160;&#160;&#160;&#160;&#160;&#160;</Value>
+		</Space> </List> <List> <ApproveBtnRq> <Type>Button</Type>
+		<DisplayType>Submit</DisplayType> <BtnValue>Approve</BtnValue>
+		<Style>selectButton</Style> </ApproveBtnRq> </List> </ComboList>
+		</Combo2> <HiddenHead> <Type>HiddenDisplay</Type>
+		<Content>Approvals</Content> </HiddenHead>
+	-->
+	<!--
+		<TxfrButtonRq> <Type>Hyperlink2Anchor</Type>
+		<Content>Payments/Transfers</Content> <AccessKey>1</AccessKey>
+		<OnClick>openClose('divindex1')</OnClick> <Style>MainMenuStyle</Style>
+		</TxfrButtonRq> <SampleDivStart> <Type>DIVStart</Type>
+		<Value>divindex1</Value> <Style>clsDiv</Style> </SampleDivStart>
+		<MBMenuList> <Name> <Type>HyperlinkDisplay</Type> <Content>Self Fund
+		Transfer</Content> <URL>SelfTransferUrlRq</URL>
+		<Style>TabStyle</Style> </Name> </MBMenuList> <MBMenuList>
+		<MortLoanAcct> <Type>HyperlinkDisplay</Type> <Content>Third Party
+		Transfer</Content> <URL>CounterPartyUrlRq</URL>
+		<Style>TabStyle</Style> </MortLoanAcct> </MBMenuList> <SampleDivEnd>
+		<Type>DIVEnd</Type> </SampleDivEnd>
+	-->
+	<!--
+		<TxnHistoryRq> <Type>Hyperlink2Anchor</Type> <Content>Transaction
+		History</Content> <AccessKey>1</AccessKey>
+		<OnClick>openClose('divindex2')</OnClick> <Style>MainMenuStyle</Style>
+		</TxnHistoryRq> <SampleDivStart> <Type>DIVStart</Type>
+		<Value>divindex2</Value> <Style>clsDiv</Style> </SampleDivStart>
+		<MBMenuList> <Name> <Type>HyperlinkDisplay</Type> <Content>Mini
+		Statement</Content> <URL>MiniStatementRq</URL> <Style>TabStyle</Style>
+		</Name> </MBMenuList> <MBMenuList> <MortLoanAcct>
+		<Type>HyperlinkDisplay</Type> <Content>Transaction Details</Content>
+		<URL>TranHistoryRq</URL> <Style>TabStyle</Style> </MortLoanAcct>
+		</MBMenuList> <SampleDivEnd> <Type>DIVEnd</Type> </SampleDivEnd>
+	-->
+	<!--
+		<OtherTaskRq> <Type>Hyperlink2Anchor</Type> <Content>Other
+		Tasks</Content> <AccessKey>1</AccessKey> <Style>MainMenuStyle</Style>
+		<OnClick>openClose('divindex4')</OnClick> </OtherTaskRq>
+		<SampleDivStart> <Type>DIVStart</Type> <Value>divindex4</Value>
+		<Style>clsDiv</Style> </SampleDivStart> <MBMenuList> <Name>
+		<Type>HyperlinkDisplay</Type> <Content>MainMenu</Content>
+		<URL>LoginRs&amp;DB_ACCOUNT_ID=%ACCOUNT_ID</URL>
+		<Style>TabStyle</Style> </Name> </MBMenuList> <SampleDivEnd>
+		<Type>DIVEnd</Type> </SampleDivEnd> <LineBreak1>
+		<Type>LineBreak</Type> </LineBreak1>
+	-->
+	<SampleDivStart>
+		<Type>DIVStart</Type>
+		<Value>TotalAmt</Value>
+	</SampleDivStart>
+	<message>
+		<Type>Display</Type>
+		<Content/>
+		<Style>TotalAmt</Style>
+	</message>
+	<SampleDivEnd>
+		<Type>DIVEnd</Type>
+	</SampleDivEnd>
+	<Step1>
+		<Type>Display</Type>
+		<Content>%MESSAGE%</Content>
+		<Style>LastLoginStyle</Style>
+	</Step1>
+	<SessKey>%SESSKEY%</SessKey>
+
+    <helpPage>
+      <Type>HiddenDisplay</Type>
+      <Content>CorpDashboardPageBE</Content>
+     </helpPage>
+</ApproveRqNew>

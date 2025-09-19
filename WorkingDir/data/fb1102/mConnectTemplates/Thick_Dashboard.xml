@@ -1,0 +1,311 @@
+<Thick_Dashboard>
+
+	<HeaderDisplay>
+		<Type>Display</Type>
+		<Content>Accounts Dashboard</Content>
+		<Style>headerText</Style>
+	</HeaderDisplay>
+	USER_NAME_LOGIN_TIME
+
+	<NO_ACCOUNTS_DISPLAY>
+		<NoAccMsg>
+			<Type>CenterDisplay</Type>
+			<Content>Please configure your DashBoard</Content>
+			<Style>MessageDisplay</Style>
+		</NoAccMsg>
+
+	</NO_ACCOUNTS_DISPLAY>
+
+	<DASHBOARD_ACCOUNTS>
+		<OPERATIVE_ACCOUNTS>
+
+			<Msg>
+				<Type>Display</Type>
+				<Content>Select Operative Account</Content>
+			</Msg>
+
+			<HeadingDisplay>
+				<ACCOUNTS>
+					<Type>Combo</Type>
+					<ComboList>
+						<List>
+							<accountId>
+								<Type>Display</Type>
+								<Content>Account Id</Content>
+								<Style>DBTableLH</Style>
+							</accountId>
+						</List>
+
+						<List>
+							<amount>
+								<Type>Display</Type>
+								<Content>Balance</Content>
+								<Style>DBTableRH</Style>
+							</amount>
+						</List>
+						<List>
+							<amountType>
+								<Type>Display</Type>
+								<Content></Content>
+								<Style>DBAmtTypeH</Style>
+							</amountType>
+						</List>
+						<List>
+							<nickname>
+								<Type>Display</Type>
+								<Content>NickName</Content>
+								<Style>DBNicknameH</Style>
+							</nickname>
+						</List>
+					</ComboList>
+				</ACCOUNTS>
+			</HeadingDisplay>
+
+
+			<OPACCS>
+				<ACCOUNTS>
+					<Type>Combo</Type>
+					<ComboList>
+						<List>
+							<accountId>
+								<Type>HyperlinkDisplay</Type>
+								<Content>%MASK_ACCOUNT_ID%</Content>
+								<URL>DBAccountsService&amp;DB_ACCOUNT_ID=%ACCOUNT_ID%</URL>
+								<Style>DBTableLD</Style>
+							</accountId>
+						</List>
+						<List>
+							<amount>
+								<Type>Display</Type>
+								<Content>%BALANCE%</Content>
+								<Style>DBTableRD</Style>
+							</amount>
+						</List>						
+						<List>
+							<amountType>
+								<Type>Display</Type>
+								<Content>%AMOUNTTYPE%</Content>
+								<Style>DBAmtTypeD</Style>
+							</amountType>
+						</List>						
+						<List>
+							<nickname>
+								<Type>Display</Type>
+								<Content>%NICKNAME%</Content>
+								<Style>DBNicknameD</Style>
+							</nickname>>
+						</List>
+					</ComboList>
+				</ACCOUNTS>
+			</OPACCS>
+
+			<Line1>
+				<Type>Line</Type>
+				<Style>DBLine</Style>
+			</Line1>
+		</OPERATIVE_ACCOUNTS>
+
+		<DEPOSIT_ACCOUNTS>
+			<Msg>
+				<Type>Display</Type>
+				<Content>Select Deposit Account</Content>
+			</Msg>
+
+			<HeadingDisplay>
+				<ACCOUNTS>
+					<Type>Combo</Type>
+					<ComboList>
+						<List>
+							<accountId>
+								<Type>Display</Type>
+								<Content>Account Id</Content>
+								<Style>DBTableLH</Style>
+							</accountId>
+						</List>
+
+						<List>
+							<amount>
+								<Type>Display</Type>
+								<Content>Balance</Content>
+								<Style>DBTableRH</Style>
+							</amount>
+						</List>
+						
+						<List>
+							<amountType>
+								<Type>Display</Type>
+								<Content></Content>
+								<Style>DBAmtTypeH</Style>
+							</amountType>
+						</List>
+						<List>
+							<nickname>
+								<Type>Display</Type>
+								<Content>NickName</Content>
+								<Style>DBNicknameH</Style>
+							</nickname>
+						</List>
+					</ComboList>
+				</ACCOUNTS>
+			</HeadingDisplay>
+			<DEPACCS>
+				<ACCOUNTS>
+					<Type>Combo</Type>
+					<ComboList>
+						<List>
+							<accountId>
+								<Type>HyperlinkDisplay</Type>
+								<Content>%MASK_ACCOUNT_ID%</Content>
+								<URL>DBAccountsService&amp;DB_ACCOUNT_ID=%ACCOUNT_ID%</URL>
+								<Style>DBTableLD</Style>
+							</accountId>
+						</List>
+						<List>
+
+							<amount>
+								<Type>Display</Type>
+								<Content>%BALANCE%</Content>
+								<Style>DBTableRD</Style>
+							</amount>
+						</List>
+						<List>
+							<amountType>
+								<Type>Display</Type>
+								<Content>%AMOUNTTYPE%</Content>
+								<Style>DBAmtTypeD</Style>
+							</amountType>
+						</List>						
+						<List>
+							<nickname>
+								<Type>Display</Type>
+								<Content>%NICKNAME%</Content>
+								<Style>DBNicknameD</Style>
+							</nickname>
+						</List>
+					</ComboList>
+				</ACCOUNTS>
+			</DEPACCS>
+
+			<Line2>
+				<Type>Line</Type>
+				<Style>DBLine</Style>
+			</Line2>
+		</DEPOSIT_ACCOUNTS>
+
+		<LOAN_ACCOUNTS>
+			<Msg>
+				<Type>Display</Type>
+				<Content>Select Loan Account</Content>
+			</Msg>
+
+			<HeadingDisplay>
+				<ACCOUNTS>
+					<Type>Combo</Type>
+					<ComboList>
+						<List>
+							<accountId>
+								<Type>Display</Type>
+								<Content>Account Id</Content>
+								<Style>DBTableLH</Style>
+							</accountId>
+						</List>
+
+						<List>
+							<amount>
+								<Type>Display</Type>
+								<Content>Balance</Content>
+								<Style>DBTableRH</Style>
+							</amount>
+						</List>
+						<List>
+							<amountType>
+								<Type>Display</Type>
+								<Content></Content>
+								<Style>DBAmtTypeH</Style>
+							</amountType>
+						</List>
+						<List>
+							<nickname>
+								<Type>Display</Type>
+								<Content>NickName</Content>
+								<Style>DBNicknameH</Style>
+							</nickname>
+						</List>
+					</ComboList>
+				</ACCOUNTS>
+			</HeadingDisplay>
+
+			<LOANACCS>
+				<ACCOUNTS>
+					<Type>Combo</Type>
+					<ComboList>
+						<List>
+							<accountId>
+								<Type>HyperlinkDisplay</Type>
+								<Content>%MASK_ACCOUNT_ID%</Content>
+								<URL>DBAccountsService&amp;DB_ACCOUNT_ID=%ACCOUNT_ID%</URL>
+								<Style>DBTableLD</Style>
+							</accountId>
+						</List>
+						<List>
+							<amount>
+								<Type>Display</Type>
+								<Content>%BALANCE%</Content>
+								<Style>DBTableRD</Style>
+							</amount>
+						</List>
+						<List>
+							<amountType>
+								<Type>Display</Type>
+								<Content>%AMOUNTTYPE%</Content>
+								<Style>DBAmtTypeD</Style>
+							</amountType>
+						</List>						
+						<List>
+							<nickname>
+								<Type>Display</Type>
+								<Content>%NICKNAME%</Content>
+								<Style>DBNicknameD</Style>
+							</nickname>
+						</List>
+					</ComboList>
+				</ACCOUNTS>
+			</LOANACCS>
+			<Line3>
+				<Type>Line</Type>
+				<Style>DBLine</Style>
+			</Line3>
+		</LOAN_ACCOUNTS>
+	</DASHBOARD_ACCOUNTS>
+
+	<ConfigureBtnRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<Value>Configure</Value>
+		<ValidationEnabled>False</ValidationEnabled>
+	</ConfigureBtnRq>
+
+	<DashboardToMyFavouritesRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<Value>My Favourites</Value>
+		<ValidationEnabled>False</ValidationEnabled>
+	</DashboardToMyFavouritesRq>
+
+	<DashboardToMainMenuRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<Value>Home</Value>
+		<ValidationEnabled>False</ValidationEnabled>
+	</DashboardToMainMenuRq>
+
+	<LogOutRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<Value>Logout</Value>
+		<ValidationEnabled>False</ValidationEnabled>
+	</LogOutRq>
+
+	<SessKey>%SESSKEY%</SessKey>
+
+</Thick_Dashboard>

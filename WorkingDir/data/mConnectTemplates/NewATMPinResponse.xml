@@ -1,0 +1,34 @@
+<NAPRs>
+	<NAPResponseTg>
+		<Type>Display</Type>
+		<Content>%REFERENCENO%</Content>
+	</NAPResponseTg>
+	<SessKey>%SESSKEY%</SessKey>
+	<Combo2>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<HomeUrlRq>
+					<Type>Button</Type>
+					<DisplayType>Submit</DisplayType>
+					<BtnValue>Home</BtnValue>
+					<Style>CancelButton</Style>
+				</HomeUrlRq>
+			</List>
+			<List>
+				<Space>
+					<Type>Space</Type>
+					<Value>&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;</Value>
+				</Space>
+			</List>
+			<List>
+				<BackUrlRq>
+					<Type>Button</Type>
+					<DisplayType>Submit</DisplayType>
+					<BtnValue>Back</BtnValue>
+					<Style>CancelButton</Style>
+				</BackUrlRq>
+			</List>
+		</ComboList>
+	</Combo2>
+</NAPRs>

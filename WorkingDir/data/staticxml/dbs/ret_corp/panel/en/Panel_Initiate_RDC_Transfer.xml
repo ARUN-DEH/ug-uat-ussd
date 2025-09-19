@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_Initiate_RDC_TransferPage</pageName>
+        <Header>Panel_Initiate_RDC_Transfer</Header>
+	<Record>	
+		<Question>What is Panel_Initiate_RDC_Transfer</Question>
+		<Answer>Panel_Initiate_RDC_Transfer</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

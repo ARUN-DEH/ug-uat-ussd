@@ -1,0 +1,110 @@
+<AcceptBillDetRq>
+
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>%Image%</Type>
+					<ImgSrc>backg20x20.png</ImgSrc>
+					<AltText></AltText>
+					<Style>backSuccessIcon</Style>
+				</__BACK__>
+
+			</List>
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Pending Bills</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnLogOut%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</LogOut>
+			</List>
+			<List>
+				<__HOME__>
+					<Type>Button</Type>
+					<BtnValue>%HOME%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnHome%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__HOME__>
+			</List>
+		</ComboList>
+	</Combo1>
+
+	<Success>
+		<Type>Display</Type>
+		<Content>%SUCCMSG%</Content>
+	</Success>
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+	<SampleDivStart>
+		<Type>DIVStart</Type>
+		<Value>successLinkBar</Value>
+	</SampleDivStart>
+	<message>
+		<Type>Display</Type>
+		<Content>You May like to browse other related services</Content>
+	</message>
+	<SampleDivEnd>
+		<Type>DIVEnd</Type>
+	</SampleDivEnd>
+
+
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+
+	<MBMenuList>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Bills</Content>
+		<Style>TabStyle</Style>
+		<URL>BillsMainUrlRq</URL>
+	</MBMenuList>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+
+	<MBMenuList>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Transaction</Content>
+		<Style>TabStyle</Style>
+		<URL>TransactionUrlRq</URL>
+	</MBMenuList>
+
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+
+	<MBMenuList>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Transaction Support</Content>
+		<Style>TabStyle</Style>
+		<URL>TransactionSupUrlRq</URL>
+	</MBMenuList>
+
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+
+	<SessKey>%SESSKEY%</SessKey>
+
+</AcceptBillDetRq>
+

@@ -1,0 +1,120 @@
+<ViewRecTxnCont>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<BtnValue>%BACK%</BtnValue>
+					<Style>%btnBack%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__BACK__>
+			</List>
+			
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>View Recurring Txns</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+		
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnLogOut%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</LogOut>
+
+			</List>
+
+			<List>
+				<__HOME__>
+					<Type>Button</Type>
+					<BtnValue>%HOME%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnHome%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__HOME__>
+			</List>
+
+		</ComboList>
+	</Combo1>
+
+	<Line1>
+		<Type>LineBreak</Type>
+	</Line1>
+
+	<INITOR_ID>
+		<Type>Options</Type>
+		<Rqd>True</Rqd>
+		<Title>From A/c. No.</Title>
+		<Style>BodyText</Style>
+		<Options>
+			<Option>
+				<Content>Select</Content>
+				<Value>-1</Value>
+			</Option>
+			%INITOR_ACCOUNT_DATA%
+		</Options>
+	</INITOR_ID>
+
+	<Line3>
+		<Type>LineBreak</Type>
+	</Line3>
+
+	<REC_FROM_DATE>
+		<Type>Text</Type>
+		<Title>Recurring From Date</Title>
+		<Value>%CURR_DATE%</Value>
+		<Size>16</Size>
+		<Rqd>True</Rqd>
+		<Style>BodyText</Style>
+	</REC_FROM_DATE>
+	<Disp>
+		<Type>Display</Type>
+		<Content>%FORMAT%</Content>
+	</Disp>
+
+	<Line4>
+		<Type>LineBreak</Type>
+	</Line4>
+
+	<REC_TO_DATE>
+		<Type>Text</Type>
+		<Title>Recurring To Date</Title>
+		<Value>%CURR_DATE%</Value>
+		<Size>16</Size>
+		<Rqd>True</Rqd>
+		<Style>BodyText</Style>
+	</REC_TO_DATE>
+	<Disp>
+		<Type>Display</Type>
+		<Content>%FORMAT%</Content>
+	</Disp>
+
+	<Line5>
+		<Type>LineBreak</Type>
+	</Line5>
+
+	<OkRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Ok</BtnValue>
+		<Style>SelectButton</Style>
+	</OkRq>
+
+	<SessKey>%SESSKEY%</SessKey>
+</ViewRecTxnCont>

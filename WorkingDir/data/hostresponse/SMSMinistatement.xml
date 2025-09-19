@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XService>
+	<response>
+		<header>
+			<ERRORS>
+				<ERROR>
+					<ERROR_CODE>0000</ERROR_CODE>
+					<ERROR_DESC>Success</ERROR_DESC>
+					<ERROR_TYPE>SU</ERROR_TYPE>
+				</ERROR>
+			</ERRORS>
+		</header>
+		<body>
+			<OpMiniStatementSFG.ACCOUNT_ID>SBB1</OpMiniStatementSFG.ACCOUNT_ID>
+			<ACCOUNT>
+				<ACCOUNT_REC>
+					<OpMiniStatementSFG.INSTRUMENT_ID_ARRAY/>
+					<OpMiniStatementSFG.TRANSACTION_DATE_ARRAY>17-02-2003 00:00:00</OpMiniStatementSFG.TRANSACTION_DATE_ARRAY>
+					<OpMiniStatementSFG.AMOUNT_TYPE_ARRAY>05</OpMiniStatementSFG.AMOUNT_TYPE_ARRAY>
+					<OpMiniStatementSFG.AMOUNT_ARRAY>USD|122.0</OpMiniStatementSFG.AMOUNT_ARRAY>
+				</ACCOUNT_REC>
+				<ACCOUNT_REC>
+					<OpMiniStatementSFG.INSTRUMENT_ID_ARRAY/>
+					<OpMiniStatementSFG.TRANSACTION_DATE_ARRAY>17-02-2003 00:00:00</OpMiniStatementSFG.TRANSACTION_DATE_ARRAY>
+					<OpMiniStatementSFG.AMOUNT_TYPE_ARRAY>05</OpMiniStatementSFG.AMOUNT_TYPE_ARRAY>
+					<OpMiniStatementSFG.AMOUNT_ARRAY>USD|111.0</OpMiniStatementSFG.AMOUNT_ARRAY>
+				</ACCOUNT_REC>
+				<ACCOUNT_REC>
+					<OpMiniStatementSFG.INSTRUMENT_ID_ARRAY/>
+					<OpMiniStatementSFG.TRANSACTION_DATE_ARRAY>17-02-2003 00:00:00</OpMiniStatementSFG.TRANSACTION_DATE_ARRAY>
+					<OpMiniStatementSFG.AMOUNT_TYPE_ARRAY>05</OpMiniStatementSFG.AMOUNT_TYPE_ARRAY>
+					<OpMiniStatementSFG.AMOUNT_ARRAY>USD|121.0</OpMiniStatementSFG.AMOUNT_ARRAY>
+				</ACCOUNT_REC>
+			</ACCOUNT>
+		</body>
+	</response>
+</XService>
+

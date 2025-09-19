@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>iPhone_BillerDetailsEntry</pageName>
+        <Header>Add Biller</Header>
+	<Record>	
+		<Question>What to do</Question>
+		<Answer>Enter the required details for the biller</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

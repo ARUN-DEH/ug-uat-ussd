@@ -1,0 +1,161 @@
+<TxnHistorySearchOption>
+	<Header>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<WelcomeNote>
+					<Type>Display</Type>
+					<Content>%CURRENT_PROFILE_LABEL%</Content>
+					<Style>userNameStyle</Style>
+				</WelcomeNote>
+			</List>
+
+			<List>
+				<Space1>
+					<Type>Space</Type>
+					<Value>&amp;#32;</Value>
+				</Space1>
+			</List>
+
+			<List>
+				<CurrentProfileDisp>%USER_ALIAS_NAME%</CurrentProfileDisp>
+			</List>
+		</ComboList>
+	</Header>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<BtnValue>%BACK%</BtnValue>
+					<Value>%BACK%</Value>
+					<Style>%btnBack%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<ValidationEnabled>False</ValidationEnabled>
+					<DisplayType>Submit</DisplayType>
+				</__BACK__>
+			</List>
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Transaction History</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<Value>%LOGOUT%</Value>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnLogOut%</Style>
+					<ValidationEnabled>False</ValidationEnabled>
+					<DisplayType>Submit</DisplayType>
+				</LogOut>
+			</List>
+			<List>
+							
+			   <Help>
+      <Type>Button</Type>
+      <Value>%HELP%</Value>
+      <BtnValue>%HELP%</BtnValue>
+      <Style>%btnhelp%</Style>
+      <ScaleFactor>.2</ScaleFactor>
+      <ValidationEnabled>False</ValidationEnabled>
+      <DisplayType>Submit</DisplayType>
+    </Help>
+</List>
+			<List>
+				<DashBoard>
+					<Type>Button</Type>
+					<BtnValue>%DASHBOARD%</BtnValue>
+					<Value>%DASHBOARD%</Value>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnDashboard%</Style>
+					<ValidationEnabled>False</ValidationEnabled>
+					<DisplayType>Submit</DisplayType>
+				</DashBoard>
+			</List>
+		</ComboList>
+	</Combo1>
+	<line8>
+		<Type>LineBreak</Type>
+	</line8>
+
+	
+	<Search_Criteria>
+		<Style>Bodytext</Style>
+		<Type>Display</Type>
+		<Content>Search Criteria:</Content>
+	</Search_Criteria>
+
+	<Search_TABLE border='0'>
+		<Type>Table</Type>
+		<SEARCH_DATA>
+
+			<Column1 colspan='1'>
+				<Style>Bodytext</Style>
+				<Search_Option>
+					<Type>RadioButton</Type>
+					<Options>
+
+						<Option>
+							<Content>Last N Txns</Content>
+							<Value>NTxns</Value>
+							<Checked>1</Checked>
+						</Option>
+
+						<Option>
+							<Content>Date Range</Content>
+							<Value>Date</Value>
+						</Option>
+
+						<Option>
+							<Content>Amount Range</Content>
+							<Value>Amount</Value>
+						</Option>
+
+						<Option>
+							<Content>Cheque No. Range</Content>
+							<Value>Cheque</Value>
+						</Option>
+
+					</Options>
+					<DisplayStyle>OBO</DisplayStyle>
+				</Search_Option>
+			</Column1>
+		</SEARCH_DATA>
+	</Search_TABLE>
+
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+	<ContinueRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Continue</BtnValue>
+		<Value>Continue</Value>
+		<Style>selectButton</Style>
+	</ContinueRq>
+
+
+	<!--
+		<MAIN_ACCOUNT_TYPE> <Type>HiddenDisplay</Type>
+		<Content>%MACCTYPE%</Content> </MAIN_ACCOUNT_TYPE>
+	-->
+	<SessKey>%SESSKEY%</SessKey>
+
+
+    <helpPage>
+      <Type>HiddenDisplay</Type>
+      <Content>TxnHistorySearchOption</Content>
+     </helpPage>
+</TxnHistorySearchOption>
+

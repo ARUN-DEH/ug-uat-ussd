@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_SelfEnrollmentSetPwd</pageName>
+        <Header>Panel_SelfEnrollmentSetPwd</Header>
+	<Record>	
+		<Question>What is Panel_SelfEnrollmentSetPwd</Question>
+		<Answer>this is  Panel_SelfEnrollmentSetPwd page. </Answer>		
+	</Record>
+        <Footer>this is help page Panel_SelfEnrollmentSetPwd</Footer>
+</Help>

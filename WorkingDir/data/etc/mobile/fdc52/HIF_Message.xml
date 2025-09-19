@@ -1,0 +1,1588 @@
+<HIFConfig>
+	<implementationConfigList>
+		<implementationConfig>
+			<messageConfigList>
+				<!-- Agent Login Starts -->
+				<messageConfig messageName="AB_AgentLogin">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="XML/HTTP_NV">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.XMLFdtTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="XML/HTTP_NV" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				<!-- Agent Login ends -->
+				
+				<!-- Agent Logout starts -->
+				<messageConfig messageName="AB_Logout">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="XML/HTTP_NV">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.XMLFdtTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="XML/HTTP_NV" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				<!-- Agent Logout ends -->
+				
+				<!-- Customer Registration Starts-->
+				<messageConfig messageName="AB_CustomerRegistration_FetchTnC">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="XML/HTTP_NV">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.XMLFdtTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="XML/HTTP_NV" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				<messageConfig messageName="AB_CustomerRegistration_Cnfm">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="XML/HTTP_NV">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.AB_ProcessTransactionTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="XML/HTTP_NV" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+					<messageConfig messageName="AB_CustomerRegistration_Cnfm_Decline">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="XML/HTTP_NV">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.AB_ProcessTransactionTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="XML/HTTP_NV" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				<!-- Customer Registration Ends-->
+				
+				<!-- Customer Authorization Starts -->
+				<messageConfig messageName="AB_CustomerAuthorization_Load">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="STATIC">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.AB_CustomerAuthorization_LoadTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="STATIC" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				<messageConfig messageName="AB_CustomerAuthorization">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="XML/HTTP_NV">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.XMLFdtTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="XML/HTTP_NV" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				<!-- Customer Authorization Ends -->
+				
+				<!-- Accounts Starts -->
+				<!-- Balance Enquiry Starts -->
+				<messageConfig messageName="AB_AccountsBalanceEnquiry_Cnfm">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="XML/HTTP_NV">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.XMLFdtTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="XML/HTTP_NV" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				<!-- Balance Enquiry ends -->
+				<!-- Mini statement starts -->
+				<messageConfig messageName="AB_AccountsMiniStatement_Cnfm">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="XML/HTTP_NV">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.XMLFdtTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="XML/HTTP_NV" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				<!-- Mini statement ends -->
+				<!-- 30day Statement Starts -->
+				<messageConfig messageName="AB_Accounts30DayStatement_Cnfm">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="XML/HTTP_NV">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.XMLFdtTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="XML/HTTP_NV" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				<!--  30day Statement ends -->
+				<!-- Accounts ends -->
+				
+				<!-- Cash deposit starts -->
+				<messageConfig messageName="AB_CashDepositCompletionXML">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="XML/HTTP_NV">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.AB_ProcessTransactionTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="XML/HTTP_NV" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				<!-- cash deposit ends -->
+				
+				 <!-- Cash withdrawal starts -->
+				<messageConfig messageName="AB_CashwithdrawalCompletionXML">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="XML/HTTP_NV">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.AB_ProcessTransactionTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="XML/HTTP_NV" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				<!-- cash withdrawal ends -->
+				
+				<!--Transfers starts -->
+				<!-- Self transfer starts -->
+				<messageConfig messageName="AB_SelfFundTransfer_Cnfm">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="XML/HTTP_NV">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.AB_ProcessTransactionTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="XML/HTTP_NV" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				<!-- Self Fund Transfer Ends -->
+				<!-- Inter account transfer starts -->
+				<messageConfig messageName="AB_InterAccountTransfer_Cnfm">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="XML/HTTP_NV">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.AB_ProcessTransactionTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="XML/HTTP_NV" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				<!-- Inter account transfer ends -->
+				<!-- Inter bank transfer starts -->
+				<messageConfig messageName="AB_InterBankTransfer_Cnfm">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="XML/HTTP_NV">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.AB_ProcessTransactionTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="XML/HTTP_NV" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				<!-- Inter bank transfer Ends -->
+				<!--Transfers ends -->
+								
+				<!-- Blue Cash/Vouchers starts -->
+				<!-- Cash to voucher starts -->
+				<messageConfig messageName="AB_BlueCash_Validate_FetchCharges">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="XML/HTTP_NV">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.XMLFdtTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="XML/HTTP_NV" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+                </messageConfig>
+				<messageConfig messageName="AB_BlueCash_CashToVoucher_Cnfm">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="XML/HTTP_NV">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.AB_ProcessTransactionTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="XML/HTTP_NV" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+                </messageConfig>
+                <!-- Cash to voucher ends -->
+                <!-- Account to voucher starts -->
+                <messageConfig messageName="AB_BlueCash_AccountToVoucher_Cnfm">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="XML/HTTP_NV">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.AB_ProcessTransactionTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="XML/HTTP_NV" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+                </messageConfig>
+                <!-- Account to voucher ends -->
+                <!-- Voucher to cash starts -->
+				<messageConfig messageName="AB_BlueCash_VoucherToCash_Cnfm">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="XML/HTTP_NV">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.AB_ProcessTransactionTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="XML/HTTP_NV" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+                </messageConfig>
+                <!-- Voucher to cash ends -->
+                <!-- Voucher to account starts -->
+				<messageConfig messageName="AB_BlueCash_VoucherToAccount_Cnfm">
+                     <hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="XML/HTTP_NV">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.AB_ProcessTransactionTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+						<messageRoutingConfig>
+							<messageDestinationConfigList>
+								<messageDestinationConfig hostName="AgentBanking"
+									channelName="XML/HTTP_NV" type="Primary" sessionMode="" />
+							</messageDestinationConfigList>
+						</messageRoutingConfig>
+                </messageConfig>
+                <!-- Voucher to account ends -->
+			    <!-- BlueCash/Vouchers Ends -->
+			    
+			    <!-- PayBiller Starts -->
+				<!-- Account to account starts -->
+				<messageConfig messageName="AB_PayBillerAcc2Acc_Cnfm">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="XML/HTTP_NV">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.AB_ProcessTransactionTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="XML/HTTP_NV" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				<!-- Account to account ends -->
+				<!-- Cash to account starts -->
+				<messageConfig messageName="AB_PayBillerCash2Acc_Cnfm">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="XML/HTTP_NV">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.AB_ProcessTransactionTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="XML/HTTP_NV" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				<!-- Cash to account ends -->
+				<!-- PayBiller Ends -->
+				
+				<!-- Airtime TopUp starts -->
+				<!-- Account to mobile direct starts -->
+				<messageConfig messageName="AB_AirtimeAcc2MobDirect_Cnfm">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="XML/HTTP_NV">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.AB_ProcessTransactionTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="XML/HTTP_NV" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				<!-- Account to mobile direct ends -->
+				<!-- cash to mobile direct starts -->
+				<messageConfig messageName="AB_AirtimeCash2MobDirect_Cnfm">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="XML/HTTP_NV">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.AB_ProcessTransactionTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="XML/HTTP_NV" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				<!-- cash to mobile direct ends -->
+				<!-- Account to mobile voucher starts -->
+				<messageConfig messageName="AB_AirtimeAcc2MobVoucher_Cnfm">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="STUB">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.AB_ProcessTransactionTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="STUB" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				<!-- Account to mobile voucher ends -->
+				<!-- cash to mobile voucher starts -->
+				<messageConfig messageName="AB_AirtimeCash2MobVoucher_Cnfm">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="STUB">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.AB_ProcessTransactionTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="STUB" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				<!-- cash to mobile voucher ends -->
+				<!-- Airtime TopUp ends -->
+			    	
+				<!-- Remote initiation starts -->
+				<!-- Loan Lead Starts-->
+				<messageConfig messageName="AB_LoanLead_Cnfm">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="XML/HTTP_NV">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.AB_ProcessTransactionTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="XML/HTTP_NV" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				<!-- Loan Lead Ends-->
+				<!-- Remote initiation ends -->
+				
+				<!-- Account List, Biller List, COCD List Starts -->
+				<messageConfig messageName="AB_FetchBillers">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="XML/HTTP_NV">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.XMLFdtTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="XML/HTTP_NV" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				<messageConfig messageName="AB_FetchAccountList">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="XML/HTTP_NV">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.XMLFdtTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="XML/HTTP_NV" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				<messageConfig messageName="AB_FetchBanksList">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="XML/HTTP_NV">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.XMLFdtTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="XML/HTTP_NV" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				<messageConfig messageName="AB_FetchBranchesList">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="XML/HTTP_NV">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.XMLFdtTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="XML/HTTP_NV" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				
+				
+				<messageConfig messageName="AB_FetchCOCDList_Denominations">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="STUB">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.AB_FetchCOCDListTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="STUB" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				<!-- Mutli-currency feature is disabled in agent banking -->
+				<!-- <messageConfig messageName="AB_FetchCOCDList_Currencies">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="STUB">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.AB_FetchCOCDListTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="STUB" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>-->
+				<messageConfig messageName="AB_FetchCOCDList_MNOs">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="XML/HTTP_NV">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.AB_FetchCOCDListTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="XML/HTTP_NV" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				<messageConfig messageName="AB_FetchCOCDList_VAS">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="STUB">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.AB_FetchCOCDListTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="STUB" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				<messageConfig messageName="AB_FetchCOCDList_Loan">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="XML/HTTP_NV">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.AB_FetchCOCDListTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="XML/HTTP_NV" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				<messageConfig messageName="AB_FetchCOCDList_Operations">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="STUB">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.AB_FetchCOCDListTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="STUB" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				<messageConfig messageName="AB_FetchCOCDList_IdType">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="XML/HTTP_NV">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.AB_FetchCOCDListTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="XML/HTTP_NV" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				
+				
+				<messageConfig messageName="AB_FetchCOCDList_IDPR">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="XML/HTTP_NV">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.AB_FetchCOCDListTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="XML/HTTP_NV" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				<messageConfig messageName="AB_FetchCOCDList_Frequency">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="STUB">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.AB_FetchCOCDListTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="STUB" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				<messageConfig messageName="AB_FetchCOCDList_AIRTIMEVALUES">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="XML/HTTP_NV">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.AB_FetchCOCDListTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="XML/HTTP_NV" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				<!-- Account List, Biller List, COCD List Ends -->
+				
+				
+				    
+				<!-- User management starts -->
+				<messageConfig messageName="AB_RoleList">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="XML/HTTP_NV">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.XMLFdtTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="XML/HTTP_NV" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				<messageConfig messageName="AB_AllowedTransactions">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="XML/HTTP_NV">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.XMLFdtTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="XML/HTTP_NV" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				<messageConfig messageName="AB_AgentDevices">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="STUB">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.XMLFdtTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="STUB" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+     			<messageConfig messageName="AB_UsersList">
+                	<hostMessageConfigList>
+                       <hostMessageConfig hostName="AgentBanking"
+                            channelName="XML/HTTP_NV">
+                    	   <messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.XMLFdtTransformer</messageTransformerClassName>
+                        </hostMessageConfig>
+                        </hostMessageConfigList>
+                            <messageRoutingConfig>
+                        	    <messageDestinationConfigList>
+                            	    <messageDestinationConfig hostName="AgentBanking"
+                                	    channelName="XML/HTTP_NV" type="Primary" sessionMode="" />
+                                </messageDestinationConfigList>
+                            </messageRoutingConfig>
+                  	</messageConfig>	
+				<messageConfig messageName="AB_UserManagement">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="XML/HTTP_NV">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.XMLFdtTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="XML/HTTP_NV" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>			
+				<!-- Register starts -->
+				<messageConfig messageName="AB_UserMgmtRegister_Cnfm">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="XML/HTTP_NV">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.AB_ProcessTransactionTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="XML/HTTP_NV" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				<!-- register ends -->
+				<!-- Modify starts -->
+				<messageConfig messageName="AB_UserMgmtModify_Cnfm">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="XML/HTTP_NV">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.AB_ProcessTransactionTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="XML/HTTP_NV" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				<!-- Modify ends -->
+				<!-- Suspend starts -->
+		        <messageConfig messageName="AB_ReasonsList">
+                      <hostMessageConfigList>
+        	               <hostMessageConfig hostName="AgentBanking"
+                               channelName="XML/HTTP_NV">
+                           <messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.XMLFdtTransformer</messageTransformerClassName>
+                          </hostMessageConfig>
+                		</hostMessageConfigList>
+                       <messageRoutingConfig>
+                           <messageDestinationConfigList>
+                           <messageDestinationConfig hostName="AgentBanking"
+                              channelName="XML/HTTP_NV" type="Primary" sessionMode="" />
+                           </messageDestinationConfigList>
+                      </messageRoutingConfig>
+               </messageConfig>
+					<messageConfig messageName="AB_UserMgmt_SuspendCmplXML">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="XML/HTTP_NV">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.AB_ProcessTransactionTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="XML/HTTP_NV" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				<!-- Suspend ends -->
+				<!--  Unlock starts -->
+				<messageConfig messageName="AB_UserMgmt_UnlockCmplXML">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="XML/HTTP_NV">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.AB_ProcessTransactionTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="XML/HTTP_NV" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				<!-- Unlock ends -->
+				<!-- Unsuspend starts -->
+				
+				
+				<messageConfig messageName="AB_StatusListLoad">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="STATIC">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.AB_StatusListLoadTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="STATIC" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				<messageConfig messageName="AB_StatusListSuspendLoad">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="STATIC">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.AB_StatusListSuspendLoadTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="STATIC" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				<messageConfig messageName="AB_UserMgmt_UnsuspendCmplXML">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="XML/HTTP_NV">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.AB_ProcessTransactionTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="XML/HTTP_NV" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				<!-- Unsuspend ends -->
+				<!-- Deregister starts -->
+				<messageConfig messageName="AB_UserMgmt_DeregisterCmplXML">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="XML/HTTP_NV">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.AB_ProcessTransactionTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="XML/HTTP_NV" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				<!-- Deregister ends -->
+				<!-- Reset pin starts -->
+				<messageConfig messageName="AB_UserMgmt_ResetCmplXML">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="XML/HTTP_NV">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.AB_ProcessTransactionTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="XML/HTTP_NV" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				<!-- Reset pin ends -->
+				<!-- User management ends -->
+				
+				<!-- My Profile Starts-->
+				<!-- Change my pin starts -->
+				<messageConfig messageName="AB_MyProfileChangeMPin_Start">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="XML/HTTP_NV">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.AB_ProcessTransactionTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="XML/HTTP_NV" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				<!-- Change my pin ends -->
+				<!-- Edit my profile and view my profile starts -->
+				<messageConfig messageName="AB_MyProfile">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="XML/HTTP_NV">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.XMLFdtTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="XML/HTTP_NV" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				<messageConfig messageName="AB_MyProfileEditMyProfile_Cnfm">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="STUB">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.AB_ProcessTransactionTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="STUB" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				<!-- Edit my profile and view my profile ends -->
+			   	<!-- My Profile Ends-->
+			   	
+				<!-- Wallet Management Starts -->
+				<messageConfig messageName="AB_WalletList">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="XML/HTTP_NV">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.XMLFdtTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="XML/HTTP_NV" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				<!-- Wallet to wallet starts -->
+				<messageConfig messageName="AB_WalletToWallet_Cnfm">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="XML/HTTP_NV">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.XMLFdtTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="XML/HTTP_NV" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				<!-- Wallet to wallet Ends -->
+				<!-- Wallet to account starts -->
+				<messageConfig messageName="AB_AgentAccountInformation_Fetch">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="XML/HTTP_NV">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.XMLFdtTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="XML/HTTP_NV" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				<messageConfig messageName="AB_WalletToAccount_Cnfm">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="XML/HTTP_NV">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.XMLFdtTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="XML/HTTP_NV" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				<!-- Wallet to account ends -->
+				<!-- Wallet balance starts -->
+				<messageConfig messageName="AB_WalletBalance">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="XML/HTTP_NV">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.XMLFdtTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="XML/HTTP_NV" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				<!-- Wallet balance ends -->
+				<!-- Account to wallet starts -->
+				<messageConfig messageName="AB_AccountToWallet_Cnfm">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="XML/HTTP_NV">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.XMLFdtTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="XML/HTTP_NV" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				<!-- Account to wallet starts -->
+				<!-- Wallet Management Ends -->
+				 	
+			    <!-- Contact Us Starts -->
+			   	<messageConfig messageName="AB_ContactUs">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="XML/HTTP_NV">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.AB_FetchCOCDListTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="XML/HTTP_NV" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				 <!-- Contact Us Ends-->
+				
+				
+				<!--  ####################### Customization starts #############################-->	
+				 	<!-- Shift Management Starts -->
+			   	<!-- Open shift starts -->
+			   	<messageConfig messageName="AB_OpenShift">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="STUB">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.XMLFdtTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="STUB" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				<!-- Open shift ends -->
+				<!-- Close shift starts -->
+				<messageConfig messageName="AB_CloseShift">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="STUB">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.XMLFdtTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="STUB" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				<!-- Close shift ends -->
+			   	<!-- Shift Management Ends -->	
+				<!-- Voucher Activity Report -->
+				<messageConfig messageName="AB_VoucherActivity">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="STUB">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.XMLFdtTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="STUB" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				<messageConfig messageName="AB_VoucherActivity">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="STUB">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.XMLFdtTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="STUB" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				<messageConfig messageName="AB_Reports_LiquidityTable">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="STUB">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.XMLFdtTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="STUB" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				<messageConfig messageName="AB_VoucherActivityReportFilter">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="STATIC">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.AB_ProcessReportsTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="STATIC" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				<messageConfig messageName="AB_VoucherActivityReportTable2">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="STATIC">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.AB_ProcessReportsTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="STATIC" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				<!-- Txn Success starts -->
+				<messageConfig messageName="AB_TxnSuccess">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="STUB">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.XMLFdtTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="STUB" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				<messageConfig messageName="AB_ReportType">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="STUB">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.XMLFdtTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="STUB" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				 <messageConfig messageName="AB_TxnSuccessFilter">
+                              <hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="STATIC">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.AB_ProcessReportsTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="STATIC" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+               </messageConfig> 
+               <messageConfig messageName="AB_TxnSuccessReportTableRq2">
+                              <hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="STATIC">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.AB_ProcessReportsTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="STATIC" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+                 </messageConfig> 
+				<messageConfig messageName="AB_ReportTypeList">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="STUB">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.XMLFdtTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="STUB" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+               <messageConfig messageName="AB_TranFailureReports">
+                   <hostMessageConfigList>
+                         <hostMessageConfig hostName="AgentBanking"
+                               channelName="STUB">
+                               <messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.XMLFdtTransformer</messageTransformerClassName>
+                         </hostMessageConfig>
+                   </hostMessageConfigList>
+                   <messageRoutingConfig>
+                         <messageDestinationConfigList>
+                               <messageDestinationConfig hostName="AgentBanking"
+                                     channelName="STUB" type="Primary" sessionMode="" />
+                         </messageDestinationConfigList>
+                   </messageRoutingConfig>
+               </messageConfig>
+               <messageConfig messageName="AB_TranFailureReportsFilter">
+                   <hostMessageConfigList>
+                         <hostMessageConfig hostName="AgentBanking"
+                               channelName="STATIC">
+                               <messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.AB_ProcessReportsTransformer</messageTransformerClassName>
+                         </hostMessageConfig>
+                   </hostMessageConfigList>
+                   <messageRoutingConfig>
+                         <messageDestinationConfigList>
+                               <messageDestinationConfig hostName="AgentBanking"
+                                     channelName="STATIC" type="Primary" sessionMode="" />
+                         </messageDestinationConfigList>
+                   </messageRoutingConfig>
+               </messageConfig>
+               <messageConfig messageName="AB_TransactionFailureReport_Table2">
+                   <hostMessageConfigList>
+                         <hostMessageConfig hostName="AgentBanking"
+                               channelName="STATIC">
+                               <messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.AB_ProcessReportsTransformer</messageTransformerClassName>
+                         </hostMessageConfig>
+                   </hostMessageConfigList>
+                   <messageRoutingConfig>
+                         <messageDestinationConfigList>
+                               <messageDestinationConfig hostName="AgentBanking"
+                                     channelName="STATIC" type="Primary" sessionMode="" />
+                         </messageDestinationConfigList>
+                   </messageRoutingConfig>
+               </messageConfig>
+           		<!-- Shift Report -->
+				<messageConfig messageName="AB_ShiftReportFilter">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="STATIC">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.AB_LiquidityReportFilterTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="STATIC" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				<messageConfig messageName="AB_ShiftReportFilterGeneric">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="STATIC">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.AB_ProcessReportsTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="STATIC" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				<messageConfig messageName="AB_ShiftReport_Table2Rq">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="STATIC">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.AB_ProcessReportsTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="STATIC" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				<messageConfig messageName="AB_ShiftReport">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="STUB">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.XMLFdtTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="STUB" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				<!-- ######################### Customization ends ###################################### -->
+				
+				
+				
+				<!-- ############################## descoped ####################################### -->
+				<!-- Mobile Money Starts -->
+				<!-- Cash to wallet starts -->
+				<messageConfig messageName="AB_MobileMoney_CashToWallet_CmplXML">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="STUB">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.AB_ProcessTransactionTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="STUB" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				<!-- Cash to wallet ends -->
+				<!-- wallet to account starts -->
+				<messageConfig messageName="AB_MobileMoney_WalletToAccount_CmplXML">      
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="STUB">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.AB_ProcessTransactionTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="STUB" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				<!-- Wallet to account ends -->
+				<!-- Account to wallet starts -->
+				<messageConfig messageName="AB_MobileMoney_AccountToWallet_CmplXML">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="STUB">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.AB_ProcessTransactionTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="STUB" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				<!-- Account to wallet ends -->
+				<!-- Wallet to cash starts -->
+				<messageConfig messageName="AB_MobileMoney_WalletToCash_CmplXML">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="STUB">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.AB_ProcessTransactionTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="STUB" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				<!-- Wallet to cash ends -->
+				<!-- Mobile Money Ends -->
+				
+				<!-- Remote initiation starts -->
+				<!-- Open Account descoped ends-->
+				<messageConfig messageName="AB_FetchAccountTypeList">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="STUB">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.XMLFdtTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="STUB" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				<messageConfig messageName="AB_OpenAccountConfirm">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="STUB">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.AB_ProcessTransactionTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="STUB" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				<!-- Open Account Ends -->
+				<!-- Remote initiation descoped Ends -->
+				<!-- PrePaid VAS Vouchers Starts -->
+				<!-- Cash to voucher starts -->
+				<messageConfig messageName="AB_PrepaidServicesCash2Voucher_Cnfm">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="STUB">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.AB_ProcessTransactionTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="STUB" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				<!-- Cash to Voucher ends -->
+				<!-- Account to voucher starts -->
+				<messageConfig messageName="AB_PrepaidServicesAcc2Voucher_Cnfm">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="STUB">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.AB_ProcessTransactionTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="STUB" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				<!-- Account to voucher ends -->
+				<!-- PrePaid VAS Vouchers Ends -->
+				<!-- Vouchers/Bluecash descoped starts -->
+				<messageConfig messageName="AB_BlueCash_VoucherToMCG_Cnfm">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="STUB">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.AB_ProcessTransactionTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="STUB" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				<!-- Vouchers/Bluecash descoped ends -->
+				<!-- Airtime topup descoped  starts -->
+				<messageConfig messageName="AB_AirtimeDirectTopUpCompletionXML">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="STUB">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.AB_ProcessTransactionTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="STUB" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				<!-- Airtime topup descoped ends -->
+				<!-- Voucher descoped starts -->
+				<messageConfig messageName="AB_AirtimeVoucherTopUpCompletionXML">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="STUB">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.AB_ProcessTransactionTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="STUB" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				<messageConfig messageName="AB_VoucherToMNOWalletCompletionXML">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="STUB">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.AB_ProcessTransactionTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="STUB" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				<messageConfig messageName="AB_VoucherAmountXML">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="XML/HTTP_NV">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.XMLFdtTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="XML/HTTP_NV" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				<messageConfig messageName="AB_Voucher_Cust_Search">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="XML/HTTP_NV">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.XMLFdtTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="XML/HTTP_NV" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				
+				<messageConfig messageName="AB_VoucherToMNOWalletCompletionXML">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="XML/HTTP_NV">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.AB_ProcessTransactionTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="XML/HTTP_NV" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				
+				<messageConfig messageName="AB_CustomerStatus">
+					<hostMessageConfigList>
+						<hostMessageConfig hostName="AgentBanking"
+							channelName="XML/HTTP_NV">
+							<messageTransformerClassName>com.infosys.hif.host.fdc52.transformer.AB_ProcessTransactionTransformer</messageTransformerClassName>
+						</hostMessageConfig>
+					</hostMessageConfigList>
+					<messageRoutingConfig>
+						<messageDestinationConfigList>
+							<messageDestinationConfig hostName="AgentBanking"
+								channelName="XML/HTTP_NV" type="Primary" sessionMode="" />
+						</messageDestinationConfigList>
+					</messageRoutingConfig>
+				</messageConfig>
+				
+				<!-- Voucher descoped ends -->
+			</messageConfigList>
+		</implementationConfig>
+	</implementationConfigList>
+</HIFConfig>

@@ -1,0 +1,41 @@
+
+
+<Viewcontainer id="Stop_ScheduledRecurringTxnInstance" pagetype="New" styleclass="clsFMBViewcontainer" >
+   <Panel id="masterPanel" styleclass="clsFMBmasterpanelstyle" layout="vertical" showscrollbar="both">
+     <Panel id="headerPanel" styleclass="clsFMBHeaderPanel" showscrollbar="both" height="15%" sepspacing="0">
+       <IncludeJSP styleclass="sample" id="INC_HEADER"></IncludeJSP>
+       </Panel>
+     <Panel id="pnl_Modulepanel" styleclass="clsFMBModuleHeaderPanel" showscrollbar="both" sepspacing="0">
+       <Panel id="pnl_modulelabel" styleclass="clsFMBModuleHeaderLabelPanel" showscrollbar="both" height="20%" width="50%">
+        <Label id="module_label" styleclass="clsFMBModuleLabel" textalignment="left" fontcolor="#000000">
+          Stop Payment</Label>
+      </Panel>
+       <Panel id="pnl_help" styleclass="clsFMBHelpPanel" showscrollbar="both" height="20%" width="50%">
+         <Help styleclass="sample" id="INC_HELP"></Help>
+         </Panel>
+       <Panel id="pnl_fav" styleclass="clsFMBFavPanel" showscrollbar="both" height="20%" width="50%"></Panel>
+       </Panel>
+     <Panel id="bodyPanel" styleclass="clsFMBBodyPanel" layout="vertical" showscrollbar="both" sepspacing="0" left="2" top="108">
+         
+       <Panel id="billerPanel" styleclass="clsFMBMainList_Lists" layout="vertical" showscrollbar="both" height="15%" sepspacing="0">
+           <Panel id="pnl_buttons"  styleclass="clsFMBListPanel" >
+               <Panel id="billerPanel" styleclass="clsFMBListInnerPanel" >
+     <Image id="Image1" styleclass="clsFMBImageList" umeenabled="true" imagesrc="ic_tick.png" width="63" height="42"></Image>
+         <Label id="billerkey" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+           Stop Complete Payment</Label><Events>
+        <Event action="anchor" pageid="Stop_ScheduledTxn_Submit&amp;StopSelect=C&amp;TXN_TYPE=${TXN_TYPE}&amp;FrequencyType=R&amp;UserType=${USER_TYPE}&amp;MB_TXN_TYPE=STOPTRANSACTION&amp;ROLE_DETAILS=" type="click" ></Event></Events>
+      </Panel>
+        </Panel>
+       <Panel id="pnl_Immediate" styleclass="clsFMBListPanel" layout="vertical" showscrollbar="both" height="15%" sepspacing="0">
+            <Panel id="pnl_imagelabel1" styleclass="clsFMBListInnerPanel" >
+         <Image id="img1" styleclass="clsFMBImageList" umeenabled="true" imagesrc="ic_tick.png" width="63" height="42"></Image>
+         <Label id="lbnl_Immediate" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+         Stop Complete Payment</Label><Events>
+         <Event action="anchor" pageid="Stop_ScheduledTxn_Submit&amp;StopSelect=I&amp;TXN_TYPE=${TXN_TYPE}&amp;FrequencyType=R&amp;UserType=${USER_TYPE}&amp;MB_TXN_TYPE=STOPTRANSACTION&amp;ROLE_DETAILS=" type="click" ></Event></Events>
+       </Panel>
+       </Panel>
+       </Panel>
+       </Panel>
+       
+   </Panel>
+ </Viewcontainer>

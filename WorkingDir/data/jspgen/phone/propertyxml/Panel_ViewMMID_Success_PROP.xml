@@ -1,0 +1,122 @@
+<PANEL_VIEWMMID_SUCCESS>
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_ViewMMID_Success.masterPanel.body_panel.pnl_accNo.accNoLabelPanel.lbl_accNo</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>imps.viewmmid.label.accountno</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_ViewMMID_Success.masterPanel.body_panel.pnl_mmid.mmidLabelPanel.lbl_mmid</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>imps.viewmmid.label.mmid</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_ViewMMID_Success.masterPanel.module_header.moduleLabelPanel.module_label</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>imps.viewmmid.label.viewmmid</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_ViewMMID_Success.masterPanel.body_panel.pnl_accNo.accNoValuePanel.accNoValue</KEY>
+	<SCOPE>cache</SCOPE>
+	<VALUE>AcctID</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK>ACCOUNTID</MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_ViewMMID_Success.masterPanel.body_panel.pnl_mobileno.mobilenoValuePanel.lbl_mobileNoValue</KEY>
+	<SCOPE>cache</SCOPE>
+	<VALUE>MobileNo</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_ViewMMID_Success.masterPanel.body_panel.pnl_mobileno.mobilenoLabelPanel.lbl_mobileNo</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>imps.viewmmid.label.mobileno</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_ViewMMID_Success.masterPanel.body_panel.pnl_mmid.mmidValuePanel.lbl_mmidValue</KEY>
+	<SCOPE>cache</SCOPE>
+	<VALUE>MMID</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>BUTTON|#document.Panel_ViewMMID_Success.masterPanel.body_panel.pnl_buttons.ButtonConfirm</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>imps.viewmmid.button.ok</VALUE>
+	<TYPE>Button</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>PANEL|#document.Panel_ViewMMID_Success.masterPanel.module_header.favPanel</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Panel</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INCLUDEJSP|#document.Panel_ViewMMID_Success.masterPanel.header_panel.headerJSP</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Panel_Header.jsp</VALUE>
+	<TYPE>IncludeJSP</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+</PANEL_VIEWMMID_SUCCESS>

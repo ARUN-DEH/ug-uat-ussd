@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>DashboardPagea</pageName>
+        <Header>Stop Cheque</Header>
+	<Record>	
+		<Question>What is iPhone_StopChequesPreviewConfirmation</Question>
+		<Answer>iPhone_StopChequesPreviewConfirmation</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

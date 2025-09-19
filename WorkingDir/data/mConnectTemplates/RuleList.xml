@@ -1,0 +1,164 @@
+<RuleList>
+	<Header>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<WelcomeNote>
+					<Type>Display</Type>
+					<Content>%CURRENT_PROFILE_LABEL%</Content>
+					<Style>userNameStyle</Style>
+				</WelcomeNote>
+			</List>
+
+			<List>
+				<Space1>
+					<Type>Space</Type>
+					<Value>&amp;#32;</Value>
+				</Space1>
+			</List>
+
+			<List>
+				<CurrentProfileDisp>%USER_ALIAS_NAME%</CurrentProfileDisp>
+			</List>
+		</ComboList>
+	</Header>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<BtnValue>%BACK%</BtnValue>
+					<Value>%BACK%</Value>
+					<Style>%btnBack%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__BACK__>
+
+			</List>
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>%HEADER%</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<Value>%LOGOUT%</Value>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnLogOut%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</LogOut>
+
+			</List>
+			<List>
+				<__HOME__>
+					<Type>Button</Type>
+					<BtnValue>%HOME%</BtnValue>
+					<Value>%HOME%</Value>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnHome%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__HOME__>
+
+			</List>
+		</ComboList>
+	</Combo1>
+
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+	%BREADCRUMB_DISPLAY%
+
+	<line7>
+		<Type>LineBreak</Type>
+	</line7>
+
+	<Header>
+		<Type>Display</Type>
+		<Content>Select a Rule*</Content>
+		<Style>Bodytext</Style>
+	</Header>
+
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+	<CounterpartyDisplayTable>
+		<Type>Table</Type>
+		<BNF_TD_HEAD>
+			<Type>THeader</Type>
+			<Column1>
+				<Style>counterPartyColumn1</Style>
+				<RULEAUTHORITY_ARRAY>
+					<Type>Display</Type>
+					<Content></Content>
+
+				</RULEAUTHORITY_ARRAY>
+			</Column1>
+
+			<Column2>
+				<Style>counterPartyColumn2</Style>
+				<BNFName>
+					<Type>Display</Type>
+					<Content></Content>
+
+				</BNFName>
+			</Column2>
+		</BNF_TD_HEAD>
+
+
+		<RULE_DATA>
+			<BENF_NICK_NAMES>
+				<Column1>
+					<Style>counterPartyColumn1</Style>
+					<RULEAUTHORITY_ARRAY>
+						<Type>RadioButton</Type>
+						<Rqd>True</Rqd>
+						<Options>
+							<Option>
+								<Value>%RULE_INDEX%|%RULE_ID%|%RULE_AUTHORITY%|%FOLLOW_HIERARCHY%|%LOOK_UP_COUNT%</Value>
+							</Option>
+						</Options>
+					</RULEAUTHORITY_ARRAY>
+				</Column1>
+
+				<Column2>
+					<Style>counterPartyColumn2</Style>
+					<BNFName>
+						<Type>Display</Type>
+						<Content>%RULE_AUTHORITY%</Content>
+					</BNFName>
+				</Column2>
+			</BENF_NICK_NAMES>
+		</RULE_DATA>
+
+	</CounterpartyDisplayTable>
+
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+	<SubmitWF>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Continue</BtnValue>
+		<Value>Continue</Value>
+		<Style>selectButton</Style>
+	</SubmitWF>
+
+	<SessKey>%SESSKEY%</SessKey>
+
+</RuleList>

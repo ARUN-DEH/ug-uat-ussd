@@ -1,0 +1,175 @@
+<TransactionSupUrlRq>
+<Header>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<WelcomeNote>
+					<Type>Display</Type>
+					<Content>%CURRENT_PROFILE_LABEL%</Content>
+					<Style>userNameStyle</Style>
+				</WelcomeNote>
+			</List>
+
+			<List>
+				<Space1>
+					<Type>Space</Type>
+					<Value>&amp;#32;</Value>
+				</Space1>
+			</List>
+
+			<List>
+				<CurrentProfileDisp>%USER_ALIAS_NAME%</CurrentProfileDisp>
+			</List>
+		</ComboList>
+	</Header>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+
+
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<BtnValue>%BACK%</BtnValue>
+					<Value>%BACK%</Value>
+					<Style>%btnBack%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__BACK__>
+			</List>
+
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Transaction Support Menu</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<Value>%LOGOUT%</Value>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnLogOut%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</LogOut>
+			</List>
+			<List>
+				
+			   <Help>
+      <Type>Button</Type>
+      <Value>%HELP%</Value>
+      <BtnValue>%HELP%</BtnValue>
+      <Style>%btnhelp%</Style>
+      <ScaleFactor>.2</ScaleFactor>
+      <ValidationEnabled>False</ValidationEnabled>
+      <DisplayType>Submit</DisplayType>
+    </Help>
+</List>
+
+			<List>
+				<__HOME__>
+					<Type>Button</Type>
+					<BtnValue>%HOME%</BtnValue>
+					<Value>%HOME%</Value>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnHome%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__HOME__>
+			</List>
+
+		</ComboList>
+	</Combo1>
+
+	<line7>
+		<Type>LineBreak</Type>
+	</line7>
+
+	<MENU_ID id='RMANCP,CMANCP'>
+	<AddCounterpartyRq>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Add Counterparty</Content>
+		<Style>MainMenuStyle</Style>
+		<URL>AddCounterpartyRq&amp;menuId=ADDCP</URL>
+	</AddCounterpartyRq>
+	</MENU_ID>
+	
+	<MENU_ID id='RMANCP,CMANCP'>
+	<ViewCounterpartyRq>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Manage Beneficiary</Content>
+		<Style>MainMenuStyle</Style>
+		<URL>ViewCounterpartyList&amp;menuId=VIEWCP</URL>
+	</ViewCounterpartyRq>
+	</MENU_ID>
+
+	<MENU_ID id='RVSTXN,CVSTXN'>
+	<ViewScheduledTxn>
+		<Type>HyperlinkDisplay</Type>
+		<Content>View Scheduled Transactions</Content>
+		<Style>MainMenuStyle</Style>
+		<URL>SelectTxnType&amp;menuId=VSCHTX</URL>
+	</ViewScheduledTxn>
+	</MENU_ID>
+
+	<MENU_ID id='RVRTXN,CVRTXN'>
+	<ViewRecTxnRq>
+		<Type>HyperlinkDisplay</Type>
+		<Content>View Recurring Transactions</Content>
+		<Style>MainMenuStyle</Style>
+		<URL>ViewRecTxn&amp;menuId=VRCTXN</URL>
+	</ViewRecTxnRq>
+	</MENU_ID>
+
+	<MENU_ID id='RVCTXN,CVCTXN'>
+	<ViewCompTxnRq>
+		<Type>HyperlinkDisplay</Type>
+		<Content>View Completed Transactions</Content>
+		<Style>MainMenuStyle</Style>
+		<URL>ViewTxns&amp;menuId=VCOMTX</URL>
+	</ViewCompTxnRq>
+	</MENU_ID>
+
+	<MENU_ID id='RVITXN,CVITXN'>
+	<ViewIncompRq>
+		<Type>HyperlinkDisplay</Type>
+		<Content>View Incomplete Requests</Content>
+		<Style>MainMenuStyle</Style>
+		<URL>ViewInCompTxns&amp;menuId=VINCRQ</URL>
+	</ViewIncompRq>
+	</MENU_ID>
+
+<!--<MENU_ID id='RVIPYR,CVIPYR'>
+	<IncomingPmtApprovalRq>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Incoming Payment Approvals (%COUNT%)</Content>
+		<Style>MainMenuStyle</Style>
+		<URL>IncomingPmtApproval&amp;menuId=INCPTA</URL>
+	</IncomingPmtApprovalRq>
+	</MENU_ID>-->
+	<MENU_ID id='RVIPYR'>                   <!--ST ticket 667224 fix:Jyoshna-->
+	<IncomingPmtApprovalRq>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Incoming Payment Approvals (%COUNT%)</Content>
+		<Style>MainMenuStyle</Style>
+		<URL>IncomingPmtApproval&amp;menuId=INCPTA</URL>
+	</IncomingPmtApprovalRq>
+	</MENU_ID>
+	
+	<SessKey>%SESSKEY%</SessKey>
+
+    <helpPage>
+      <Type>HiddenDisplay</Type>
+      <Content>TransactionSupportMenu</Content>
+     </helpPage>
+</TransactionSupUrlRq>

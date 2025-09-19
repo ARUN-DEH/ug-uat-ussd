@@ -1,0 +1,23 @@
+<Viewcontainer id="ActivationSuccess" styleclass="clsFMBViewcontainer" pagetype="New" bgcolor="#FFFFFF" bordercolor="#000000" left="0" top="0">
+  <Panel id="master_panel" styleclass="clsFMBmasterpanelstyle" showscrollbar="none">
+    <Panel id="header_panel" styleclass="clsFMBHeaderPanel" showscrollbar="both">
+     <IncludeJSP styleclass="sample" id="header_jsp"></IncludeJSP>
+     </Panel>
+    <Panel id="module_header_panel" styleclass="clsFMBModuleHeaderPanel" showscrollbar="both">
+         <Panel id="module_panel" styleclass="clsFMBModulecontentpnl" >
+     <Label id="module_label" styleclass="clsFMBModuleLabel" textalignment="left" fontcolor="#000000">
+       Activation</Label>
+       </Panel>
+     </Panel>
+    <Panel id="body_panel" styleclass="clsFMBBodyPanel" showscrollbar="both">
+      <Panel id="success_message_panel" styleclass="clsFMBVerticalPanel" showscrollbar="both">
+       <Label id="sucess_label" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+         You have been activated successfully for Device ${devicename}. Please login to access.</Label>
+     </Panel>
+      <Panel id="button_panel" styleclass="clsFMBButtonPanel" showscrollbar="both">
+       <Button id="ok_button" styleclass="clsFMBSingleButton" type="button" name="ok_button" height="45" width="300" anchor="Panel_LoginRq">
+         Button</Button>
+     </Panel>
+    </Panel>
+  </Panel>
+</Viewcontainer>

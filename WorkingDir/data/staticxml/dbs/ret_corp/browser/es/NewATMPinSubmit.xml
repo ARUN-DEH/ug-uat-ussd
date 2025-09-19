@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>New ATM Pin request</pageName>
+        <Header>New ATM Pin request</Header>
+	<Record>	
+		<Question>What is New ATM Pin request_es</Question>
+		<Answer>New ATM Pin request_es</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

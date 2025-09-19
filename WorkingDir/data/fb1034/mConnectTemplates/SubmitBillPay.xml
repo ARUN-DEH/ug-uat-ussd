@@ -1,0 +1,130 @@
+<SubmitBillPayRq>
+	<FundsTransferDetailsTg>
+
+		<Combo1>
+			<Type>Combo</Type>
+			<Style>headerBarText</Style>
+			<ComboList>
+				<List>
+					<__BACK__>
+						<Type>%Image%</Type>
+						<ImgSrc>backg20x20.png</ImgSrc>
+						<AltText></AltText>
+						<Style>backSuccessIcon</Style>
+					</__BACK__>
+
+				</List>
+
+				<List>
+					<Step1>
+						<Type>Display</Type>
+						<Content>Bill Pay</Content>
+						<Style>headerText</Style>
+					</Step1>
+				</List>
+				<List>
+					<LogOut>
+						<Type>Button</Type>
+						<BtnValue>%LOGOUT%</BtnValue>
+						<ScaleFactor>.2</ScaleFactor>
+						<Style>%btnLogOut%</Style>
+						<DisplayType>Submit</DisplayType>
+						<ValidationEnabled>False</ValidationEnabled>
+					</LogOut>
+				</List>
+				<List>
+					<__HOME__>
+						<Type>Button</Type>
+						<BtnValue>%HOME%</BtnValue>
+						<ScaleFactor>.2</ScaleFactor>
+						<Style>%btnHome%</Style>
+						<DisplayType>Submit</DisplayType>
+						<ValidationEnabled>False</ValidationEnabled>
+					</__HOME__>
+				</List>
+			</ComboList>
+		</Combo1>
+		<Type>Display</Type>
+		<Content>%SUCCMSG%</Content>
+	</FundsTransferDetailsTg>
+	<SessKey>%SESSKEY%</SessKey>
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+	<REC_BILLDATE>
+		<Type>Display</Type>
+		<Content>Bill Date : %BILL_DATE%</Content>
+		<Size>5</Size>
+	</REC_BILLDATE>
+
+	<LINEBREAK>
+		<Type>LineBreak</Type>
+	</LINEBREAK>
+
+	<REC_AMOUNT>
+		<Type>Display</Type>
+		<Content>Bill Amount: %BILL_AMOUNT%</Content>
+		<Size>5</Size>
+	</REC_AMOUNT>
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+	<Type>Combo</Type>
+	<ComboList>
+
+		<SampleDivStart>
+			<Type>DIVStart</Type>
+			<Value>successLinkBar</Value>
+		</SampleDivStart>
+		<message>
+			<Type>Display</Type>
+			<Content>
+				You May like to browse other related services
+			</Content>
+		</message>
+		<SampleDivEnd>
+			<Type>DIVEnd</Type>
+		</SampleDivEnd>
+<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+
+	<MBMenuList>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Bills</Content>
+		<Style>TabStyle</Style>
+		<URL>BillsMainUrlRq</URL>
+	</MBMenuList>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+
+	<MBMenuList>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Transaction</Content>
+		<Style>TabStyle</Style>
+		<URL>TransactionUrlRq</URL>
+	</MBMenuList>
+
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+
+	<MBMenuList>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Transaction Support</Content>
+		<Style>TabStyle</Style>
+		<URL>TransactionSupUrlRq</URL>
+	</MBMenuList>
+
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+
+
+	</ComboList>
+</SubmitBillPayRq>

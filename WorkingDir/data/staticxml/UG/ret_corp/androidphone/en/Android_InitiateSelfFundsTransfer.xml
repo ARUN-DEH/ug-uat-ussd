@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Android_InitiateSelfFundsTransfer</pageName>
+        <Header>Account Transfer</Header>
+	<Record>	
+		<Question>What is Android_InitiateSelfFundsTransfer for both single and recurring</Question>
+		<Answer>Android_InitiateSelfFundsTransfer</Answer>		
+	</Record>
+        <Footer>this is help page list the billers</Footer>
+</Help>

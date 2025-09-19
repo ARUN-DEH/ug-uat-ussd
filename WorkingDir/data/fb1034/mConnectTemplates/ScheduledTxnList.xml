@@ -1,0 +1,154 @@
+<ScheduledListRq>
+
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<BtnValue>%BACK%</BtnValue>
+					<Style>%btnBack%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ScaleFactor>.2</ScaleFactor>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__BACK__>
+			</List>
+
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>View Scheduled Txns</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnLogOut%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</LogOut>
+			</List>
+
+			<List>
+				<__HOME__>
+					<Type>Button</Type>
+					<BtnValue>%HOME%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnHome%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__HOME__>
+			</List>
+
+		</ComboList>
+	</Combo1>
+
+	<l4>
+		<Type>LineBreak</Type>
+	</l4>
+
+	<Header>
+		<Type>Display</Type>
+		<Content>Transactions for the period %from_date% to %to_date%
+		</Content>
+		<Style>Bodytext</Style>
+	</Header>
+
+	<Line74>
+		<Type>LineBreak</Type>
+	</Line74>
+
+	<SchTxnListTable border="0">
+		<Type>Table</Type>
+		<BNF_TD_HEAD>
+			<Type>THeader</Type>
+			<Column1>
+				<Style>counterPartyColumn1</Style>
+				<SELECTED_TXN>
+					<Type>Display</Type>
+					<Content></Content>
+				</SELECTED_TXN>
+			</Column1>
+
+			<Column2>
+				<Style>counterPartyColumn2</Style>
+				<BNFName>
+					<Type>Display</Type>
+					<Content></Content>
+				</BNFName>
+			</Column2>
+		</BNF_TD_HEAD>
+
+		<SCHEDULED_LIST>
+			<SCH_DATA>
+				<Column1>
+					<Style>counterPartyColumn1</Style>
+					<SELECTED_TXN>
+						<Type>RadioButton</Type>
+						<Rqd>True</Rqd>
+						<Options>
+							<Option>
+								<Value>%transaction_val%</Value>
+								<Checked>%CHK%</Checked>
+
+							</Option>
+						</Options>
+					</SELECTED_TXN>
+				</Column1>
+
+				<Column2>
+					<Style>counterPartyColumn2</Style>
+					<BNFName>
+						<Type>Display</Type>
+						<Style>Bodytext</Style>
+						<Content>%transaction%</Content>
+					</BNFName>
+				</Column2>
+
+			</SCH_DATA>
+		</SCHEDULED_LIST>
+	</SchTxnListTable>
+
+	<l5>
+		<Type>LineBreak</Type>
+	</l5>
+
+	<ViewRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>View</BtnValue>
+		<Style>selectButton</Style>
+	</ViewRq>
+
+	<Line74>
+		<Type>LineBreak</Type>
+	</Line74>
+
+	<ModifyRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Modify</BtnValue>
+		<Style>selectButton</Style>
+	</ModifyRq>
+
+	<Line74>
+		<Type>LineBreak</Type>
+	</Line74>
+
+	<Hidden>
+		<Type>HiddenDisplay</Type>
+		<Content>%TXN_TYPE%</Content>
+	</Hidden>
+
+	<SessKey>%SESSKEY%</SessKey>
+
+</ScheduledListRq>

@@ -1,0 +1,108 @@
+<XService xmlns="http://www.infosys.org/xservice"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://www.infosys.org/xservice SRSTATResponse.xsd">
+	<response>
+		<header>
+<ERRORS> 
+				<ERROR>
+<ERROR_CODE>0000</ERROR_CODE> 
+					<ERROR_DESC>SUCCESS</ERROR_DESC>
+<ERROR_TYPE>SU</ERROR_TYPE>
+				</ERROR>
+</ERRORS> 
+<PAGINATION> 
+				<CURRENT_PAGE_SIZE>1</CURRENT_PAGE_SIZE>
+<NUM_REC_RETURNED>10</NUM_REC_RETURNED> 
+				<HAS_MORE_RECORDS>true</HAS_MORE_RECORDS>
+</PAGINATION> 
+		</header>
+		<body>
+		<TransactionHistorySFG.ACCOUNT_ID>SBB4</TransactionHistorySFG.ACCOUNT_ID>
+			<OPTRHS>
+				<OPTRHS_REC>
+					<TransactionHistorySFG.AMOUNT_ARRAY>1.00</TransactionHistorySFG.AMOUNT_ARRAY>
+					<TransactionHistorySFG.AMOUNT_TYPE_ARRAY>INR</TransactionHistorySFG.AMOUNT_TYPE_ARRAY>
+					<TransactionHistorySFG.TXN_DATE_ARRAY>01-10-2010 13:48:11</TransactionHistorySFG.TXN_DATE_ARRAY>
+					<TransactionHistorySFG.TXN_REMARKS_ARRAY>F</TransactionHistorySFG.TXN_REMARKS_ARRAY>
+					<TransactionHistorySFG.INSTRUMENT_ID_ARRAY>453454</TransactionHistorySFG.INSTRUMENT_ID_ARRAY>
+
+				</OPTRHS_REC>
+				<OPTRHS_REC>
+					<TransactionHistorySFG.AMOUNT_ARRAY>2.00</TransactionHistorySFG.AMOUNT_ARRAY>
+					<TransactionHistorySFG.AMOUNT_TYPE_ARRAY>INR</TransactionHistorySFG.AMOUNT_TYPE_ARRAY>
+					<TransactionHistorySFG.TXN_DATE_ARRAY>01-10-2010 13:48:11</TransactionHistorySFG.TXN_DATE_ARRAY>
+					<TransactionHistorySFG.TXN_REMARKS_ARRAY>F</TransactionHistorySFG.TXN_REMARKS_ARRAY>
+					<TransactionHistorySFG.INSTRUMENT_ID_ARRAY>67476</TransactionHistorySFG.INSTRUMENT_ID_ARRAY>
+
+				</OPTRHS_REC>
+				<OPTRHS_REC>
+					<TransactionHistorySFG.AMOUNT_ARRAY>3.00</TransactionHistorySFG.AMOUNT_ARRAY>
+					<TransactionHistorySFG.AMOUNT_TYPE_ARRAY>INR</TransactionHistorySFG.AMOUNT_TYPE_ARRAY>
+					<TransactionHistorySFG.TXN_DATE_ARRAY>01-10-2010 13:48:11</TransactionHistorySFG.TXN_DATE_ARRAY>
+					<TransactionHistorySFG.TXN_REMARKS_ARRAY>F</TransactionHistorySFG.TXN_REMARKS_ARRAY>
+					<TransactionHistorySFG.INSTRUMENT_ID_ARRAY>345435</TransactionHistorySFG.INSTRUMENT_ID_ARRAY>
+
+				</OPTRHS_REC>
+				<OPTRHS_REC>
+					<TransactionHistorySFG.AMOUNT_ARRAY>4.00</TransactionHistorySFG.AMOUNT_ARRAY>
+					<TransactionHistorySFG.AMOUNT_TYPE_ARRAY>INR</TransactionHistorySFG.AMOUNT_TYPE_ARRAY>
+					<TransactionHistorySFG.TXN_DATE_ARRAY>01-10-2010 13:48:11</TransactionHistorySFG.TXN_DATE_ARRAY>
+					<TransactionHistorySFG.TXN_REMARKS_ARRAY>F</TransactionHistorySFG.TXN_REMARKS_ARRAY>
+					<TransactionHistorySFG.INSTRUMENT_ID_ARRAY>4545</TransactionHistorySFG.INSTRUMENT_ID_ARRAY>
+
+				</OPTRHS_REC>
+				<OPTRHS_REC>
+					<TransactionHistorySFG.AMOUNT_ARRAY>5.00</TransactionHistorySFG.AMOUNT_ARRAY>
+					<TransactionHistorySFG.AMOUNT_TYPE_ARRAY>INR</TransactionHistorySFG.AMOUNT_TYPE_ARRAY>
+					<TransactionHistorySFG.TXN_DATE_ARRAY>01-10-2010 13:48:11</TransactionHistorySFG.TXN_DATE_ARRAY>
+					<TransactionHistorySFG.TXN_REMARKS_ARRAY>F</TransactionHistorySFG.TXN_REMARKS_ARRAY>
+					<TransactionHistorySFG.INSTRUMENT_ID_ARRAY>4545</TransactionHistorySFG.INSTRUMENT_ID_ARRAY>
+
+				</OPTRHS_REC>
+				<OPTRHS_REC>
+					<TransactionHistorySFG.AMOUNT_ARRAY>6.00</TransactionHistorySFG.AMOUNT_ARRAY>
+					<TransactionHistorySFG.AMOUNT_TYPE_ARRAY>INR</TransactionHistorySFG.AMOUNT_TYPE_ARRAY>
+					<TransactionHistorySFG.TXN_DATE_ARRAY>01-10-2010 13:48:11</TransactionHistorySFG.TXN_DATE_ARRAY>
+					<TransactionHistorySFG.TXN_REMARKS_ARRAY>F</TransactionHistorySFG.TXN_REMARKS_ARRAY>
+					<TransactionHistorySFG.INSTRUMENT_ID_ARRAY>4544</TransactionHistorySFG.INSTRUMENT_ID_ARRAY>
+
+				</OPTRHS_REC>
+				<OPTRHS_REC>
+					<TransactionHistorySFG.AMOUNT_ARRAY>7.00</TransactionHistorySFG.AMOUNT_ARRAY>
+					<TransactionHistorySFG.AMOUNT_TYPE_ARRAY>INR</TransactionHistorySFG.AMOUNT_TYPE_ARRAY>
+					<TransactionHistorySFG.TXN_DATE_ARRAY>01-10-2010 13:48:11</TransactionHistorySFG.TXN_DATE_ARRAY>
+					<TransactionHistorySFG.TXN_REMARKS_ARRAY>F</TransactionHistorySFG.TXN_REMARKS_ARRAY>
+					<TransactionHistorySFG.INSTRUMENT_ID_ARRAY>54354</TransactionHistorySFG.INSTRUMENT_ID_ARRAY>
+
+				</OPTRHS_REC>
+				<OPTRHS_REC>
+					<TransactionHistorySFG.AMOUNT_ARRAY>8.00</TransactionHistorySFG.AMOUNT_ARRAY>
+					<TransactionHistorySFG.AMOUNT_TYPE_ARRAY>INR</TransactionHistorySFG.AMOUNT_TYPE_ARRAY>
+					<TransactionHistorySFG.TXN_DATE_ARRAY>01-10-2010 13:48:11</TransactionHistorySFG.TXN_DATE_ARRAY>
+					<TransactionHistorySFG.TXN_REMARKS_ARRAY>F</TransactionHistorySFG.TXN_REMARKS_ARRAY>
+					<TransactionHistorySFG.INSTRUMENT_ID_ARRAY></TransactionHistorySFG.INSTRUMENT_ID_ARRAY>
+
+				</OPTRHS_REC>
+				<OPTRHS_REC>
+					<TransactionHistorySFG.AMOUNT_ARRAY>9.00</TransactionHistorySFG.AMOUNT_ARRAY>
+					<TransactionHistorySFG.AMOUNT_TYPE_ARRAY>INR</TransactionHistorySFG.AMOUNT_TYPE_ARRAY>
+					<TransactionHistorySFG.TXN_DATE_ARRAY>01-10-2010 13:48:11</TransactionHistorySFG.TXN_DATE_ARRAY>
+					<TransactionHistorySFG.TXN_REMARKS_ARRAY>ttyt</TransactionHistorySFG.TXN_REMARKS_ARRAY>
+					<TransactionHistorySFG.INSTRUMENT_ID_ARRAY></TransactionHistorySFG.INSTRUMENT_ID_ARRAY>
+
+				</OPTRHS_REC>
+				<OPTRHS_REC>
+					<TransactionHistorySFG.AMOUNT_ARRAY>10.00</TransactionHistorySFG.AMOUNT_ARRAY>
+					<TransactionHistorySFG.AMOUNT_TYPE_ARRAY>INR</TransactionHistorySFG.AMOUNT_TYPE_ARRAY>
+					<TransactionHistorySFG.TXN_DATE_ARRAY>01-10-2010 13:48:11</TransactionHistorySFG.TXN_DATE_ARRAY>
+					<TransactionHistorySFG.TXN_REMARKS_ARRAY>F</TransactionHistorySFG.TXN_REMARKS_ARRAY>
+					<TransactionHistorySFG.INSTRUMENT_ID_ARRAY></TransactionHistorySFG.INSTRUMENT_ID_ARRAY>
+
+				</OPTRHS_REC>
+</OPTRHS>
+		</body>
+		<footer>
+			<CODEDESCRIPTION />
+		</footer>
+	</response>
+</XService>

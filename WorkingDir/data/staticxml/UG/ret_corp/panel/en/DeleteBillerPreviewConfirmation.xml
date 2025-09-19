@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>DeleteBillerPreviewConfirmationPage</pageName>
+        <Header>DeleteBillerPreviewConfirmation</Header>
+	<Record>	
+		<Question>What is DeleteBillerPreviewConfirmation</Question>
+		<Answer>DeleteBillerPreviewConfirmation</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Opening FD A/C</pageName>
+        <Header>Opening FD A/C</Header>
+	<Record>	
+		<Question>What is Opening FD A/C_es</Question>
+		<Answer>Opening FD A/C_es</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

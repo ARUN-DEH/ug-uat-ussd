@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>AndroidTab_StopSingleCC</pageName>
+        <Header>AndroidTab_StopSingleCC</Header>
+	<Record>	
+		<Question>What is AndroidTab_StopSingleCC</Question>
+		<Answer>AndroidTab_StopSingleCC</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

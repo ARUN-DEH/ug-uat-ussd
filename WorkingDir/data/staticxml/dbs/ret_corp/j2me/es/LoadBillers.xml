@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Bill Payment</pageName>
+        <Header>Bill Payment</Header>
+	<Record>	
+		<Question>What is Bill Payment_es</Question>
+		<Answer>Bill Payment_es</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

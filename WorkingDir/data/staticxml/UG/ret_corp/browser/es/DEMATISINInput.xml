@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>ISIN Enquiry</pageName>
+        <Header>ISIN Enquiry</Header>
+	<Record>	
+		<Question>What is ISIN Enquiry_es</Question>
+		<Answer>ISIN Enquiry_es</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

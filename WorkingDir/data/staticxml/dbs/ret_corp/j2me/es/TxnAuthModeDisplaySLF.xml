@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>TxnAuthModeDisplaySelfFundTransfer</pageName>
+        <Header>Self Fund transfer</Header>
+	<Record>	
+		<Question>What is Self Fund Transfer_es</Question>
+		<Answer>Self Fund Transfer_es</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

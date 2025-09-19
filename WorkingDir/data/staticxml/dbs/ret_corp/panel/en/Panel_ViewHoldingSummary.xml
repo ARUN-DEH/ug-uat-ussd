@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_ViewHoldingSummaryPage</pageName>
+        <Header>Panel_ViewHoldingSummary</Header>
+	<Record>	
+		<Question>What is Panel_ViewHoldingSummary</Question>
+		<Answer>Panel_ViewHoldingSummary</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

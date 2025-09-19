@@ -1,0 +1,12 @@
+<Help>
+    	<pageName>DDBranchLookup</pageName>
+        <Header>Branch Look Up</Header>
+	<Record>	
+		<Question>What is Branch Look Up?</Question>
+		<Answer>User can provide branch name or city name or both to search for required branch details.</Answer>		
+	</Record>
+	
+        <Footer>This is help page</Footer>
+</Help>
+
+

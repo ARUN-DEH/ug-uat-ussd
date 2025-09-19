@@ -1,0 +1,11 @@
+<!-- MBK_009.8 : Trandetails enhancement - Browser-J2ME-BB - Start -->
+<Help>
+    	<pageName>Tran Details</pageName>
+        <Header>Tran Details</Header>
+	<Record>	
+		<Question>What is Tran Details</Question>
+		<Answer>Tran Details</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>
+<!-- MBK_009.8 : Trandetails enhancement - Browser-J2ME-BB - End -->

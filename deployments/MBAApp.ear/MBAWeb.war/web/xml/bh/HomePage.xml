@@ -1,0 +1,89 @@
+<HomePage>
+	<MCon_Ads name="ContextBasedAd_1" height="height" width="width"
+		scalefactor="90">
+	</MCon_Ads>
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Selamat Datang di Mobile Banking Finacle</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+		</ComboList>
+	</Combo1>
+	
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<Language>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<Link>
+					<Type>HyperlinkDisplay</Type>
+					<Content>English</Content>
+					<URL>HomePage.xml&amp;MBLocale=en</URL>
+					<Style>Language</Style>
+				</Link>
+			</List>
+			<List>
+				<Space>
+					<Type>Space</Type>
+					<Value>&amp;#160;</Value>
+				</Space>
+			</List>
+			
+			<List>
+				<Link>
+					<Type>Display</Type>
+					<Content>Bahasa</Content>
+					<Style>Language_Selected</Style>
+				</Link>
+			</List>
+		</ComboList>
+	</Language>
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<message>
+		<Type>Display</Type>
+		<Content>Tentang Bank</Content>
+		<Style>AboutBank_Head</Style>
+		<Rqd>True</Rqd>
+	</message>
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<message>
+		<Type>Display</Type>
+		<Content>Bank ini menawarkan berbagai macam produk perbankan dan keuangan
+layanan kepada pelanggan korporat dan ritel melalui berbagai
+delivery channel dan melalui anak perusahaan khusus dalam
+bidang perbankan investasi, jiwa dan non-jiwa, usaha
+modal dan manajemen aset. </Content>
+		<Style>Bodytext</Style>
+		<Rqd>True</Rqd>
+	</message>
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<RetailUser>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Login</Content>
+		<URL>Thin_SignOnRetRq.xml</URL>
+		<Style>MainMenuStyle</Style>
+	</RetailUser>
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<CorpUser>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Register</Content>
+		<URL>Ota_SignOnRetRq.xml</URL>
+		<Style>MainMenuStyle</Style>
+	</CorpUser>
+</HomePage>

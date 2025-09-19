@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_SecondaryAuthenticationPage</pageName>
+        <Header>Panel_SecondaryAuthentication</Header>
+	<Record>	
+		<Question>What is Panel_SecondaryAuthentication</Question>
+		<Answer>Panel_SecondaryAuthentication</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

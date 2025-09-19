@@ -1,0 +1,110 @@
+<ESTATEMENTDOWNLOAD>
+<PROPFILERECORD>
+	<KEY>LABEL|#document.EStatementDownload.master_panel.Moduleheaderpanel.module_panel.moduleheaderlabel</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>estat.title.estatdownload</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.EStatementDownload.master_panel.body_panel.ministmnttbl.tRow.to_date_val_panel.todate_val|MST</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>ValueObject4|stmtToDate</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST>Mst</LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>HELP|#document.EStatementDownload.master_panel.Moduleheaderpanel.module_help_panel.help</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>HELP</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.EStatementDownload.master_panel.body_panel.ministmnttbl.header.to_date_header.to_date_lbl</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>estat.label.todate</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.EStatementDownload.master_panel.body_panel.ministmnttbl.tRow.from_date_val_panel.fromdate_val|MST</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>ValueObject4|stmtFromDate</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST>Mst</LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.EStatementDownload.master_panel.body_panel.ministmnttbl.header.from_date_header.from_date_lbl</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>estat.label.fromdate</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>HYPERLINK|#document.EStatementDownload.master_panel.body_panel.ministmnttbl.tRow.stat_name_val_panel.ReferenceId|MST</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>ValueObject4|fileName</VALUE>
+	<TYPE>Hyperlink</TYPE>
+	<LIST>Mst</LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INCLUDEJSP|#document.EStatementDownload.master_panel.header_panel.include_jsp</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Panel_Header.jsp</VALUE>
+	<TYPE>IncludeJSP</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.EStatementDownload.master_panel.body_panel.ministmnttbl.header.stat_name_header.stat_name_lbl</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>estat.label.statname</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+</ESTATEMENTDOWNLOAD>

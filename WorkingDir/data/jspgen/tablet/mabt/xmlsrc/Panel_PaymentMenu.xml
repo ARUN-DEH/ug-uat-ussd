@@ -1,0 +1,44 @@
+
+
+<Viewcontainer id="Panel_PaymentMenu" styleclass="clsFMBViewContainer" pagetype="New" bgcolor="#FFFFFF" bordercolor="#000000" bgimagesrc="marker_default.png" left="0" top="0">
+  <Panel id="pnl_master" showscrollbar="both" styleclass="clsFMBMasterPanelStyle" height="20%" width="50%">
+<Panel id="header_panel" styleclass="clsFMBHeaderPanel" showscrollbar="both" width="303" height="51">
+   <IncludeJSP styleclass="sample" id="INC_HEADER"></IncludeJSP>
+   </Panel>
+    <Panel id="module_header" styleclass="clsFMBModuleHeaderPanel" showscrollbar="both" height="20%" width="50%">
+     <Panel id="pnl_modulelabel" styleclass="clsFMBModuleHeaderLabelPanel" showscrollbar="both" height="20%" width="50%">
+   <Label id="module_label" styleclass="clsFMBModuleLabel" textalignment="left" fontcolor="#000000">
+       Label</Label>
+       </Panel>
+     <Panel id="pnl_help" showscrollbar="both" styleclass="clsFMBHelpPanel" height="20%" width="50%">
+      <Help styleclass="sample" id="INC_HELP"></Help>
+      </Panel>
+   </Panel>
+    <Panel id="body_panel" styleclass="clsFMBBodyPanel" showscrollbar="both" height="401" width="305">
+      <Panel id="pnl_btn0" styleclass="clsFMBVerticalPanel" showscrollbar="both" height="20%" width="50%">
+       <Button id="Button_0" styleclass="clsFMBListButton" name="Button_0" type="button" height="45" width="300" anchor="Panel_BillPmt&amp;menuId=BILPAY">
+         Payment.BillPaymentlabel</Button>
+     </Panel>
+      <Panel id="pnl_btn1" styleclass="clsFMBVerticalPanel" showscrollbar="both" height="20%" width="50%">
+       <Button id="Button_1" styleclass="clsFMBListButton" name="Button_1" type="button" height="45" width="300" anchor="Panel_BillsPresentmentUrlRq&amp;menuId=PRTBPY">
+         Payment.ViewandPayBillLabel</Button>
+     </Panel>
+      <Panel id="pnl_btn2" styleclass="clsFMBVerticalPanel" showscrollbar="both" height="20%" width="50%">
+       <Button id="Button_2" styleclass="clsFMBListButton" name="Button_2" type="button" height="45" width="300" anchor="Panel_AdhocPayments_ListBillers&amp;menuId=ADBPAY">
+         Payment.AdhocBillPaymLabel</Button>
+     </Panel>
+      <Panel id="pnl_btn3" styleclass="clsFMBVerticalPanel" showscrollbar="both" height="20%" width="50%">
+       <Button id="Button_3" styleclass="clsFMBListButton" name="Button_3" type="button" height="45" width="300" anchor="Panel_ViewPaymentSubModules">
+         Payment.ViewPaymentDetailLabel</Button>
+     </Panel>
+      <Panel id="pnl_btn4" styleclass="clsFMBVerticalPanel" showscrollbar="both" height="20%" width="50%">
+       <Button id="Button_04" styleclass="clsFMBListButton" name="Button_04" type="button" height="45" width="300" anchor="Panel_RegBillersList&amp;menuId=MODBIL">
+         Payment.MangageBillerLabel</Button>
+     </Panel>
+      <Panel id="pnl_btn5" styleclass="clsFMBVerticalPanel" showscrollbar="both" height="20%" width="50%">
+     <Button id="Button_05" styleclass="clsFMBListButton" name="Button_05" type="button" height="45" width="300" anchor="IMPSMerchantPaymentEnterDetails&amp;menuId=IMPSPM">
+         Payment.IMPSLabel</Button>
+     </Panel>
+      </Panel>
+  </Panel>
+  </Viewcontainer>

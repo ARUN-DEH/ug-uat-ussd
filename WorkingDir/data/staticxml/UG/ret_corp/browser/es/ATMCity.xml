@@ -1,0 +1,17 @@
+<Help>
+
+<pageName>ATMCity</pageName>
+
+<Header>ATM City</Header>
+
+<Record> 
+
+<Question>What is City_es</Question>
+
+<Answer>ATM City_es</Answer> 
+
+</Record>
+
+<Footer>this is help page</Footer>
+
+</Help>

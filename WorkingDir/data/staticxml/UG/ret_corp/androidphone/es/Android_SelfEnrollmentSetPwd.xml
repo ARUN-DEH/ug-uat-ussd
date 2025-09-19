@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Android_SelfEnrollmentSetPwd</pageName>
+        <Header>Android_SelfEnrollmentSetPwd</Header>
+	<Record>	
+		<Question>What is Android_SelfEnrollmentSetPwd</Question>
+		<Answer>this is  Android_SelfEnrollmentSetPwd page. </Answer>		
+	</Record>
+        <Footer>this is help page Android_SelfEnrollmentSetPwd</Footer>
+</Help>

@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_Status_ReqPage</pageName>
+        <Header>Panel_Status_Req</Header>
+	<Record>	
+		<Question>What is Panel_Status_Req</Question>
+		<Answer>Panel_Status_Req</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

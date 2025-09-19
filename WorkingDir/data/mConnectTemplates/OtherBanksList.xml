@@ -1,0 +1,175 @@
+<AddOtherCounterparty>
+	<BNF_NAME>
+		<Type>Text</Type>
+		<Title>Name :</Title>
+		<Size>25</Size>
+		<Value></Value>
+		<Rqd>True</Rqd>
+		<Style>TextInputBox</Style>
+	</BNF_NAME>
+	<BNF_NICK_NAME>
+		<Type>Text</Type>
+		<Title>NickName :</Title>
+		<Size>25</Size>
+		<Value></Value>
+		<Rqd>True</Rqd>
+		<Style>TextInputBox</Style>
+	</BNF_NICK_NAME>
+	<BNF_ENTITY_TYPE>
+		<Type>Options</Type>
+		<Title>EntityType :</Title>
+		<Options> 
+			<Option> 
+			<Content>Select</Content> 
+			<Value>00</Value> 
+			</Option> 
+			<Option> 
+			<Content>Corporate Creditor</Content> 
+			<Value>CC</Value> 
+			</Option>
+			<Option> 
+			<Content>Corporate Debtor</Content> 
+			<Value>CD</Value> 
+			</Option>
+			<Option> 
+			<Content>Corporate Both</Content> 
+			<Value>CB</Value> 
+			</Option>
+			<Option> 
+			<Content>Retail Creditor</Content> 
+			<Value>RC</Value> 
+			</Option>
+			<Option> 
+			<Content>Retail Debtor</Content> 
+			<Value>RD</Value> 
+			</Option>
+			<Option> 
+			<Content>Retail Both</Content> 
+			<Value>RB</Value> 
+			</Option>
+		</Options> 	
+	</BNF_ENTITY_TYPE>
+	<BNF_ACCT_NUMBER>
+		<Type>Text</Type>
+		<Title>AccountNumber :</Title> 
+		<Size>25</Size>
+		<Value></Value>
+		<Rqd>True</Rqd>
+		<Style>TextInputBox</Style>
+	</BNF_ACCT_NUMBER>
+	<BNF_ACCT_CRN>
+		<Type>Options</Type>
+		<Rqd>True</Rqd>
+		<Title>Select Currency :</Title>
+		<Options>
+		<Option>
+			<Content>Select</Content>
+			<Value>-1</Value>
+		</Option>
+		%CURRENCYLIST%
+		</Options>
+	</BNF_ACCT_CRN>
+	<BNF_ACCOUNT_TYPE>
+		<Type>Options</Type>
+		<Title>AccountType :</Title> 
+		<Options> 
+			<Option> 
+			<Content>Select</Content> 
+			<Value>0</Value> 
+			</Option> 
+			<Option> 
+			<Content>Checking A/C-CurrentA/C</Content> 
+			<Value>CAA</Value> 
+			</Option>
+			<Option> 
+			<Content>Savings Bank Account</Content> 
+			<Value>SBA</Value> 
+			</Option>
+			<Option> 
+			<Content>Loan Account</Content> 
+			<Value>LAA</Value> 
+			</Option>
+		</Options> 	
+	</BNF_ACCOUNT_TYPE>
+	<BNF_BANK_NAME> 
+		 <Type>Text</Type> 
+		 <Title>BankName :</Title> 
+		 <Size>25</Size> 
+		 <Value></Value> 
+		 <Rqd>True</Rqd> 
+		 <Style>TextInputBox</Style> 
+	</BNF_BANK_NAME> 
+	<BNF_OTHERBANK_BRANCH> 
+		 <Type>Text</Type> 
+		 <Title>Branch :</Title> 
+		 <Size>25</Size> 
+		 <Value></Value> 
+		 <Rqd>True</Rqd> 
+		 <Style>TextInputBox</Style> 
+	</BNF_OTHERBANK_BRANCH> 
+	<BNF_BANK_ADDRESS> 
+		 <Type>Text</Type> 
+		 <Title>BankAddress :</Title> 
+		 <Size>25</Size> 
+		 <Value></Value> 
+		 <Rqd>True</Rqd> 
+		 <Style>TextInputBox</Style> 
+	</BNF_BANK_ADDRESS> 
+	<BNF_BANK_CITY> 
+		 <Type>Text</Type> 
+		 <Title>BankCity :</Title> 
+		 <Size>25</Size> 
+		 <Value></Value> 
+		 <Rqd>True</Rqd> 
+		 <Style>TextInputBox</Style> 
+	</BNF_BANK_CITY> 
+	<BNF_BANK_ZIP> 
+		 <Type>Text</Type> 
+		 <Title>BankZip :</Title> 
+		 <Size>25</Size> 
+		 <Value></Value> 
+		 <Rqd>True</Rqd> 
+		 <Style>TextInputBox</Style> 
+	</BNF_BANK_ZIP>
+	<BNF_BANK_COUNTRY>
+		<Type>Options</Type>
+		<Title>BankCountryCode :</Title> 
+		<Options> 
+			<Option> 
+			<Content>Select</Content> 
+			<Value>0</Value> 
+			</Option> 
+			%COUNTRY_CODES%
+		</Options> 	
+	</BNF_BANK_COUNTRY>
+
+	<USER_ID> 
+		 <Type>Text</Type> 
+		 <Title>UserID :</Title> 
+		 <Size>25</Size> 
+		 <Value></Value> 
+		 <Rqd>True</Rqd> 
+		 <Style>TextInputBox</Style> 
+	</USER_ID> 
+	<TRANSACTION_PASSWORD> 
+		 <Type>Password</Type> 
+		 <Title>Password :</Title> 
+		 <Size>25</Size> 
+		 <Value></Value> 
+		 <Rqd>True</Rqd> 
+		 <Style>TextInputBox</Style> 
+	</TRANSACTION_PASSWORD> 	
+	 <AddOtherBnfConfrm> 
+		 <Type>Button</Type> 
+		 <DisplayType>Submit</DisplayType> 
+		 <BtnValue>Submit</BtnValue> 
+	</AddOtherBnfConfrm> 
+	<Back>
+		<Type>Button</Type> 
+		<DisplayType>Submit</DisplayType> 
+		<BtnValue>Back</BtnValue> 
+		<ValidationEnabled>False</ValidationEnabled> 
+		<Style>CancelButton</Style> 
+	</Back>		
+	<SessKey>%SESSKEY%</SessKey>
+</AddOtherCounterparty>

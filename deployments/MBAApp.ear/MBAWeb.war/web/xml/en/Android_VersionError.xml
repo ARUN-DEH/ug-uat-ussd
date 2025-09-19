@@ -1,0 +1,15 @@
+
+
+<Android_VersionError>
+      <abc>
+            <Type>Custom</Type>
+            <DataTypeName>EBErrorMessages</DataTypeName>
+            <Data>
+            <Messages>$VERSION_ERROR_MESSAGE$</Messages>    
+            <Style></Style>
+            <VerionError>Ok</VerionError>                  
+
+            <Style></Style>
+            </Data>
+      </abc>
+</Android_VersionError>

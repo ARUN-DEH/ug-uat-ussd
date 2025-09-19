@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_Txn_History_DetailsPage</pageName>
+        <Header>Panel_Txn_History_Details</Header>
+	<Record>	
+		<Question>What is Panel_Txn_History_Details</Question>
+		<Answer>Panel_Txn_History_Details</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

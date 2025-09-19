@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+<title>Untitled</title>
+<!--Srikanth_Dyapa_Using google maps--><script type="text/javascript" src="http://maps.google.com/maps/api/js?v=3&amp;sensor=false"></script>
+<script type="text/javascript" data-dojo-config="'parseOnLoad':true,'async':true,'packages':[{'name':'gridx','location':'../gridx'},{'name':'clipart','location':'../../clipart'},{'name':'maqettaSamples','location':'../../../samples'},{'name':'maqettaTemplates','location':'../../../templates'},{'name':'maqetta','location':'../../maqetta'},{'name':'shapes','location':'../../shapes'},{'name':'widgets','location':'../../custom'}],'themeMap':[['Android','',['themes/android/android.css']],['BlackBerry','',['themes/blackberry/blackberry.css']],['iPad','',['themes/ipad/ipad.css']],['iPhone','',['themes/iphone/iphone.css']],['.*','',['themes/iphone/iphone.css']]],'mblThemeFiles':[],'mblLoadCompatPattern':''" src="lib/dojo/dojo/dojo.js"></script>
+<script type="text/javascript">
+require([
+  "dijit/dijit",
+  "dojo/parser",
+  "maqetta/space",
+  "maqetta/AppStates",
+  "dojox/mobile",
+  "dojox/mobile/deviceTheme",
+  "dojox/mobile/compat",
+  "dojox/mobile/Viewcontainer",
+  "dojox/mobile/Panel"
+]);
+</script>
+<style>@import "themes/claro/claro.css";@import "app.css";
+</style>
+<script type="text/javascript" src="app.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no"></meta>
+</head>
+<body class="claro" data-maq-device="android_480x800" data-maq-flow-layout="true" data-maq-comptype="mobile" data-maq-ws="collapse" id="myapp" data-maq-appstates="{}">
+ <div data-dojo-type="dojox.mobile.Viewcontainer" id="Panel_CCViewDetails" styleclass="clsFMBViewContainer" style="border-color: #000000; background-color: #FFFFFF; overflow: auto; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box; position: absolute; z-index: 900; left: 0px; top: 0px;" pagetype="New">
+   <div data-dojo-type="dojox.mobile.Panel" id="master_panel" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both" styleclass="clsFMBmasterpanelstyle">
+<div data-dojo-type="dojox.mobile.Panel" id="header_panel" styleclass="clsFMBHeaderPanel" layout="none" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box; width: 458px; height: 42px;" showscrollbar="both">
+      <Image dvwidget="html.img" id="header_logo" styleclass="clsFMBLogo" style="left: 100px; top: 12px; width: 152px; height: 20px;" umeenabled="true" src="logo.png"></Image>
+    </div>
+  <div data-dojo-type="dojox.mobile.Panel" id="Moduleheaderpanel" styleclass="clsFMBModuleHeaderPanel" layout="none" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box; left: 11px; top: 10px; width: 436px; height: 29px;" showscrollbar="both">
+    <div data-dojo-type="dojox.mobile.Panel" id="module_panel" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both">
+      <Label dvwidget="html.label" id="moduleheaderlabel" styleclass="clsFMBModuleLabel" style="color: #000000; white-space: normal; word-wrap: break-word; text-align: left; overflow: hidden; width: 170.0500030517578px; height: 23px;">
+        Billing Details</Label>
+    </div>
+      <div data-dojo-type="dojox.mobile.Panel" id="search_panel"  layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both">
+       <Button dvwidget="html.button" id="search" anchor="Panel_CCTxnHistRq" styleclass="clsFMBContinueButton" bgimagesrc="ic_search.png" type="button" name="search" style="background-size: 100% 100%; background-position: center; overflow: hidden; type: button;">
+         OK</Button>
+    </div>
+    <div data-dojo-type="dojox.mobile.Panel" id="module_help_panel" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both" styleclass="clsFMBHelpPanel">
+     <Custom dvwidget="html.custom" id="help" datatypename="HELP" name-valuepair="styleclass=clsFMBHelpPanel" style="outline-width:1px;outline-style: dotted;outline-color: #808080;height:0px; width:0px;" widget-id="HelpWidget_prathamesh_r"></Custom>
+   </div>
+
+  </div>
+  <div data-dojo-type="dojox.mobile.Panel" id="body_panel" styleclass="clsFMBBodyPanel" layout="none" vscrollable="true" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box; width: 452px; height: 738px;" showscrollbar="both">
+    <div data-dojo-type="dojox.mobile.Panel" id="statementdate_panel" styleclass="clsFMBRowStyle" layout="none" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box; left: 11px; top: 48px; width: 437px; height: 45px;" showscrollbar="both">
+      <div data-dojo-type="dojox.mobile.Panel" id="stmntlbl_panel" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both" styleclass="clsFMBElementStyle1">
+      <Label dvwidget="html.label" id="statementdate_label" styleclass="clsFMBLabel" style="color: #000000; white-space: normal; word-wrap: break-word; text-align: left; overflow: hidden; width: 149.06666564941406px; height: 19px;">
+          Statement Date</Label>
+      </div>
+      <div data-dojo-type="dojox.mobile.Panel" id="stmntvalue_panel" styleclass="clsFMBElementStyle2" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both">
+       <Label dvwidget="html.label" id="statementdate_value" styleclass="clsFMBLabelMedium" style="color: #000000; white-space: normal; word-wrap: break-word; text-align: left; overflow: hidden; left: 2px; top: 21px; width: 228px; height: 19px;">
+         10,11,2013 11:25:33 AM</Label>
+     </div>
+    </div>
+    <div data-dojo-type="dojox.mobile.Panel" id="amountdue_panel" styleclass="clsFMBRowStyle" layout="none" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box; left: 10px; top: 102px; width: 439px; height: 44px;" showscrollbar="both">
+      <div data-dojo-type="dojox.mobile.Panel" id="amountduelbl_panel" styleclass="clsFMBElementStyle1" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both">
+      <Label dvwidget="html.label" id="amountdue_label" styleclass="clsFMBLabel" style="color: #000000; white-space: normal; word-wrap: break-word; text-align: left; overflow: hidden; width: 155.46665954589844px; height: 17px;">
+          Amount Due</Label>
+      </div>
+      <div data-dojo-type="dojox.mobile.Panel" id="amountduevalue_panel" styleclass="clsFMBElementStyle2" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both">
+       <Label dvwidget="html.label" id="Amountdue_val" styleclass="clsFMBLabelMedium" style="color: #000000; white-space: normal; word-wrap: break-word; text-align: left; overflow: hidden; left: 3px; top: 24px; width: 92.13333129882812px; height: 17px;">
+         530.0 USD</Label>
+     </div>
+    </div>
+    <div data-dojo-type="dojox.mobile.Panel" id="Duedate_panel" styleclass="clsFMBRowStyle" layout="none" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box; left: 11px; top: 152px; width: 438px; height: 48px;" showscrollbar="both">
+      <div data-dojo-type="dojox.mobile.Panel" id="duedatelbl_panel" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both" styleclass="clsFMBElementStyle1">
+      <Label dvwidget="html.label" id="duedate_label" styleclass="clsFMBLabel" style="color: #000000; white-space: normal; word-wrap: break-word; text-align: left; overflow: hidden; width: 107.80000305175781px; height: 20px;">
+          Due Date</Label>
+      </div>
+      <div data-dojo-type="dojox.mobile.Panel" id="duedatevalue_panel" styleclass="clsFMBElementStyle2" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both">
+       <Label dvwidget="html.label" id="duedate_val" styleclass="clsFMBLabelMedium" style="color: #000000; white-space: normal; word-wrap: break-word; text-align: left; overflow: hidden; left: 2px; top: 24px;">
+         10,11,2013 11:25:33 AM</Label>
+     </div>
+    </div>
+    <div data-dojo-type="dojox.mobile.Panel" id="availablecreditlimit_panel" styleclass="clsFMBRowStyle" layout="none" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box; left: 10px; top: 206px; width: 441px; height: 56px;" showscrollbar="both">
+      <div data-dojo-type="dojox.mobile.Panel" id="availablecreditlimitlbl_panel" styleclass="clsFMBElementStyle1" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both">
+      <Label dvwidget="html.label" id="availablecreditlimit_label" styleclass="clsFMBLabel" style="color: #000000; white-space: normal; word-wrap: break-word; text-align: left; overflow: hidden; width: 209.36666870117188px; height: 23px;">
+          Available Credit Limit</Label>
+      </div>
+      <div data-dojo-type="dojox.mobile.Panel" id="availablecrdeitlimitvalue_panel" styleclass="clsFMBElementStyle2" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both">
+       <Label dvwidget="html.label" id="availablecreditlimit_val" styleclass="clsFMBLabelMedium" style="color: #000000; white-space: normal; word-wrap: break-word; text-align: left; overflow: hidden; left: 1px; top: 28px;">
+         530.0 USD</Label>
+     </div>
+    </div>
+    <div data-dojo-type="dojox.mobile.Panel" id="availablecashlimit_panel" styleclass="clsFMBRowStyle" layout="none" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box; left: 10px; top: 265.5px; width: 437px; height: 58px;" showscrollbar="both">
+      <div data-dojo-type="dojox.mobile.Panel" id="availablecashlimitlbl_panel" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both" styleclass="clsFMBElementStyle1">
+        <Label dvwidget="html.label" id="availablecashlimit_label" styleclass="clsFMBLabel" style="color: #000000; white-space: normal; word-wrap: break-word; text-align: left; overflow: hidden; width: 184.6999969482422px; height: 19px;">
+          Available Cash Limit</Label>
+      </div>
+      <div data-dojo-type="dojox.mobile.Panel" id="availablecashlimitvalue_panel" styleclass="clsFMBElementStyle2" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both">
+       <Label dvwidget="html.label" id="availablecashlimit_value" styleclass="clsFMBLabelMedium" style="color: #000000; white-space: normal; word-wrap: break-word; text-align: left; overflow: hidden; left: 2px; top: 29px; width: 96.13333129882812px; height: 20px;">
+         400.0 USD</Label>
+     </div>
+    </div>
+    <div data-dojo-type="dojox.mobile.Panel" id="Rewardpoints_panel" styleclass="clsFMBRowStyle" layout="none" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box; left: 10px; top: 331px; width: 437px; height: 51px;" showscrollbar="both">
+      <div data-dojo-type="dojox.mobile.Panel" id="rewardpointslbl_panel" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both" styleclass="clsFMBElementStyle1">
+      <Label dvwidget="html.label" id="rewardpoints_label" styleclass="clsFMBLabel" style="color: #000000; white-space: normal; word-wrap: break-word; text-align: left; overflow: hidden; width: 127.53334045410156px; height: 19px;">
+          Reward Points</Label>
+      </div>
+      <div data-dojo-type="dojox.mobile.Panel" id="rewardpointsvalue_panel" styleclass="clsFMBElementStyle2" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both">
+       <Label dvwidget="html.label" id="rewardpoints_value" styleclass="clsFMBLabelMedium" style="color: #000000; white-space: normal; word-wrap: break-word; text-align: left; overflow: hidden; left: 12.166671752929688px; top: 30px; width: 36.899993896484375px; height: 19px;">
+         60</Label>
+     </div>
+    </div>
+    <div data-dojo-type="dojox.mobile.Panel" id="creditcardno_panel" styleclass="clsFMBRowStyle" layout="none" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box; width: 440px; height: 54px; left: 8.5px; top: 400px;" showscrollbar="both">
+      <div data-dojo-type="dojox.mobile.Panel" id="creditcardnolbl_panel" styleclass="clsFMBElementStyle1" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both">
+      <Label dvwidget="html.label" id="cardnumber_label" styleclass="clsFMBLabel" style="color: #000000; white-space: normal; word-wrap: break-word; text-align: left; overflow: hidden; width: 131.03334045410156px;">
+          Card Number</Label>
+      </div>
+      <div data-dojo-type="dojox.mobile.Panel" id="creditcardnovalue_panel" styleclass="clsFMBElementStyle2" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both">
+       <Label dvwidget="html.label" id="cardno_value" styleclass="clsFMBLabelMedium" style="color: #000000; white-space: normal; word-wrap: break-word; text-align: left; overflow: hidden; left: 2px; top: 27px; width: 124.19999694824219px; height: 18px;">
+         xxxxxxx123456</Label>
+     </div>
+    </div>
+    <div data-dojo-type="dojox.mobile.Panel" id="purchases_panel" styleclass="clsFMBRowStyle" layout="none" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box; left: 8.5px; top: 461.5px; width: 443px; height: 52px;" showscrollbar="both">
+      <div data-dojo-type="dojox.mobile.Panel" id="purchaseslbl_panel" styleclass="clsFMBElementStyle1" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both">
+      <Label dvwidget="html.label" id="purchases_label" styleclass="clsFMBLabel" style="color: #000000; white-space: normal; word-wrap: break-word; text-align: left; overflow: hidden; width: 117.30000305175781px; height: 18px;">
+          Purchases</Label>
+      </div>
+      <div data-dojo-type="dojox.mobile.Panel" id="purchasesvalue_panel" styleclass="clsFMBElementStyle2" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both">
+       <Label dvwidget="html.label" id="purchases_value" styleclass="clsFMBLabelMedium" style="color: #000000; white-space: normal; word-wrap: break-word; text-align: left; overflow: hidden; left: 2px; top: 26px;">
+         700.29 USD</Label>
+     </div>
+    </div>
+    <div data-dojo-type="dojox.mobile.Panel" id="previousbalances_panel" styleclass="clsFMBRowStyle" layout="none" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box; left: 8.5px; top: 523px; width: 444px; height: 44px;" showscrollbar="both">
+      <div data-dojo-type="dojox.mobile.Panel" id="previousbalanceslbl_panel" styleclass="clsFMBElementStyle1" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both">
+      <Label dvwidget="html.label" id="previoubalance_label" styleclass="clsFMBLabel" style="color: #000000; white-space: normal; word-wrap: break-word; text-align: left; overflow: hidden; width: 150.76666259765625px; height: 20px;">
+          Previous Balances</Label>
+      </div>
+      <div data-dojo-type="dojox.mobile.Panel" id="previousbalancesval_panel" styleclass="clsFMBElementStyle2" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both">
+       <Label dvwidget="html.label" id="previousbalance_val" styleclass="clsFMBLabelMedium" style="color: #000000; white-space: normal; word-wrap: break-word; text-align: left; overflow: hidden; left: 2px; top: 22px;">
+         5600.05 USD</Label>
+     </div>
+    </div>
+    <div data-dojo-type="dojox.mobile.Panel" id="cashadvance_panel" styleclass="clsFMBRowStyle" layout="none" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box; left: 10.5px; top: 580px; width: 439px; height: 48px;" showscrollbar="both">
+      <div data-dojo-type="dojox.mobile.Panel" id="cashadvancelbl_panel" styleclass="clsFMBElementStyle1" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both">
+      <Label dvwidget="html.label" id="cashadvance_label" styleclass="clsFMBLabel" style="color: #000000; white-space: normal; word-wrap: break-word; text-align: left; overflow: hidden; width: 135.53334045410156px; height: 20px;">
+          Cash Advance</Label>
+      </div>
+      <div data-dojo-type="dojox.mobile.Panel" id="cashadvancevalue_panel" styleclass="clsFMBElementStyle2" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both">
+       <Label dvwidget="html.label" id="cashadvance_value" styleclass="clsFMBLabelMedium" style="color: #000000; white-space: normal; word-wrap: break-word; text-align: left; overflow: hidden; left: 3.5333328247070312px; top: 24px; width: 78.23332214355469px; height: 18px;">
+         0.0 USD</Label>
+     </div>
+    </div>
+    <div data-dojo-type="dojox.mobile.Panel" id="paymentcredit_panel" styleclass="clsFMBRowStyle" layout="none" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box; left: 10.5px; top: 628px; width: 438px; height: 46px;" showscrollbar="both">
+      <div data-dojo-type="dojox.mobile.Panel" id="paymentcreditlbl_panel" styleclass="clsFMBElementStyle1" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both">
+      <Label dvwidget="html.label" id="paymentcredit_label" styleclass="clsFMBLabel" style="color:#000000; white-space:normal; word-wrap:break-word; text-align:left; overflow:hidden;">
+          Payment Credit</Label>
+      </div>
+      <div data-dojo-type="dojox.mobile.Panel" id="paymentcreditvalue_panel" styleclass="clsFMBElementStyle2" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both">
+        <Label dvwidget="html.label" id="paymentcredit_value" styleclass="clsFMBLabelMedium" style="color: #000000; white-space: normal; word-wrap: break-word; text-align: left; overflow: hidden; width: 77.23332214355469px; height: 19px; left: 4.5333404541015625px; top: 21px;">
+          0.0 USD</Label>
+      </div>
+    </div>
+    <div data-dojo-type="dojox.mobile.Panel" id="latepaymentcharges_panel" styleclass="clsFMBRowStyle" layout="none" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box; width: 436px; height: 41px; left: 10.149993896484375px; top: 684px;" showscrollbar="both">
+      <div data-dojo-type="dojox.mobile.Panel" id="latepaymentchargeslbl_panel" styleclass="clsFMBElementStyle1" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both">
+      <Label dvwidget="html.label" id="latepaymentcharges_label" styleclass="clsFMBLabel" style="color: #000000; white-space: normal; word-wrap: break-word; text-align: left; overflow: hidden; height: 19px; width: 187.81666564941406px;">
+          Late Payment Charges</Label>
+      </div>
+      <div data-dojo-type="dojox.mobile.Panel" id="latepaymentchargesvalue_panel" styleclass="clsFMBElementStyle2" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both">
+       <Label dvwidget="html.label" id="latepaymentcharges_val" styleclass="clsFMBLabelMedium" style="color: #000000; white-space: normal; word-wrap: break-word; text-align: left; overflow: hidden; left: 6.658348083496094px; top: 20.5px;">
+         70.0 USD</Label>
+     </div>
+    </div>
+    <div data-dojo-type="dojox.mobile.Panel" id="servicecharges_panel" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both" styleclass="clsFMBRowStyle">
+      <div data-dojo-type="dojox.mobile.Panel" id="servicechargeslbl_panel" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both" styleclass="clsFMBElementStyle1">
+       <Label dvwidget="html.label" id="servicecharges_lbl" styleclass="clsFMBLabel" style="color:#000000; white-space:normal; word-wrap:break-word; text-align:left; overflow:hidden;">
+         Label</Label>
+     </div>
+      <div data-dojo-type="dojox.mobile.Panel" id="servicechargesval_panel" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both" styleclass="clsFMBElementStyle2">
+       <Label dvwidget="html.label" id="servicecharges_val" styleclass="clsFMBLabelMedium" style="color:#000000; white-space:normal; word-wrap:break-word; text-align:left; overflow:hidden;">
+         Label</Label>
+     </div>
+    </div>
+    <div data-dojo-type="dojox.mobile.Panel" id="billingdate_panel" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both" styleclass="clsFMBRowStyle">
+      <div data-dojo-type="dojox.mobile.Panel" id="billingdatelbl_panel" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both" styleclass="clsFMBElementStyle1">
+       <Label dvwidget="html.label" id="billingdate_lbl" styleclass="clsFMBLabel" style="color:#000000; white-space:normal; word-wrap:break-word; text-align:left; overflow:hidden;">
+         Label</Label>
+     </div>
+      <div data-dojo-type="dojox.mobile.Panel" id="billingdateval_panel" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both" styleclass="clsFMBElementStyle2">
+       <Label dvwidget="html.label" id="billingdate_val" styleclass="clsFMBLabelMedium" style="color:#000000; white-space:normal; word-wrap:break-word; text-align:left; overflow:hidden;">
+         Label</Label>
+     </div>
+    </div>
+    <div data-dojo-type="dojox.mobile.Panel" id="paymentduedate_panel" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both" styleclass="clsFMBRowStyle">
+    <div data-dojo-type="dojox.mobile.Panel" id="paymentduedatelbl_panel" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both" styleclass="clsFMBElementStyle1">
+     <Label dvwidget="html.label" id="paymentdue_lbl" styleclass="clsFMBLabel" style="color:#000000; white-space:normal; word-wrap:break-word; text-align:left; overflow:hidden;">
+       Label</Label>
+   </div>
+    <div data-dojo-type="dojox.mobile.Panel" id="paymentduedateval_panel" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both" styleclass="clsFMBElementStyle2">
+     <Label dvwidget="html.label" id="paymentdue_val" styleclass="clsFMBLabelMedium" style="color:#000000; white-space:normal; word-wrap:break-word; text-align:left; overflow:hidden;">
+       Label</Label>
+   </div>
+  </div>
+    <div data-dojo-type="dojox.mobile.Panel" id="rewardpointsclosingbal_panel" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both" styleclass="clsFMBRowStyle">
+      <div data-dojo-type="dojox.mobile.Panel" id="rewardpointscloselbl_panel" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both" styleclass="clsFMBElementStyle1">
+       <Label dvwidget="html.label" id="rewardclosebal_lbl" styleclass="clsFMBLabel" style="color:#000000; white-space:normal; word-wrap:break-word; text-align:left; overflow:hidden;">
+         Label</Label>
+     </div>
+      <div data-dojo-type="dojox.mobile.Panel" id="rewardpointscloseval_panel" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both" styleclass="clsFMBElementStyle2">
+       <Label dvwidget="html.label" id="rewardsclosebal_val" styleclass="clsFMBLabelMedium" style="color:#000000; white-space:normal; word-wrap:break-word; text-align:left; overflow:hidden;">
+         Label</Label>
+     </div>
+    </div>
+  </div>
+</div>
+   </div>
+</body>
+</html>

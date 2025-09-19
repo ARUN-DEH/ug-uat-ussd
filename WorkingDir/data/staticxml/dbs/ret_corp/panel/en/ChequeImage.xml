@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>ChequeImagePage</pageName>
+        <Header>ChequeImage</Header>
+	<Record>	
+		<Question>What is ChequeImage</Question>
+		<Answer>ChequeImage</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

@@ -1,0 +1,38 @@
+		
+		<DownloadRq>
+		<Header>
+		<Type>Display</Type>
+		<Content>
+		Kindly click on below link to download the application in your mobile
+		</Content>
+		</Header>		
+		<MobileClientLink>
+		<Type>
+		HyperlinkDisplay
+		</Type>
+		<Content>
+			RetailMbankingGPRS.Jad
+		</Content>
+		<URL>
+		%PERSONALIZEURL%
+		</URL>		
+		</MobileClientLink>
+		  <line2>
+
+		<Type>LineBreak</Type>
+
+ </line2>
+		<MainMenuRq>
+		<Type>
+		Button
+		</Type>
+		<DisplayType>
+		Button
+		</DisplayType>
+		<BtnValue>
+		Main Menu
+		</BtnValue>
+		  <Style>SelectButton_Big</Style>
+		</MainMenuRq>
+		<SessKey>%SESSKEY%</SessKey>
+		</DownloadRq>

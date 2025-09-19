@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<MBAStartupConfig>
+	<Params id = "StartupTasks">
+		<Param name = "FileCacheInitializer" 	value = "com.infosys.mba.framework.startup.task.FilePropertyCacheInitializer" />		
+		<Param name = "PRPMCOCDInitializer"		value = "com.infosys.mba.framework.startup.task.PRPMCOCDInitializer"/>
+		<Param name = "StandardBillerLogoIntializer"  value = "com.infosys.mba.framework.startup.task.StandardBillerLogoIntializer"/>
+	</Params>
+	<Params id = "MenuContexts">
+		<Param name = "menu01" 	value = "ANDROID-B01-en-R1" />
+		<Param name = "menu01"	value = "IOS-B01-en-R1" />
+		<Param name = "menu03"	value = "ANDROID-B01-en-R2"/>
+	</Params>
+</MBAStartupConfig>

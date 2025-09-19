@@ -1,0 +1,439 @@
+<PwdExpireResetPwd>
+	<JavaScriptFile>Njquery-5.js</JavaScriptFile>
+	<JavaScriptFile>Njquery-jcryption.js</JavaScriptFile>
+	<JavaScriptFile>Nencrypt.js</JavaScriptFile>
+	<JavaScriptFile>passwordIndicator.js</JavaScriptFile>
+	<Header>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<WelcomeNote>
+					<Type>Display</Type>
+					<Content>%CURRENT_PROFILE_LABEL%</Content>
+					<Style>userNameStyle</Style>
+				</WelcomeNote>
+			</List>
+
+			<List>
+				<Space1>
+					<Type>Space</Type>
+					<Value>&amp;#32;</Value>
+				</Space1>
+			</List>
+
+			<List>
+				<CurrentProfileDisp>%USER_ALIAS_NAME%</CurrentProfileDisp>
+			</List>
+		</ComboList>
+	</Header>
+	
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+
+			<!-- <List>
+				<__BACK__>
+					<Type>Button</Type>
+					<Value>%BACK%</Value>
+					<Style>%btnBack%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<ValidationEnabled>False</ValidationEnabled>
+					<DisplayType>Submit</DisplayType>
+				</__BACK__>
+			</List> -->
+
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Force Password Change</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+<List>
+				
+			   <Help>
+      <Type>Button</Type>
+      <Value>%HELP%</Value>
+      <BtnValue>%HELP%</BtnValue>
+      <Style>%btnhelp%</Style>
+      <ScaleFactor>.2</ScaleFactor>
+      <ValidationEnabled>False</ValidationEnabled>
+      <DisplayType>Submit</DisplayType>
+    </Help>
+</List>
+		</ComboList>
+	</Combo1>
+
+	<Line1>
+		<Type>LineBreak</Type>
+	</Line1>
+	
+
+	<L1>
+		<Type>LineBreak</Type>
+	</L1>
+	
+	<Combo2>
+		<Type>Combo</Type>
+		<ComboList>
+
+			<List>
+				<LoginPwdChk>
+					<Type>CheckBox</Type>
+					<Style>Bodytext</Style>
+					<Title/>
+					<Options>
+						<Option>
+							<Content/>
+							<Value>LginPwd</Value>
+							<Checked>%LginCheck%</Checked>
+						</Option>
+					</Options>
+				</LoginPwdChk>
+			</List>
+
+			<List>
+				<Disp>
+					<Type>Display</Type>
+					<Content>Change Login Password</Content>
+					<Style>Bodytext</Style>
+				</Disp>
+			</List>
+
+		</ComboList>
+	</Combo2>
+
+
+	<Line1>
+		<Type>LineBreak</Type>
+	</Line1>
+
+	<LginOldPwd>
+		<Type>Password</Type>
+		<Title>Old Password *</Title>
+		<Value/>
+		<Size>20</Size>
+		<Rqd/>
+		<Style>Bodytext</Style>
+	</LginOldPwd>
+	<L1>
+		<Type>LineBreak</Type>
+	</L1>
+	
+	<LginNewPwd>
+		<Type>Password</Type>
+		<Title>Enter New Password</Title>
+		<Value/>
+		<Size>20</Size>
+		<Rqd/>
+		<Style>Bodytext</Style>
+		<Event name="OnFocus" method="check(this,IndText1,'IndBlock1',10)"/>	
+	</LginNewPwd>
+	<StrengthIndicator1>
+		<Type word-wrap="True">Combo</Type>
+		<ComboList>
+		<List>
+			<IndText1>
+				<Type>Display</Type>
+				<Content>Password Strength:</Content>
+				<Style>displayBlockStyle</Style>
+			</IndText1>			
+		</List>		
+		<List>
+			<IndBlock11>
+				<Type>Display</Type>
+				<Content></Content>
+				<Style>innerBlockStyle</Style>
+			</IndBlock11>
+			<IndBlock12>
+				<Type>Display</Type>
+				<Content></Content>
+				<Style>innerBlockStyle</Style>
+			</IndBlock12>
+		</List>
+		<List>
+			<IndBlock13>
+				<Type>Display</Type>
+				<Content></Content>
+				<Style>innerBlockStyle</Style>
+			</IndBlock13>	
+			<IndBlock14>
+				<Type>Display</Type>
+				<Content></Content>
+				<Style>innerBlockStyle</Style>
+			</IndBlock14>
+		</List>
+		<List>			
+			<IndBlock15>
+				<Type>Display</Type>
+				<Content></Content>
+				<Style>innerBlockStyle</Style>
+			</IndBlock15>
+			<IndBlock16>
+				<Type>Display</Type>
+				<Content></Content>
+				<Style>innerBlockStyle</Style>
+			</IndBlock16>
+
+		</List>
+		<List>
+			<IndBlock17>
+				<Type>Display</Type>
+				<Content></Content>
+				<Style>innerBlockStyle</Style>
+			</IndBlock17>
+			<IndBlock18>
+				<Type>Display</Type>
+				<Content></Content>
+				<Style>innerBlockStyle</Style>
+			</IndBlock18>
+		</List>
+		<List>
+			<IndBlock19>
+				<Type>Display</Type>
+				<Content></Content>
+				<Style>innerBlockStyle</Style>
+			</IndBlock19>
+			<IndBlock110>
+				<Type>Display</Type>
+				<Content></Content>
+				<Style>innerBlockStyle</Style>
+			</IndBlock110>
+		</List>
+		</ComboList>
+		<Style>indDivStyle</Style>
+	</StrengthIndicator1>
+	<L1>
+		<Type>LineBreak</Type>
+	</L1>
+	<LginNewCnfPwd>
+		<Type>Password</Type>
+		<Title>Re-Enter New Password</Title>
+		<Value/>
+		<Size>20</Size>
+		<Rqd/>
+		<Style>Bodytext</Style>
+	</LginNewCnfPwd>
+
+	<L1>
+		<Type>LineBreak</Type>
+	</L1>
+	<L1>
+		<Type>LineBreak</Type>
+	</L1>
+
+	<Combo2>
+		<Type>Combo</Type>
+		<ComboList>
+
+			<List>
+				<TxnPwdChk>
+					<Type>CheckBox</Type>
+					<Style>Bodytext</Style>
+					<Title/>
+					<Options>
+						<Option>
+							<Content/>
+							<Value>TxnPwd</Value>
+							<Checked>%TxnCheck%</Checked>
+						</Option>
+					</Options>
+				</TxnPwdChk>
+			</List>
+
+			<List>
+				<Disp>
+					<Type>Display</Type>
+					<Content>Change Transaction Password</Content>
+					<Style>Bodytext</Style>
+				</Disp>
+			</List>
+
+		</ComboList>
+	</Combo2>
+
+	<Line1>
+		<Type>LineBreak</Type>
+	</Line1>
+
+	<TxnOldPwd>
+		<Type>Password</Type>
+		<Title>Old Password</Title>
+		<Value/>
+		<Size>20</Size>
+		<Rqd/>
+		<Style>Bodytext</Style>
+	</TxnOldPwd>
+	<L1>
+		<Type>LineBreak</Type>
+	</L1>
+	<TxnNewPwd>
+		<Type>Password</Type>
+		<Title>Enter New Password</Title>
+		<Value/>
+		<Size>20</Size>
+		<Rqd/>
+		<Style>Bodytext</Style>
+		<Event name="OnFocus" method="check(this,IndText2,'IndBlock2',10)"/>	
+	</TxnNewPwd>
+	<StrengthIndicator2>
+		<Type word-wrap="True">Combo</Type>
+		<ComboList>
+		<List>
+			<IndText2>
+				<Type>Display</Type>
+				<Content>Password Strength:</Content>
+				<Style>displayBlockStyle</Style>
+			</IndText2>			
+		</List>		
+		<List>
+			<IndBlock21>
+				<Type>Display</Type>
+				<Content></Content>
+				<Style>innerBlockStyle</Style>
+			</IndBlock21>
+			<IndBlock22>
+				<Type>Display</Type>
+				<Content></Content>
+				<Style>innerBlockStyle</Style>
+			</IndBlock22>
+		</List>
+		<List>
+			<IndBlock23>
+				<Type>Display</Type>
+				<Content></Content>
+				<Style>innerBlockStyle</Style>
+			</IndBlock23>	
+			<IndBlock24>
+				<Type>Display</Type>
+				<Content></Content>
+				<Style>innerBlockStyle</Style>
+			</IndBlock24>
+		</List>
+		<List>			
+			<IndBlock25>
+				<Type>Display</Type>
+				<Content></Content>
+				<Style>innerBlockStyle</Style>
+			</IndBlock25>
+			<IndBlock26>
+				<Type>Display</Type>
+				<Content></Content>
+				<Style>innerBlockStyle</Style>
+			</IndBlock26>
+
+		</List>
+		<List>
+			<IndBlock27>
+				<Type>Display</Type>
+				<Content></Content>
+				<Style>innerBlockStyle</Style>
+			</IndBlock27>
+			<IndBlock28>
+				<Type>Display</Type>
+				<Content></Content>
+				<Style>innerBlockStyle</Style>
+			</IndBlock28>
+		</List>
+		<List>
+			<IndBlock29>
+				<Type>Display</Type>
+				<Content></Content>
+				<Style>innerBlockStyle</Style>
+			</IndBlock29>
+			<IndBlock210>
+				<Type>Display</Type>
+				<Content></Content>
+				<Style>innerBlockStyle</Style>
+			</IndBlock210>
+		</List>
+		</ComboList>
+		<Style>indDivStyle</Style>
+	</StrengthIndicator2>
+	<L1>
+		<Type>LineBreak</Type>
+	</L1>
+	<TxnNewCnfPwd>
+		<Type>Password</Type>
+		<Title>Re-Enter New Password</Title>
+		<Value/>
+		<Size>20</Size>
+		<Rqd/>
+		<Style>Bodytext</Style>
+	</TxnNewCnfPwd>
+
+	<L1>
+		<Type>LineBreak</Type>
+	</L1>
+
+	<Type>Combo</Type>
+	<ComboList>
+		<List>
+		<CancelRq>
+			<Type>Button</Type>
+			<DisplayType>Submit</DisplayType>
+			<Value>Cancel</Value>
+			<Style>SelectButton</Style>
+		</CancelRq>
+		</List>
+
+		<List>
+			<Space>
+				<Type>Space</Type>
+				<Value>&amp;#160&amp;#160&amp;#160&amp;#160&amp;#160&amp;#160</Value>
+			</Space>
+		</List>
+	
+		<List>
+		<SubmitRq>
+			<Type>Button</Type>
+			<DisplayType>Submit</DisplayType>
+			<Value>Submit</Value>
+			<OnClick>return encrypt('SubmitRq',JavaScriptEnabled)</OnClick>
+	 		<Style>SelectButton</Style>
+	        </SubmitRq>
+		</List>
+	</ComboList>
+	
+	<__JS_ENCRYPT_KEY__>
+		<Type>HiddenDisplay</Type>
+		<Content/>
+	</__JS_ENCRYPT_KEY__>
+	<JavaScriptEnabled>
+		<Type>HiddenDisplay</Type>
+		<Content>N</Content>
+	</JavaScriptEnabled>
+	
+	<SessKey>%SESSKEY%</SessKey>
+
+
+    <helpPage>
+      <Type>HiddenDisplay</Type>
+      <Content>PwdExpireResetPwd</Content>
+     </helpPage>
+	<minPwdLength>
+     	<Type>HiddenDisplay</Type>
+     	<Content>%MIN_LENGTH_OF_PASSWORD%</Content>
+     </minPwdLength>
+     <pwdWeak>
+	 	<Type>HiddenDisplay</Type>
+	 	<Content>%WEAK_PWD_RULE%</Content>
+	 </pwdWeak>
+	 <pwdFair>
+	 	<Type>HiddenDisplay</Type>
+	 	<Content>%FAIR_PWD_RULE%</Content>
+	 </pwdFair>
+	 <pwdStrong>
+	 	<Type>HiddenDisplay</Type>
+	 	<Content>%STRONG_PWD_RULE%</Content>
+	 </pwdStrong>
+	 <pwdVStrong>
+	 	<Type>HiddenDisplay</Type>
+	 	<Content>%VSTRONG_PWD_RULE%</Content>
+	 </pwdVStrong>	 
+</PwdExpireResetPwd>

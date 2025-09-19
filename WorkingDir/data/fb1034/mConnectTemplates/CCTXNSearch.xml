@@ -1,0 +1,226 @@
+<CCTxnQueryRq>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<BtnValue>%BACK%</BtnValue>
+					<Style>%btnBack%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__BACK__>
+			</List>
+
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Credit Card Details</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnLogOut%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</LogOut>
+			</List>
+			<List>
+				<__HOME__>
+					<Type>Button</Type>
+					<BtnValue>%HOME%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnHome%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__HOME__>
+			</List>
+
+		</ComboList>
+		
+	</Combo1>
+	<CCTxnTable>
+		<Type>Table</Type>
+		<Style>AccountsDisplayTableStyle</Style>
+		<MiniHeader>
+			<Type>THeader</Type>
+			<Column1>
+			<Style>CreditCardCol1</Style>
+				<mini1>
+					<Type>Display</Type>
+					<Content>Txn. No.</Content>
+				</mini1>
+			</Column1>
+
+			<Column2>
+			<Style>CreditCardCol2</Style>
+				<mini2>
+					<Type>Display</Type>
+					<Content>Txn. Date</Content>
+				</mini2>
+			</Column2>
+
+			<Column3>
+			<Style>CreditCardCol3</Style>
+				<mini3>
+					<Type>Display
+					</Type>
+					<Content>Original Currency</Content>
+				</mini3>
+			</Column3>
+			
+			<Column4>
+				<Style>CreditCardCol4</Style>
+				<mini4>
+					<Type>Display</Type>
+					<Content>Original Amount</Content>
+				</mini4>
+			</Column4>
+			
+			<Column5>
+			<Style>CreditCardCol5</Style>
+				<mini5>
+					<Type>Display</Type>
+					<Content>Txn. Remarks</Content>
+				</mini5>
+			</Column5>
+
+		</MiniHeader>
+
+		<CREDITCARD>
+			<Mini>
+				<Column1>
+				<Style>CreditCardCol1</Style>
+					<mini1>
+						<Type>Display</Type>
+						<Content>%TXNNO%</Content>
+					</mini1>
+				</Column1>
+
+				<Column2>
+				<Style>CreditCardCol2</Style>
+					<mini2>
+						<Type>Display</Type>
+						<Content>%TXNDATE%</Content>						
+					</mini2>
+				</Column2>
+
+				<Column3>
+				<Style>CreditCardCol3</Style>
+					<mini3>
+						<Type>Display</Type>
+						<Content>%CURRENCY%</Content>					
+					</mini3>
+				</Column3>
+				
+				<Column4>
+					<Style>CreditCardCol4</Style>
+					<mini4>
+						<Type>Display</Type>
+						<Content>%AMOUNT%</Content>				
+					</mini4>
+				</Column4>
+				
+				<Column5>
+				<Style>CreditCardCol5</Style>
+					<mini5>
+						<Type>Display</Type>
+						<Content>%REMARKS%</Content>					
+					</mini5>
+				</Column5>
+
+			</Mini>
+		</CREDITCARD>
+	</CCTxnTable>
+	<LineBreak8>
+		<Type>LineBreak</Type>
+	</LineBreak8>
+	<LineBreak8>
+		<Type>LineBreak</Type>
+	</LineBreak8>
+	<LineBreak8>
+		<Type>LineBreak</Type>
+	</LineBreak8>
+	<LineBreak8>
+		<Type>LineBreak</Type>
+	</LineBreak8>
+
+	<SampleDivStart>
+		<Type>DIVStart</Type>
+		<Value>successLinkBar</Value>
+	</SampleDivStart>
+	<message>
+		<Type>Display</Type>
+		<Content>You may like to browse other related services</Content>
+	</message>
+	<SampleDivEnd>
+		<Type>DIVEnd</Type>
+	</SampleDivEnd>
+	<AccountMenuList>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Balance Inquiry</Content>
+		<URL>BalanceInqRq</URL>
+		<Style>TabStyle</Style>
+	</AccountMenuList>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<AccountMenuList>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Mini Statement</Content>
+		<URL>MiniStatementRq</URL>
+		<Style>TabStyle</Style>
+	</AccountMenuList>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<AccountMenuList>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Transaction History</Content>
+		<URL>TranHistoryRq</URL>
+		<Style>TabStyle</Style>
+	</AccountMenuList>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<AccountMenuList>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Cheque Book Inquiry</Content>
+		<URL>ChequeInqRq</URL>
+		<Style>TabStyle</Style>
+	</AccountMenuList>	
+		<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<AccountMenuList>
+		<Type>HyperlinkDisplay</Type>
+		<Content>New ATM Pin Request</Content>
+		<URL>NAP</URL>
+		<Style>TabStyle</Style>
+	</AccountMenuList>
+		<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<AccountMenuList>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Pay Credit Card Bills</Content>
+		<URL>BillsMainUrlRq</URL>
+		<Style>TabStyle</Style>
+	</AccountMenuList>			
+<SessKey>%SESSKEY%</SessKey>
+</CCTxnQueryRq>

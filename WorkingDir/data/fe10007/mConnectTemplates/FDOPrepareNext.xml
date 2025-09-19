@@ -1,0 +1,216 @@
+
+<LoadRs>
+	<principalMaturityFlag>
+		<Type>Options</Type>
+		<Title>Principal Maturity Instructions:</Title>
+		<Options>
+			<Option>
+				<Content>Select</Content>
+				<Value>-1</Value>
+			</Option>
+			<Option>
+				<Content>Renew Principal</Content>
+				<Value>U</Value>
+			</Option>
+			<Option>
+				<Content>Redeem Principal</Content>
+				<Value>N</Value>
+			</Option>
+		</Options>
+	</principalMaturityFlag>
+	<Line1>
+		<Type>LineBreak</Type>
+	</Line1>
+	<principalRedemptiondebitAccountType>
+		<Type>Options</Type>
+		<Title>Principal Redemption:</Title>
+		<Rqd>True</Rqd>
+		<Options>
+			<Option>
+				<Content>Select</Content>
+				<Value>-1</Value>
+			</Option>
+			<Option>
+				<Content>My Account</Content>
+				<Value>M</Value>
+			</Option>
+			<Option>
+				<Content>Linked Account</Content>
+				<Value>L</Value>
+			</Option>
+			<Option>
+				<Content>Redeem through Cheque</Content>
+				<Value>C</Value>
+			</Option>
+		</Options>
+	</principalRedemptiondebitAccountType>
+	<Line1>
+		<Type>LineBreak</Type>
+	</Line1>
+	<principalMyAccount>
+		<Type>Options</Type>
+		<Title>Principal Redemption Account:*</Title>
+		<Rqd>False</Rqd>
+		<Options>
+			<Option>
+				<Content>Select</Content>
+				<Value>-1</Value>
+			</Option>
+			<ACCOUNTLIST>
+				<Option>
+					<Content>%ACCOUNTID%</Content>
+					<Value>%ACCOUNTID%</Value>
+				</Option>
+			</ACCOUNTLIST>
+		</Options>
+	</principalMyAccount>
+	<Line7>
+		<Type>LineBreak</Type>
+	</Line7>
+	<interstPaymentFlag>
+		<Type>Options</Type>
+		<Title>Interest Payment Instructions:</Title>
+		<Options>
+			<Option>
+				<Content>Select</Content>
+				<Value>-1</Value>
+			</Option>
+			<Option>
+				<Content>Renew Interest</Content>
+				<Value>Y</Value>
+			</Option>
+			<Option>
+				<Content>Redeem Interest</Content>
+				<Value>N</Value>
+			</Option>
+		</Options>
+	</interstPaymentFlag>
+	<Line1>
+		<Type>LineBreak</Type>
+	</Line1>
+	<redeemInterstSelect>
+		<Type>Options</Type>
+		<Title>Interest Payment Options</Title>
+		<Options>
+			<Option>
+				<Content>Select</Content>
+				<Value>-1</Value>
+			</Option>
+			<Option>
+				<Content>On Maturity</Content>
+				<Value>CIIA</Value>
+			</Option>
+			<Option>
+				<Content>Monthly</Content>
+				<Value>CIIM</Value>
+			</Option>
+			<Option>
+				<Content>Quarterly</Content>
+				<Value>CIIQ</Value>
+			</Option>
+			<Option>
+				<Content>Yearly</Content>
+				<Value>CIIY</Value>
+			</Option>
+		</Options>
+	</redeemInterstSelect>
+	<Line1>
+		<Type>LineBreak</Type>
+	</Line1>
+	<interestRedemptiondebitAccountType>
+		<Type>Options</Type>
+		<Title>Interest Redemption:</Title>
+		<Rqd>True</Rqd>
+		<Options>
+			<Option>
+				<Content>Select</Content>
+				<Value>-1</Value>
+			</Option>
+			<Option>
+				<Content>My Account</Content>
+				<Value>M</Value>
+			</Option>
+			<Option>
+				<Content>Linked Account</Content>
+				<Value>L</Value>
+			</Option>
+			<Option>
+				<Content>Redeem through Cheque</Content>
+				<Value>C</Value>
+			</Option>
+		</Options>
+	</interestRedemptiondebitAccountType>
+	<Line1>
+		<Type>LineBreak</Type>
+	</Line1>
+	<redeemMyAccount>
+		<Type>Options</Type>
+		<Title>Interest Redemption Account:*</Title>
+		<Rqd>False</Rqd>
+		<Options>
+			<Option>
+				<Content>Select</Content>
+				<Value>-1</Value>
+			</Option>
+			<ACCOUNTNEWLIST>
+				<Option>
+					<Content>%ACCOUNTNEWID%</Content>
+					<Value>%ACCOUNTNEWID%</Value>
+				</Option>
+			</ACCOUNTNEWLIST>
+		</Options>
+	</redeemMyAccount>
+	<Line8>
+		<Type>LineBreak</Type>
+	</Line8>
+	<Remarks>
+		<Type>Text</Type>
+		<Title>Transaction Remarks :</Title>
+		<Size>25</Size>
+		<Rqd>False</Rqd>
+	</Remarks>
+	<Line1>
+		<Type>LineBreak</Type>
+	</Line1>
+	<DrChargeAcid>
+		<Type>Options</Type>
+		<Title>Debit Charge Account Id :</Title>
+		<Options>
+			<Option>
+				<Content>Select</Content>
+				<Value>-1</Value>
+			</Option>
+			<ACCOUNTNEXTLIST>
+				<Option>
+					<Content>%ACCOUNTNEXTID%</Content>
+					<Value>%ACCOUNTNEXTID%</Value>
+				</Option>
+			</ACCOUNTNEXTLIST>
+		</Options>
+	</DrChargeAcid>
+	<REQUESTID>
+		<Type>HiddenDisplay</Type>
+		<Content>FDOPEN</Content>
+	</REQUESTID>
+	<SessKey>%SESSKEY%</SessKey>
+	<Line10>
+		<Type>LineBreak</Type>
+	</Line10>
+
+	<SubmitOfflineRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Submit Offline</BtnValue>
+		<Style>SelectButton</Style>
+	</SubmitOfflineRq>
+	<Line10>
+		<Type>LineBreak</Type>
+	</Line10>
+	<CancelRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Previous</BtnValue>
+		<ValidationEnabled>False</ValidationEnabled>
+		<Style>SelectButton</Style>
+</CancelRq>
+</LoadRs>

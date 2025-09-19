@@ -1,0 +1,161 @@
+<TransactionEnquiry>
+<Header>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<WelcomeNote>
+					<Type>Display</Type>
+					<Content>%CURRENT_PROFILE_LABEL%</Content>
+					<Style>userNameStyle</Style>
+				</WelcomeNote>
+			</List>
+
+			<List>
+				<Space1>
+					<Type>Space</Type>
+					<Value>&amp;#32;</Value>
+				</Space1>
+			</List>
+
+			<List>
+				<CurrentProfileDisp>%USER_ALIAS_NAME%</CurrentProfileDisp>
+			</List>
+		</ComboList>
+	</Header>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+		<List>
+			<__BACK__>
+				<Type>Button</Type>
+				<BtnValue>%BACK%</BtnValue>
+				<Style>%btnBack%</Style>
+				<ScaleFactor>.2</ScaleFactor>
+				<Value>%BACK%</Value>
+				<DisplayType>Submit</DisplayType>
+				<ValidationEnabled>False</ValidationEnabled>
+			</__BACK__>
+		</List>
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>View Transaction Status</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+		<List>
+			<LogOut>
+				<Type>Button</Type>
+				<BtnValue>%LOGOUT%</BtnValue>
+				<Style>%btnLogOut%</Style>
+				<ScaleFactor>.2</ScaleFactor>
+				<Value>%LOGOUT%</Value>
+				<ValidationEnabled>False</ValidationEnabled>
+				<DisplayType>Submit</DisplayType>
+			</LogOut>
+		</List>
+		<List>
+				
+			   <Help>
+      <Type>Button</Type>
+      <Value>%HELP%</Value>
+      <BtnValue>%HELP%</BtnValue>
+      <Style>%btnhelp%</Style>
+      <ScaleFactor>.2</ScaleFactor>
+      <ValidationEnabled>False</ValidationEnabled>
+      <DisplayType>Submit</DisplayType>
+    </Help>
+</List>
+
+		<List>
+			<__HOME__>
+				<Type>Button</Type>
+				<Value>%HOME%</Value>
+				<ScaleFactor>.2</ScaleFactor>
+				<Style>%btnHome%</Style>
+				<ValidationEnabled>False</ValidationEnabled>
+				<DisplayType>Submit</DisplayType>
+			</__HOME__>
+		</List>
+		</ComboList>
+	</Combo1>
+	<L1>
+		<Type>LineBreak</Type>
+	</L1>
+
+	<DRPDWN_AccountNumber>
+		<Type>Options</Type>
+		<Title>Select Account Number</Title>
+		<Style>BodyText</Style>
+		<Rqd>True</Rqd>
+		<Options>
+			<Option>
+				<Content>Select</Content>
+				<Value>-1</Value>
+			</Option>
+			%DematAccNumber%
+		</Options>
+	</DRPDWN_AccountNumber>
+	<L1>
+		<Type>LineBreak</Type>
+	</L1>
+	<InstType>
+		<Type>Options</Type>
+		<Title>Instruction Type</Title>
+		<Style>BodyText</Style>
+		<Rqd>True</Rqd>
+		<Options>
+			<Option>
+				<Content>Select</Content>
+				<Value>-1</Value>
+			</Option>
+			%Instructype%
+		</Options>
+	</InstType>
+	<L1>
+		<Type>LineBreak</Type>
+	</L1>
+	<FROMDATE>
+		<Type>Text</Type>
+		<Title>From Date</Title>
+		<Value>%FROM%</Value>
+		<Size>12</Size>
+		<Rqd>True</Rqd>
+		<Style>BodyText</Style>
+	</FROMDATE>
+	
+	<TODATE>
+		<Type>Text</Type>
+		<Title>To Date</Title>
+		<Value>%TO%</Value>
+		<Size>12</Size>
+		<Rqd>True</Rqd>
+		<Style>BodyText</Style>
+	</TODATE>
+	
+	<L1>
+		<Type>LineBreak</Type>
+	</L1>
+	<Next>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Get Status</BtnValue>
+		<Value>Get Status</Value>
+		<Style>selectButton</Style>
+	</Next>
+	
+	<SessKey>%SESSKEY%</SessKey>
+	
+
+    <helpPage>
+      <Type>HiddenDisplay</Type>
+      <Content>DEMATTransactionInput</Content>
+     </helpPage>
+</TransactionEnquiry>
+
+

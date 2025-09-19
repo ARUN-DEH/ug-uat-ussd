@@ -1,0 +1,219 @@
+<AccountIDSelectRq>
+<Header>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<WelcomeNote>
+					<Type>Display</Type>
+					<Content>%CURRENT_PROFILE_LABEL%</Content>
+					<Style>userNameStyle</Style>
+				</WelcomeNote>
+			</List>
+
+			<List>
+				<Space1>
+					<Type>Space</Type>
+					<Value>&amp;#32;</Value>
+				</Space1>
+			</List>
+
+			<List>
+				<CurrentProfileDisp>
+					%USER_ALIAS_NAME%
+				</CurrentProfileDisp>
+			</List>
+		</ComboList>
+	</Header>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<Value>%BACK%</Value>
+					<BtnValue>%BACK%</BtnValue>
+					<Style>%btnBack%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<ValidationEnabled>False</ValidationEnabled>
+					<DisplayType>Submit</DisplayType>
+				</__BACK__>
+			</List>
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>%Title%</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<Value>%LOGOUT%</Value>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnLogOut%</Style>
+					<ValidationEnabled>False</ValidationEnabled>
+					<DisplayType>Submit</DisplayType>
+				</LogOut>
+			</List>
+			<List>
+							
+			   <Help>
+      <Type>Button</Type>
+      <Value>%HELP%</Value>
+      <BtnValue>%HELP%</BtnValue>
+      <Style>%btnhelp%</Style>
+      <ScaleFactor>.2</ScaleFactor>
+      <ValidationEnabled>False</ValidationEnabled>
+      <DisplayType>Submit</DisplayType>
+    </Help>
+</List>
+			<List>
+				<__HOME__>
+					<Type>Button</Type>
+					<Value>%HOME%</Value>
+					<BtnValue>%HOME%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnHome%</Style>
+					<ValidationEnabled>False</ValidationEnabled>
+					<DisplayType>Submit</DisplayType>
+				</__HOME__>
+			</List>
+			<List>%FAVORITES%</List>
+		</ComboList>
+	</Combo1>
+	<line8>
+		<Type>LineBreak</Type>
+	</line8>
+%BREADCRUMBBAR%
+<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+	<!--  Ticket id : 685998 
+		Fix	   : 1.	Modified Style for the UI element seen below the header. 
+	-->
+	<SelectAccount>
+		<Type>Display</Type>
+		<Content>Select Operative A/c.:</Content>
+		<Style>Bodytext</Style>
+	</SelectAccount>
+
+	<AccountsDisplayTable>
+		<Type>Table</Type>
+		<Style>AccountsDisplayTableStyle</Style>
+		<AccountsHeader>
+			<Type>THeader</Type>
+			<Column1>
+				<accnt1>
+					<Type>Display</Type>
+					<Content>Select</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+				</accnt1>
+			</Column1>
+
+			<Column2>
+				<accnt2>
+					<Type>Display</Type>
+					<Content>A/c.ID</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+				</accnt2>
+			</Column2>
+
+			<Column3>
+				<accnt3>
+					<Type>Display</Type>
+					<Content>A/c. Type</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+				</accnt3>
+			</Column3>
+
+
+			<Column4>
+				<accnt4>
+					<Type>Display</Type>
+					<Content>Currency</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+				</accnt4>
+			</Column4>
+		</AccountsHeader>
+
+		<ACCOUNTS>
+			<ACC>
+				<Column1>
+					<acc1>
+						<Type>RadioButton</Type>
+						<Rqd>True</Rqd>
+						<Options>
+							<Option>
+								<Value>
+									%ACCOUNT_TYPE%|%ACCNO%|%ACCTYPE%|%INDEX%
+								</Value>
+								<Checked>%check%</Checked>
+								<DisplayStyle>OBO</DisplayStyle>
+								<Style>clsBodyText</Style>
+								<BlockStyle>SCBodytextCol2</BlockStyle>
+							</Option>
+						</Options>
+					</acc1>
+				</Column1>
+
+				<Column2>
+					<acc2>
+						<Type>Display</Type>
+						<Content>%MASK_ACCNO%</Content>
+						<Style>clsBodyText</Style>
+						<BlockStyle>SCBodytextCol2</BlockStyle>
+					</acc2>
+				</Column2>
+
+				<Column3>
+					<acc3>
+						<Type>Display</Type>
+						<Content>%ACCTYPE%</Content>
+						<Style>clsBodyText</Style>
+						<BlockStyle>SCBodytextCol2</BlockStyle>
+					</acc3>
+				</Column3>
+
+				<Column4>
+					<acc4>
+						<Type>Display</Type>
+						<Content>%CURRENCY%</Content>
+						<Style>clsBodyText</Style>
+						<BlockStyle>SCBodytextCol2</BlockStyle>
+					</acc4>
+				</Column4>
+			</ACC>
+		</ACCOUNTS>
+
+	</AccountsDisplayTable>
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+	%SEARCH_CRITERIA% %BUTTON%
+
+
+
+	<MAIN_ACCOUNT_TYPE>
+		<Type>HiddenDisplay</Type>
+		<Content>%MACCTYPE%</Content>
+	</MAIN_ACCOUNT_TYPE>
+
+	<SessKey>%SESSKEY%</SessKey>
+
+
+    <helpPage>
+      <Type>HiddenDisplay</Type>
+      <Content>OperativeAccountsDisplay</Content>
+     </helpPage>
+</AccountIDSelectRq>

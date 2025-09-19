@@ -1,0 +1,43 @@
+
+
+<Viewcontainer id="FPSmsOtp" styleclass="clsFMBViewcontainer" pagetype="New" >
+  <Panel id="master_panel" styleclass="clsFMBmasterpanelstyle" showscrollbar="both" sepspacing="0">
+    <Panel id="header_panel" styleclass="clsFMBHeaderPanel" >
+     <IncludeJSP styleclass="sample" id="header_jsp"></IncludeJSP>
+     </Panel>
+    <Panel id="module_header_panel" styleclass="clsFMBModuleHeaderPanel" showscrollbar="both">
+	  <Panel id="module_panel" styleclass="clsFMBModulecontentpnl" >
+   <Label id="module_label" styleclass="clsFMBModuleLabel" textalignment="left" fontcolor="#000000">
+       Forgot Transaction Password</Label>
+	   </Panel>
+  <Panel id="help_panel" styleclass="clsFMBHelpPanel" >
+       <HELP styleclass="clsFMBHelpPanel" id="help"></HELP>
+      </Panel>  
+   </Panel>
+    <Panel id="body_panel" styleclass="clsFMBBodyPanel" showscrollbar="both">
+      <Panel id="mesg_panel" showscrollbar="both" styleclass="clsFMBMailsDetailsPanel">
+        <Label id="otp_mesg" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000">
+          If you already received an OTP, please enter the OTP and Continue. Else, Please Generate OTP.</Label>
+      </Panel>
+      <Panel id="smsotp_panel" styleclass="clsFMBRowStyle" layout="vertical" showscrollbar="both" widget-id="PUsername_prathamesh_r">
+      <Panel id="sms_otp_display" styleclass="clsFMBElementStyle1" showscrollbar="both">
+       <Label id="label_sms" styleclass="clsFMBLabel">
+           SMS OTP</Label>
+       </Panel>
+        <Panel id="smsotp_value" styleclass="clsFMBElementStyle2" showscrollbar="both">
+         <Input id="SMSOTP" styleclass="clsFMBTextbox" name="SMSOTP" type="password"></Input>
+       </Panel>
+      </Panel>
+      <Panel id="button_panel" styleclass="clsFMBButtonPanel" showscrollbar="both" widget-id="FMBFormTwoButton_sivanagaraju_k">
+      <Button id="Cancel" styleclass="clsFMBButtonCancel" type="button" name="Cancel" anchor="Panel_LoginRq">
+        Cancel</Button>
+      <Button id="Submit_SMSOTP" styleclass="clsFMBContinueButton" type="submit" name="Submit_SMSOTP">
+        Continue</Button>
+    </Panel>
+      <Panel id="single_button_panel" styleclass="clsFMBSingleButtonPanel" showscrollbar="both" widget-id="FMBFormTwoButton_sivanagaraju_k">
+       <Button id="GenerateOTP" styleclass="clsFMBSingleButton" type="submit" name="GenerateOTP" anchor="Panel_LoginRq">
+         Generate OTP</Button>
+     </Panel>
+    </Panel>
+  </Panel>
+</Viewcontainer>

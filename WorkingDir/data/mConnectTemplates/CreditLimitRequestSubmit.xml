@@ -1,0 +1,59 @@
+<SubmitRs>
+  <Header>
+    <Type>Display</Type>
+    <Content>Your Request has been successfully submitted.</Content>
+  </Header>
+  <LineBreak><Type>LineBreak</Type></LineBreak>
+  
+<REFERENCE_ID>
+	<Type>Combo</Type>
+  	<ComboList>
+  		<Style>Combo</Style>
+   			<List>
+    			<REFERENCE_ID_VALUE>         
+	 				<Type>Display</Type> 
+	  				<Content>Your Request Id is :</Content>                
+	  				<Style>Bodytext</Style>
+	  			</REFERENCE_ID_VALUE>                 
+	  			<REFERENCE_ID_VALUE>
+	  				<Type>Display</Type>
+	 		 		<Content>%REFERENCE_NO%</Content> 
+	  				<Style>Bodytext</Style>
+     			</REFERENCE_ID_VALUE>
+          	</List>
+	</ComboList>
+</REFERENCE_ID>
+
+  
+  
+  
+  <LineBreak><Type>LineBreak</Type></LineBreak>
+  <Combo1>
+    <Type>Combo</Type>
+    <ComboList>
+      <List>
+        <HomeUrlRq>
+          <Type>Button</Type>
+          <DisplayType>Submit</DisplayType>
+          <BtnValue>Home</BtnValue>
+          <Style>CancelButton</Style>
+        </HomeUrlRq>
+      </List>
+      <List>
+        <Space>
+          <Type>Space</Type>
+          <Value>&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;</Value>
+        </Space>
+      </List>
+      <List>
+        <BackUrlRq>
+          <Type>Button</Type>
+          <DisplayType>Submit</DisplayType>
+          <BtnValue>Back</BtnValue>
+          <Style>CancelButton</Style>
+        </BackUrlRq>
+        <SessKey>%SESSKEY%</SessKey>
+      </List>
+    </ComboList>
+  </Combo1>
+</SubmitRs>

@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_EditSinglePaymentPage</pageName>
+        <Header>Panel_EditSinglePayment</Header>
+	<Record>	
+		<Question>What is Panel_EditSinglePayment</Question>
+		<Answer>Panel_EditSinglePayment</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

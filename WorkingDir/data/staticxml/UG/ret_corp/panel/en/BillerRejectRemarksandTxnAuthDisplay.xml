@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>BillerRejectRemarksandTxnAuthDisplayPage</pageName>
+        <Header>BillerRejectRemarksandTxnAuthDisplay</Header>
+	<Record>	
+		<Question>What is BillerRejectRemarksandTxnAuthDisplay</Question>
+		<Answer>BillerRejectRemarksandTxnAuthDisplay</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

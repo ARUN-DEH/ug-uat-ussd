@@ -1,0 +1,367 @@
+
+
+<Viewcontainer id="Panel_Deposit" pagetype="New" styleclass="clsFMBViewcontainer">
+  <Panel id="master_panel" styleclass="clsFMBmasterpanelstyle" >
+    <Panel id="header_panel" styleclass="clsFMBHeaderPanel" >
+             <IncludeJSP styleclass="sample" id="header_jsp"></IncludeJSP>
+     </Panel>
+    <Panel id="module_header_panel" styleclass="clsFMBModuleHeaderPanel">
+	<Panel id="module_panel" styleclass="clsFMBModulecontentpnl" >
+   <Label id="module_label" styleclass="clsFMBModuleLabel" >
+       Deposit Accounts</Label>
+	    </Panel>
+  
+   </Panel>
+    <Panel id="body_panel" styleclass="clsFMBBodyPanel" >
+        
+      <Pivot detailsheight="90%" id="PivotId" selectedpivot="0"
+	styleclass="abc" summaryheight="10%" type="pivotsegment">
+	<Pivotview id="Seg1" styleclass="abc">
+	<Summary id="SummaryId1" itemwidth="280px" styleclass="abc">
+	<Label id="Seg1" name="Seg1"
+	styleclass="clsFMBPivotTransfersSummaryLabel">Open Fixed Deposit</Label>
+	</Summary>
+	<Details id="Seg1_Details" styleclass="abc">
+      
+      
+      <Panel id="Seg1_Panel" styleclass="clsFMBMainList" layout="vertical" widget-id="PUsername_prathamesh_r">
+        <Panel id="amount_panel" styleclass="clsFMBRowStyle" widget-id="FMBDATE_sumalatha_kotturu">
+          <Panel id="amount_label" styleclass="clsFMBElementStyle1" >
+         <Label id="amount" styleclass="clsFMBLabel">
+             Deposit Amount</Label>
+         </Panel>
+          <Panel id="amount_value" styleclass="clsFMBElementStyle2" >
+         <Input id="AMOUNT" styleclass="clsFMBAmountTextbox" name="AMOUNT" type="number"></Input>
+         </Panel>
+          </Panel>
+        <Panel id="period_panel" styleclass="clsFMBRowStyle" widget-id="FMBAMOUNT_sumalatha_kotturu">
+          <Panel id="period_display" styleclass="clsFMBElementStyle1" >
+           <Label id="period_label" styleclass="clsFMBLabel">
+             Period</Label>
+         </Panel>
+          <Panel id="period_value" styleclass="clsFMBElementStyle3" >
+           <Input id="depositDurationMonths" styleclass="clsFMBSmallTextbox" name="depositDurationMonths" placeholder="months" type="number"></Input>
+           <Input id="depositDurationDays" styleclass="clsFMBSmallTextbox" name="depositDurationDays" placeholder="days" type="number"></Input>
+         </Panel>
+        </Panel>
+        <Panel id="acc_panel" styleclass="clsFMBRowStyle" widget-id="FMBSELECTCURRENCYDROPDOWN_sumalatha_kotturu">
+          <Panel id="acc_display" styleclass="clsFMBElementStyle1" >
+           <Label id="acc_label" styleclass="clsFMBLabel">
+             Account No.</Label>
+         </Panel>
+          <Panel id="acc_value" styleclass="clsFMBElementStyle2" >
+            <Select id="Debit_Account" styleclass="clsFMBSelectCurrFreqDropDown" name="Debit_Account" viewmode="picker">
+             <Option dvwidget="html.option" id="fd1" value="Item 1">
+               Item 1</Option>
+           </Select>
+          </Panel>
+        </Panel>
+        <Panel id="date_panel" styleclass="clsFMBRowStyle" widget-id="FMBACCOUNTNO_sumalatha_kotturu">
+          <Panel id="date_display" styleclass="clsFMBElementStyle1" >
+         <Label id="date_label" styleclass="clsFMBLabel">
+             Date</Label>
+         </Panel>
+          <Panel id="date_value" styleclass="clsFMBElementStyle2" >
+           <Date id="DATE" styleclass="clsFMBDatePicker" name="DATE" format="dd-mm-yyyy">Aug-23-2013</Date>
+         </Panel>
+        </Panel>
+        <Panel id="id_panel" styleclass="clsFMBRowStyle" widget-id="FMBSELECTCURRENCYDROPDOWN_sumalatha_kotturu">
+          <Panel id="id_display" styleclass="clsFMBElementStyle1" >
+         <Label id="id_label" styleclass="clsFMBLabel">
+             Identification Number</Label>
+         </Panel>
+          <Panel id="id_value" styleclass="clsFMBElementStyle2" >
+           <Input id="IDNO" styleclass="clsFMBTextbox" name="IDNO" type="text"></Input>
+         </Panel>
+        </Panel>
+        <Panel id="branch_panel" styleclass="clsFMBRowStyle" widget-id="FMBUSERNAME_prathamesh_r">
+          <Panel id="branch_display" styleclass="clsFMBElementStyle1">
+         <Label id="branch_label" styleclass="clsFMBLabel">
+             Branch</Label>
+         </Panel>
+          <Panel id="branch_value" styleclass="clsFMBElementStyle2">
+           <Select id="BRANCH" styleclass="clsFMBSelectCurrFreqDropDown" name="BRANCH" viewmode="picker">
+            <Option dvwidget="html.option" id="fd2" value="Item 1">
+              Item 1</Option>
+          </Select>
+         </Panel>
+        </Panel>
+        
+        
+        <Panel id="tax_panel" showscrollbar="both" styleclass="clsFMBVerticalRadioPanel">
+          <Label id="taxop_display" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+      Tax Operative</Label>
+          <Panel id="TaxOperative_panel1" styleclass="clsFMBRadioWidget" showscrollbar="both">
+            <Input id="rd1" styleclass="clsFMBRadio" name="TaxOperative" value="No" type="radio" checked="1" height="45" width="300" left="40" top="10" fontsize="16"></Input>
+            <Label id="lbl_rd1" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000" left="94" top="180">
+              No</Label>
+          </Panel>
+          <Panel id="TaxOperative_panel2" styleclass="clsFMBRadioWidget" showscrollbar="both">
+            <Input id="rd2" styleclass="clsFMBRadio" name="TaxOperative" value="Yes" type="radio" height="45" width="300" left="40" top="10" fontsize="16"></Input>
+            <Label id="lbl_rd2" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000" left="94" top="180">
+              Yes</Label>
+          </Panel>
+        </Panel>
+        
+        
+        <Panel id="instruction_panel" styleclass="clsFMBVerticalPanel" widget-id="PPassword_prathamesh_r">
+         <Label id="rri_label" styleclass="clsFMBLabel">
+           Renew/Redeem Instructions</Label>
+       </Panel>
+       
+        
+         <Panel id="transfer_panel" showscrollbar="both" styleclass="clsFMBVerticalRadioPanel">
+          <Label id="transfer_label" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+      Transfer Proceeds To</Label>
+          <Panel id="transfer_value1" styleclass="clsFMBRadioWidget" showscrollbar="both">
+            <Input id="rd3" styleclass="clsFMBRadio" name="TRANSFERTYPE" value="MyAcc" type="radio" checked="1" height="45" width="300" left="40" top="10" fontsize="16"></Input>
+            <Label id="lbl_rd3" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000" left="94" top="180">
+              Account</Label>
+          </Panel>
+          <Panel id="transfer_value2" styleclass="clsFMBRadioWidget" showscrollbar="both">
+            <Input id="rd4" styleclass="clsFMBRadio" name="TRANSFERTYPE" value="Cheque" type="radio" height="45" width="300" left="40" top="10" fontsize="16"></Input>
+            <Label id="lbl_rd4" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000" left="94" top="180">
+              Cheque</Label>
+          </Panel>
+        </Panel>
+        
+         
+         <Panel id="principle_panel" showscrollbar="both" styleclass="clsFMBVerticalRadioPanel">
+          <Label id="principle_label" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+      Principle Maturity</Label>
+          <Panel id="principle_value1" styleclass="clsFMBRadioWidget" showscrollbar="both">
+            <Input id="rd5" styleclass="clsFMBRadio" name="PrincipalMaturity" value="Renew" type="radio" checked="1" height="45" width="300" left="40" top="10" fontsize="16"></Input>
+            <Label id="lbl_rd5" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000" left="94" top="180">
+              Renew</Label>
+          </Panel>
+          <Panel id="principle_value2" styleclass="clsFMBRadioWidget" showscrollbar="both">
+            <Input id="rd6" styleclass="clsFMBRadio" name="PrincipalMaturity" value="Redeem" type="radio" height="45" width="300" left="40" top="10" fontsize="16"></Input>
+            <Label id="lbl_rd6" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000" left="94" top="180">
+              Redeem</Label>
+          </Panel>
+        </Panel>
+        
+        
+         <Panel id="interest_panel" showscrollbar="both" styleclass="clsFMBVerticalRadioPanel">
+          <Label id="interest_label" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+      Interest Instruction</Label>
+          <Panel id="interest_value1" styleclass="clsFMBRadioWidget" showscrollbar="both">
+            <Input id="r1" styleclass="clsFMBRadio" name="InstructType" value="RenInt" type="radio" checked="1" height="45" width="300" left="40" top="10" fontsize="16"></Input>
+            <Label id="lbl_r1" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000" left="94" top="180">
+              Renew</Label>
+          </Panel>
+          <Panel id="interest_value2" styleclass="clsFMBRadioWidget" showscrollbar="both">
+            <Input id="r2" styleclass="clsFMBRadio" name="InstructType" value="RedInt" type="radio" height="45" width="300" left="40" top="10" fontsize="16"></Input>
+            <Label id="lbl_r2" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000" left="94" top="180">
+              Redeem</Label>
+          </Panel>
+        </Panel>
+        
+        
+        <Panel id="inoutflow_panel" styleclass="clsFMBRowStyle" widget-id="PPassword_prathamesh_r">
+      <Panel id="inflow_panel" styleclass="clsFMBElementStyle4">
+           <Select id="Inflow" styleclass="clsFMBFromAcctDropDown" name="Inflow" viewmode="picker" >
+            <Option dvwidget="html.option" id="fd3" value="Item 1">
+              Item 1</Option>
+          </Select>
+         </Panel>
+          <Panel id="outflow_panel" styleclass="clsFMBElementStyle5">
+           <Select id="Outflow" styleclass="clsFMBFromAcctDropDown" name="Outflow" viewmode="picker" >
+            <Option dvwidget="html.option" id="fd4" value="Item 1">
+              Item 1</Option>
+          </Select>
+         </Panel>
+        </Panel>
+        <Panel id="button_panel" styleclass="clsFMBFormTwoButton" widget-id="FMBFormTwoButton_sivanagaraju_k">
+          <Button id="Cancel" styleclass="clsFMBButtonCancel" type="button" name="Cancel" anchor="Panel_ServiceRqs">
+            Cancel</Button>
+          <Button id="NextRq" styleclass="clsFMBContinueButton" type="submit" name="NextRq">
+            Continue</Button>
+        </Panel>
+      </Panel>
+      
+      
+        
+</Details></Pivotview>
+
+<Pivotview id="Seg2" styleclass="abc">
+<Summary id="SummaryId2" itemwidth="340px" styleclass="abc">
+<Label id="Seg2" name="Seg2"
+	styleclass="clsFMBPivotTransfersSummaryLabel">Renew Fixed Deposit</Label>
+</Summary>
+<Details id="Seg2_Details" styleclass="abc">
+      
+      
+      <Panel id="Seg2_Panel" styleclass="clsFMBMainList" layout="vertical" widget-id="PUsername_prathamesh_r" >
+      <Panel id="debitacc_panel" styleclass="clsFMBRowStyle" widget-id="FMBACCOUNTNO_sumalatha_kotturu">
+        <Panel id="debitacc_display" styleclass="clsFMBElementStyle1" >
+         <Label id="dep_renew_panel" styleclass="clsFMBLabel">
+           Deposit account</Label>
+       </Panel>
+        <Panel id="depacc_value" styleclass="clsFMBElementStyle2" >
+          <Select id="Deposit_Account" styleclass="clsFMBFromAcctDropDown" name="Deposit_Account" viewmode="picker" >
+            <Option dvwidget="html.option" id="fdr" value="Item 1">
+            Item 1</Option>
+            </Select>
+        </Panel>
+      </Panel>
+      <Panel id="type_panel" styleclass="clsFMBRowStyle" widget-id="FMBACCOUNTNO_sumalatha_kotturu">
+        <Panel id="renew_display" styleclass="clsFMBElementStyle1" >
+         <Label id="type_label" styleclass="clsFMBLabel" >
+           Type</Label>
+       </Panel>
+        <Panel id="renew_value" styleclass="clsFMBElementStyle2" >
+          <Select id="RENEWAL" styleclass="clsFMBFromAcctDropDown" name="RENEWAL" viewmode="picker" >
+            <Option dvwidget="html.option" id="fdr1" value="Item 1">
+            Item 1</Option>
+            </Select>
+        </Panel>
+      </Panel>
+      <Panel id="redeem_acc_panel" styleclass="clsFMBRowStyle" widget-id="FMBACCOUNTNO_sumalatha_kotturu">
+        <Panel id="redeem_acc_display" styleclass="clsFMBElementStyle1" >
+       <Label id="redeem_acc_label" styleclass="clsFMBLabel">
+           Redeem Account No.</Label>
+       </Panel>
+        <Panel id="redeem_acc_value" styleclass="clsFMBElementStyle2" >
+         <Select id="Redeem_Account" styleclass="clsFMBFromAcctDropDown" name="Deposit_Account" viewmode="picker" >
+          <Option dvwidget="html.option" id="fdr2" value="Item 1">
+            Item 1</Option>
+        </Select>
+       </Panel>
+      </Panel>
+      <Panel id="renew_period_panel" styleclass="clsFMBRowStyle" widget-id="FMBAMOUNT_sumalatha_kotturu">
+        <Panel id="renew_period_display" styleclass="clsFMBElementStyle1" >
+       <Label id="renew_period_label" styleclass="clsFMBLabel">
+           Period</Label>
+       </Panel>
+        <Panel id="renew_period_value" styleclass="clsFMBElementStyle2" >
+          <Input id="depositDurationMonths_renew" styleclass="clsFMBAmountTextbox" name="depositDurationMonths" placeholder="Months" type="number"></Input>
+          <Input id="depositDurationDays_renew" styleclass="clsFMBAmountTextbox" name="depositDurationDays" placeholder="Days" type="number"></Input>
+        </Panel>
+      </Panel>
+      
+      
+       <Panel id="interest_renew_panel" showscrollbar="both" styleclass="clsFMBVerticalRadioPanel">
+          <Label id="renew_interest_label" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+      Interest Instruction</Label>
+          <Panel id="renew_value_interest1" styleclass="clsFMBRadioWidget" showscrollbar="both">
+            <Input id="rd9" styleclass="clsFMBRadio" name="InstructType" value="CalculateInflow" type="radio" checked="1" height="45" width="300" left="40" top="10" fontsize="16"></Input>
+            <Label id="lbl_rd9" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000" left="94" top="180">
+              Reinvest</Label>
+          </Panel>
+          <Panel id="renew_value_interest2" styleclass="clsFMBRadioWidget" showscrollbar="both">
+            <Input id="rd10" styleclass="clsFMBRadio" name="InstructType" value="CalculateOutflow" type="radio" height="45" width="300" left="40" top="10" fontsize="16"></Input>
+            <Label id="lbl_rd10" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000" left="94" top="180">
+              Redeem</Label>
+          </Panel>
+        </Panel>
+        
+      
+      <Panel id="renew_inoutflow_panel" styleclass="clsFMBRowStyle" widget-id="PPassword_prathamesh_r">
+      <Panel id="Inflow_renew_panel" styleclass="clsFMBElementStyle4">
+       <Select id="Inflow_renew" styleclass="clsFMBFromAcctDropDown" name="Inflow" viewmode="picker" >
+        <Option dvwidget="html.option" id="fdr3" value="Item 1">
+          Item 1</Option>
+      </Select>
+       </Panel>
+        <Panel id="outflow_renew_panel" styleclass="clsFMBElementStyle5">
+         <Select id="Outflow_renew" styleclass="clsFMBFromAcctDropDown" name="Outflow" viewmode="picker" >
+          <Option dvwidget="html.option" id="fdr4" value="Item 1">
+            Item 1</Option>
+        </Select>
+       </Panel>
+      </Panel>
+      <Panel id="button_panel_renew" styleclass="clsFMBFormTwoButton" widget-id="FMBFormTwoButton_sivanagaraju_k">
+        <Button id="Cancel_renew" styleclass="clsFMBButtonCancel" type="button" name="Cancel" anchor="Panel_ServiceRqs">
+          Cancel</Button>
+        <Button id="Confirm_renew" styleclass="clsFMBContinueButton" type="submit" name="Confirm_renew">
+          Continue</Button>
+      </Panel>
+    </Panel>
+    
+      
+            
+</Details></Pivotview>
+
+<Pivotview id="Seg3" styleclass="abc">
+<Summary id="SummaryId3" itemwidth="340px" styleclass="abc">
+<Label id="Seg3" name="Seg3"
+	styleclass="clsFMBPivotTransfersSummaryLabel">Break Fixed Deposit</Label>
+</Summary>
+<Details id="Seg3_Details" styleclass="abc">
+      
+      
+      
+      <Panel id="Seg3_Panel" styleclass="clsFMBMainList" layout="vertical" widget-id="PUsername_prathamesh_r" >
+        <Panel id="account_fdbreak_panel" styleclass="clsFMBRowStyle" widget-id="FMBACCOUNTNO_sumalatha_kotturu">
+          <Panel id="account_label_panel" styleclass="clsFMBElementStyle1" >
+         <Label id="acc_break_label" styleclass="clsFMBLabel">
+             Deposit account</Label>
+         </Panel>
+          <Panel id="acc_select_panel" styleclass="clsFMBElementStyle2" >
+       <Select id="Deposit_Account_break" styleclass="clsFMBFromAcctDropDown" name="Deposit_Account" viewmode="picker" >
+             <Option dvwidget="html.option" id="fdb11" value="Item 1">
+             Item 1</Option>
+             </Select>
+         </Panel>
+          </Panel>
+        <Panel id="fdbreakamountpanel" styleclass="clsFMBRowStyle" widget-id="FMBAMOUNT_sumalatha_kotturu">
+          <Panel id="amountbrk_panel" styleclass="clsFMBElementStyle1" >
+          <Label id="amount_brk_label" styleclass="clsFMBLabel">
+              Amount to be broken</Label>
+          </Panel>
+          <Panel id="amount_value_break" styleclass="clsFMBElementStyle2" >
+           <Input id="AMOUNT_fdb" styleclass="clsFMBAmountTextbox" name="AMOUNT" type="number"></Input>
+         </Panel>
+        </Panel>
+        <Panel id="datefdb_panel" styleclass="clsFMBRowStyle" widget-id="FMBDATE_sumalatha_kotturu">
+          <Panel id="fdb_date_panel" styleclass="clsFMBElementStyle1" >
+            <Label id="date_label_fdb" styleclass="clsFMBLabel">
+              Date</Label>
+          </Panel>
+          <Panel id="date_value_panel" styleclass="clsFMBElementStyle2" >
+            <Date id="DATE_fdb" styleclass="clsFMBDatePicker" name="DATE" format="dd-mm-yyyy">Aug-23-2013</Date>
+          </Panel>
+        </Panel>
+        
+        
+         <Panel id="transfer_break_panel" showscrollbar="both" styleclass="clsFMBVerticalRadioPanel">
+          <Label id="transfer_brklabel" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+      Transfer Proceeds To</Label>
+          <Panel id="transfer_brk_value1" styleclass="clsFMBRadioWidget" showscrollbar="both">
+            <Input id="rd11" styleclass="clsFMBRadio" name="TRANSFERTYPE" value="account" type="radio" checked="1" height="45" width="300" left="40" top="10" fontsize="16"></Input>
+            <Label id="lbl_rd11" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000" left="94" top="180">
+              Account</Label>
+          </Panel>
+          <Panel id="transfer_brk_value2" styleclass="clsFMBRadioWidget" showscrollbar="both">
+            <Input id="rd12" styleclass="clsFMBRadio" name="TRANSFERTYPE" value="cheque" type="radio" height="45" width="300" left="40" top="10" fontsize="16"></Input>
+            <Label id="lbl_rd12" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000" left="94" top="180">
+              Cheque</Label>
+          </Panel>
+        </Panel>
+        
+        
+        <Panel id="fdbdep_acc_panel" styleclass="clsFMBRowStyle" widget-id="FMBSELECTCURRENCYDROPDOWN_sumalatha_kotturu" >
+          <Panel id="fdb_acc_label_panel" styleclass="clsFMBElementStyle1" >
+         <Label id="fdb_acc_label" styleclass="clsFMBLabel">
+             Account No.</Label>
+         </Panel>
+          <Panel id="fdb_acc_value" styleclass="clsFMBElementStyle2" >
+           <Select id="DEPSITACCOUNT" styleclass="clsFMBSelectCurrFreqDropDown" name="DEPSITACCOUNT" viewmode="picker" >
+            <Option dvwidget="html.option" id="fdb1" value="Item 1">
+              Item 3</Option>
+          </Select>
+         </Panel>
+        </Panel>
+        <Panel id="button_panel_break" styleclass="clsFMBFormTwoButton" widget-id="FMBFormTwoButton_sivanagaraju_k">
+          <Button id="Cancel_break" styleclass="clsFMBButtonCancel" type="button" name="Cancel" anchor="Panel_ServiceRqs">
+            Cancel</Button>
+          <Button id="Confirm_break" styleclass="clsFMBContinueButton" type="submit" name="Confirm_break">
+            Continue</Button>
+        </Panel>
+      </Panel>
+      </Details></Pivotview></Pivot>
+      
+    </Panel>
+  </Panel>
+</Viewcontainer>

@@ -1,0 +1,25 @@
+<AUTH_SEC_FIELD>
+			<Type>Combo</Type>
+			<ComboList>
+				<List>
+					<Text>
+						<Type>Display</Type>
+						<Content>%SECMODE%</Content>
+						<Style>clsPwdText</Style>
+						<BlockStyle>SCBodytextCol1</BlockStyle>
+					</Text>
+				</List>
+				<List>
+					<SecMode>
+						<Type>Password</Type>
+						<Rqd>True</Rqd>
+						<Size>21</Size>
+						<Style>clsBodyText</Style>
+						<BlockStyle>SCBodytextCol2</BlockStyle>
+						<Value></Value>
+						<InputFieldStyle>txt_large</InputFieldStyle>
+					</SecMode>
+				</List>
+				%SMSOTPSECMODE%
+			</ComboList>
+	</AUTH_SEC_FIELD>

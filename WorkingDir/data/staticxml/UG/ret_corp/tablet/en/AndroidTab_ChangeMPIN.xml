@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>AndroidTab_ChangeMPINPage</pageName>
+        <Header>AndroidTab_ChangeMPIN</Header>
+	<Record>	
+		<Question>What is AndroidTab_ChangeMPIN</Question>
+		<Answer>AndroidTab_ChangeMPIN</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Thin_ForgotUserIDPwdRq</pageName>
+        <Header>Personal Details</Header>
+	<Record>	
+		<Question>What is Personal Details_es</Question>
+		<Answer>Personal Details_es</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

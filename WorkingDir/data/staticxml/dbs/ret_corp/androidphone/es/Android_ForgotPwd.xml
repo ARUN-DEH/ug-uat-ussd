@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>ForgotPassword_es</pageName>
+        <Header>Forgot Password_es</Header>
+	<Record>	
+		<Question>Test_es</Question>
+		<Answer>TestAnswer_es</Answer>		
+	</Record>
+        <Footer>this is help page_es</Footer>
+</Help>

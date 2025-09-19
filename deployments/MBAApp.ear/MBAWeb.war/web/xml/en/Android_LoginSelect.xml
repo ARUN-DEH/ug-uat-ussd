@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Android_LoginSelectRq>
+
+	<Header>
+		<Combo>
+			<Type>Combo</Type>
+			<Style>FBLoginLogo_Act</Style>
+			<Combolist>
+				<List>
+					<Image1>
+						<Type>Image</Type>
+						<ImgSrc>fbfinacleogo.png</ImgSrc>
+						<AltText>Image</AltText>
+						<DisplayStyle>IMG</DisplayStyle>
+						<Style>FBmainheader_Act</Style> <!-- change the style -->
+					</Image1>
+				</List>
+			</Combolist>
+		</Combo>
+	</Header>
+	<HeaderCustom>
+		<Type>Custom</Type>
+		<DataTypeName>PageHead</DataTypeName>
+		<Data>
+			<Style1>FBHeadingLeft</Style1>
+			<Name>Welcome To Finacle Mobile Banking</Name>
+			<HeadIndicator>NotHead</HeadIndicator>
+			<Dummy1>NA</Dummy1>
+			<Dummy2>NA</Dummy2>
+			<Dummy3>NA</Dummy3>
+			<Dummy4>NA</Dummy4>
+			<Dummy5>NA</Dummy5>
+
+			<Icon1>alertson_normal.png</Icon1>
+			<Link1>NoPageLink</Link1>
+
+			<Icon2>statistics_normal.png</Icon2>
+			<Link2>NoPageLink </Link2>
+
+			<Icon3>sale_normal.png</Icon3>
+			<Link3>NoPageLink </Link3>
+
+			<Icon4>favourite_normal.png</Icon4>
+			<Link4>NoPageLink</Link4>
+
+			<Icon5>preferences_normal.png</Icon5>
+			<Link5>NoPageLink</Link5>	
+			
+			<Himg3>faq_btn_105.png</Himg3>
+            <Hlink3>NonLoggedInnContextHelp_Android_Iphone&amp;helpPage=Android_LoginSelect&amp;__AUTHENTICATE__=__AUTHENTICATE__&amp;USER_TYPE=1&amp;AUTHENTICATION_REQUEST=True</Hlink3>
+
+			<Endflg>EndHere</Endflg>
+			<Flg>N</Flg>
+
+		</Data>
+	</HeaderCustom>
+	
+
+
+	
+
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	
+
+
+	<MobiTok>
+		<Type>Button</Type>
+		<DisplayType>Button</DisplayType>
+		<Value>Mobitoken</Value>
+		<Style>footertext2</Style>
+		<OnClick>Android_LoginSelectRq</OnClick>
+	</MobiTok>
+	<MBLink>
+		<Type>Button</Type>
+		<DisplayType>Button</DisplayType>
+		<Value>Mobile Banking</Value>
+		<Style>footertext2</Style>
+		<OnClick>FB_Activation1</OnClick>
+	</MBLink>
+
+	
+	
+	<LineBreak1>
+		<Type>LineBreak</Type>
+	</LineBreak1>
+
+<LineBreak1>
+		<Type>LineBreak</Type>
+	</LineBreak1>
+<Back>
+	               <Type>Custom</Type>
+					<DataTypeName>CustomBack</DataTypeName>
+	              <Data>
+	                        <BackRqd>Y</BackRqd>
+	              </Data>        
+    </Back>
+</Android_LoginSelectRq>

@@ -1,0 +1,389 @@
+<CCDetailsRq>
+	<Header>
+		<Type>Display</Type>
+		<Content>
+			***********Credit Card Details***********
+		</Content>
+	</Header>
+	<CARDNUMBER>
+	<Type>Combo</Type>
+      <ComboList>
+       <Style>Combo</Style>
+         <List>
+          <CARDNUMBER_VALUE>         
+             <Type>Display</Type> 
+              <Content>CARD NUMBER:</Content>                
+              <Style>Bodytext</Style>
+           </CARDNUMBER_VALUE >                 
+           <CARDNUMBER_VALUE >
+                <Type>Display</Type>
+                <Content>%CARDNUMBER%</Content> 
+                <Style>Bodytext</Style>
+           </CARDNUMBER_VALUE >
+          </List>
+        </ComboList>
+    </CARDNUMBER>
+	
+	<ACCOUNTNAME>
+	<Type>Combo</Type>
+      <ComboList>
+       <Style>Combo</Style>
+         <List>
+          <ACCOUNTNAME_VALUE>         
+             <Type>Display</Type> 
+              <Content>NAME:</Content>                
+              <Style>Bodytext</Style>
+           </ACCOUNTNAME_VALUE >                 
+           <ACCOUNTNAME_VALUE >
+                <Type>Display</Type>
+                <Content>%ACCOUNTNAME%</Content> 
+                <Style>Bodytext</Style>
+           </ACCOUNTNAME_VALUE >
+          </List>
+        </ComboList>
+    </ACCOUNTNAME>
+	<Header>
+		<Type>Display</Type>
+		<Content>
+			*******************************************
+		</Content>
+	</Header>
+	
+	<STATUS>
+	<Type>Combo</Type>
+      <ComboList>
+       <Style>Combo</Style>
+         <List>
+          <STATUS_VALUE>         
+             <Type>Display</Type> 
+              <Content>STATUS:</Content>                
+              <Style>Bodytext</Style>
+           </STATUS_VALUE >                 
+           <STATUS_VALUE >
+                <Type>Display</Type>
+                <Content>%STATUS%</Content> 
+                <Style>Bodytext</Style>
+           </STATUS_VALUE >
+          </List>
+        </ComboList>
+    </STATUS>
+	
+	<CARDTYPE>
+	<Type>Combo</Type>
+      <ComboList>
+       <Style>Combo</Style>
+         <List>
+          <CARDTYPE_VALUE>         
+             <Type>Display</Type> 
+              <Content>Card Type:</Content>                
+              <Style>Bodytext</Style>
+           </CARDTYPE_VALUE >                 
+           <CARDTYPE_VALUE >
+                <Type>Display</Type>
+                <Content>%CARDTYPE%</Content> 
+                <Style>Bodytext</Style>
+           </CARDTYPE_VALUE >
+          </List>
+        </ComboList>
+    </CARDTYPE>
+
+
+	<AVLCRLIMIT>
+	<Type>Combo</Type>
+      <ComboList>
+       <Style>Combo</Style>
+         <List>
+          <AVLCRLIMIT_VALUE>         
+             <Type>Display</Type> 
+              <Content>Available Credit Limit:</Content>                
+              <Style>Bodytext</Style>
+           </AVLCRLIMIT_VALUE >  
+            <AVLCRLIMIT_VALUE >
+                <Type>Display</Type>
+                <Content>%CURRENCY%</Content> 
+                <Style>Bodytext</Style>
+           </AVLCRLIMIT_VALUE >               
+           <AVLCRLIMIT_VALUE >
+                <Type>Display</Type>
+                <Content>%AVAILIABLECRLMT%</Content> 
+                <Style>Bodytext</Style>
+           </AVLCRLIMIT_VALUE >
+          </List>
+        </ComboList>
+    </AVLCRLIMIT>
+
+	<AVLCASHIMIT>
+	<Type>Combo</Type>
+      <ComboList>
+       <Style>Combo</Style>
+         <List>
+          <AVLCRLIMIT_VALUE>         
+             <Type>Display</Type> 
+              <Content>Available Cash Limit:</Content>                
+              <Style>Bodytext</Style>
+           </AVLCRLIMIT_VALUE > 
+           <AVLCRLIMIT_VALUE >
+                <Type>Display</Type>
+                <Content>%CURRENCY%</Content> 
+                <Style>Bodytext</Style>
+           </AVLCRLIMIT_VALUE >                
+           <AVLCRLIMIT_VALUE >
+                <Type>Display</Type>
+                <Content>%AVAILIABLECASHLIMIT%</Content> 
+                <Style>Bodytext</Style>
+           </AVLCRLIMIT_VALUE >
+          </List>
+        </ComboList>
+    </AVLCASHIMIT>
+    
+    <NETAMOUNT>
+	<Type>Combo</Type>
+      <ComboList>
+       <Style>Combo</Style>
+         <List>
+          <AVLCRLIMIT_VALUE>         
+             <Type>Display</Type> 
+              <Content>Total Amount Due:</Content>                
+              <Style>Bodytext</Style>
+           </AVLCRLIMIT_VALUE > 
+            <AVLCRLIMIT_VALUE >
+                <Type>Display</Type>
+                <Content>%CURRENCY%</Content> 
+                <Style>Bodytext</Style>
+           </AVLCRLIMIT_VALUE >                 
+           <AVLCRLIMIT_VALUE >
+                <Type>Display</Type>
+                <Content>%NETAMOUNTDUE%</Content> 
+                <Style>Bodytext</Style>
+           </AVLCRLIMIT_VALUE >
+          </List>
+        </ComboList>
+    </NETAMOUNT>
+
+    <TOTALCREDITLMT>
+	<Type>Combo</Type>
+      <ComboList>
+       <Style>Combo</Style>
+         <List>
+          <AVLCRLIMIT_VALUE>         
+             <Type>Display</Type> 
+              <Content>Total Credit Limit:</Content>                
+              <Style>Bodytext</Style>
+           </AVLCRLIMIT_VALUE > 
+            <AVLCRLIMIT_VALUE >
+                <Type>Display</Type>
+                <Content>%CURRENCY%</Content> 
+                <Style>Bodytext</Style>
+           </AVLCRLIMIT_VALUE >                 
+           <AVLCRLIMIT_VALUE >
+                <Type>Display</Type>
+                <Content>%TOTALCREDITLMT%</Content> 
+                <Style>Bodytext</Style>
+           </AVLCRLIMIT_VALUE >
+          </List>
+        </ComboList>
+    </TOTALCREDITLMT>
+
+
+    <TOTALCASHLMT>
+	<Type>Combo</Type>
+      <ComboList>
+       <Style>Combo</Style>
+         <List>
+          <AVLCRLIMIT_VALUE>         
+             <Type>Display</Type> 
+              <Content>Total Cash Limit:</Content>                
+              <Style>Bodytext</Style>
+           </AVLCRLIMIT_VALUE > 
+           <AVLCRLIMIT_VALUE >
+                <Type>Display</Type>
+                <Content>%CURRENCY%</Content> 
+                <Style>Bodytext</Style>
+           </AVLCRLIMIT_VALUE >                 
+           <AVLCRLIMIT_VALUE >
+                <Type>Display</Type>
+                <Content>%TOTALCASHLMT%</Content> 
+                <Style>Bodytext</Style>
+           </AVLCRLIMIT_VALUE >
+          </List>
+        </ComboList>
+    </TOTALCASHLMT>
+
+
+    <PURCHASES>
+	<Type>Combo</Type>
+      <ComboList>
+       <Style>Combo</Style>
+         <List>
+          <AVLCRLIMIT_VALUE>         
+             <Type>Display</Type> 
+              <Content>Purchases:</Content>                
+              <Style>Bodytext</Style>
+           </AVLCRLIMIT_VALUE >  
+            <AVLCRLIMIT_VALUE >
+                <Type>Display</Type>
+                <Content>%CURRENCY%</Content> 
+                <Style>Bodytext</Style>
+           </AVLCRLIMIT_VALUE >                
+           <AVLCRLIMIT_VALUE >
+                <Type>Display</Type>
+                <Content>%PURCHASES%</Content> 
+                <Style>Bodytext</Style>
+           </AVLCRLIMIT_VALUE >
+          </List>
+        </ComboList>
+    </PURCHASES>
+    
+    <PREVBALANCES>
+	<Type>Combo</Type>
+      <ComboList>
+       <Style>Combo</Style>
+         <List>
+          <AVLCRLIMIT_VALUE>         
+             <Type>Display</Type> 
+              <Content>Previous Balances:</Content>                
+              <Style>Bodytext</Style>
+           </AVLCRLIMIT_VALUE > 
+           <AVLCRLIMIT_VALUE >
+                <Type>Display</Type>
+                <Content>%CURRENCY%</Content> 
+                <Style>Bodytext</Style>
+           </AVLCRLIMIT_VALUE >                 
+           <AVLCRLIMIT_VALUE >
+                <Type>Display</Type>
+                <Content>%PREVBALANCES%</Content> 
+                <Style>Bodytext</Style>
+           </AVLCRLIMIT_VALUE >
+          </List>
+        </ComboList>
+    </PREVBALANCES>
+
+    <CASHADVANCE>
+	<Type>Combo</Type>
+      <ComboList>
+       <Style>Combo</Style>
+         <List>
+          <AVLCRLIMIT_VALUE>         
+             <Type>Display</Type> 
+              <Content>Cash Advance:</Content>                
+              <Style>Bodytext</Style>
+           </AVLCRLIMIT_VALUE > 
+            <AVLCRLIMIT_VALUE >
+                <Type>Display</Type>
+                <Content>%CURRENCY%</Content> 
+                <Style>Bodytext</Style>
+           </AVLCRLIMIT_VALUE >                 
+           <AVLCRLIMIT_VALUE >
+                <Type>Display</Type>
+                <Content>%CASHADVANCE%</Content> 
+                <Style>Bodytext</Style>
+           </AVLCRLIMIT_VALUE >
+          </List>
+        </ComboList>
+    </CASHADVANCE>
+
+    <PAYMENTCREDIT>
+	<Type>Combo</Type>
+      <ComboList>
+       <Style>Combo</Style>
+         <List>
+          <AVLCRLIMIT_VALUE>         
+             <Type>Display</Type> 
+              <Content>Payments and Credits:</Content>                
+              <Style>Bodytext</Style>
+           </AVLCRLIMIT_VALUE >   
+          <AVLCRLIMIT_VALUE >
+                <Type>Display</Type>
+                <Content>%CURRENCY%</Content> 
+                <Style>Bodytext</Style>
+           </AVLCRLIMIT_VALUE >               
+           <AVLCRLIMIT_VALUE >
+                <Type>Display</Type>
+                <Content>%PAYMENTCREDIT%</Content> 
+                <Style>Bodytext</Style>
+           </AVLCRLIMIT_VALUE >
+          </List>
+        </ComboList>
+    </PAYMENTCREDIT>
+
+    <LATEPAYMENTS>
+	<Type>Combo</Type>
+      <ComboList>
+       <Style>Combo</Style>
+         <List>
+          <AVLCRLIMIT_VALUE>         
+             <Type>Display</Type> 
+              <Content>Late Payment Charges:</Content>                
+              <Style>Bodytext</Style>
+           </AVLCRLIMIT_VALUE > 
+            <AVLCRLIMIT_VALUE >
+                <Type>Display</Type>
+                <Content>%CURRENCY%</Content> 
+                <Style>Bodytext</Style>
+           </AVLCRLIMIT_VALUE >                 
+           <AVLCRLIMIT_VALUE >
+                <Type>Display</Type>
+                <Content>%LATEPAYMENTS%</Content> 
+                <Style>Bodytext</Style>
+           </AVLCRLIMIT_VALUE >
+          </List>
+        </ComboList>
+    </LATEPAYMENTS>
+
+    <SERVICECHARGES>
+	<Type>Combo</Type>
+      <ComboList>
+       <Style>Combo</Style>
+         <List>
+          <AVLCRLIMIT_VALUE>         
+             <Type>Display</Type> 
+              <Content>Service Charges:</Content>                
+              <Style>Bodytext</Style>
+           </AVLCRLIMIT_VALUE > 
+        	<AVLCRLIMIT_VALUE >
+                <Type>Display</Type>
+                <Content>%CURRENCY%</Content> 
+                <Style>Bodytext</Style>
+           </AVLCRLIMIT_VALUE >                 
+           <AVLCRLIMIT_VALUE >
+                <Type>Display</Type>
+                <Content>%SERVICECHARGES%</Content> 
+                <Style>Bodytext</Style>
+           </AVLCRLIMIT_VALUE >
+          </List>
+        </ComboList>
+    </SERVICECHARGES>
+    
+    
+        <CLOSINGBALANCE>
+	<Type>Combo</Type>
+      <ComboList>
+       <Style>Combo</Style>
+         <List>
+          <AVLCRLIMIT_VALUE>         
+             <Type>Display</Type> 
+              <Content>Reward Points Closing Balance:</Content>                
+              <Style>Bodytext</Style>
+           </AVLCRLIMIT_VALUE > 
+           <AVLCRLIMIT_VALUE >
+                <Type>Display</Type>
+                <Content>%CURRENCY%</Content> 
+                <Style>Bodytext</Style>
+           </AVLCRLIMIT_VALUE >                 
+           <AVLCRLIMIT_VALUE >
+                <Type>Display</Type>
+                <Content>%CLOSINGBALANCE%</Content> 
+                <Style>Bodytext</Style>
+           </AVLCRLIMIT_VALUE >
+          </List>
+        </ComboList>
+    </CLOSINGBALANCE>
+
+	<SessKey>%SESSKEY%</SessKey>
+	<BackRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Back</BtnValue>
+		<Style>CancelButton</Style>
+	</BackRq>
+</CCDetailsRq>

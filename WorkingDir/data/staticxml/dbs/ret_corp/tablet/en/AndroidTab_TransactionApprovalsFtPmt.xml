@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>AndroidTab_TransactionApprovalsFtPmt</pageName>
+        <Header>AndroidTab_TransactionApprovalsFtPmt</Header>
+	<Record>	
+		<Question>What is AndroidTab_TransactionApprovalsFtPmt</Question>
+		<Answer>AndroidTab_TransactionApprovalsFtPmt</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

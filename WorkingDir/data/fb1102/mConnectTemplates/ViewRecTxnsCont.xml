@@ -1,0 +1,243 @@
+<ViewRecTxnCont>
+<Header>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<WelcomeNote>
+					<Type>Display</Type>
+					<Content>%CURRENT_PROFILE_LABEL%</Content>
+					<Style>userNameStyle</Style>
+				</WelcomeNote>
+			</List>
+
+			<List>
+				<Space1>
+					<Type>Space</Type>
+					<Value>&amp;#32;</Value>
+				</Space1>
+			</List>
+
+			<List>
+				<CurrentProfileDisp>
+					%USER_ALIAS_NAME%
+				</CurrentProfileDisp>
+			</List>
+		</ComboList>
+	</Header>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<BtnValue>%BACK%</BtnValue>
+					<Value>%BACK%</Value>
+					<Style>%btnBack%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__BACK__>
+			</List>
+			
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>View Recurring Txns</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+		
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<Value>%LOGOUT%</Value>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnLogOut%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</LogOut>
+
+			</List>
+<List>
+				
+			   <Help>
+      <Type>Button</Type>
+      <Value>%HELP%</Value>
+      <BtnValue>%HELP%</BtnValue>
+      <Style>%btnhelp%</Style>
+      <ScaleFactor>.2</ScaleFactor>
+      <ValidationEnabled>False</ValidationEnabled>
+      <DisplayType>Submit</DisplayType>
+    </Help>
+</List>
+			<List>
+				<__HOME__>
+					<Type>Button</Type>
+					<BtnValue>%HOME%</BtnValue>
+					<Value>%HOME%</Value>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnHome%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__HOME__>
+			</List>
+
+		</ComboList>
+	</Combo1>
+
+	<Line1>
+		<Type>LineBreak</Type>
+	</Line1>
+
+	<!-- recon : 1024SUP ; Ticket 685998 : Styling Issue Fixes -->
+	<Combo1>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+				<Text>
+					<Type>Display</Type>
+					<Content>From A/c No.</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+				</Text>
+			</List>
+			<List>
+				<INITOR_ID>
+					<Type>Options</Type>
+					<Rqd>True</Rqd>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+					<InputFieldStyle>dropdown_large</InputFieldStyle>
+					<Options>
+						<Option>
+							<Content>Select</Content>
+							<Value>-1</Value>
+						</Option>
+						%INITOR_ACCOUNT_DATA%
+					</Options>
+				</INITOR_ID>
+			</List>
+		</ComboList>
+	</Combo1>
+	<Combo1>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+				<Text>
+					<Type>Display</Type>
+					<Content>%To A/c No.%</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+				</Text>
+			</List>
+			<List>
+				<CREDIT_ACCOUNT>
+					<Type>Options</Type>
+					<Rqd>True</Rqd>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+					<InputFieldStyle>dropdown_large</InputFieldStyle>
+					<Options>
+						<Option>
+							<Content>Select</Content>
+							<Value>-1</Value>
+						</Option>
+						%CREDIT_ACCOUNT_DATA%
+					</Options>
+				</CREDIT_ACCOUNT>
+			</List>
+		</ComboList>
+	</Combo1>
+
+	<Line3>
+		<Type>LineBreak</Type>
+	</Line3>
+
+	<Combo3>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+				<Text>
+					<Type>Display</Type>
+					<Content>Recurring From Date</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+				</Text>
+			</List>
+			<List>
+				<REC_FROM_DATE>
+					<Type>Text</Type>
+					<Rqd>True</Rqd>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+					<Value>%CURR_DATE%</Value>
+					<InputFieldStyle>txt_large</InputFieldStyle>
+				</REC_FROM_DATE>
+			</List>
+		</ComboList>
+	</Combo3>
+	<Disp>
+		<Type>Display</Type>
+		<Content>%FORMAT%</Content>
+		<Style>clsBodyText</Style>
+	</Disp>
+
+	<Line4>
+		<Type>LineBreak</Type>
+	</Line4>
+
+	<Combo3>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+				<Text>
+					<Type>Display</Type>
+					<Content>Recurring To Date</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+				</Text>
+			</List>
+			<List>
+				<REC_TO_DATE>
+					<Type>Text</Type>
+					<Rqd>True</Rqd>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+					<Value>%CURR_DATE%</Value>
+					<InputFieldStyle>txt_large</InputFieldStyle>
+				</REC_TO_DATE>
+			</List>
+		</ComboList>
+	</Combo3>
+	<Disp>
+		<Type>Display</Type>
+		<Content>%FORMAT%</Content>
+		<Style>clsBodyText</Style>
+	</Disp>
+
+	<Line5>
+		<Type>LineBreak</Type>
+	</Line5>
+
+	<OkRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Ok</BtnValue>
+		<Value>Ok</Value>
+		<Style>SelectButton</Style>
+	</OkRq>
+
+	<SessKey>%SESSKEY%</SessKey>
+
+    <helpPage>
+      <Type>HiddenDisplay</Type>
+      <Content>ViewRecTxnsCont</Content>
+     </helpPage>
+</ViewRecTxnCont>

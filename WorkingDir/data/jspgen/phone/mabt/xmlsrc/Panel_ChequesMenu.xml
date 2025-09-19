@@ -1,0 +1,36 @@
+
+
+<Viewcontainer id="Panel_ChequesMenu" styleclass="clsFMBViewcontainer" pagetype="New" bgcolor="#FFFFFF" bordercolor="#000000" left="0" top="0">
+   <Panel id="pnl_master" styleclass="clsFMBmasterpanelstyle" showscrollbar="both" width="303" height="463">
+     <Panel id="header_panel" styleclass="clsFMBHeaderPanel" showscrollbar="both" width="303" height="51">
+       <IncludeJSP styleclass="sample" id="INC_HEADER"></IncludeJSP>
+       </Panel>
+     <Panel id="module_header" styleclass="clsFMBModuleHeaderPanel" showscrollbar="both" left="2" top="58" width="294" height="44">
+       <Panel id="pnl_modulelabel" styleclass="clsFMBModulecontentpnl" showscrollbar="both" width="150" height="36">
+        <Label id="module_label" styleclass="clsFMBModuleLabel" textalignment="left" fontcolor="#000000">
+          Cheques</Label>
+      </Panel>
+       <Panel id="pnl_help" styleclass="clsFMBHelpPanel" showscrollbar="both" width="59" height="22" left="224" top="7">
+         <Help styleclass="sample" id="INC_HELP"></Help>
+         </Panel>
+     </Panel>
+     <Panel id="body_panel" styleclass="clsFMBBodyPanel" showscrollbar="both" width="300" height="296" left="10" top="144">
+       <Panel id="pnl_btn0" styleclass="clsFMBVerticalPanel_buttons" showscrollbar="both" width="301" height="50">
+        <Button id="StatusInquiryRq" styleclass="clsFMBListButtons" name="StatusInquiryRq" type="button" height="45" width="300" anchor="Panel_Cheque_SearchCriteria&amp;menuId=CHQINQ">
+          Status Inquiry</Button>
+      </Panel>
+       <Panel id="pnl_btn1" styleclass="clsFMBVerticalPanel_buttons" showscrollbar="both" left="2" top="73" width="292" height="47">
+        <Button id="StopChequeRq" styleclass="clsFMBListButtons" name="StopChequeRq" type="button" height="45" width="300" left="2" top="2" anchor="Panel_Stop_Cheques">
+          Stop Cheque</Button>
+      </Panel>
+       <Panel id="Panel_NewChqBookRq" showscrollbar="both" styleclass="clsFMBVerticalPanel_buttons" left="2" top="148" width="287" height="42">
+        <Button id="NewChequeBookRq" styleclass="clsFMBListButtons" name="NewChequeBookRq" type="button" height="45" width="300" left="2" top="2" anchor="Panel_NewChequeRequest&amp;menuId=CHBKRQ">
+        New Cheque Book Request</Button>
+        </Panel>
+       <Panel id="Panel_ViewChqRq" showscrollbar="both" styleclass="clsFMBVerticalPanel_buttons" width="284" height="39" left="3" top="212">
+      <Button id="ViewChequeRq" type="button" name="ViewChequeRq" styleclass="clsFMBListButtons" width="284" height="40" left="1" top="2" anchor="ChequeImageInquiry">
+          View Cheque Image</Button>
+      </Panel>
+       </Panel>
+   </Panel>
+ </Viewcontainer>

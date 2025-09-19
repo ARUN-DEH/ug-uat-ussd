@@ -1,0 +1,71 @@
+<J2ME_Change_Txn_Password>
+
+	<Text>
+        <Type>Display</Type>
+        <Content>Set New Transaction Password</Content>
+     </Text> 
+	
+	<TxnOldPwd>
+		<Type>Password</Type>
+		<Title>Enter Old Password</Title>
+		<Value></Value>
+		<Size>25</Size>
+		<Rqd>True</Rqd>
+		<Style>TextInputBox</Style>
+	</TxnOldPwd>
+	
+	<lb>
+		<Type>LineBreak</Type>
+	</lb>
+	
+	<TxnNewPwd>
+		<Type>Password</Type>
+		<Title>Enter New Password</Title>
+		<Value></Value>
+		<Size>25</Size>
+		<Rqd>True</Rqd>
+		<Style>TextInputBox</Style>
+	</TxnNewPwd>
+	
+	<lb>
+		<Type>LineBreak</Type>
+	</lb>
+	
+	<TxnNewCnfPwd>
+		<Type>Password</Type>
+		<Title>Confirm New Password</Title>
+		<Value></Value>
+		<Size>25</Size>
+		<Rqd>True</Rqd>
+		<Style>TextInputBox</Style>
+	</TxnNewCnfPwd>
+		
+	<lb>
+		<Type>LineBreak</Type>
+	</lb>
+	
+	<ButtonCombo>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<CancelRq>
+					<Type>Button</Type>
+					<DisplayType>Button</DisplayType>
+					<Value>Cancel</Value>
+					<OnClick>SignOnRetRq_OTP.xml</OnClick>
+				</CancelRq>
+			</List>
+			<List>
+				<ChangePwd>
+					<Type>Button</Type>
+					<DisplayType>Submit</DisplayType>
+					<Value>Update</Value>
+				</ChangePwd>
+			</List>
+		</ComboList>
+	</ButtonCombo>	
+		
+	<SessKey>%SESSKEY%</SessKey>
+	
+   
+</J2ME_Change_Txn_Password>

@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Status of service</pageName>
+        <Header>Status of service</Header>
+	<Record>	
+		<Question>What is Status of service</Question>
+		<Answer>The  screen is Status of service !!</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

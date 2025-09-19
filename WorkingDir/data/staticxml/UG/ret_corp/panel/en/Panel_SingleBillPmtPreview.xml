@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_SingleBillPmtPreviewPage</pageName>
+        <Header>Panel_SingleBillPmtPreview</Header>
+	<Record>	
+		<Question>What is Panel_SingleBillPmtPreview</Question>
+		<Answer>Panel_SingleBillPmtPreview</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

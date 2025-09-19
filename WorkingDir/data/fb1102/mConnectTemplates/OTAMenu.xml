@@ -1,0 +1,98 @@
+<OTALoginRs>
+  <LineBreak1>
+            <Type>Line</Type>
+            <Style>clsLine</Style>
+      </LineBreak1>
+      <Combo1>
+            <Type>Combo</Type>
+            <Style>headerBarText</Style>
+
+		<ComboList>
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Main Menu</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+			<List>
+			<LogOut>
+				<Type>Button</Type>
+				<Value>%LOGOUT%</Value>
+				<ScaleFactor>.2</ScaleFactor>
+				<Style>%btnLogOut%</Style>
+				<DisplayType>Submit</DisplayType>
+				<ValidationEnabled>False</ValidationEnabled>
+			</LogOut>
+			</List>
+			<List>
+							
+			   <Help>
+      <Type>Button</Type>
+      <Value>%HELP%</Value>
+      <BtnValue>%HELP%</BtnValue>
+      <Style>%btnhelp%</Style>
+      <ScaleFactor>.2</ScaleFactor>
+      <ValidationEnabled>False</ValidationEnabled>
+      <DisplayType>Submit</DisplayType>
+    </Help>
+</List>
+
+		</ComboList>
+	</Combo1>
+		<l1><Type>LineBreak</Type></l1>
+		<RegistrationLink>
+
+		<Type>HyperlinkDisplay</Type>
+		<Content>Mobile Banking Registration</Content>
+
+		<URL>RegistrationUrlRq</URL>
+		<Style>MainMenuStyle</Style>
+		</RegistrationLink>
+		<l2><Type>LineBreak</Type></l2>
+		<DownloadLink>
+
+		<Type>HyperlinkDisplay</Type>
+
+		<Content>Download Mobile Banking Client</Content>
+
+		<URL>DownloadUrlRq</URL>
+		<Style>MainMenuStyle</Style>
+		</DownloadLink>
+		<l3><Type>LineBreak</Type></l3>
+		<!-- <SignOffLink>
+
+		<Type>
+		HyperlinkDisplay
+
+		</Type>
+
+		<Content>
+		SignOff
+
+		</Content>
+
+		<URL>
+		SignOffUrlRq
+
+		</URL>
+		<Style>MainMenuStyle</Style>
+		</SignOffLink> -->
+
+		
+		<SessKey>%SESSKEY%</SessKey>
+<helpPage>
+      <Type>HiddenDisplay</Type>
+      <Content>OTAMenu</Content>
+     </helpPage>
+		<l4><Type>LineBreak</Type></l4>
+		<Header>
+		<Type>Display</Type>
+		<Content>
+		Note: You can download mobile banking client after the registration of Rich client
+
+		</Content>
+
+		</Header>
+		
+		</OTALoginRs>

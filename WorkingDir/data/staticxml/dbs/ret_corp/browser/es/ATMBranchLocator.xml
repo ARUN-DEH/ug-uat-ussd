@@ -1,0 +1,17 @@
+<Help>
+
+<pageName>ATMBranchLocator</pageName>
+
+<Header>ATM Branch Locator</Header>
+
+<Record> 
+
+<Question>What is ATM Branch Locator_es</Question>
+
+<Answer>ATM Branch Locator_es</Answer> 
+
+</Record>
+
+<Footer>this is help page</Footer>
+
+</Help>

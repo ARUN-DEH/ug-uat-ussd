@@ -1,0 +1,404 @@
+<ModifySelfRecTxn>
+<Header>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<WelcomeNote>
+					<Type>Display</Type>
+					<Content>%CURRENT_PROFILE_LABEL%</Content>
+					<Style>userNameStyle</Style>
+				</WelcomeNote>
+			</List>
+
+			<List>
+				<Space1>
+					<Type>Space</Type>
+					<Value>&amp;#32;</Value>
+				</Space1>
+			</List>
+
+			<List>
+				<CurrentProfileDisp>
+					%USER_ALIAS_NAME%
+				</CurrentProfileDisp>
+			</List>
+		</ComboList>
+	</Header>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<BtnValue>%BACK%</BtnValue>
+					<Value>%BACK%</Value>
+					<Style>%btnBack%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__BACK__>
+			</List>
+
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Modify Recurring Txn</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<Value>%LOGOUT%</Value>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnLogOut%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</LogOut>
+
+			</List>
+<List>
+				
+			   <Help>
+      <Type>Button</Type>
+      <Value>%HELP%</Value>
+      <BtnValue>%HELP%</BtnValue>
+      <Style>%btnhelp%</Style>
+      <ScaleFactor>.2</ScaleFactor>
+      <ValidationEnabled>False</ValidationEnabled>
+      <DisplayType>Submit</DisplayType>
+    </Help>
+</List>
+			<List>
+				<__HOME__>
+					<Type>Button</Type>
+					<BtnValue>%HOME%</BtnValue>
+					<Value>%HOME%</Value>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnHome%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__HOME__>
+			</List>
+
+		</ComboList>
+	</Combo1>
+
+	<Line7>
+		<Type>LineBreak</Type>
+	</Line7>
+
+	%MARKED_STOP%
+
+	<!-- recon : 1024SUP ; Ticket 685998 : Styling Issue Fixes -->
+
+	<Combo1>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+				<Text>
+					<Type>Display</Type>
+					<Content>From A/c.</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+				</Text>
+			</List>
+			<List>
+				<DEBIT_ACCOUNT>
+					<Type>Options</Type>
+					<Rqd>True</Rqd>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+					<InputFieldStyle>dropdown_large</InputFieldStyle>
+		<Options>
+			<Option>
+				<Content>Select</Content>
+				<Value>-1</Value>
+			</Option>
+			%INITOR_ID_DATA%
+		</Options>
+	</DEBIT_ACCOUNT>
+			</List>
+		</ComboList>
+	</Combo1>
+	<line8>
+		<Type>LineBreak</Type>
+	</line8>
+
+<!-- Modified By Swagath for  650604 CR33 --> <!-- 1024 recon -->
+	<Combo1>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+				<Text>
+					<Type>Display</Type>
+					<Content>%NICKNAME_OR_TO_ACCOUNT%</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+				</Text>
+			</List>
+			<List>
+				<CREDIT_ACCOUNT><!-- %TAG_START_NAME% = as in the file for trackerid 397038-->
+					<Type>Options</Type>
+					<Rqd>True</Rqd>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+					<InputFieldStyle>dropdown_large</InputFieldStyle>
+		<Options>
+			<Option>
+				<Content>Select</Content>
+				<Value>-1</Value>
+			</Option>
+			<!--  %TRAN_CP_ENTITY_ID_DATA% -->
+			%BILLERS_DATA%
+		</Options>
+	</CREDIT_ACCOUNT> <!-- %TAG_END_NAME% = as in the file for trackerid 397038-->
+			</List>
+		</ComboList>
+	</Combo1>
+	<Line1>
+		<Type>LineBreak</Type>
+	</Line1>
+
+	<Combo2>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+				<Text>
+					<Type>Display</Type>
+					<Content>Next Installment Date</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+				</Text>
+			</List>
+			<List>
+				<TXN_DATE>
+					<Type>Text</Type>
+					<Rqd>True</Rqd>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+					<Value>%TXN_DATE%</Value>
+					<InputFieldStyle>txt_large</InputFieldStyle>
+				</TXN_DATE>
+			</List>
+		</ComboList>
+	</Combo2>
+	<New_Header>
+		<Type>Display</Type>
+		<Content>%FORMAT%</Content>
+		<Style>clsBodyText</Style>
+	</New_Header>
+	<Line10>
+		<Type>LineBreak</Type>
+	</Line10>
+
+	<Combo1>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+				<Text>
+					<Type>Display</Type>
+					<Content>Currency</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+				</Text>
+			</List>
+			<List>
+				<TXN_CRN>
+					<Type>Options</Type>
+					<Rqd>True</Rqd>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+					<InputFieldStyle>dropdown_large</InputFieldStyle>
+					<Options>
+						<Option>
+							<Content>Select</Content>
+							<Value>-1</Value>
+						</Option>
+						%CURRENCYLIST%
+					</Options>
+				</TXN_CRN>
+			</List>
+		</ComboList>
+	</Combo1>
+	<Line2>
+		<Type>LineBreak</Type>
+	</Line2>
+
+	<Combo1>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+				<Text>
+					<Type>Display</Type>
+					<Content>Frequency</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+				</Text>
+			</List>
+			<List>
+				<REC_FREQ>
+					<Type>Options</Type>
+					<Rqd>True</Rqd>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+					<InputFieldStyle>dropdown_large</InputFieldStyle>
+					<Options>
+						<Option>
+							<Content>Select</Content>
+							<Value>-1</Value>
+						</Option>
+						%REC_FREQ%
+					</Options>
+				</REC_FREQ>
+			</List>
+		</ComboList>
+	</Combo1>
+	<Line3>
+		<Type>LineBreak</Type>
+	</Line3>
+
+	<Combo2>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+				<Text>
+					<Type>Display</Type>
+					<Content>No. of Days</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+				</Text>
+			</List>
+			<List>
+				<REC_NDAYS>
+					<Type>Number</Type>
+					<Rqd>False</Rqd>
+					<Size>5</Size>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+					<Value>%REC_NDAYS%</Value>
+					<InputFieldStyle>txt_large</InputFieldStyle>
+				</REC_NDAYS>
+			</List>
+		</ComboList>
+	</Combo2>
+	<New_Header1>
+		<Type>Display</Type>
+		<Content>(Please enter if frequency is Every "N" Days)</Content>
+		<Style>clsBodyText</Style>
+	</New_Header1>
+	<Line4>
+		<Type>LineBreak</Type>
+	</Line4>
+
+	<Combo2>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+				<Text>
+					<Type>Display</Type>
+					<Content>No. of Installments</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+				</Text>
+			</List>
+			<List>
+				<REC_INSTLMNT>
+					<Type>Number</Type>
+					<Rqd>True</Rqd>
+					<Size>5</Size>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+					<Value>%NO_INST%</Value>
+					<InputFieldStyle>txt_large</InputFieldStyle>
+				</REC_INSTLMNT>
+			</List>
+		</ComboList>
+	</Combo2>
+	<Line5>
+		<Type>LineBreak</Type>
+	</Line5>
+
+	<Combo2>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+				<Text>
+					<Type>Display</Type>
+					<Content>Amount</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+				</Text>
+			</List>
+			<List>
+				<ENTRY_AMT>
+					<Type>Text</Type>
+					<Rqd>True</Rqd>
+					<Size>16</Size>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+					<Value>%AMNT%</Value>
+					<InputFieldStyle>txt_large</InputFieldStyle>
+				</ENTRY_AMT>
+			</List>
+		</ComboList>
+	</Combo2>
+	<Line6>
+		<Type>LineBreak</Type>
+	</Line6>
+
+	<Combo1>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+				<Text>
+					<Type>Display</Type>
+					<Content>On Holidays</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+				</Text>
+			</List>
+			<List>
+				<HOL_CRIT>
+					<Type>Options</Type>
+					<Rqd>False</Rqd>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+					<InputFieldStyle>dropdown_large</InputFieldStyle>
+					<Options>%HOLIDAY_CRITERIA%</Options>
+				</HOL_CRIT>
+			</List>
+		</ComboList>
+	</Combo1>
+	<Line11>
+		<Type>LineBreak</Type>
+	</Line11>
+
+	<SubmitRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Ok</BtnValue>
+		<Value>Ok</Value>
+		<Style>SelectButton</Style>
+	</SubmitRq>
+	
+	<HiddenHead>
+		<Type>HiddenDisplay</Type>
+		<Content>Modify Recurring Txn</Content>
+	</HiddenHead>
+
+	<SessKey>%SESSKEY%</SessKey>
+
+    <helpPage>
+      <Type>HiddenDisplay</Type>
+      <Content>ModifySelfRecTxn</Content>
+     </helpPage>
+</ModifySelfRecTxn>

@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Configuration>
+	<Properties>
+    	<Property name="APP_NODE_ID"></Property>
+  	</Properties>
+	<Appenders>
+		
+		<RollingFile name="RFatalFile" fileName=".//log//MBA_fatal.log" filePattern=".//log//%d{yyyy-MM-dd}//MBA_fatal.log.%i.gz">
+			<PatternLayout>
+				<Pattern>%-5p - %m%n %ex{full}</Pattern>
+			</PatternLayout>
+			<Policies>
+				<SizeBasedTriggeringPolicy size="4 MB" />
+			</Policies>
+			<DefaultRolloverStrategy fileIndex="nomax" />
+		</RollingFile>
+			
+		<RollingFile name="RErrorFile" fileName=".//log//MBA_error.log" filePattern=".//log//%d{yyyy-MM-dd}//MBA_error.log.%i.gz">
+			<PatternLayout>
+				<Pattern>%-5p - %m%n %ex{full}</Pattern>
+			</PatternLayout>
+			<Policies>
+				<SizeBasedTriggeringPolicy size="4 MB" />
+			</Policies>
+			<DefaultRolloverStrategy fileIndex="nomax" />
+		</RollingFile>
+		
+		<RollingFile name="RErrorFileUG" fileName=".//log//UG//MBA_error.log" 
+			filePattern=".//log//UG//%d{yyyy-MM-dd}//MBA_error.log.%i.gz">
+			<PatternLayout>
+				<Pattern>%-5p - %m%n %ex{full}</Pattern>
+			</PatternLayout>
+			<Policies>
+				<SizeBasedTriggeringPolicy size="4 MB" />
+			</Policies>
+			<DefaultRolloverStrategy fileIndex="nomax" />
+		</RollingFile>
+		
+    
+ 	    <RollingFile name="RMessageFile" fileName=".//log//MBA_message.log" filePattern=".//log//MBA_message.log.%i.gz">
+			<PatternLayout>
+				<Pattern>%-5p - %m%n %ex{full}</Pattern>
+			</PatternLayout>
+			<Policies>
+				<SizeBasedTriggeringPolicy size="4 MB" />
+			</Policies>
+			<DefaultRolloverStrategy fileIndex="nomax" />
+		</RollingFile>
+				
+		<RollingFile name="RConfirmationFile" fileName=".//log//MBA_confirmation.log" filePattern=".//log//MBA_confirmation.log.%i.gz">
+			<PatternLayout>
+				<Pattern>%-5p - %m%n %ex{full}</Pattern>
+			</PatternLayout>
+			<Policies>
+				<SizeBasedTriggeringPolicy size="4 MB" />
+			</Policies>
+			<DefaultRolloverStrategy fileIndex="nomax" />
+		</RollingFile>
+		
+		<RollingFile name="RDebugFile" fileName=".//log//MBA_debug.log" filePattern=".//log//%d{yyyy-MM-dd}//MBA_debug.log.%i.gz">
+			<PatternLayout>
+				<Pattern>%-5p - %m%n %ex{full}</Pattern>
+			</PatternLayout>
+			<Policies>
+				<SizeBasedTriggeringPolicy size="10 KB" />
+			</Policies>
+			<DefaultRolloverStrategy fileIndex="nomax" />
+		</RollingFile>
+		
+		<RollingFile name="RDebugFileUG" fileName=".//log//UG//MBA_debug.log" filePattern=".//log//UG//%d{yyyy-MM-dd}//MBA_debug.log.%i.gz">
+			<PatternLayout>
+				<Pattern>%-5p - %m%n %ex{full}</Pattern>
+			</PatternLayout>
+			<Policies>
+				<SizeBasedTriggeringPolicy size="10 KB" />
+			</Policies>
+			<DefaultRolloverStrategy fileIndex="nomax" />
+		</RollingFile>
+			
+		<RollingFile name="RHostMessageFile" fileName="..//log//MBA_hif.log" filePattern=".//log//MBA_hif.log.%i">
+			<PatternLayout>
+				<Pattern>%-5p - %m%n %ex{full}</Pattern>
+			</PatternLayout>
+			<Policies>
+				<SizeBasedTriggeringPolicy size="4 MB" />
+			</Policies>
+			<DefaultRolloverStrategy fileIndex="nomax" />
+		</RollingFile>
+		
+		<RollingFile name="RPerformanceInfoFile" fileName=".//log//MBA_PerformanceInfo.csv" filePattern=".//log//MBA_PerformanceInfo.csv.%d{yyyy-MM-dd}-%i" >
+			<PatternLayout>
+				<Pattern>%-5p - %m%n %ex{full}</Pattern>
+			</PatternLayout>
+			<Policies>
+				<TimeBasedTriggeringPolicy />
+				<SizeBasedTriggeringPolicy size="4 MB" />
+			</Policies>
+			<DefaultRolloverStrategy fileIndex="nomax" />
+		</RollingFile>
+	
+		<RollingFile name="RTroubleshootFile" fileName=".//log//MBA_troubleshoot.log" filePattern=".//log//%d{yyyy-MM-dd}//MBA_troubleshoot.log.%i">
+			<PatternLayout>
+				<Pattern>%-5p - %m%n %ex{full}</Pattern>
+			</PatternLayout>
+			<Policies>
+				<SizeBasedTriggeringPolicy size="4 MB" />
+			</Policies>
+			<DefaultRolloverStrategy fileIndex="nomax" />
+		</RollingFile>
+		
+		<RollingFile name="RTroubleshootFileUG" fileName=".//log//UG//MBA_troubleshoot.log" filePattern=".//log//UG//%d{yyyy-MM-dd}//MBA_troubleshoot.log.%i.gz">
+			<PatternLayout>
+				<Pattern>%-5p - %m%n %ex{full}</Pattern>
+			</PatternLayout>
+			<Policies>
+				<SizeBasedTriggeringPolicy size="4 MB" />
+			</Policies>
+			<DefaultRolloverStrategy fileIndex="nomax" />
+		</RollingFile>
+		
+		<!-- TOL-952597 - INFO level logger - Start-->
+		<RollingFile name="RInfoFile" fileName=".//log//MBA_info.log" filePattern=".//log//%d{yyyy-MM-dd}//MBA_info.log.%i.gz">
+			<PatternLayout>
+				<Pattern>%-5p - %m%n %ex{full}</Pattern>
+			</PatternLayout>
+			<Policies>
+				<SizeBasedTriggeringPolicy size="4 MB" />
+			</Policies>
+			<DefaultRolloverStrategy fileIndex="nomax" />
+		</RollingFile>
+		
+		<RollingFile name="RInfoFileUG" fileName=".//log//UG//MBA_info.log" filePattern=".//log//UG//%d{yyyy-MM-dd}//MBA_info.log.%i.gz">
+			<PatternLayout>
+				<Pattern>%-5p - %m%n %ex{full}</Pattern>
+			</PatternLayout>
+			<Policies>
+				<SizeBasedTriggeringPolicy size="4 MB" />
+			</Policies>
+			<DefaultRolloverStrategy fileIndex="nomax" />
+		</RollingFile>
+		<!-- TOL-952597 - INFO level logger - End-->
+		
+		<Console name="ConsoleAppender" target="SYSTEM_OUT">
+			<PatternLayout pattern="%-5p - %m%n %ex{full}" />
+		</Console>
+		
+		
+			
+	</Appenders>
+
+	<Loggers>
+	<!-- Enable below section to use Synchronous FileAppender: Start  -->
+ 	<Logger name="MBAFatalLogger" additivity="true" level="DEBUG">
+		<AppenderRef ref="RFatalFile"/>
+	</Logger>
+	
+	<Logger name="MBAErrorLogger" additivity="true" level="DEBUG">
+		<AppenderRef ref="RErrorFile"/>
+	</Logger>
+	
+	<Logger name="MBAErrorLoggerUG" additivity="true" level="DEBUG">
+		<AppenderRef ref="RErrorFileUG"/>
+	</Logger>
+		
+	<Logger name="MBAMessageLogger" additivity="true" level="DEBUG">
+		<AppenderRef ref="RMessageFile"/>
+	</Logger>
+	
+	<Logger name="MBAHostMessageLogger" additivity="true" level="DEBUG">
+		
+		
+		<AppenderRef ref="RHostMessageFile"/>
+	</Logger>
+	
+	<Logger name="MBAConfirmationLogger" additivity="true" level="DEBUG">
+		<AppenderRef ref="RConfirmationFile"/>
+	</Logger>
+	
+	<Logger name="MBADebugLogger" additivity="true" level="DEBUG">
+	    <AppenderRef ref="RDebugFile"/>
+	</Logger>
+	
+	<Logger name="MBADebugLoggerUG" additivity="true" level="DEBUG">
+	    <AppenderRef ref="RDebugFileUG"/>
+	</Logger>
+	
+	<Logger name="MBATroubleshootLogger" additivity="true" level="DEBUG">
+		<AppenderRef ref="RTroubleshootFile"/>
+	</Logger>
+	
+	<Logger name="MBATroubleshootLoggerUG" additivity="true" level="DEBUG">
+		<AppenderRef ref="RTroubleshootFileUG"/>
+	</Logger>
+			
+	<Logger name="MBAPerformanceInfoLogger" additivity="true" level="INFO">
+		<AppenderRef ref="RPerformanceInfoFile"/>
+	</Logger>
+	
+	<!-- TOL-952597 - INFO level logger - Start-->
+	<Logger name="MBAInfoLogger" additivity="true" level="INFO">
+	    <AppenderRef ref="RInfoFile"/>
+	</Logger>
+	
+	<Logger name="MBAInfoLoggerUG" additivity="true" level="INFO">
+	    <AppenderRef ref="RInfoFileUG"/>
+	</Logger>
+	<!-- TOL-952597 - INFO level logger - End-->
+	
+	 <!-- Enable below section to use Synchronous FileAppender: End -->
+	<Root level="DEBUG">
+		<AppenderRef ref="ConsoleAppender"/>
+	</Root>
+
+	</Loggers>
+</Configuration>

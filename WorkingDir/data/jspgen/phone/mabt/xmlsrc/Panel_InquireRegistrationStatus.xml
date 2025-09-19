@@ -1,0 +1,53 @@
+
+
+<Viewcontainer id="Panel_InquireRegistrationStatus" pagetype="New" bgcolor="#FFFFFF" bordercolor="#000000" sepspacing="0" styleclass="clsFMBViewcontainer">
+   <Panel id="masterPanel" styleclass="clsFMBmasterpanelstyle" layout="vertical" showscrollbar="both" sepspacing="0">
+     <Panel id="headerPanel" styleclass="clsFMBHeaderPanel" showscrollbar="both" width="100%" height="15%" sepspacing="0">
+       <IncludeJSP styleclass="sample" id="header_jsp"></IncludeJSP>
+       </Panel>
+     <Panel id="titlePanel" styleclass="clsFMBModuleHeaderPanel" showscrollbar="both" sepspacing="0">
+       <Panel id="ModuleLabelPanel" styleclass="clsFMBModulecontentpnl" showscrollbar="both" height="20%" width="50%">
+        <Label id="module_label" styleclass="clsFMBModuleLabel" textalignment="left" fontcolor="#000000">
+         Inquire Registration Status</Label>
+      </Panel>
+       <Panel id="HelpPanel" styleclass="clsFMBHelpPanel" showscrollbar="both" height="20%" width="50%">
+         <HELP styleclass="clsFMBHelpPanel" id="help"></HELP>
+         </Panel>
+      <Panel id="fav_panel" showscrollbar="both" styleclass="clsFMBFavPanel">
+        <FAVORITE styleclass="clsFMBFavPanel" id="Favorite"></FAVORITE>
+        </Panel>
+       </Panel>
+     <Panel id="bodyPanel" styleclass="clsFMBBodyPanel" layout="vertical" showscrollbar="both" sepspacing="0" left="2" top="96">
+
+       <Panel id="requestIdPanel" styleclass="clsFMBRowStyle" layout="vertical" showscrollbar="both" sepspacing="0">
+         <Panel id="requestIdPanel" styleclass="clsFMBElementStyle1" showscrollbar="both">
+        <Label id="requestIdLabel" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+            Request ID</Label>
+        </Panel>
+         <Panel id="requestIdValuePanel" styleclass="clsFMBElementStyle2" showscrollbar="both">
+          <Input id="RequestId" name="RequestId"  type="text" styleclass="clsFMBTextbox" fontsize="16"></Input>
+        </Panel>
+       </Panel>
+       <Panel id="customerIdPanel" styleclass="clsFMBRowStyle" layout="vertical" showscrollbar="both" width="100%" sepspacing="0">
+         <Panel id="customerIdLabelPanel" styleclass="clsFMBElementStyle1" halign="right" showscrollbar="both">
+        <Label id="customerIdLabel" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+            Customer ID</Label>
+        </Panel>
+         <Panel id="customerIdValuePanel" styleclass="clsFMBElementStyle2" halign="right" showscrollbar="both">
+          <Input id="CustId" name="CustId"  type="text" styleclass="clsFMBTextbox" fontsize="16"></Input>
+        </Panel>
+       </Panel>
+       <Panel id="accountIdPanel" styleclass="clsFMBRowStyle" layout="vertical" showscrollbar="both" sepspacing="0">
+         <Panel id="accountIdLabelPanel" styleclass="clsFMBElementStyle1" halign="right" showscrollbar="both">
+          <Label id="accountIdLabel" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+            Account ID</Label>
+        </Panel>
+         <Panel id="accountIdValuePanel" styleclass="clsFMBElementStyle2" halign="right" showscrollbar="both">
+          <Input id="AccntId" styleclass="clsFMBTextbox"  name="AccntId" type="text" fontsize="16" border="1"></Input>
+        </Panel>
+       </Panel>
+       <Label id="buttonPanel" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+          Button</Label>
+     </Panel>
+   </Panel>
+ </Viewcontainer>

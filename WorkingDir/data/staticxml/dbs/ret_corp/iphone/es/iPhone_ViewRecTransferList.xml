@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>iPhone_ViewRecTransferList</pageName>
+        <Header>View Transfer Details</Header>
+	<Record>	
+		<Question>What is View Rec Transfer List_es</Question>
+		<Answer>List of Rec Transfer_es</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

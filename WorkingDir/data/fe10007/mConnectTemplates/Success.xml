@@ -1,0 +1,44 @@
+
+<UpdateRq>
+ <title>
+  <Type>Display</Type> 
+  <NameAnchor /> 
+  <Content>Mobile Banking Registration</Content> 
+  </title>
+  
+  <Header>
+      	<Type>Display</Type>
+       	<Content>%errMSG%</Content>
+   </Header>
+  <line2>
+
+		<Type>LineBreak</Type>
+
+ </line2>
+
+  <MainMenuRq>
+
+
+		<Type>
+		Button
+
+		</Type>
+
+
+		<DisplayType>
+		Button
+
+		</DisplayType>
+
+
+		<BtnValue>
+		Main Menu
+
+		</BtnValue>
+  <Style>SelectButton_Big</Style>
+
+		
+		</MainMenuRq>
+  
+  <SessKey>%SESSKEY%</SessKey>
+</UpdateRq>

@@ -1,0 +1,446 @@
+<PANEL_CCVIEWDETAILS>
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_CCViewDetails.master_panel.body_panel.latepaymentcharges_panel.latepaymentchargeslbl_panel.latepaymentcharges_label</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>ccviewdetails.label.latepaymentcharges</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_CCViewDetails.master_panel.body_panel.previousbalances_panel.previousbalancesval_panel.previousbalance_val</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>ValueObject5|previousBalances</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>HELP|#document.Panel_CCViewDetails.master_panel.Moduleheaderpanel.module_help_panel.help</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>HELP</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_CCViewDetails.master_panel.body_panel.Rewardpoints_panel.rewardpointslbl_panel.rewardpoints_label</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>ccviewdetails.label.rewardpoints</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_CCViewDetails.master_panel.body_panel.creditcardno_panel.creditcardnolbl_panel.cardnumber_label</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>ccviewdetails.label.cardnumber</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>BUTTON|#document.Panel_CCViewDetails.master_panel.Moduleheaderpanel.search_panel.search</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Button</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_CCViewDetails.master_panel.body_panel.latepaymentcharges_panel.latepaymentchargesvalue_panel.latepaymentcharges_val</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>ValueObject5|latePaymentCharges</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_CCViewDetails.master_panel.body_panel.creditcardno_panel.creditcardnovalue_panel.cardno_value</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>ValueObject5|cardNo</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK>CREDITCARDNO</MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_CCViewDetails.master_panel.body_panel.cashadvance_panel.cashadvancevalue_panel.cashadvance_value</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>ValueObject5|cashAdvance</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_CCViewDetails.master_panel.body_panel.purchases_panel.purchaseslbl_panel.purchases_label</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>ccviewdetails.label.purchases</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_CCViewDetails.master_panel.body_panel.previousbalances_panel.previousbalanceslbl_panel.previoubalance_label</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>ccviewdetails.label.previousbalances</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_CCViewDetails.master_panel.body_panel.Rewardpoints_panel.rewardpointsvalue_panel.rewardpoints_value</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>ValueObject5|rewardPoints</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_CCViewDetails.master_panel.body_panel.purchases_panel.purchasesvalue_panel.purchases_value</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>ValueObject5|purchases</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_CCViewDetails.master_panel.body_panel.availablecreditlimit_panel.availablecrdeitlimitvalue_panel.availablecreditlimit_val</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>ValueObject5|availableCreditLimit</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_CCViewDetails.master_panel.body_panel.availablecashlimit_panel.availablecashlimitvalue_panel.availablecashlimit_value</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>ValueObject5|availableCashLimit</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INCLUDEJSP|#document.Panel_CCViewDetails.master_panel.header_panel.header_jsp</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Panel_Header.jsp</VALUE>
+	<TYPE>IncludeJSP</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_CCViewDetails.master_panel.body_panel.Duedate_panel.duedatevalue_panel.duedate_val</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>ValueObject5|dueDate</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_CCViewDetails.master_panel.body_panel.rewardpointsclosingbal_panel.rewardpointscloselbl_panel.rewardclosebal_lbl</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>ccviewdetails.label.rewardpointsclosingbalance</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_CCViewDetails.master_panel.body_panel.billingdate_panel.billingdateval_panel.billingdate_val</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>ValueObject5|statementDate</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_CCViewDetails.master_panel.body_panel.statementdate_panel.stmntvalue_panel.statementdate_value</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>ValueObject5|statementDate</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_CCViewDetails.master_panel.Moduleheaderpanel.module_panel.moduleheaderlabel</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>ccddetails.label.moduleheader</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_CCViewDetails.master_panel.body_panel.amountdue_panel.amountduelbl_panel.amountdue_label</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>ccviewdetails.label.amountdue</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_CCViewDetails.master_panel.body_panel.availablecashlimit_panel.availablecashlimitlbl_panel.availablecashlimit_label</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>ccviewdetails.label.avlcashlimit</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_CCViewDetails.master_panel.body_panel.cashadvance_panel.cashadvancelbl_panel.cashadvance_label</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>ccviewdetails.label.cashadvance</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_CCViewDetails.master_panel.body_panel.amountdue_panel.amountduevalue_panel.Amountdue_val</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>ValueObject5|totalAmountDue</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_CCViewDetails.master_panel.body_panel.availablecreditlimit_panel.availablecreditlimitlbl_panel.availablecreditlimit_label</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>ccviewdetails.label.avlcreditlimit</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_CCViewDetails.master_panel.body_panel.paymentduedate_panel.paymentduedatelbl_panel.paymentdue_lbl</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>ccviewdetails.label.paymentduedate</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_CCViewDetails.master_panel.body_panel.paymentcredit_panel.paymentcreditvalue_panel.paymentcredit_value</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>ValueObject5|paymentCredit</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_CCViewDetails.master_panel.body_panel.servicecharges_panel.servicechargeslbl_panel.servicecharges_lbl</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>ccviewdetails.label.servicecharges</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_CCViewDetails.master_panel.body_panel.statementdate_panel.stmntlbl_panel.statementdate_label</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>ccviewdetails.label.stmntdate</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_CCViewDetails.master_panel.body_panel.paymentduedate_panel.paymentduedateval_panel.paymentdue_val</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>ValueObject5|dueDate</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_CCViewDetails.master_panel.body_panel.billingdate_panel.billingdatelbl_panel.billingdate_lbl</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>ccviewdetails.label.billingdate</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_CCViewDetails.master_panel.body_panel.servicecharges_panel.servicechargesval_panel.servicecharges_val</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>ValueObject5|serviceCharges</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_CCViewDetails.master_panel.body_panel.Duedate_panel.duedatelbl_panel.duedate_label</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>ccviewdetails.label.duedate</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_CCViewDetails.master_panel.body_panel.paymentcredit_panel.paymentcreditlbl_panel.paymentcredit_label</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>ccviewdetails.label.paymentcredit</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_CCViewDetails.master_panel.body_panel.rewardpointsclosingbal_panel.rewardpointscloseval_panel.rewardsclosebal_val</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>ValueObject5|rewardPoints</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_CCViewDetails.master_panel.body_panel.PageHeaderlbl_panel.pageheader_label</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>ccddetails.label.pageheader</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+</PANEL_CCVIEWDETAILS>

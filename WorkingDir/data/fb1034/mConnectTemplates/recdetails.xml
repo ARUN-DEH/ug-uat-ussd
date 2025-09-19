@@ -1,0 +1,142 @@
+
+
+<recdetails>
+
+<LINEBREAK>
+		<Type>LineBreak</Type>
+</LINEBREAK>
+
+<LineBreak1>
+            <Type>Line</Type>
+            <Style>clsLine</Style>
+      </LineBreak1>
+      <Combo1>
+            <Type>Combo</Type>
+            <Style>headerBarText</Style>
+            <ComboList>
+                  <List>
+                        <__BACK__>
+                              <Type>Button</Type>
+                              <BtnValue></BtnValue>
+                              <Style>btnBack</Style>
+                              <ScaleFactor>.2</ScaleFactor>
+                              <ValidationEnabled>False</ValidationEnabled>
+                        </__BACK__>
+                  </List>
+                  <List>
+                        <Step1>
+                              <Type>Display</Type>
+                              <Content>Detail Statement</Content>
+                              <Style>headerText</Style>
+                        </Step1>
+                  </List>
+                  <List>
+                        <LogOut>
+                              <Type>Button</Type>
+                              <BtnValue></BtnValue>
+                              <ScaleFactor>.2</ScaleFactor>
+                              <Style>btnLogOut</Style>
+                              <ValidationEnabled>False</ValidationEnabled>
+                        </LogOut>
+                  </List>
+                  <List>
+                        <__HOME__>
+                              <Type>Button</Type>
+                              <BtnValue></BtnValue>
+                              <ScaleFactor>.2</ScaleFactor>
+                              <Style>btnHome</Style>
+                              <ValidationEnabled>False</ValidationEnabled>
+                        </__HOME__>
+                  </List>
+            </ComboList>
+      </Combo1>
+
+
+<REC_BILLDATE>
+		<Type>Display</Type>
+		<Content>Bill Date  %BILL_DATE%</Content>
+		<Size>5</Size>
+	</REC_BILLDATE>
+	
+	<LINEBREAK>
+		<Type>LineBreak</Type>
+</LINEBREAK>
+	
+	<REC_AMOUNT>
+		<Type>Display</Type>
+		<Content>Bill Amount %BILL_AMOUNT%</Content>
+		<Size>5</Size>
+	</REC_AMOUNT>
+	
+	<LINEBREAK>
+		<Type>LineBreak</Type>
+</LINEBREAK>
+	
+		<REC_FREQ_TYPE>
+		<Type>Display</Type>
+		<Content>Frequency Type %FREQ_TYPE%</Content>
+		<Size>5</Size>
+		
+	</REC_FREQ_TYPE>
+	
+	<LINEBREAK>
+		<Type>LineBreak</Type>
+</LINEBREAK>
+	
+	
+	<NO_OF_DAYS>
+		<Type>Display</Type>
+		<Content>Number of Days %NO_OF_DAYS%</Content>
+		<Size>5</Size>
+	</NO_OF_DAYS>
+	
+	<LINEBREAK>
+		<Type>LineBreak</Type>
+</LINEBREAK>
+	
+	<NO_OF_INSTALLMENTS>
+		<Type>Display</Type>
+		<Content>Number of Installments %NO_OF_INSTALLMENTS%</Content>
+		<Size>5</Size>
+		</NO_OF_INSTALLMENTS>
+	
+	<LINEBREAK>
+		<Type>LineBreak</Type>
+</LINEBREAK>
+
+<REC_TXNPWD>
+		<Type>Text</Type>
+		<Title>Transaction Password </Title>
+		<Size>5</Size>
+		<Rqd>True</Rqd>
+		<Style>BodyText</Style>
+	</REC_TXNPWD>
+	
+	<LINEBREAK>
+		<Type>LineBreak</Type>
+</LINEBREAK>
+	
+	<Combo1>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<SubmitTransferRq>
+					<Type>Button</Type>
+					<DisplayType>Submit</DisplayType>
+					<BtnValue>Next</BtnValue>
+					<Style>selectButton</Style>
+				</SubmitTransferRq>
+			</List>
+			<List>
+				<Space>
+					<Type>Space</Type>
+					<Value>
+						&amp;amp;#160;&amp;amp;#160;&amp;amp;#160;&amp;amp;#160;&amp;amp;#160;&amp;amp;#160;
+					</Value>
+				</Space>
+			</List>
+			
+		</ComboList>
+	</Combo1>
+	<SessKey>%SESSION_KEY%</SessKey>
+	</recdetails>

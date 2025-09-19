@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_NewChequeRequestPagePage</pageName>
+        <Header>Panel_NewChequeRequestPage</Header>
+	<Record>	
+		<Question>What is Panel_NewChequeRequestPage</Question>
+		<Answer>Panel_NewChequeRequestPage</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

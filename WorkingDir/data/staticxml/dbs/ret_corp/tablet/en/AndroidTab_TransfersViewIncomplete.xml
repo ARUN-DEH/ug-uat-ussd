@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>AndroidTab_TransfersViewIncompletePage</pageName>
+        <Header>AndroidTab_TransfersViewIncomplete</Header>
+	<Record>	
+		<Question>What is AndroidTab_TransfersViewIncomplete</Question>
+		<Answer>AndroidTab_TransfersViewIncomplete</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

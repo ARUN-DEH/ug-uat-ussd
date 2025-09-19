@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>View Payment Details</pageName>
+        <Header>View Payment Details</Header>
+	<Record>	
+		<Question>What is View Payment Details_es</Question>
+		<Answer>View Payment Details_es</Answer>		
+	</Record>
+        <Footer>this is help page list the billers</Footer>
+</Help>

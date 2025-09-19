@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>PersonalizeMenuPagePage</pageName>
+        <Header>PersonalizeMenuPage</Header>
+	<Record>	
+		<Question>What is PersonalizeMenuPage</Question>
+		<Answer>PersonalizeMenuPage</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

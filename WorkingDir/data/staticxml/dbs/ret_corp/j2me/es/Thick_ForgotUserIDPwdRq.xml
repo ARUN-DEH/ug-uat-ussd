@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Forgot_Password_es</pageName>
+        <Header>Forgot Password_es</Header>
+	<Record>	
+		<Question>What is Forgot Password_es?</Question>
+		<Answer>The user needs to give the user name for which he wants to change the password_es.</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

@@ -1,0 +1,233 @@
+
+
+<Viewcontainer id="Panel_AccountHome" pagetype="New" styleclass="clsFMBViewcontainer" bgcolor="#FFFFFF" bordercolor="#000000" width="480" height="739" left="2" top="1">
+   <Panel id="master_panel" styleclass="clsFMBmasterpanelstyle" showscrollbar="both" width="443" height="715" left="18" top="23">
+     <Panel id="header_panel" styleclass="clsFMBHeaderPanel" showscrollbar="both" width="460" height="41">
+       <IncludeJSP styleclass="sample" id="header_jsp"></IncludeJSP>
+       </Panel>
+     <Panel id="Moduleheaderpanel" styleclass="clsFMBModuleHeaderPanel" showscrollbar="both" left="2" top="30" width="458" height="179">
+       <Panel id="module_panel" showscrollbar="both" styleclass="clsFMBModulecontentpnl" height="20%" width="50%">
+         <Label id="moduleheaderlabel" styleclass="clsFMBModuleLabel" textalignment="left" fontcolor="#000000" width="152" height="26">
+           Account Summary</Label>
+       </Panel>
+       <Panel id="module_fav_panel" showscrollbar="both" styleclass="clsFMBFavPanel" height="20%" width="50%">
+        <FAVORITE styleclass="clsFMBFavPanel" id="favorite"></FAVORITE>
+        </Panel>
+       <Panel id="module_help_panel" showscrollbar="both" styleclass="clsFMBHelpPanel" height="20%" width="50%">
+        <HELP styleclass="clsFMBHelpPanel" id="help"></HELP>
+        </Panel>
+       
+     </Panel>
+     <Panel id="body_panel" styleclass="clsFMBBodyPanel" showscrollbar="none" vscrollable="true" width="456" height="739" left="10" top="2">
+         
+         
+   <Pivot detailsheight="90%" id="PivotId" selectedpivot="0"
+                styleclass="abc" summaryheight="12%" type="pivotsegment">
+<Pivotview id="Seg1" styleclass="abc">
+<Summary id="SummaryId1" itemwidth="200px" styleclass="abc">
+<Label id="Seg1" name="Seg1"
+                styleclass="clsFMBPivotTransfersSummaryLabel">Operative</Label>
+</Summary>
+<Details id="Seg1_Details" styleclass="abc">
+         
+    
+       
+       <Panel id="Seg1_Panel" styleclass="clsFMBMainList_Accounts" vscrollable="true" showscrollbar="both" left="2" top="119" width="422" height="100">
+         <Label id="noopraccounts_lbl" styleclass="clsMenuLabel1" textalignment="left" fontcolor="#000000">
+           Label</Label>
+         <Panel id="oprPanel" styleclass="clsFMBButtonPanel_Accounts" showscrollbar="both" width="389" height="154" left="16" top="15" list="OprAcctList">
+
+
+           <Panel id="accountnovalue_panel" styleclass="clsFMBRowStyle_Accounts" showscrollbar="both" height="20%" width="50%">
+              <Events>
+                 <Event type="click" action="anchor" pageid="Panel_OprBalance&amp;ACCOUNT_IDX=2&amp;MAIN_ACCOUNT_TYPE=12333&amp;ACCOUNT_TYPE=CR&amp;CURRENCY=dollar"/>               
+            </Events>
+         
+            <Panel id="opracctnopanel" showscrollbar="both" styleclass="clsFMBElementStyle1" height="20%" width="50%">
+            <Label id="accountnum_val" styleclass="clsFMBLabelLeft_black" textalignment="left" fontcolor="#000000">
+               Label</Label>
+               </Panel>
+                    
+         <Panel id="opravailbaldtlsrowonelbl_panel" showscrollbar="both" styleclass="clsFMBElementStyle1" width="219" height="84">
+      <Label id="opraccbal_lbl" styleclass="clsFMBLabelLeft" textalignment="left" fontcolor="#000000">
+      Label</Label>
+          <Label id="opraccounbal_val" styleclass="clsFMBLabelLeft_blue" textalignment="left" fontcolor="#000000">
+            Label</Label>
+        </Panel>
+         <Panel id="opracctypedtlsrowonelbl_panel" showscrollbar="both" styleclass="clsFMBElementStyle1" height="20%" width="50%">
+           <Label id="opracctype_lbl" styleclass="clsFMBLabelLeft" textalignment="left" fontcolor="#000000">
+         Label</Label>
+           <Label id="opraccountype_val" styleclass="clsFMBLabelLeft_black" textalignment="left" fontcolor="#000000">
+             Label</Label>
+         </Panel>
+       </Panel>
+           </Panel>
+         </Panel>
+         
+       
+        
+
+</Details></Pivotview>
+
+<Pivotview id="Seg2" styleclass="abc">
+<Summary id="SummaryId2" itemwidth="200px" styleclass="abc">
+<Label id="Seg2" name="Seg2"
+                styleclass="clsFMBPivotTransfersSummaryLabel">Deposit</Label>
+</Summary>
+<Details id="Seg2_Details" styleclass="abc">
+
+
+       
+       <Panel id="Seg2_Panel" styleclass="clsFMBMainList_Accounts" vscrollable="true" showscrollbar="both" width="412" height="140" left="13" top="229">
+         <Label id="nodepaccounts_lbl" styleclass="clsMenuLabel1" textalignment="left" fontcolor="#000000">
+           Label</Label>
+         <Panel id="depPanel" styleclass="clsFMBButtonPanel_Accounts" showscrollbar="both" width="269" height="120" list="DepositAcctList">
+
+        <Panel id="dep_accountnovalue_panel" styleclass="clsFMBRowStyle_Accounts" showscrollbar="both" width="381" height="350">
+       <Events>
+       <Event type="click" action="anchor" pageid="Panel_Dep_Balance_Ministatement&amp;ACCOUNT_IDX=2&amp;MAIN_ACCOUNT_TYPE=12333&amp;ACCOUNT_TYPE=CR&amp;CURRENCY=dollar"/>
+       </Events>
+   
+           <Panel id="depacctnopanel" showscrollbar="both" styleclass="clsFMBElementStyle1" height="20%" width="50%">
+             <Label id="dep_accountnum_val" styleclass="clsFMBLabelLeft_black" textalignment="left" fontcolor="#000000">
+               Label</Label>
+              </Panel>
+
+         <Panel id="depavailbaldtlsrowonelbl_panel" showscrollbar="both" styleclass="clsFMBElementStyle1" height="20%" width="50%">
+       <Label id="depaccbal_lbl" styleclass="clsFMBLabelLeft" textalignment="left" fontcolor="#000000">
+         Label</Label>
+           <Label id="dep_accountbal_val" styleclass="clsFMBLabelLeft_blue" textalignment="left" fontcolor="#000000">
+             Label</Label>
+         </Panel>
+         <Panel id="depacctypedtlsrowonelbl_panel" showscrollbar="both" styleclass="clsFMBElementStyle1" height="20%" width="50%">
+           <Label id="depacctype_lbl" styleclass="clsFMBLabelLeft" textalignment="left" fontcolor="#000000">
+         Label</Label>
+           <Label id="dep_accountype_val" styleclass="clsFMBLabelLeft_black" textalignment="left" fontcolor="#000000">
+             Label</Label>
+         </Panel>
+       </Panel>
+           </Panel>
+       </Panel>
+       
+       
+       </Details></Pivotview>
+
+<Pivotview id="Seg3" styleclass="abc">
+<Summary id="SummaryId3" itemwidth="200px" styleclass="abc">
+<Label id="Seg3" name="Seg3"
+                styleclass="clsFMBPivotTransfersSummaryLabel">Loan</Label>
+</Summary>
+<Details id="Seg3_Details" styleclass="abc">
+
+
+       
+       
+       
+       <Panel id="Seg3_Panel" styleclass="clsFMBMainList_Accounts" vscrollable="true" showscrollbar="both" width="394" height="117" left="19" top="386">
+         <Label id="noloanaccounts_lbl" styleclass="clsMenuLabel1" textalignment="left" fontcolor="#000000">
+           Label</Label>
+         <Panel id="loanpanel" styleclass="clsFMBButtonPanel_Accounts" showscrollbar="both" width="384" height="166" left="9" top="12" list="LoanAcctList">
+
+           <Panel id="loan_accountnovalue_panel" styleclass="clsFMBRowStyle_Accounts" showscrollbar="both" width="357" height="171">
+          <Events>
+       <Event type="click" action="anchor" pageid="Panel_Lon_Balance_Ministatemen&amp;ACCOUNT_IDX=2&amp;MAIN_ACCOUNT_TYPE=12333&amp;ACCOUNT_TYPE=CR&amp;CURRENCY=dollar"/>              
+            </Events>
+        
+            <Panel id="loanacctnopanel" showscrollbar="both" styleclass="clsFMBElementStyle1" height="20%" width="50%">
+         <Label id="loan_accountnum_val" styleclass="clsFMBLabelLeft_black" textalignment="left" fontcolor="#000000">
+               Label</Label>
+               </Panel>
+
+         <Panel id="loanavailbaldtlsrowonelbl_panel" showscrollbar="both" styleclass="clsFMBElementStyle1" height="20%" width="50%">
+       <Label id="loanaccbal_lbl" styleclass="clsFMBLabelLeft" textalignment="left" fontcolor="#000000">
+         Label</Label>
+           <Label id="loan_accountbal_val" styleclass="clsFMBLabelLeft_blue" textalignment="left" fontcolor="#000000">
+             Label</Label>
+         </Panel>
+         <Panel id="loanacctypedtlsrowonelbl_panel" showscrollbar="both" styleclass="clsFMBElementStyle1" height="20%" width="50%">
+           <Label id="loanacctype_lbl" styleclass="clsFMBLabelLeft" textalignment="left" fontcolor="#000000">
+         Label</Label>
+           <Label id="loan_accountype_val" styleclass="clsFMBLabelLeft_black" textalignment="left" fontcolor="#000000">
+             Label</Label>
+         </Panel>
+       </Panel>
+           </Panel>
+         </Panel>
+         
+       
+       
+       </Details></Pivotview>
+
+<Pivotview id="Seg4" styleclass="abc">
+<Summary id="SummaryId4" itemwidth="200px" styleclass="abc">
+<Label id="Seg4" name="Seg4"
+                styleclass="clsFMBPivotTransfersSummaryLabel">Demat</Label>
+</Summary>
+<Details id="Seg4_Details" styleclass="abc">
+       <Panel id="Seg4_Panel" styleclass="clsFMBMainList_Accounts" vscrollable="true" showscrollbar="both" width="392" left="20" top="528" height="159">
+         <Label id="nodemataccounts_lbl" styleclass="clsMenuLabel1" textalignment="left" fontcolor="#000000">
+           Label</Label>
+         <Panel id="dematpanel" styleclass="clsFMBButtonPanel_Accounts" showscrollbar="both" height="56" width="362" left="8" top="10" list="DematAcctList">
+         
+           <Events>
+       <Event type="click" action="anchor" pageid="Panel_DematMenu&amp;DRPDWN_AccountNumber=1"/>              
+            </Events>
+
+           <Panel id="demat_accountno_panel" styleclass="clsFMBRowStyle_Accounts" showscrollbar="both" width="304" height="124">
+      
+             <Label id="dematacctno_Label" styleclass="clsFMBLabelLeft_blue" textalignment="left" fontcolor="#000000" left="17" top="33" width="213" height="16">
+               Account Number:xxx001</Label>
+                  
+             </Panel>
+         </Panel>
+         </Panel>
+         
+       
+       
+
+
+
+</Details></Pivotview>
+
+<Pivotview id="Seg5" styleclass="abc">
+<Summary id="SummaryId5" itemwidth="240px" styleclass="abc">
+<Label id="Seg5" name="Seg5"
+                styleclass="clsFMBPivotTransfersSummaryLabel">Credit</Label>
+</Summary>
+<Details id="Seg5_Details" styleclass="abc">
+       
+       <Panel id="Seg5_Panel" styleclass="clsFMBMainList_Accounts" vscrollable="true" showscrollbar="both" left="31" top="619" width="367" height="116">
+                 <Label id="nocreditaccounts_lbl" styleclass="clsMenuLabel1" textalignment="left" fontcolor="#000000">
+           Label</Label>
+         <Panel id="creditpanel" styleclass="clsFMBButtonPanel_Accounts" showscrollbar="both" width="350" height="99" list="CreditList">
+
+           <Panel id="creditcardnovalue_panel" styleclass="clsFMBRowStyle_Accounts" showscrollbar="both" width="330" height="107">
+             <Events>
+                 <Event type="click" action="anchor" pageid="Panel_CCDetailRq&amp;CREDIT_ACCOUNT=1"/>            
+            </Events>
+           <Panel id="creditcardnopanel" showscrollbar="both" styleclass="clsFMBElementStyle1" height="20%" width="50%">
+             <Label id="creditcard_value" styleclass="clsFMBLabelLeft_black" textalignment="left" fontcolor="#000000">
+           Label</Label>
+           </Panel>
+        
+     
+             <Panel id="creditamountduedtlsrowonelbl_panel" showscrollbar="both" styleclass="clsFMBElementStyle1" width="235" height="65">
+           <Label id="amountduebal_lbl" styleclass="clsFMBLabelLeft" textalignment="left" fontcolor="#000000">
+             Label</Label>
+               <Label id="ccamountdue_value" styleclass="clsFMBLabelLeft_blue" textalignment="left" fontcolor="#000000">
+                 Label</Label>
+             </Panel>
+             <Panel id="creditasofdatedtlsrowonelbl_panel" showscrollbar="both" styleclass="clsFMBElementStyle1" height="20%" width="50%">
+               <Label id="ccasofdate_lbl" styleclass="clsFMBLabelLeft" textalignment="left" fontcolor="#000000">
+             Label</Label>
+               <Label id="ccduedate_value" styleclass="clsFMBLabelLeft_black" textalignment="left" fontcolor="#000000">
+                 Label</Label>
+             </Panel>
+           </Panel>
+         </Panel>
+         </Panel>
+       </Details></Pivotview></Pivot>  
+       
+     </Panel>
+   </Panel>
+ </Viewcontainer>

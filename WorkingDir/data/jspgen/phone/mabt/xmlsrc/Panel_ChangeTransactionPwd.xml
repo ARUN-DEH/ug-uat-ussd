@@ -1,0 +1,69 @@
+<Viewcontainer bgcolor="#FFFFFF" bordercolor="#000000" id="Panel_ChangeTransactionPwd" left="0" pagetype="New" styleclass="clsFMBViewcontainer" top="0">
+  <Panel height="20%" id="pnl_master" showscrollbar="both" styleclass="clsFMBmasterpanelstyle" width="50%">
+    <Panel id="header_panel" showscrollbar="none" styleclass="clsFMBHeaderPanel" widget-id="LoggedInHeaderWidget_prathamesh_r" width="100%">
+      <IncludeJSP id="INC_HEADER" styleclass="sample"/>
+      </Panel>
+    <Panel height="20%" id="module_header" showscrollbar="both" styleclass="clsFMBModuleHeaderPanel" width="50%">
+      <Panel height="20%" id="pnl_modulelable" showscrollbar="both" styleclass="clsFMBModulecontentpnl" width="50%">
+        <Label fontcolor="#000000" id="module_label" styleclass="clsFMBModuleLabel" textalignment="left">
+          Change Password</Label>
+      </Panel>
+     
+      
+        <Panel id="module_help_panel" styleclass="clsFMBHelpPanel" showscrollbar="both" height="20%" width="50%">
+        <HELP styleclass="clsFMBHelpPanel" isforpassword="true" id="help"></HELP>
+        </Panel>
+        
+       <PWD_STRENGTH_INDICATOR id="PWD_STRENGTH_INDICATOR" styleclass="abc"
+                                        PWD_FIELDS="${PWD_FIELDS}"
+                />
+
+        <PWD_STRENGTH_RULES_CUSTOM styleclass="abc" id="PWD_STRENGTH_RULES_CUSTOM"
+                                  WEAK_PWD_RULE="${WEAK_PWD_RULE}"
+                                  FAIR_PWD_RULE="${FAIR_PWD_RULE}"
+                                  STRONG_PWD_RULE="${STRONG_PWD_RULE}"
+                                  VSTRONG_PWD_RULE="${VSTRONG_PWD_RULE}"
+                                  MIN_LENGTH_OF_PASSWORD="${MIN_LENGTH_OF_PASSWORD}"
+                                />
+      </Panel>
+    <Panel height="404" id="body_panel" layout="vertical" showscrollbar="both" styleclass="clsFMBBodyPanel" width="304">
+      <Panel height="20%" id="pnl_txnpwd" showscrollbar="both" styleclass="clsFMBRowStyle" width="50%">
+        <Panel height="20%" id="pnl_txnpwdd" showscrollbar="both" styleclass="clsFMBElementStyle1" width="50%">
+          <Label fontcolor="#000000" id="lbl_oldtxnpwd" styleclass="clsFMBLabel" textalignment="left">
+            Enter Old Password</Label>
+        </Panel>
+        <Panel height="20%" id="pnl_txnpwddvalue" showscrollbar="both" styleclass="clsFMBElementStyle2" width="50%">
+          <Input border="1" fontsize="16" height="45" id="TxnOldPwd" name="TxnOldPwd" styleclass="clsFMBPasswordTextbox" type="password" width="300"/>
+        </Panel>
+      </Panel>
+      <Panel height="20%" id="pnl_newtxnpwd" showscrollbar="both" styleclass="clsFMBRowStyle" width="50%">
+        <Panel height="20%" id="pnl_new_txnpwd" showscrollbar="both" styleclass="clsFMBElementStyle1" width="50%">
+          <Label fontcolor="#000000" id="lbl_new_txnpwd" styleclass="clsFMBLabel" textalignment="left">
+            Enter New Password</Label>
+        </Panel>
+        <Panel height="20%" id="pnl_new_txnpwdvalue" showscrollbar="both" styleclass="clsFMBElementStyle2" width="50%">
+          <Input border="1" fontsize="16" height="45" id="TxnNewPwd" name="TxnNewPwd" styleclass="clsFMBPasswordTextbox" type="password" width="300"/>
+        </Panel>
+      </Panel>
+      <Panel id="password_indicator1" styleclass="clsFMBPasswrdStrngthStyle" showscrollbar="both" widget-id="PPassword_prathamesh_r" hidden="1">
+        <PwdCustomIndicatorTrxnLoginPwd value="1" styleclass="abc" name="PwdCustomIndicator_loginPwd1" id="PwdCustomIndicator_loginPwd1"></PwdCustomIndicatorTrxnLoginPwd>
+        </Panel>
+      <Panel height="20%" id="pnl_confirmpwd" showscrollbar="both" styleclass="clsFMBRowStyle" width="50%">
+        <Panel height="20%" id="pnl_confirm_txnpwd" showscrollbar="both" styleclass="clsFMBElementStyle1" width="50%">
+          <Label fontcolor="#000000" id="lbl_txn_pwdvalue" styleclass="clsFMBLabel" textalignment="left">
+            Confirm New Password</Label>
+        </Panel>
+        <Panel height="20%" id="pnl_confirm_txnpwdvalue" showscrollbar="both" styleclass="clsFMBElementStyle2" width="50%">
+          <Input border="1" fontsize="16" height="45" id="TxnNewCnfPwd" name="TxnNewCnfPwd" styleclass="clsFMBPasswordTextbox" type="password" width="300"/>
+        </Panel>
+      </Panel>
+      <Panel height="20%" id="pnl_buttons" showscrollbar="both" styleclass="clsFMBFormTwoButton" width="50%">
+        <Button anchor="PersonalizeMenuPage" height="45" id="CancelFlow" name="CancelFlow" styleclass="clsFMBButtonCancel" type="button" width="300">
+          CancelFlow</Button>
+        <Button height="45" id="SubmitRq" name="SubmitRq" styleclass="clsFMBContinueButton" type="submit" width="300">
+        Continue</Button>
+
+      </Panel>
+    </Panel>
+  </Panel>
+</Viewcontainer>

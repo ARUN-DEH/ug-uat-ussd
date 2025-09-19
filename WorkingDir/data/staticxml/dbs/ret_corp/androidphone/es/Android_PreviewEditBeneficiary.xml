@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Edit Beneficiary</pageName>
+        <Header>Edit Beneficiary</Header>
+	<Record>	
+		<Question>What is Edit Beneficiary_es</Question>
+		<Answer>Edit Beneficiary_es</Answer>		
+	</Record>
+        <Footer>this is help page list the billers</Footer>
+</Help>

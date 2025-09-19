@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_Demat_CompanyOutputPage</pageName>
+        <Header>Panel_Demat_CompanyOutput</Header>
+	<Record>	
+		<Question>What is Panel_Demat_CompanyOutput</Question>
+		<Answer>Panel_Demat_CompanyOutput</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

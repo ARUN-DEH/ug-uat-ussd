@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>AndroidTab_RegisterAccountSelection</pageName>
+        <Header>AndroidTab_RegisterAccountSelection</Header>
+	<Record>	
+		<Question>What is AndroidTab_RegisterAccountSelection</Question>
+		<Answer>AndroidTab_RegisterAccountSelection</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

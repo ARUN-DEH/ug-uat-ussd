@@ -1,0 +1,3193 @@
+<!--
+	Sample tag for Button clicks - START ## REPLACE ALL THE FIELDS/DATA
+	WITHIN "@" ## <page name="@PAGE_NAME@"> <doc> Description of the Page
+	</doc> <event name="@BUTTON_NAME@"> <doc> Description of the event
+	</doc> <event-handling-block> ## SET THE RESPECTIVE REQUEST_ID FOR
+	THAT BUTTON CLICK ## ## DEPENDING ON THE CONDITION IF IT EXISTS ##
+	
+	<step>EL::IF(@CONDITION_1@)</step>
+	<step>EI::RequestId=(@REQUEST_ID_1@)</step>
+	
+	<step>EL::ELSEIF(@CONDITION_2@)</step>
+	<step>EI::RequestId=(@REQUEST_ID_2@)</step> <step>EL::ELSE()</step>
+	<step>EI::RequestId=(@REQUEST_ID_3@)</step> </event-handling-block>
+	
+	</event> </page> for Button clicks END
+-->
+<!--
+	Sample tag for hyperlinks -START ## REPLACE ALL THE FIELDS/DATA WITHIN
+	"@" ## <page name="@PAGE_NAME@"> <doc> Description of the Page </doc>
+	<event name="DEFAULT"> <doc> Description of the event </doc>
+	<event-handling-block> ## SET THE RESPECTIVE REQUEST_ID FOR THAT
+	HYPERLINK CLICK ## ## FOR HYPERLINK CLICKS, DEFAULT EVENT OF THAT PAGE
+	IS EXECUTED ## <step>EI::RequestId=(@REQUEST_ID@)</step>
+	
+	</event-handling-block> </event> </page> for hyperlinks END
+-->
+<pages>
+	<page name="SignOnRetRq">
+		<doc>Description of the Page</doc>
+		<event name="LoginRq" start_tran_flag="Y">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(DO_LOGIN)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="LoginRs">
+		<doc>Main Menu Page</doc>
+		<event name="Default" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(DO_MainMenu)</step>
+			</event-handling-block>
+		</event>
+		<event name="dashBoard" start_tran_flag="Y">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(DO_Dashboard)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="AccountsUrlRq">
+		<doc>Accounts Menu Page</doc>
+		<event name="Default" start_tran_flag="Y">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(ACCOUNT_MENU)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="AccountsMenuRq">
+		<doc>Accounts Menu Page</doc>
+		<event name="LogOut" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="MiniStatementRq">
+		<doc>Operative a/c's list Page</doc>
+		<event name="Default" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(MINI_OPR_ACCOUNTLIST)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="OperMiniAccIDSelectRq">
+		<doc>Operative a/c's list Page</doc>
+		<event name="Go" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(MiniTxn_TC)</step>
+			</event-handling-block>
+		</event>
+		<event name="LogOut" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="AccountIDSelectRq">
+		<doc>Operative a/c's list Page</doc>
+		<event name="MiniStatRq" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(MiniTxn)</step>
+			</event-handling-block>
+		</event>
+		<event name="QueryRq" start_tran_flag="N">
+			<doc>This is invoked on clicking Query button</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(TXNCRIT_HISTORY)</step>
+			</event-handling-block>
+		</event>
+		<event name="BalInqRq" start_tran_flag="N">
+			<doc>This is invoked on clicking View Balance button</doc>
+			<event-handling-block>
+				<step>EL::IF(MAIN_ACCOUNT_TYPE=="OPR")</step>
+				<step>EI::RequestId=(OPR_BALANCE)</step>
+				<step>EL::ELSEIF(MAIN_ACCOUNT_TYPE=="DEP")</step>
+				<step>EI::RequestId=(DEP_BALANCE)</step>
+				<step>EL::ELSE(MAIN_ACCOUNT_TYPE=="LON")</step>
+				<step>EI::RequestId=(LON_BALANCE)</step>
+			</event-handling-block>
+		</event>
+		<event name="CheqBookInqRq" start_tran_flag="N">
+			<doc>
+				This is invoked on clicking View Deposit Schedule button
+			</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(CHK_QUERY)</step>
+			</event-handling-block>
+		</event>
+		<event name="LogOut" start_tran_flag="N">
+			<doc>This is invoked on clicking Logout button</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="DashBoardMenuRq">
+		<doc>Operative a/c's list Page</doc>
+		<event name="Default" start_tran_flag="N">
+			<doc>This is to invoke Dashboard Page</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(DO_Dashboard)</step>
+			</event-handling-block>
+		</event>
+		<event name="DB_ACCOUNT_TYPE" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(DO_Dashboard)</step>
+			</event-handling-block>
+		</event>
+		<event name="DB_ACCOUNT_ID" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(DO_Transaction)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="DashboardAccountDetailsRq">
+		<doc></doc>
+		<event name="LogOut" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+		<event name="dashBoard" start_tran_flag="Y">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(DO_Dashboard)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="BalanceInqRq">
+		<doc></doc>
+		<event name="Default" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(ACCOUNT_TYPE_LIST)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="GetMiniTxnRq">
+		<doc></doc>
+		<event name="Default" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(MiniTxn)</step>
+			</event-handling-block>
+		</event>
+		<event name="dashBoard" start_tran_flag="Y">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(DO_Dashboard)</step>
+			</event-handling-block>
+		</event>
+		<event name="LogOut" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="QueryRq">
+		<doc>Operative a/c's list Page</doc>
+		<event name="Default" start_tran_flag="N">
+			<doc>
+				This is invoked on clicking View detail Statement(AC)
+			</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(TXNCRIT_HISTORY)</step>
+			</event-handling-block>
+		</event>
+		<event name="FullStmtInqRq" start_tran_flag="N">
+			<doc>
+				This is invoked on clicking View detail Statement(AC)
+			</doc>
+			<event-handling-block>
+				<step>EL::IF(DB_ACCOUNT_TYPE=="OPR")</step>
+				<step>EI::RequestId=(TXN_HISTORY)</step>
+				<step>EL::ELSEIF(MAIN_ACCOUNT_TYPE=="OPR")</step>
+				<step>EI::RequestId=(TXN_HISTORY)</step>
+				<step>EL::ELSEIF(DB_ACCOUNT_TYPE=="DEP")</step>
+				<step>EI::RequestId=(DEP_TXN_HISTORY)</step>
+				<step>EL::ELSEIF(MAIN_ACCOUNT_TYPE=="DEP")</step>
+				<step>EI::RequestId=(DEP_TXN_HISTORY)</step>
+				<step>EL::ELSEIF(MAIN_ACCOUNT_TYPE=="LON")</step>
+				<step>EI::RequestId=(LON_TXN_HISTORY)</step>
+				<step>EL::ELSE()</step>
+				<step>EI::RequestId=(LON_TXN_HISTORY)</step>
+			</event-handling-block>
+		</event>
+		<event name="LogOut" start_tran_flag="N">
+			<doc>This is invoked on clicking Logout button</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+		<event name="dashBoard" start_tran_flag="Y">
+			<doc>This is invoked on clicking Dashboard button</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(DO_Dashboard)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="TranHistoryRq">
+		<doc>Account Type list Page</doc>
+		<event name="Default" start_tran_flag="N">
+			<doc>
+				This is invoked on clicking View detail Statement(AC)
+			</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(ACCOUNT_TYPE_LIST)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="AccountTypeSelectRq">
+		<doc>Operative a/c's list Page</doc>
+		<event name="Submit" start_tran_flag="N">
+			<doc>
+				This is invoked on clicking View detail Statement(AC)
+			</doc>
+			<event-handling-block>
+				<step>EL::IF(MAIN_ACCOUNT_TYPE=="OPR")</step>
+				<step>EI::RequestId=(OPR_ACCOUNTLIST)</step>
+				<step>EL::ELSEIF(MAIN_ACCOUNT_TYPE=="DEP")</step>
+				<step>EI::RequestId=(DEP_ACCOUNTLIST)</step>
+				<step>EL::ELSE()</step>
+				<step>EI::RequestId=(LON_ACCOUNTLIST)</step>
+			</event-handling-block>
+		</event>
+		<event name="LogOut" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="ChequeInqRq">
+		<doc>Account Type list Page</doc>
+		<event name="Default" start_tran_flag="N">
+			<doc>
+				This is invoked on clicking cheque book inquiry link
+			</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(OPR_ACCOUNTLIST)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="CheqBookInqRq">
+		<doc>Account Type list Page</doc>
+		<event name="Default" start_tran_flag="N">
+			<doc>
+				This is invoked on clicking cheque book inquiry link
+			</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(CHK_QUERY)</step>
+			</event-handling-block>
+		</event>
+		<event name="GetCheqBooksRq" start_tran_flag="N">
+			<doc>
+				This is invoked on clicking cheque book inquiry link
+			</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(CHK_INQUIRE)</step>
+			</event-handling-block>
+		</event>
+		<event name="LogOut" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+		<event name="dashBoard" start_tran_flag="Y">
+			<doc>This is invoked on clicking Dashboard button</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(DO_Dashboard)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="GetCheqBooksRq">
+		<doc>Account Type list Page</doc>
+		<event name="CheqStatusRq" start_tran_flag="N">
+			<doc>
+				This is invoked on clicking cheque book inquiry link
+			</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(CHBINQ_GET_LEAF)</step>
+			</event-handling-block>
+		</event>
+		<event name="dashBoard" start_tran_flag="Y">
+			<doc>This is invoked on clicking Dashboard button</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(DO_Dashboard)</step>
+			</event-handling-block>
+		</event>
+		<event name="LogOut" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="CheqStatusRq">
+		<doc>Account Type list Page</doc>
+		<event name="SCR" start_tran_flag="N">
+			<doc>
+				This is invoked on clicking cheque book inquiry link
+			</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(SCR)</step>
+			</event-handling-block>
+		</event>
+		<event name="LogOut" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="CCSummaryUrlRq">
+		<doc></doc>
+		<event name="Default" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(CCD_ACCOUNTLIST)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="CCSummaryRq">
+		<doc>Account Type list Page</doc>
+		<event name="CCTxnHistoryRq" start_tran_flag="N">
+			<doc>
+				This is invoked on clicking View Credit Card Details
+				link
+			</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(TXNHISTORY_QUERY)</step>
+			</event-handling-block>
+		</event>
+		<event name="CARD_NUMBER" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(CC_DETAILS)</step>
+			</event-handling-block>
+		</event>
+		<event name="LogOut" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="CCNumberRq">
+		<doc></doc>
+		<event name="Default" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(CC_DETAILS)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="CCTXNCriteria">
+		<doc></doc>
+		<event name="SubmitOfflineRq" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(TXNHISTORY_DETAILS)</step>
+			</event-handling-block>
+		</event>
+		<event name="LogOut" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="getBalInqRq">
+		<doc></doc>
+		<event name="LogOut" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="FullStmtInqRq">
+		<doc></doc>
+		<event name="LogOut" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+		<event name="dashBoard" start_tran_flag="Y">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(DO_Dashboard)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="CCTxnQueryRq">
+		<doc></doc>
+		<event name="LogOut" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="CCDetailsRq">
+		<doc></doc>
+		<event name="LogOut" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<!-- Sand Starts -->
+	<page name="TransactionUrlRq">
+		<doc>Description of the Page</doc>
+		<event name="Default" start_tran_flag="Y">
+			<doc>This is invoked on clicking Transaction Link.</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOAD_TRANSFER_MENU)</step>
+			</event-handling-block>
+		</event>
+		<event name="LogOut" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<!-- Self Funds Transfer Start -->
+	<page name="SelfTransferUrlRq">
+		<doc>Initiate Self Funds Transfer page1</doc>
+		<event name="Default" start_tran_flag="N">
+			<doc>Page1 is displayed for 1st time</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(INITIATE_SELF_TRANSFER)</step>
+			</event-handling-block>
+		</event>
+		<event name="TransferRq" start_tran_flag="N">
+			<doc>Page2 is displayed</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(REQ_SLF)</step>
+			</event-handling-block>
+		</event>
+		<event name="LogOut" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+		<event name="DashBoard" start_tran_flag="Y">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(DO_Dashboard)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="SuccessSelfTxn">
+		<doc>Success Page</doc>
+		<event name="LogOut" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+		<event name="DashBoard" start_tran_flag="Y">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(DO_Dashboard)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<!-- Self Funds Transfer End -->
+	<!-- Schedule Self Funds Transfer Start -->
+	<page name="TransferUrlRq">
+		<doc>Initiate schedule Self Funds Transfer page1</doc>
+		<event name="Default" start_tran_flag="N">
+			<doc>Page1 is displayed for 1st time</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(SLF_LOAD_INITIATE_TXN)</step>
+			</event-handling-block>
+		</event>
+		<event name="TransferRq" start_tran_flag="N">
+			<doc>Txn Auth Page or recurring page is displayed</doc>
+			<event-handling-block>
+				<step>EL::IF(FREQ_TYPE=="O")</step>
+				<step>EI::RequestId=(REQ_SCH_SLF)</step>
+				<step>EL::ELSE()</step>
+				<step>EI::RequestId=(REC_TXN)</step>
+			</event-handling-block>
+		</event>
+		<event name="LogOut" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+		<event name="DashBoard" start_tran_flag="Y">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(DO_Dashboard)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="RecTransferUrlRq">
+		<doc>Recurring txn page</doc>
+		<event name="SubmitTransferRq" start_tran_flag="N">
+			<doc>Txn Auth PAge is displayed</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(REQ_SCHR_SLF)</step>
+			</event-handling-block>
+		</event>
+		<event name="LogOut" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+		<event name="DashBoard" start_tran_flag="Y">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(DO_Dashboard)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="SuccessSelfSchTxn">
+		<doc>Success Page</doc>
+		<event name="LogOut" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+		<event name="DashBoard" start_tran_flag="Y">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(DO_Dashboard)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<!-- Schedule Self Funds Transfer End -->
+	<!--Third Party Funds Transfer Start -->
+	<page name="CounterPartyUrlRq">
+		<doc>counterparty list</doc>
+		<event name="Default" start_tran_flag="N">
+			<doc>Page1 is displayed for 1st time</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(INITIATE_TP_TXN)</step>
+			</event-handling-block>
+		</event>
+		<event name="ContinueTransferRq" start_tran_flag="N">
+			<doc>initiate TP transfer</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(CONTINUE_TP_TXN)</step>
+			</event-handling-block>
+		</event>
+		<event name="LogOut" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+		<event name="DashBoard" start_tran_flag="Y">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(DO_Dashboard)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="ThirdPartyTransferUrl">
+		<doc>Third Party Funds Transfer page1</doc>
+		<event name="TransferRq" start_tran_flag="N">
+			<doc>Txn Auth PAge is displayed</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(REQ_TPF)</step>
+			</event-handling-block>
+		</event>
+		<event name="LogOut" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+		<event name="DashBoard" start_tran_flag="Y">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(DO_Dashboard)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="SuccessTPTxn">
+		<doc>Success Page</doc>
+		<event name="LogOut" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+		<event name="DashBoard" start_tran_flag="Y">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(DO_Dashboard)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<!-- Third Party Funds Transfer End -->
+	<!--Schedule Third Party Funds Transfer Start -->
+	<page name="SelectCounterPartyUrlRq">
+		<doc>Counter Party List</doc>
+		<event name="Default" start_tran_flag="N">
+			<doc>Page1 is displayed for 1st time</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(INITIATE_SCH_TP_TXN)</step>
+			</event-handling-block>
+		</event>
+		<event name="ContinueTransferRq" start_tran_flag="N">
+			<doc>Initiate schedule TP transfer</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(CONTINUE_SCH_TP_TXN)</step>
+			</event-handling-block>
+		</event>
+		<event name="LogOut" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+		<event name="DashBoard" start_tran_flag="Y">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(DO_Dashboard)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="ThirdPartyUrlRq">
+		<doc>Initiate schedule TP transfer</doc>
+		<event name="TransferRq" start_tran_flag="N">
+			<doc>Txn Auth PAge is displayed</doc>
+			<event-handling-block>
+				<step>EL::IF(FREQ_TYPE=="O")</step>
+				<step>EI::RequestId=(REQ_SCH_TPF)</step>
+				<step>EL::ELSE()</step>
+				<step>EI::RequestId=(TP_REC_TXN)</step>
+			</event-handling-block>
+		</event>
+		<event name="LogOut" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+		<event name="DashBoard" start_tran_flag="Y">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(DO_Dashboard)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="TPRecTransferUrlRq">
+		<doc>Recurring TP transfer</doc>
+		<event name="SubmitTransferRq" start_tran_flag="N">
+			<doc>Txn Auth PAge is displayed</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(REQ_SCHR_TPF)</step>
+			</event-handling-block>
+		</event>
+		<event name="LogOut" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+		<event name="DashBoard" start_tran_flag="Y">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(DO_Dashboard)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="SuccessTPSchTxn">
+		<doc>Success Page</doc>
+		<event name="LogOut" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+		<event name="DashBoard" start_tran_flag="Y">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(DO_Dashboard)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<!--Schedule Third Party Funds Transfer End -->
+	<!--  VIEW SCHEDULED TRANSACTION START -->
+	<page name="SelectTxnType">
+		<doc>View Scheduled transaction HyperLink</doc>
+		<event name="Default" start_tran_flag="N">
+			<doc>
+				This is invoked on clicking View Scheduled Transaction
+			</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(SELECT_TXN_TYPE)</step>
+			</event-handling-block>
+		</event>
+		<event name="ContinueRq" start_tran_flag="N">
+			<doc>
+				This is invoked on clicking Submit in Transaction type
+				page of View Scheduled Transacation
+			</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(VIEW_SCH_TXN)</step>
+			</event-handling-block>
+		</event>
+		<event name="LogOut" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="ScheduledInfoRq">
+		<doc>Operative a/c's list Page</doc>
+		<event name="InputRq" start_tran_flag="N">
+			<doc>
+				This is invoked on clicking Submit in Transaction type
+				page of View Scheduled Transacation
+			</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LIST_SCH_TXN)</step>
+			</event-handling-block>
+		</event>
+		<event name="LogOut" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="ScheduledListRq">
+		<doc>Operative a/c's list Page</doc>
+		<event name="ViewRq" start_tran_flag="N">
+			<doc>
+				This is invoked on clicking View Scheduled Transaction
+			</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(VIEW_DETAILED_SCH_TXN)</step>
+			</event-handling-block>
+		</event>
+		<event name="ModifyRq" start_tran_flag="N">
+			<doc>
+				This is invoked on clicking View Scheduled Transaction
+			</doc>
+			<event-handling-block>
+				<step>EL::IF(Hidden=="XFR")</step>
+				<step>EI::RequestId=(MODIFY_SELF_SCH_TXN)</step>
+				<step>EL::ELSE</step>
+				<step>EI::RequestId=(MODIFY_TP_SCH_TXN)</step>
+			</event-handling-block>
+		</event>
+		<event name="LogOut" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="ViewSchTxnRq">
+		<doc>Operative a/c's list Page</doc>
+		<event name="ModifyRq" start_tran_flag="N">
+			<doc>
+				This is invoked on clicking View Scheduled Transaction
+			</doc>
+			<event-handling-block>
+				<step>EL::IF(Hidden=="XFR")</step>
+				<step>EI::RequestId=(MODIFY_SELF_SCH_TXN)</step>
+				<step>EL::ELSE</step>
+				<step>EI::RequestId=(MODIFY_TP_SCH_TXN)</step>
+			</event-handling-block>
+		</event>
+		<event name="LogOut" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="ModifySelfTransferRq">
+		<doc>Operative a/c's list Page</doc>
+		<event name="TransferRq" start_tran_flag="N">
+			<doc>
+				This is invoked on clicking View Scheduled Transaction
+			</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(REQ_Modify_SLF)</step>
+			</event-handling-block>
+		</event>
+		<event name="LogOut" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="ModifyThirdPartyTransferRq">
+		<doc>Operative a/c's list Page</doc>
+		<event name="TransferRq" start_tran_flag="N">
+			<doc>
+				This is invoked on clicking View Scheduled Transaction
+			</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(REQ_Modify_TP)</step>
+			</event-handling-block>
+		</event>
+		<event name="LogOut" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="SuccessModifyTxn">
+		<doc>Operative a/c's list Page</doc>
+		<event name="LogOut" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<!--  VIEW SCHEDULED TRANSACTION END -->
+	<!-- Sand End -->
+	<!-- Ayesha -->
+	<page name="newRequestsUrlRq">
+		<doc>Main menu page</doc>
+		<event name="Default" start_tran_flag="Y">
+			<doc>
+				This is invoked on clicking Requests link in main menu
+				page.
+			</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LISTSERE)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="RequestLinksRq">
+		<doc>First page for requests</doc>
+		<event name="Btn" start_tran_flag="N">
+			<doc>
+				This is invoked on clicking any button in requests page.
+			</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LISTSERE)</step>
+			</event-handling-block>
+		</event>
+		<event name="LogOut" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="LORRequest">
+		<doc>Requests menu page</doc>
+		<event name="Default" start_tran_flag="N">
+			<doc>This is invoked on clicking Loan a/c opening link</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOAD)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="ACO">
+		<doc>Requests menu page</doc>
+		<event name="Default" start_tran_flag="N">
+			<doc>
+				This is invoked on clicking Oper. A/C opening link.
+			</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOADACO)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="FDO">
+		<doc>Requests menu page</doc>
+		<event name="Default" start_tran_flag="N">
+			<doc>This is invoked on clicking FD A/C opening link.</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOADFDO)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="FDR">
+		<doc>Requests menu page</doc>
+		<event name="Default" start_tran_flag="N">
+			<doc>This is invoked on clicking FD A/C renewal link.</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOADFDR)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="CHK">
+		<doc>Requests menu page</doc>
+		<event name="Default" start_tran_flag="N">
+			<doc>This is invoked on clicking cheqbook request link</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOADCHK)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="SCR">
+		<doc>Requests menu page</doc>
+		<event name="Default" start_tran_flag="N">
+			<doc>This is invoked on clicking stop cheque link</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOADSCR)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="NAP">
+		<doc>Requests menu page</doc>
+		<event name="Default" start_tran_flag="N">
+			<doc>
+				This is invoked on clicking new atm pin request link
+			</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(NEW_ATM_PIN_DISPLAY)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="LCR">
+		<doc>Requests menu page</doc>
+		<event name="Default" start_tran_flag="N">
+			<doc>
+				This is invoked on clicking report lost card link.
+			</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOADLCR)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="CCL">
+		<doc>Requests menu page</doc>
+		<event name="Default" start_tran_flag="N">
+			<doc>
+				This is invoked on clicking change credit limit link.
+			</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOADCCL)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="SRS">
+		<doc>Requests menu page</doc>
+		<event name="Default" start_tran_flag="N">
+			<doc>
+				This is invoked on clicking status of requests link.
+			</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOADSRS)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="LOR">
+		<doc>Loan a/c opening</doc>
+		<event name="SelectRq" start_tran_flag="N">
+			<doc>This is invoked on clicking Select button.</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOADLOR)</step>
+			</event-handling-block>
+		</event>
+		<event name="CancelRq" start_tran_flag="N">
+			<doc>This is invoked on clicking cancel button.</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LISTSERE)</step>
+			</event-handling-block>
+		</event>
+		<event name="LogOut" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="LoadRs">
+		<doc>Common page for all request modules</doc>
+		<event name="NextRq" start_tran_flag="N">
+			<doc>This is invoked on clicking Next button.</doc>
+			<event-handling-block>
+				<step>EL::IF(REQUESTID=="FDO")</step>
+				<step>EI::RequestId=(SUBMIT_NXT_FDOPEN)</step>
+				<step>EL::IF(REQUESTID=="LOR")</step>
+				<step>EI::RequestId=(SUBMIT_NXT_LOR)</step>
+			</event-handling-block>
+		</event>
+		<event name="OptionsRq" start_tran_flag="N">
+			<doc>This is invoked on clicking Options button.</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(SUBMIT_NXT_SRS)</step>
+			</event-handling-block>
+		</event>
+		<event name="SubmitOfflineRq" start_tran_flag="N">
+			<doc>This is invoked on clicking submit button.</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(REQ_TXN)</step>
+			</event-handling-block>
+		</event>
+		<event name="SubmitOnlineRq" start_tran_flag="N">
+			<doc>
+				This is invoked on clicking submit
+				button.
+					</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(REQ_TXN)</step>
+			</event-handling-block>
+		</event>
+		<event name="LogOut" start_tran_flag="N">
+			<doc>This is invoked on clicking logout button.</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+		<event name="DBHOME" start_tran_flag="Y">
+			<doc>This is invoked on clicking dashboard button.</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(DO_Dashboard)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="SRSRs">
+		<doc>Status of service requests</doc>
+		<event name="SubmitOnlineRq" start_tran_flag="N">
+			<doc>This is invoked on clicking submit button.</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(REQ_TXN)</step>
+			</event-handling-block>
+		</event>
+		<event name="LogOut" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="SubmitRs">
+		<doc>Final page for all request modules</doc>
+		<event name="LogOut" start_tran_flag="N">
+			<doc>This is invoked on clicking logout button.</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+		<event name="DBHOME" start_tran_flag="Y">
+			<doc>This is invoked on clicking dashboard button.</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(DO_Dashboard)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="TransMode">
+		<doc>Txn authrzn page</doc>
+		<event name="TransRq" start_tran_flag="N">
+			<doc>This is invoked on clicking proceed button.</doc>
+			<event-handling-block>
+				<step>EL::IF(MB_TXN_TYPE=="LCR")</step>
+				<step>EI::RequestId=(SUBMIT_LCR)</step>
+				<step>EL::ELSEIF(MB_TXN_TYPE=="CCL")</step>
+				<step>EI::RequestId=(SUBMIT_CCL)</step>
+				<step>EL::ELSEIF(MB_TXN_TYPE=="CHK")</step>
+				<step>EI::RequestId=(SUBMIT_CHK)</step>
+				<step>EL::ELSEIF(MB_TXN_TYPE=="LOR")</step>
+				<step>EI::RequestId=(SUBMIT_LOR)</step>
+				<step>EL::ELSEIF(MB_TXN_TYPE=="SCR")</step>
+				<step>EI::RequestId=(SUBMIT_SCR)</step>
+				<step>EL::ELSEIF(MB_TXN_TYPE=="SRS")</step>
+				<step>EI::RequestId=(SUBMIT_SRS)</step>
+				<step>EL::ELSEIF(MB_TXN_TYPE=="FDR")</step>
+				<step>EI::RequestId=(SUBMIT_FDR)</step>
+				<step>EL::ELSEIF(MB_TXN_TYPE=="ACO")</step>
+				<step>EI::RequestId=(SUBMIT_ACO)</step>
+				<step>EL::ELSEIF(MB_TXN_TYPE=="FDO")</step>
+				<step>EI::RequestId=(SUBMIT_FDOPEN)</step>
+				<step>EL::ELSEIF(MB_TXN_TYPE=="NAP")</step>
+				<step>EI::RequestId=(SUBMIT_NAP)</step>
+				<step>EL::ELSEIF(MB_TXN_TYPE=="MODSLFREC")</step>
+				<step>EI::RequestId=(SUBMIT_MOD_REC_TXN)</step>
+				<step>EL::ELSEIF(MB_TXN_TYPE=="MODTPFREC")</step>
+				<step>EI::RequestId=(SUBMIT_MOD_REC_TXN)</step>
+				<step>EL::ELSEIF(MB_TXN_TYPE=="SLF")</step>
+				<step>EI::RequestId=(SUBMIT_SELF_TRANSFER)</step>
+				<step>EL::ELSEIF(MB_TXN_TYPE=="SCHSLF")</step>
+				<step>EI::RequestId=(SUBMIT_SCH_TXN)</step>
+				<step>EL::ELSEIF(MB_TXN_TYPE=="SCHRSLF")</step>
+				<step>EI::RequestId=(SUBMIT_SCH_TXN)</step>
+				<step>EL::ELSEIF(MB_TXN_TYPE=="TPF")</step>
+				<step>EI::RequestId=(SUBMIT_TP_TXN)</step>
+				<step>EL::ELSEIF(MB_TXN_TYPE=="SCHTPF")</step>
+				<step>EI::RequestId=(SUBMIT_TP_SCH_TXN)</step>
+				<step>EL::ELSEIF(MB_TXN_TYPE=="SCHRTPF")</step>
+				<step>EI::RequestId=(SUBMIT_TP_SCH_TXN)</step>
+				<step>EL::ELSEIF(MB_TXN_TYPE=="MODSLFSCH")</step>
+				<step>EI::RequestId=(SUBMIT_MODIFY_SELF_SCH_TXN)</step>
+				<step>EL::ELSEIF(MB_TXN_TYPE=="MODTPFSCH")</step>
+				<step>EI::RequestId=(SUBMIT_MODIFY_TP_SCH_TXN)</step>
+				<step>EL::ELSEIF(MB_TXN_TYPE=="PAY")</step>
+				<step>EI::RequestId=(SUBMIT_BILL_PAYMENT)</step>
+				<step>EL::ELSEIF(MB_TXN_TYPE=="SCHRPAY")</step>
+				<step>EI::RequestId=(SUBMIT_BILL_PAY)</step>
+				<step>EL::ELSEIF(MB_TXN_TYPE=="SCHOPAY")</step>
+				<step>EI::RequestId=(SUBMIT_BILL_PAY)</step>
+				<step>EL::ELSEIF(MB_TXN_TYPE=="PRSMTA")</step>
+				<step>EI::RequestId=(PAY_BILL)</step>
+				<step>EL::ELSEIF(MB_TXN_TYPE=="PRSMTR")</step>
+				<step>EI::RequestId=(REJECT_CONFM)</step>
+				<step>EL::ELSEIF(MB_TXN_TYPE=="REG")</step>
+				<step>EI::RequestId=(REGISTER_BILLER)</step>
+				<step>EL::IF(Tab_Value=="HBK")</step>
+				<step>EI::RequestId=(AddHomeBankBnfCnf)</step>
+				<step>EL::ELSE(Tab_Value=="ABK")</step>
+				<step>EI::RequestId=(AddOtherBankBnfCnf)</step>
+			</event-handling-block>
+		</event>
+		<event name="LogOut" start_tran_flag="N">
+			<doc>This is invoked on clicking logout button.</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+		<event name="DashBoard" start_tran_flag="Y">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(DO_Dashboard)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="ViewRecTxn">
+		<event name="Default" start_tran_flag="N">
+			<doc>This is invoked on clicking view rec txns link.</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOAD_REC_TXNS)</step>
+			</event-handling-block>
+		</event>
+		<event name="OkRq" start_tran_flag="N">
+			<doc>This is invoked on clicking Ok button.</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(VIEW_RECLIST_CONT_TXN)</step>
+			</event-handling-block>
+		</event>
+		<event name="LogOut" start_tran_flag="N">
+			<doc>This is invoked on clicking logout button.</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+		<event name="CancelRq" start_tran_flag="N">
+			<doc>This is invoked on clicking cancel button.</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(TransactionSupport)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="ViewRecTxnCont">
+		<event name="OkRq" start_tran_flag="N">
+			<doc>This is invoked on clicking ok button.</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(VIEW_REC_TXNS)</step>
+			</event-handling-block>
+		</event>
+		<event name="LogOut" start_tran_flag="N">
+			<doc>This is invoked on clicking logout button.</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+		<event name="CancelRq" start_tran_flag="N">
+			<doc>This is invoked on clicking cancel button.</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(TransactionSupport)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="ViewRecTxnList">
+		<event name="OkRq" start_tran_flag="N">
+			<doc>This is invoked on clicking ok button.</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(VIEW_REC_TXN_DET)</step>
+			</event-handling-block>
+		</event>
+		<event name="ModifyRq" start_tran_flag="N">
+			<doc>This is invoked on clicking modify button.</doc>
+			<event-handling-block>
+				<step>EL::IF(TXN_TYPE=="xfr")</step>
+				<step>EI::RequestId=(MODIFY_SELF_REC_TXN)</step>
+				<step>EL::ELSE</step>
+				<step>EI::RequestId=(MODIFY_TP_REC_TXN)</step>
+			</event-handling-block>
+		</event>
+		<event name="LogOut" start_tran_flag="N">
+			<doc>This is invoked on clicking logout button.</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+		<event name="CancelRq" start_tran_flag="N">
+			<doc>This is invoked on clicking cancel button.</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(TransactionSupport)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="ModifySelfRecTxn">
+		<event name="SubmitRq" start_tran_flag="N">
+			<doc>This is invoked on clicking submit button.</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(REQ_MODIFY_REC_TXN)</step>
+			</event-handling-block>
+		</event>
+		<event name="LogOut" start_tran_flag="N">
+			<doc>This is invoked on clicking logout button.</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+		<event name="CancelRq" start_tran_flag="N">
+			<doc>This is invoked on clicking cancel button.</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(TransactionSupport)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="ModifySelfRecTxn">
+		<event name="SubmitRq" start_tran_flag="N">
+			<doc>This is invoked on clicking submit button.</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(REQ_MODIFY_REC_TXN)</step>
+			</event-handling-block>
+		</event>
+		<event name="LogOut" start_tran_flag="N">
+			<doc>This is invoked on clicking logout button.</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+		<event name="CancelRq" start_tran_flag="N">
+			<doc>This is invoked on clicking cancel button.</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(TransactionSupport)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="ViewTxns">
+		<event name="Default" start_tran_flag="N">
+			<doc>
+				This is invoked on clicking View compltd txns button.
+			</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(VIEW_C_TXN)</step>
+			</event-handling-block>
+		</event>
+		<event name="OkRq" start_tran_flag="N">
+			<doc>This is invoked on clicking ok button.</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(ACCTS_TXN_LIST)</step>
+			</event-handling-block>
+		</event>
+		<event name="CancelRq" start_tran_flag="N">
+			<doc>This is invoked on clicking cancel button.</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(TransactionSupport)</step>
+			</event-handling-block>
+		</event>
+		<event name="LogOut" start_tran_flag="N">
+			<doc>This is invoked on clicking logout button.</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="AccountsList">
+		<event name="OkRq" start_tran_flag="N">
+			<doc>This is invoked on clicking ok button.</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(VIEW_COMP_TXN_LIST)</step>
+			</event-handling-block>
+		</event>
+		<event name="CancelRq" start_tran_flag="N">
+			<doc>This is invoked on clicking cancel button.</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(TransactionSupport)</step>
+			</event-handling-block>
+		</event>
+		<event name="LogOut" start_tran_flag="N">
+			<doc>This is invoked on clicking logout button.</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="ViewCompTxnList">
+		<event name="OkRq" start_tran_flag="N">
+			<doc>This is invoked on clicking ok button.</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(VIEW_COMP_TXN_DETAIL)</step>
+			</event-handling-block>
+		</event>
+		<event name="CancelRq" start_tran_flag="N">
+			<doc>This is invoked on clicking cancel button.</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(TransactionSupport)</step>
+			</event-handling-block>
+		</event>
+		<event name="LogOut" start_tran_flag="N">
+			<doc>This is invoked on clicking logout button.</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="ViewInCompTxns">
+		<event name="Default" start_tran_flag="N">
+			<doc>
+				This is invoked on clicking View compltd txns button.
+			</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(VIEW_INC_TXN)</step>
+			</event-handling-block>
+		</event>
+		<event name="OkRq" start_tran_flag="N">
+			<doc>This is invoked on clicking ok button.</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(ACCTS_INCOMP)</step>
+			</event-handling-block>
+		</event>
+		<event name="LogOut" start_tran_flag="N">
+			<doc>This is invoked on clicking logout button.</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="AccountsListInComp">
+		<event name="OkRq" start_tran_flag="N">
+			<doc>This is invoked on clicking ok button.</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(VIEW_INCOMP_TXN_LIST)</step>
+			</event-handling-block>
+		</event>
+		<event name="CancelRq" start_tran_flag="N">
+			<doc>This is invoked on clicking cancel button.</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(TransactionSupport)</step>
+			</event-handling-block>
+		</event>
+		<event name="LogOut" start_tran_flag="N">
+			<doc>This is invoked on clicking logout button.</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="ViewInCompTxnList">
+		<event name="OkRq" start_tran_flag="N">
+			<doc>This is invoked on clicking ok button.</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(VIEW_INCOMP_TXN_LIST)</step>
+			</event-handling-block>
+		</event>
+		<event name="CancelRq" start_tran_flag="N">
+			<doc>This is invoked on clicking cancel button.</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(TransactionSupport)</step>
+			</event-handling-block>
+		</event>
+		<event name="LogOut" start_tran_flag="N">
+			<doc>This is invoked on clicking logout button.</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="TransactionSupUrlRq">
+		<doc>Main menu page</doc>
+		<event name="Default" start_tran_flag="Y">
+			<doc>
+				This is invoked on clicking Txn support link button.
+			</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(TransactionSupport)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="ActInqyUrlRq">
+		<doc>Main menu page</doc>
+		<event name="Default" start_tran_flag="Y">
+			<doc>This is invoked on clicking self auditing link.</doc>
+			<event-handling-block>
+				<step>
+					EI::RequestId=(DISPLAY_USER_DETAILED_ACTIVITY)
+				</step>
+			</event-handling-block>
+		</event>
+		<event name="ActInqyRq" start_tran_flag="N">
+			<doc>This is invoked on clicking submit button.</doc>
+			<event-handling-block>
+				<step>
+					EI::RequestId=(SUBMIT_USER_DETAILED_ACTIVITY)
+				</step>
+			</event-handling-block>
+		</event>
+		<event name="LogOut" start_tran_flag="N">
+			<doc>This is invoked on clicking logout button.</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="SignOffUrlRq">
+		<event name="LogOutRq" start_tran_flag="N">
+			<doc>This is invoked on clicking logout button.</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(DO_LOGOUT)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="LogOutRs">
+		<event name="ReLoginRq" start_tran_flag="Y">
+			<doc>This is invoked on clicking relogin button.</doc>
+			<event-handling-block>
+				<step>EI::RequestId=()</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="StopCheqSubmitRq">
+		<event name="SubmitOnlineRq" start_tran_flag="N">
+			<doc>This is invoked on clicking relogin button.</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(REQ_TXN)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="LorSubNxt">
+		<event name="SubmitOnlineRq" start_tran_flag="N">
+			<doc>This is invoked on clicking relogin
+				button.</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(REQ_TXN)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="ViewRecTxnDet">
+		<event name="ModifyRq" start_tran_flag="N">
+			<doc>This is invoked on clicking relogin
+				button.</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(MODIFY_SELF_REC_TXN)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="ModifyTPRecTxn">
+		<event name="SubmitRq" start_tran_flag="N">
+			<doc> This is invoked on clicking submit
+				button.</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(REQ_TXN)</step>
+			</event-handling-block>
+		</event>
+		<event name="LogOut" start_tran_flag="N">
+			<doc> This is invoked on clicking logout
+				button.</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="FDONXT">
+		<event name="LogOut" start_tran_flag="N">
+			<doc> This is invoked on clicking logout
+				button.</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+		<event name="SubmitOnlineRq" start_tran_flag="N">
+			<doc> This is invoked on clicking submit
+				button.</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(REQ_TXN)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<!-- Ayesha End -->
+	<!-- Added by Dency for Corporate Login -->
+	<page name="SignOnCorpRq">
+		<doc></doc>
+		<event name="LoginRq" start_tran_flag="Y">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(DO_LOGIN)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<!-- Added by Dency for Corporate Login -->
+	<!-- Entries for Workflow Module by Dency Start-->
+	<page name="ApprovalUrlRq">
+		<doc>Menu Page</doc>
+		<event name="Default" start_tran_flag="Y">
+			<doc>
+				This is invoked on click of Approvals link on main menu
+				page.
+			</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LIST_TXN_TYPE)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="TransactionTypeSelectRq">
+		<doc>Transaction Type list Page</doc>
+		<event name="TransactionTypeSelectBut" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EL::IF(TransactionType=="C")</step>
+				<step>EI::RequestId=(RETRIEVE_COUNTERPARTY)</step>
+				<step>EL::ELSEIF(TransactionType=="T")</step>
+				<step>EI::RequestId=(CRIT_FIN_TXN)</step>
+				<step>EL::ELSEIF(TransactionType=="R")</step>
+				<step>EI::RequestId=(RETRIEVE_REGD_BILLER)</step>
+			</event-handling-block>
+		</event>
+		<event name="LogOut" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="SearchListRq">
+		<event name="SearchList" start_tran_flag='N'>
+			<event-handling-block>
+				<step>EI::RequestId=(RETRIEVE_FIN_TXN)</step>
+			</event-handling-block>
+		</event>
+		<event name="LogOut" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="ApproveRq">
+		<event name="ApproveBtnRq" start_tran_flag='N'>
+			<event-handling-block>
+				<step>EI::RequestId=(REQ_APP)</step>
+			</event-handling-block>
+		</event>
+		<event name="Reject" start_tran_flag='N'>
+			<event-handling-block>
+				<step>EI::RequestId=(REQ_APP)</step>
+			</event-handling-block>
+		</event>
+		<event name="LogOut" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="ApproveResultRqCnf">
+		<event name="LogOut" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="AfterRejection">
+		<event name="LogOut" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="BillApproveRq">
+		<event name="ApproveBtnRq2" start_tran_flag='N'>
+			<event-handling-block>
+				<step>EI::RequestId=(REQ_APP)</step>
+			</event-handling-block>
+		</event>
+		<event name="Reject2" start_tran_flag='N'>
+			<event-handling-block>
+				<step>EI::RequestId=(REQ_APP)</step>
+			</event-handling-block>
+		</event>
+		<event name="LogOut" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="BillApproveResultRqCnf">
+		<event name="LogOut" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="AfterBillerRejection">
+		<event name="LogOut" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="ApproveCPRq">
+		<event name="ApproveBtnRq1" start_tran_flag='N'>
+			<event-handling-block>
+				<step>EI::RequestId=(REQ_APP)</step>
+			</event-handling-block>
+		</event>
+		<event name="Reject1" start_tran_flag='N'>
+			<event-handling-block>
+				<step>EI::RequestId=(REQ_APP)</step>
+			</event-handling-block>
+		</event>
+		<event name="LogOut" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="CPApproveResultRq">
+		<event name="LogOut" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="AfterCPRejection">
+		<event name="LogOut" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="TransModeCorp">
+		<event name="TransRq" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EL::IF(ApproveBtnRq=="Approve")</step>
+				<step>EI::RequestId=(APPROVE_FINTXN_CNF)</step>
+				<step>EL::ELSEIF(Reject=="Reject")</step>
+				<step>EI::RequestId=(FT_REJECT)</step>
+				<step>EL::ELSEIF(ApproveBtnRq1=="Approve")</step>
+				<step>EI::RequestId=(APPROVE_CPTY_CNF)</step>
+				<step>EL::ELSEIF(Reject1=="Reject")</step>
+				<step>EI::RequestId=(CP_REJECT)</step>
+				<step>EL::ELSEIF(ApproveBtnRq2=="Approve")</step>
+				<step>EI::RequestId=(APPROVE_REGD_BILLERCNF)</step>
+				<step>EL::ELSEIF(Reject2=="Reject")</step>
+				<step>EI::RequestId=(RB_REJECT)</step>
+			</event-handling-block>
+		</event>
+		<event name="LogOut" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<!-- Entries for Workflow Module by Dency End-->
+	<!-- Rich Client Dashboard Start-->
+	<page name="Thick_Dashboard">
+		<event name="ConfigureBtnRq" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(ACC_TYPES)</step>
+			</event-handling-block>
+		</event>
+		<event name="DashboardToMyFavouritesRq" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(REQ_MYFAVOURITE)</step>
+			</event-handling-block>
+		</event>
+		<event name="DashboardToMainMenuRq" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(DO_MainMenu)</step>
+			</event-handling-block>
+		</event>
+		<event name="LogOutRq" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(DO_LOGOUT)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="MyFavouritesPage">
+		<event name="ProceedBtn" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EL::IF(RadioButton_Transactions=="LCR")</step>
+				<step>EI::RequestId=(SUBMIT_LCR)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="DBAccountTypes">
+		<event name="NextBtn" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(ACC_DISP)</step>
+			</event-handling-block>
+		</event>
+		<event name="DashboardBtn" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(DASHBOARD)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="AccDisp">
+		<event name="SaveRq" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(ACC_TYPES)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<!-- Rich Client Dashboard End-->
+	<!-- Added by Shilpa for Bills module START-->
+	<page name="BillsMainUrlRq">
+		<event name="Default" start_tran_flag="Y">
+			<event-handling-block>
+				<step>EI::RequestId=(LOAD_BILL_MENU)</step>
+			</event-handling-block>
+		</event>
+		<event name="LogOut" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="PaymentRq">
+		<event name="Default" start_tran_flag="N">
+			<event-handling-block>
+				<step>EI::RequestId=(LIST_BILLER_ID)</step>
+			</event-handling-block>
+		</event>
+		<event name="LogOut" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="LoadBillerIdRq">
+		<event name="MakePmtRq" start_tran_flag="N">
+			<event-handling-block>
+				<step>EI::RequestId=(REQ_TXN)</step>
+			</event-handling-block>
+		</event>
+		<event name="LogOut" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="SuccessSchTxn">
+		<event name="LogOut" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="PayRq">
+		<event name="MakePmtRq" start_tran_flag="N">
+			<event-handling-block>
+				<step>EL::IF(FREQ_TYPE=="O")</step>
+				<step>EI::RequestId=(REQ_TXN)</step>
+				<step>EL::IF(FREQ_TYPE=="R")</step>
+				<step>EI::RequestId=(LOAD_REC_BILL_PAY)</step>
+			</event-handling-block>
+		</event>
+		<event name="LogOut" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="BillPaymentRq">
+		<event name="Default" start_tran_flag="N">
+			<event-handling-block>
+				<step>EI::RequestId=(LOAD_BILLER_LIST)</step>
+			</event-handling-block>
+		</event>
+		<event name="LogOut" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="ScheduleBillPayURL">
+		<event name="SubmitTransferRq" start_tran_flag="N">
+			<event-handling-block>
+				<step>EI::RequestId=(SUBMIT_BILL_PAY)</step>
+			</event-handling-block>
+		</event>
+		<event name="LogOut" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="RecBillPayUrlRq">
+		<event name="SubmitTransferRq" start_tran_flag="N">
+			<event-handling-block>
+				<step>EI::RequestId=(REQ_TXN)</step>
+			</event-handling-block>
+		</event>
+		<event name="LogOut" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="recdetails">
+		<event name="SubmitTransferRq" start_tran_flag="N">
+			<event-handling-block>
+				<step>EI::RequestId=(SUBMIT_BILL_PAY)</step>
+			</event-handling-block>
+		</event>
+		<event name="LogOut" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="SubmitBillPayRq">
+		<event name="LogOut" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<!-- Rejected bills list -->
+	<page name="BillViewRejectedRq">
+		<event name="Default" start_tran_flag="N">
+			<event-handling-block>
+				<step>EI::RequestId=(LOAD_REJECTED_BILLS)</step>
+			</event-handling-block>
+		</event>
+		<event name="LogOut" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<!-- Rejected bills details -->
+	<page name="RejectedBillsRq">
+		<event name="Details" start_tran_flag="N">
+			<event-handling-block>
+				<step>EI::RequestId=(VIEW_TRAN_DETAILS)</step>
+			</event-handling-block>
+		</event>
+		<event name="LogOut" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="RejectBillDetRq">
+		<event name="LogOut" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<!-- Register Biller retrieve list -->
+	<page name="BillsSupportLinkRq">
+		<event name="Default" start_tran_flag="N">
+			<event-handling-block>
+				<step>EI::RequestId=(RETRIEVE_LIST)</step>
+			</event-handling-block>
+		</event>
+		<event name="LogOut" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<!-- Regiser Biller Submit -->
+	<page name="REGISTERBILLERMAINURLRQ">
+		<event name="BillerRegisterRq" start_tran_flag="N">
+			<event-handling-block>
+				<step>EI::RequestId=(SUBMIT)</step>
+			</event-handling-block>
+		</event>
+		<event name="LogOut" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="REGISTERBILLERSUBMITRQ">
+		<event name="LogOut" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="REGISTERBILLERRQ">
+		<event name="BillerDetailsSubmitRq" start_tran_flag="N">
+			<event-handling-block>
+				<step>EI::RequestId=(REQ_TXN)</step>
+			</event-handling-block>
+		</event>
+		<event name="LogOut" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<!-- Bill Presentment View Bills -->
+	<page name="BillPresentmentRq">
+		<event name="Default" start_tran_flag="N">
+			<event-handling-block>
+				<step>EI::RequestId=(PRESENTMENT_BILLS)</step>
+			</event-handling-block>
+		</event>
+		<event name="LogOut" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="BillsPresRq">
+		<event name="ViewBillsDueRq" start_tran_flag="N">
+			<event-handling-block>
+				<step>EI::RequestId=(VIEW_BILL_DETAILS)</step>
+			</event-handling-block>
+		</event>
+		<event name="LogOut" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="PresBillViewRq">
+		<event name="AcceptBillDetRq" start_tran_flag="N">
+			<event-handling-block>
+				<step>EI::RequestId=(BILL_PRESENTMENT_ACCEPT)</step>
+			</event-handling-block>
+		</event>
+		<event name="RejectBillDetRq" start_tran_flag="N">
+			<event-handling-block>
+				<step>EI::RequestId=(BILL_PRESENTMENT_REJECT)</step>
+			</event-handling-block>
+		</event>
+		<event name="LogOut" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="BillPresAcceptRq">
+		<event name="UpdatePenBillsDetailsRq" start_tran_flag="N">
+			<event-handling-block>
+				<step>EI::RequestId=(REQ_TXN)</step>
+			</event-handling-block>
+		</event>
+		<event name="LogOut" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="BillPresRejectRq">
+		<event name="RejBillTxnValRq" start_tran_flag="N">
+			<event-handling-block>
+				<step>EI::RequestId=(REQ_TXN)</step>
+			</event-handling-block>
+		</event>
+		<event name="LogOut" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::RequestId=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<!-- Added by Shilpa for Bills module END-->
+	<!-- Add counterparty start -->
+	<page name="AddCounterparty">
+		<doc>This is invoked on clicking Add Counterparty Link</doc>
+		<event name="Tab" start_tran_flag="N">
+			<event-handling-block>
+				<step>EI::RequestId=(AddBnf)</step>
+			</event-handling-block>
+		</event>
+		<event name="AddHomeBnfConfrm" start_tran_flag="N">
+			<doc>This is invoked on clicking A/C opening button.</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(REQ_TXN)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="AddCounterpartyRq">
+		<doc>Operative a/c's list Page</doc>
+		<event name="Default" start_tran_flag="N">
+			<doc>
+					This is invoked on clicking View Scheduled Transaction
+				</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(AddBnf)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<!-- Add counterparty start -->
+	<!-- Added for User Reg by Sahana Start -->
+	<page name="Ota_SignOnRetRq">
+		<doc>Description of the Page</doc>
+		<event name="LoginRq" start_tran_flag="Y">
+			<doc>
+				This is invoked on clicking Login button in Login screen
+				button.
+			</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(DO_OTA_LOGIN)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="RegistrationUrlRq">
+		<doc>User Registration Hyperlink</doc>
+		<event name="Default" start_tran_flag="N">
+			<doc>
+				This is invoked on clicking Mobile Banking Registration
+				link
+			</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(OTA_REGISTRATION)</step>
+			</event-handling-block>
+		</event>
+		<doc>User Registration flavors list Page</doc>
+		<event name="UpdateRq" start_tran_flag="N">
+			<doc>This is invoked on clicking Update button</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(OTA_UPDATE)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<!-- Added for User Reg by Sahana End -->
+	<!-- VIEW COUNTERPARTY START -->
+	<page name="ViewCounterpartyList">
+		<doc>View Counterparty Hyperlink</doc>
+		<event name="Default" start_tran_flag="N">
+			<doc>
+					This is invoked on clicking View Counterparty
+					link
+				</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(GetBenfList)</step>
+			</event-handling-block>
+		</event>
+		<event name="EditCP" start_tran_flag="N">
+			<doc>
+					This is invoked on clicking edit button
+				</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(EditBenf)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="EditCounterpartyRq">
+		<event name="UpdateCP" start_tran_flag="N">
+			<doc>
+					This is invoked on clicking Update button
+				</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(UpdateHome)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<!-- VIEW COUNTERPARTY END -->
+	<page name="BAYFT">
+		<event name="Default" start_tran_flag="N">
+			<doc>This is invoked on clicking Update button</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(SMS_RICHSELFFUNDSTRNSF)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="RBLBILLPAY">
+		<event name="Default" start_tran_flag="N">
+			<doc>This is invoked on clicking Update button</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(SMS_BILLPAY)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="BAYBAL">
+		<event name="Default" start_tran_flag="N">
+			<doc>This is invoked on clicking Update button</doc>
+			<event-handling-block>
+				<step>EI::RequestId=(SMS_BAYBAL)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<!-- Prakash Ticket: 565511 Start-->
+	<page name="ActInqyUrlRsltRq">
+		<doc></doc>
+		<event name="LogOut" start_tran_flag="N" menu_ids="ROACT,COACT,RDACT,CDACT,RLACT,CLACT">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<!-- Prakash Ticket: 565511 End-->
+	<!--IMPS START-->
+	<page name="IMPSMenu">
+		<doc>IMPS menu screen</doc>
+		<event name="Default" start_tran_flag="N" menu_ids="BASIC">
+			<doc>Page1 is displayed for 1st time</doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(Disp_IMPSMenu)</step>
+			</event-handling-block>
+		</event>
+		<event name="LogOut" start_tran_flag="N" menu_ids="BASIC">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+		<event name="DashBoard" start_tran_flag="Y" menu_ids="BASIC">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(DO_Dashboard)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="IMPSRegisterMMID">
+		<doc>IMPS generate MMID</doc>
+		<event name="Default" start_tran_flag="Y" menu_ids="BASIC">
+			<doc>Page1 is displayed for 1st time</doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(DO_IMPSReg)</step>
+			</event-handling-block>
+		</event>
+		<event name="SubmitRq" start_tran_flag="N" menu_ids="BASIC">
+			<doc>Submits the request</doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(DO_IMPS_REGRq)</step>
+			</event-handling-block>
+		</event>
+		<event name="LogOut" start_tran_flag="N" menu_ids="BASIC">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+		<event name="DashBoard" start_tran_flag="Y" menu_ids="BASIC">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(DO_Dashboard)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="IMPSSuccessRegMMID">
+		<doc>Successful generation of MMID</doc>
+		<event name="LogOut" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+		<event name="DashBoard" start_tran_flag="Y">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(DO_Dashboard)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="IMPSViewMMID">
+		<doc>View MMID</doc>
+		<event name="Default" start_tran_flag="Y" menu_ids="BASIC">
+			<doc>Page1 is displayed for 1st time</doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(DO_IMPSView)</step>
+			</event-handling-block>
+		</event>
+		<event name="SubmitRq" start_tran_flag="N" menu_ids="BASIC">
+			<doc>Txn Auth PAge is displayed</doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(DO_IMPS_VIEWRq)</step>
+			</event-handling-block>
+		</event>
+		<event name="LogOut" start_tran_flag="N" menu_ids="BASIC">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+		<event name="DashBoard" start_tran_flag="Y" menu_ids="BASIC">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(DO_Dashboard)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="IMPSSuccessViewMMID">
+		<doc>Success page displaying MMID</doc>
+		<event name="LogOut" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+		<event name="DashBoard" start_tran_flag="Y">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(DO_Dashboard)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="IMPSDeRegisterMMID">
+		<doc>DeRegistration Page</doc>
+		<event name="Default" start_tran_flag="Y" menu_ids="BASIC">
+			<doc>Page1 is displayed for 1st time</doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(DO_IMPSDeReg)</step>
+			</event-handling-block>
+		</event>
+		<event name="SubmitRq" start_tran_flag="N" menu_ids="BASIC">
+			<event-handling-block>
+				<step>EI::HIFRequestID=(DO_IMPS_DeREGRq)</step>
+			</event-handling-block>
+		</event>
+		<event name="LogOut" start_tran_flag="N" menu_ids="BASIC">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+		<event name="DashBoard" start_tran_flag="Y" menu_ids="BASIC">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(DO_Dashboard)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="IMPSSuccessDeRegMMID">
+		<doc>Success Page for deregister MMID</doc>
+		<event name="LogOut" start_tran_flag="N">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+		<event name="DashBoard" start_tran_flag="Y">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(DO_Dashboard)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="GENMMID">
+		<event name="Default" start_tran_flag="Y">
+			<doc>This is invoked on clicking Update button</doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(SMS_GENMMID)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="VIEWMMID">
+		<event name="Default" start_tran_flag="Y">
+			<doc>This is invoked on clicking Update button</doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(SMS_VIEWMMID)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="DREG">
+		<event name="Default" start_tran_flag="Y">
+			<doc>This is invoked on clicking Update button</doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(SMS_DREGMMID)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<!--IMPS End -->
+		<page name="referafriend">
+				<doc>Description of the Page</doc>
+				<event name="ReferAfriend" start_tran_flag="N" menu_ids="RPRPF,CPRPF">
+					<doc></doc>
+					<event-handling-block>
+						<step>EI::HIFRequestID=(DO_REFER)</step>
+					</event-handling-block>
+				</event>
+				<event name="Default" start_tran_flag="N" menu_ids="RPRPF,CPRPF">
+					<doc></doc>
+					<event-handling-block>
+						<step>EI::HIFRequestID=(GET_REFER_PAGE)</step>
+					</event-handling-block>
+				</event>
+				<event name="LogOut" start_tran_flag="N" menu_ids="RINPMT,CINPMT">
+						<doc></doc>
+						<event-handling-block>
+							<step>EI::HIFRequestID=(LOGOUT_CONFIRM)</step>
+						</event-handling-block>
+					</event> 
+			</page>
+	
+	
+		<page name="ContactUs">
+			<doc>Main Menu Page</doc>
+			<event name="__AUTHENTICATE__" start_tran_flag="Y"  menu_ids ="ROACT,COACT,RDACT,CDACT,RLACT,CLACT,RCCARD,CCCARD,RINPMT,CINPMT,RMANB,CMANB,RINFT,CINFT,RMANCP,CMANCP,RVSTXN,CVSTXN,RVRTXN,CVRTXN,RVCTXN,CVCTXN,RVITXN,CVITXN,RSREQ,CSREQ,RINQ,CINQ">
+				<doc></doc>
+				<event-handling-block>
+					<step>EI::HIFRequestID=(FETCH_REGION)</step>
+				</event-handling-block>
+			</event>
+			<event name="FetchCities" start_tran_flag="Y" menu_ids ="ROACT,COACT,RDACT,CDACT,RLACT,CLACT,RCCARD,CCCARD,RINPMT,CINPMT,RMANB,CMANB,RINFT,CINFT,RMANCP,CMANCP,RVSTXN,CVSTXN,RVRTXN,CVRTXN,RVCTXN,CVCTXN,RVITXN,CVITXN,RSREQ,CSREQ,RINQ,CINQ">
+				<doc></doc>
+				<event-handling-block>
+					<step>EI::HIFRequestID=(FETCH_CITIES)</step>
+				</event-handling-block>
+			</event>
+			<event name="Submit" start_tran_flag="Y" menu_ids ="ROACT,COACT,RDACT,CDACT,RLACT,CLACT,RCCARD,CCCARD,RINPMT,CINPMT,RMANB,CMANB,RINFT,CINFT,RMANCP,CMANCP,RVSTXN,CVSTXN,RVRTXN,CVRTXN,RVCTXN,CVCTXN,RVITXN,CVITXN,RSREQ,CSREQ,RINQ,CINQ">
+				<doc></doc>
+				<event-handling-block>
+					<step>EI::HIFRequestID=(FETCH_CONTACTNOS)</step>
+				</event-handling-block>
+			</event>
+		</page>
+
+	<!-- Corp Approvals End -->
+	<page name="InvestmentUrlRq" >
+		<doc>Investments Menu Page</doc>
+		<event name="Default" start_tran_flag="Y" menu_ids="RCHG">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(INVEST_MENU)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="DematMenuRq" >
+		<doc>Demat Menu Page</doc>
+		<event name="Default" start_tran_flag="N" menu_ids="RCHG">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(DEMAT_MENU)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	
+	<page name="BillEnquiry">
+		<doc>Bill Enquiry Page</doc>
+			<event name="Default" start_tran_flag="N" menu_ids="RCHG">
+				<doc></doc>
+				<event-handling-block>
+					<step>EI::HIFRequestID=(RQ_DEMAT_BILL_INPUT)</step>
+				</event-handling-block>
+			</event>
+			<event name="Next" start_tran_flag="N" menu_ids="RCHG">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(RQ_DEMAT_BILL_DETAILS)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	
+	<page name="ISINEnquiry">
+		<doc>ISIN Enquiry Page</doc>
+			<event name="Default" start_tran_flag="N" menu_ids="RCHG">
+				<doc></doc>
+				<event-handling-block>
+					<step>EI::HIFRequestID=(RQ_DEMAT_ISIN_INPUT)</step>
+				</event-handling-block>
+			</event>
+			<event name="Next" start_tran_flag="N" menu_ids="RCHG">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(RQ_DEMAT_ISIN_DETAILS)</step>
+			</event-handling-block>
+		</event>
+	</page>	
+	<page name="TransactionEnquiry">
+		<doc>Transactin Enquiry Page</doc>
+			<event name="Default" start_tran_flag="N" menu_ids="RCHG">
+				<doc></doc>
+				<event-handling-block>
+					<step>EI::HIFRequestID=(RQ_DEMAT_TRANSACTION_INPUT)</step>
+				</event-handling-block>
+			</event>
+			<event name="Next" start_tran_flag="N" menu_ids="RCHG">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(RQ_DEMAT_TRANSACTION_DETAILS)</step>
+			</event-handling-block>
+		</event>
+	</page>	
+<page name="DematHoldingISIN">
+		<doc>Holding Value</doc>
+		<event name="Default" start_tran_flag="N" menu_ids="RPRPF,CPRPF">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(DO_DematHoldingISIN)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	
+<page name="DematISINInput">
+		<doc>Account numbers</doc>
+		<event name="Go" start_tran_flag="N" menu_ids="RPRPF,CPRPF">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(DO_ISINInquiryOutput)</step>
+			</event-handling-block>
+		</event>
+	</page>
+<page name="HoldingInquiryInput">
+		<doc>Account numbers</doc>
+		<event name="Submit" start_tran_flag="N" menu_ids="RPRPF,CPRPF">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(DO_HoldingInquiryOutput)</step>
+			</event-handling-block>
+		</event>
+		<event name="ISIN_LookUp" start_tran_flag="N" menu_ids="RPRPF,CPRPF">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(DO_ISINInquiryInput)</step>
+			</event-handling-block>
+		</event>
+		<event name="Default" start_tran_flag="N" menu_ids="RPRPF,CPRPF">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(DO_HoldingInquiryInput)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	
+<page name="ViewHoldingSummary">
+		<doc>Holding Value</doc>
+		<event name="Details" start_tran_flag="N" menu_ids="RPRPF,CPRPF">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(DO_ViewHoldingDetails)</step>
+			</event-handling-block>
+		</event>
+	</page>
+
+<page name="ViewHoldingInput">
+		<doc>Account numbers</doc>
+		<event name="Submit_ViewHolding" start_tran_flag="N" menu_ids="RPRPF,CPRPF">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(DO_ViewHoldingSummary)</step>
+			</event-handling-block>
+		</event>
+		<event name="Default" start_tran_flag="N" menu_ids="RPRPF,CPRPF">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(DO_GetAccNos)</step>
+			</event-handling-block>
+		</event>
+	</page>
+
+	<page name="ModifySuccessRq">
+		<event name="LogOut" start_tran_flag="N" menu_ids="RVRTXN,CVRTXN">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="SOTP">
+			<event name="Default" start_tran_flag="Y">
+				<doc>This is invoked on clicking Update button</doc>
+				<event-handling-block>
+					<step>EI::HIFRequestID=(SMS_SENDOTP)</step>
+				</event-handling-block>
+	</event>
+		</page>
+		
+		<page name="Thick_ActivateRq">
+			<doc>This is called when userid and password are entered in activation
+				screen</doc>
+			<event name="__AUTHENTICATE__" start_tran_flag="Y" menu_ids="RPRPF,CPRPF">
+				<doc></doc>
+				<event-handling-block>
+					<step>EI::HIFRequestID=(DO_ACTIVATION)</step>
+				</event-handling-block>
+			</event>
+		</page>
+		<page name="Thick_SecurityCredentialsRq">
+			<doc>to check security crenditails of user</doc>
+			<event name="Validate_Credentials" start_tran_flag="N" menu_ids="RPRPF,CPRPF">
+				<doc></doc>
+				<event-handling-block>
+					<step>EI::HIFRequestID=(VALIDATE_CREDENTIALS)</step>
+				</event-handling-block>
+			</event>
+		</page>
+	
+		<page name="Thick_SMSOTPRq">
+			<doc>to check SMS OTP provided by user</doc>
+			<event name="Submit_SMSOTP" start_tran_flag="N" menu_ids="RPRPF,CPRPF">
+				<doc></doc>
+				<event-handling-block>
+					<step>EI::HIFRequestID=(VALIDATE_SMSOTP)</step>
+				</event-handling-block>
+			</event>
+		</page>
+	
+	
+		<page name="Thick_SetMPINRq">
+			<doc>to set the MPIN of the user</doc>
+			<event name="Set_MPIN" start_tran_flag="N" menu_ids="RPRPF,CPRPF">
+				<doc></doc>
+				<event-handling-block>
+					<step>EI::HIFRequestID=(CONFIRM_LICENSE)</step>
+				</event-handling-block>
+			</event>
+		</page>
+	
+		<page name="Thick_DeactivateRq">
+			<doc>to deactivate the </doc>
+			<event name="deactivate" start_tran_flag="N" menu_ids="RSREQ,RPRPF,CPRPF,CAPPQ,RVIPYR,CVIPYR,ROACT,COACT,RDACT,CDACT,RLACT,CLACT">
+				<doc></doc>
+				<event-handling-block>
+					<step>EI::HIFRequestID=(DO_DEACTIVATION)</step>
+				</event-handling-block>
+			</event>
+		</page>
+		
+		<page name="Thick_ForgotMPINRq">
+			<doc>to deactivate the </doc>
+			<event name="__AUTHENTICATE__" start_tran_flag="Y" menu_ids="RPRPF,CPRPF">
+				<doc></doc>
+				<event-handling-block>
+					<step>EI::HIFRequestID=(DO_FORGOTMPIN)</step>
+				</event-handling-block>
+			</event>
+		</page>
+		<page name="SignOnRetRq_OTP">
+	            <doc>Login from rich client</doc>
+			<event name="__AUTHENTICATE__" start_tran_flag="Y" menu_ids="RPRPF,CPRPF">
+				<doc>This is invoked on clicking Login button</doc>
+				<event-handling-block>
+					<step>EI::HIFRequestID=(DO_RICHLOGIN)</step>
+				</event-handling-block>
+	            </event>
+	
+	      </page>
+	    
+	      <page name="Thick_ChangeMPINRq">
+	            <doc>Changing MPIN</doc>
+			<event name="Change_MPIN" start_tran_flag="N" menu_ids="RPRPF,CPRPF">
+				<doc>This is invoked on clicking Login button</doc>
+				<event-handling-block>
+					<step>EI::HIFRequestID=(CHANGE_MPIN)</step>
+				</event-handling-block>
+	            </event>
+	            
+	            <event name="LogOut" start_tran_flag="N" menu_ids="RPRPF,CPRPF">
+		    				<doc>This is invoked on clicking Login button</doc>
+		    				<event-handling-block>
+		    					<step>EI::HIFRequestID=(LogOut)</step>
+		    				</event-handling-block>
+	            </event>
+	      </page>
+	       
+	      <page name="DFMB">
+	      		<doc>Requests menu page</doc>
+	      				<event name="Default" start_tran_flag="N" menu_ids="RSREQ,CSREQ">
+	      			<doc></doc>
+	      			<event-handling-block>
+	      				<step>EI::HIFRequestID=(LOADDFMB)</step>
+	      			</event-handling-block>
+	      		</event>
+	      	</page>
+	      	
+	      	<page name="CMPIN">
+	      		<doc>Requests menu page</doc>
+	      				<event name="Default" start_tran_flag="N" menu_ids="RSREQ,CSREQ">
+	      			<doc></doc>
+	      			<event-handling-block>
+	      				<step>EI::HIFRequestID=(LOADCMPIN)</step>
+	      			</event-handling-block>
+	      		</event>
+	</page>
+		
+		
+	<!-- Corp Approvals End -->
+	<page name="InvestmentUrlRq" >
+		<doc>Investments Menu Page</doc>
+		<event name="Default" start_tran_flag="Y" menu_ids="RCHG">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(INVEST_MENU)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="DematMenuRq" >
+		<doc>Demat Menu Page</doc>
+		<event name="Default" start_tran_flag="N" menu_ids="RCHG">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(DEMAT_MENU)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	
+	<page name="BillEnquiry">
+		<doc>Bill Enquiry Page</doc>
+			<event name="Default" start_tran_flag="N" menu_ids="RCHG">
+				<doc></doc>
+				<event-handling-block>
+					<step>EI::HIFRequestID=(RQ_DEMAT_BILL_INPUT)</step>
+				</event-handling-block>
+			</event>
+			<event name="Next" start_tran_flag="N" menu_ids="RCHG">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(RQ_DEMAT_BILL_DETAILS)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	
+	<page name="ISINEnquiry">
+		<doc>ISIN Enquiry Page</doc>
+			<event name="Default" start_tran_flag="N" menu_ids="RCHG">
+				<doc></doc>
+				<event-handling-block>
+					<step>EI::HIFRequestID=(RQ_DEMAT_ISIN_INPUT)</step>
+				</event-handling-block>
+			</event>
+			<event name="Next" start_tran_flag="N" menu_ids="RCHG">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(RQ_DEMAT_ISIN_DETAILS)</step>
+			</event-handling-block>
+		</event>
+	</page>	
+	<page name="TransactionEnquiry">
+		<doc>Transactin Enquiry Page</doc>
+			<event name="Default" start_tran_flag="N" menu_ids="RCHG">
+				<doc></doc>
+				<event-handling-block>
+					<step>EI::HIFRequestID=(RQ_DEMAT_TRANSACTION_INPUT)</step>
+				</event-handling-block>
+			</event>
+			<event name="Next" start_tran_flag="N" menu_ids="RCHG">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(RQ_DEMAT_TRANSACTION_DETAILS)</step>
+			</event-handling-block>
+		</event>
+	</page>	
+<page name="DematHoldingISIN">
+		<doc>Holding Value</doc>
+		<event name="Default" start_tran_flag="N" menu_ids="RPRPF,CPRPF">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(DO_DematHoldingISIN)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	
+<page name="DematISINInput">
+		<doc>Account numbers</doc>
+		<event name="Go" start_tran_flag="N" menu_ids="RPRPF,CPRPF">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(DO_ISINInquiryOutput)</step>
+			</event-handling-block>
+		</event>
+	</page>
+<page name="HoldingInquiryInput">
+		<doc>Account numbers</doc>
+		<event name="Submit" start_tran_flag="N" menu_ids="RPRPF,CPRPF">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(DO_HoldingInquiryOutput)</step>
+			</event-handling-block>
+		</event>
+		<event name="ISIN_LookUp" start_tran_flag="N" menu_ids="RPRPF,CPRPF">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(DO_ISINInquiryInput)</step>
+			</event-handling-block>
+		</event>
+		<event name="Default" start_tran_flag="N" menu_ids="RPRPF,CPRPF">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(DO_HoldingInquiryInput)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	
+<page name="ViewHoldingSummary">
+		<doc>Holding Value</doc>
+		<event name="Details" start_tran_flag="N" menu_ids="RPRPF,CPRPF">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(DO_ViewHoldingDetails)</step>
+			</event-handling-block>
+		</event>
+	</page>
+
+<page name="ViewHoldingInput">
+		<doc>Account numbers</doc>
+		<event name="Submit_ViewHolding" start_tran_flag="N" menu_ids="RPRPF,CPRPF">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(DO_ViewHoldingSummary)</step>
+			</event-handling-block>
+		</event>
+		<event name="Default" start_tran_flag="N" menu_ids="RPRPF,CPRPF">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(DO_GetAccNos)</step>
+			</event-handling-block>
+		</event>
+	</page>
+
+	<page name="ModifySuccessRq">
+		<event name="LogOut" start_tran_flag="N" menu_ids="RVRTXN,CVRTXN">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+	</page>
+	<page name="SOTP">
+			<event name="Default" start_tran_flag="Y">
+				<doc>This is invoked on clicking Update button</doc>
+				<event-handling-block>
+					<step>EI::HIFRequestID=(SMS_SENDOTP)</step>
+				</event-handling-block>
+	</event>
+		</page>
+		
+		<page name="Thick_ActivateRq">
+			<doc>This is called when userid and password are entered in activation
+				screen</doc>
+			<event name="__AUTHENTICATE__" start_tran_flag="Y" menu_ids="RPRPF,CPRPF">
+				<doc></doc>
+				<event-handling-block>
+					<step>EI::HIFRequestID=(DO_ACTIVATION)</step>
+				</event-handling-block>
+			</event>
+		</page>
+		<page name="Thick_SecurityCredentialsRq">
+			<doc>to check security crenditails of user</doc>
+			<event name="Validate_Credentials" start_tran_flag="N" menu_ids="RPRPF,CPRPF">
+				<doc></doc>
+				<event-handling-block>
+					<step>EI::HIFRequestID=(VALIDATE_CREDENTIALS)</step>
+				</event-handling-block>
+			</event>
+		</page>
+	
+		<page name="Thick_SMSOTPRq">
+			<doc>to check SMS OTP provided by user</doc>
+			<event name="Submit_SMSOTP" start_tran_flag="N" menu_ids="RPRPF,CPRPF">
+				<doc></doc>
+				<event-handling-block>
+					<step>EI::HIFRequestID=(VALIDATE_SMSOTP)</step>
+				</event-handling-block>
+			</event>
+		</page>
+	
+	
+		<page name="Thick_SetMPINRq">
+			<doc>to set the MPIN of the user</doc>
+			<event name="Set_MPIN" start_tran_flag="N" menu_ids="RPRPF,CPRPF">
+				<doc></doc>
+				<event-handling-block>
+					<step>EI::HIFRequestID=(CONFIRM_LICENSE)</step>
+				</event-handling-block>
+			</event>
+		</page>
+	
+		<page name="Thick_DeactivateRq">
+			<doc>to deactivate the </doc>
+			<event name="deactivate" start_tran_flag="N" menu_ids="RSREQ,RPRPF,CPRPF,CAPPQ,RVIPYR,CVIPYR,ROACT,COACT,RDACT,CDACT,RLACT,CLACT">
+				<doc></doc>
+				<event-handling-block>
+					<step>EI::HIFRequestID=(DO_DEACTIVATION)</step>
+				</event-handling-block>
+			</event>
+		</page>
+		
+		<page name="Thick_ForgotMPINRq">
+			<doc>to deactivate the </doc>
+			<event name="__AUTHENTICATE__" start_tran_flag="Y" menu_ids="RPRPF,CPRPF">
+				<doc></doc>
+				<event-handling-block>
+					<step>EI::HIFRequestID=(DO_FORGOTMPIN)</step>
+				</event-handling-block>
+			</event>
+		</page>
+		<page name="SignOnRetRq_OTP">
+	            <doc>Login from rich client</doc>
+			<event name="__AUTHENTICATE__" start_tran_flag="Y" menu_ids="RPRPF,CPRPF">
+				<doc>This is invoked on clicking Login button</doc>
+				<event-handling-block>
+					<step>EI::HIFRequestID=(DO_RICHLOGIN)</step>
+				</event-handling-block>
+	            </event>
+	
+	      </page>
+	    
+	      <page name="Thick_ChangeMPINRq">
+	            <doc>Changing MPIN</doc>
+			<event name="Change_MPIN" start_tran_flag="N" menu_ids="RPRPF,CPRPF">
+				<doc>This is invoked on clicking Login button</doc>
+				<event-handling-block>
+					<step>EI::HIFRequestID=(CHANGE_MPIN)</step>
+				</event-handling-block>
+	            </event>
+	            
+	            <event name="LogOut" start_tran_flag="N" menu_ids="RPRPF,CPRPF">
+		    				<doc>This is invoked on clicking Login button</doc>
+		    				<event-handling-block>
+		    					<step>EI::HIFRequestID=(LogOut)</step>
+		    				</event-handling-block>
+	            </event>
+	      </page>
+	       
+	      <page name="DFMB">
+	      		<doc>Requests menu page</doc>
+	      				<event name="Default" start_tran_flag="N" menu_ids="RSREQ,CSREQ">
+	      			<doc></doc>
+	      			<event-handling-block>
+	      				<step>EI::HIFRequestID=(LOADDFMB)</step>
+	      			</event-handling-block>
+	      		</event>
+	      	</page>
+	      	
+	      	<page name="CMPIN">
+	      		<doc>Requests menu page</doc>
+	      				<event name="Default" start_tran_flag="N" menu_ids="RSREQ,CSREQ">
+	      			<doc></doc>
+	      			<event-handling-block>
+	      				<step>EI::HIFRequestID=(LOADCMPIN)</step>
+	      			</event-handling-block>
+	      		</event>
+	</page>
+
+	<!-- password reset feature start -->
+	<!-- Change Pwd start -->
+	<page name="PersonalizeMenu">
+
+		<event name="Default" start_tran_flag="Y" menu_ids="RVITXN,CVITXN">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(PERSONALIZE_MENU)</step>
+			</event-handling-block>
+		</event>
+
+		<event name="LogOut" start_tran_flag="N" menu_ids="RVITXN,CVITXN">
+			<doc>This is invoked on clicking logout button.</doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+	</page>
+
+	<page name="ChangePassword">
+
+		<event name="Default" start_tran_flag="N" menu_ids="RVITXN,CVITXN">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(CHANGE_LGINTXN_PASSWORD)</step>
+			</event-handling-block>
+		</event>
+
+		<event name="SubmitRq" start_tran_flag="N" menu_ids="RVITXN,CVITXN">
+			<doc>This is invoked on clicking logout button.</doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(CHANGE_PWD_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+
+		<event name="LogOut" start_tran_flag="N" menu_ids="RVITXN,CVITXN">
+			<doc>This is invoked on clicking logout button.</doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+	</page>
+
+	<page name="SuccessChangePassword">
+
+		<event name="LogOut" start_tran_flag="N" menu_ids="RVITXN,CVITXN">
+			<doc>This is invoked on clicking logout button.</doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(LOGOUT_CONFIRM)</step>
+			</event-handling-block>
+		</event>
+
+		<event name="DashboardOk" start_tran_flag="N" menu_ids="RVITXN,CVITXN">
+			<doc>This is invoked on clicking logout button.</doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(DO_Dashboard)</step>
+			</event-handling-block>
+		</event>
+
+	</page>
+
+
+	<!-- Change Pwd end -->
+
+	<!-- Forgot UidPwd start -->
+	<page name="ForgotUserIDPwdRq">
+
+		<event name="__AUTHENTICATE__" start_tran_flag="Y" menu_ids="RVCTXN,CVCTXN">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(FORGOT_USERIDPWD)</step>
+			</event-handling-block>
+		</event>
+	</page>
+
+	<page name="ForgotUserIDPwdConfirm">
+
+		<event name="CancelRq" start_tran_flag="N" menu_ids="RVCTXN,CVCTXN">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(FORGOT_USERIDPWD_BACKFN)</step>
+			</event-handling-block>
+		</event>
+
+		<event name="ContinueRq" start_tran_flag="N" menu_ids="RVCTXN,CVCTXN">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(FORGOT_USERIDPWDCNF)</step>
+			</event-handling-block>
+		</event>
+		<!-- <event name="__AUTHENTICATE__" start_tran_flag="N" menu_ids="RVCTXN,CVCTXN"> 
+			<doc></doc> <event-handling-block> <step>EI::HIFRequestID=(FORGOT_USERIDPWDCNF)</step> 
+			</event-handling-block> </event> -->
+	</page>
+
+	<page name="ForgotUserIDPwdSuccess">
+		<event name="__AUTHENTICATE__" start_tran_flag="N" menu_ids="RVCTXN,CVCTXN">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(FORGOT_UIDPWD_SUCCESS_LOGIN)</step>
+			</event-handling-block>
+		</event>
+	</page>
+
+	<!-- Forgot UidPwd end -->
+
+	<!-- Password Expire start -->
+
+	<page name="PwdExpire">
+		<event name="SetPwdRq" start_tran_flag="N" menu_ids="FCPWDCHG">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(PWD_EXPIRE_RESET)</step>
+			</event-handling-block>
+		</event>
+
+		<event name="CancelRq" start_tran_flag="N" menu_ids="FCPWDCHG">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(DO_LOGOUT)</step>
+			</event-handling-block>
+		</event>
+	</page>
+
+	<page name="PwdExpireResetPwd">
+		<event name="SubmitRq" start_tran_flag="N" menu_ids="FCPWDCHG">
+			<doc>This is invoked on clicking logout button.</doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(PWD_EXPIRE_RESET_SUBMIT)</step>
+			</event-handling-block>
+		</event>
+	</page>
+
+	<page name="PwdExpireResetSuccess">
+		<event name="ContinueRq" start_tran_flag="N" menu_ids="FCPWDCHG">
+			<doc>This is invoked on clicking logout button.</doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(DO_LOGIN)</step>
+			</event-handling-block>
+		</event>
+
+		<event name="CancelRq" start_tran_flag="Y" menu_ids="FCPWDCHG">
+			<doc>This is invoked on clicking logout button.</doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(DO_LOGOUT)</step>
+			</event-handling-block>
+		</event>
+	</page>
+
+	<!-- Password Expire end -->
+
+	<!-- Forgot pwd start -->
+
+	<page name="Thin_ForgotPwdRq">
+		<event name="__AUTHENTICATE__" start_tran_flag="Y" menu_ids="RVCTXN,CVCTXN">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(FRGT_PWD_OTPMSG)</step>
+			</event-handling-block>
+		</event>
+	</page>
+
+	<page name="FrgtPwdOtpMsg">
+
+		<event name="CancelRq" start_tran_flag="N" menu_ids="RVCTXN,CVCTXN">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(FRGT_PWD_OTP_MSG_BACK)</step>
+			</event-handling-block>
+		</event>
+
+		<event name="YesRq" start_tran_flag="N" menu_ids="RVCTXN,CVCTXN">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(FRGT_PWD_YESOTP)</step>
+			</event-handling-block>
+		</event>
+
+		<event name="NoRq" start_tran_flag="N" menu_ids="RVCTXN,CVCTXN">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(FRGT_PWD_NOOTP)</step>
+			</event-handling-block>
+		</event>
+
+	</page>
+
+	<page name="FrgtPwdYesOtp">
+		<event name="CancelRq" start_tran_flag="N" menu_ids="RVCTXN,CVCTXN">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(FRGT_PWD_YES_OTP_BACK)</step>
+			</event-handling-block>
+		</event>
+		<event name="ContinueRq" start_tran_flag="N" menu_ids="RVCTXN,CVCTXN">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(FRGT_PWD_RESET)</step>
+			</event-handling-block>
+		</event>
+
+	</page>
+
+	<page name="FrgtPwdNoOtp">
+		<event name="__AUTHENTICATE__" start_tran_flag="Y" menu_ids="RVCTXN,CVCTXN">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(FRGT_PWD_OTP_END)</step>
+			</event-handling-block>
+		</event>
+	</page>
+
+	<page name="FrgtPwdResetPwd">
+		<event name="CancelRq" start_tran_flag="N" menu_ids="RVCTXN,CVCTXN">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(FRGT_PWD_ACC_CRED_BACK)</step>
+			</event-handling-block>
+		</event>
+		<event name="ContinueRq" start_tran_flag="N" menu_ids="RVCTXN,CVCTXN">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(FRGT_PWD_RESET_SUBMIT)</step>
+			</event-handling-block>
+		</event>
+	</page>
+
+	<page name="FortPwdSuccess">
+		<event name="CancelFlow" start_tran_flag="N" menu_ids="RVCTXN,CVCTXN">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(FRGT_PWD_OTP_END)</step>
+			</event-handling-block>
+		</event>
+		<event name="__AUTHENTICATE__" start_tran_flag="Y" menu_ids="RVCTXN,CVCTXN">
+			<doc></doc>
+			<event-handling-block>
+				<step>EI::HIFRequestID=(FRGT_PWD_OTP_END)</step>
+			</event-handling-block>
+		</event>
+	</page>
+
+	<!-- Forgot pwd end -->
+	<!-- password reset feature start -->
+	
+	<!-- MADP Agnostic Push Notification -->
+	<page name="registerPush">
+		<doc>Continue Login post switch context</doc>
+		
+		<event name="register" start_tran_flag="N" menu_ids="BASIC">
+            <doc></doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(REGISTER_PUSH)</step>
+                <step>EI::OnSuccess=(RegisterPush_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+	</page>
+
+	<page name="updatePush">
+		<doc>Continue Login post switch context</doc>
+		
+		<event name="update" start_tran_flag="N" menu_ids="BASIC">
+            <doc></doc>
+            <event-handling-block>
+                <step>EI::HIFRequestID=(UPDATE_PUSH_STATUS)</step>
+                <step>EI::OnSuccess=(UpdatePushStatus_JSON.jsp)</step>
+				<step>EI::OnFailure=(Android_Error_JSON.jsp)</step>
+            </event-handling-block>
+        </event>
+	</page>
+	<!-- MADP Agnostic Push Notification -->
+	
+</pages>

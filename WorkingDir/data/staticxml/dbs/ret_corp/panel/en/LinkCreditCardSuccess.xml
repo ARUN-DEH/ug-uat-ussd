@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>LinkCreditCardSuccessPage</pageName>
+        <Header>LinkCreditCardSuccess</Header>
+	<Record>	
+		<Question>What is LinkCreditCardSuccess</Question>
+		<Answer>LinkCreditCardSuccess</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

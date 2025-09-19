@@ -1,0 +1,662 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE taglib
+        PUBLIC "-//Sun Microsystems, Inc.//DTD JSP Tag Library 1.1//EN"
+	"http://java.sun.com/j2ee/dtds/web-jsptaglibrary_1_1.dtd">
+<taglib>
+	<tlibversion>1.0</tlibversion>
+	<jspversion>1.1</jspversion>
+	<shortname>mba</shortname>
+	<uri>/mba.tld</uri>
+	<info>
+		This taglib provides tags to increment a file-based hit counter
+		and display the current count. 
+  </info>
+	<tag>
+		<name>menuAccess</name>
+		<tagclass>com.infosys.mbanking.taglibs.MenuAccessTag</tagclass>
+		<bodycontent>JSP</bodycontent>
+		<info>Multiple input Text Box Modify Tag</info>
+		<attribute>
+			<name>menuid</name>
+			<required>true</required>
+		</attribute>
+	</tag>
+	
+	
+	<tag>
+		<name>menuAccessForGrid</name>
+		<tagclass>com.infosys.mbanking.taglibs.MenuAccessTagForGrid</tagclass>
+		<bodycontent>JSP</bodycontent>
+		<info>Multiple input Text Box Modify Tag</info>
+		<attribute>
+			<name>menuid</name>
+			<required>true</required>
+		</attribute>
+				<attribute>
+			<name>xposition</name>
+			<required>false</required>
+		</attribute>
+				<attribute>
+			<name>yposition</name>
+			<required>false</required>
+		</attribute>
+				<attribute>
+			<name>xincrement</name>
+			<required>false</required>
+		</attribute>
+		<attribute>
+			<name>yincrement</name>
+			<required>false</required>
+		</attribute>
+		<attribute>
+			<name>numberofcolumns</name>
+			<required>false</required>
+		</attribute>
+	</tag>
+	<tag>
+		<name>url</name>
+		<tagclass>com.infosys.mbanking.taglibs.URLTag</tagclass>
+		<bodycontent>JSP</bodycontent>
+		<info>URL tag</info>
+		<attribute>
+			<name>tagname</name>
+			<required>false</required>
+		</attribute>
+	</tag>
+	<tag>
+		<name>hyperlinkdisplay</name>
+		<tagclass>com.infosys.mbanking.taglibs.HyperlinkDisplayTag</tagclass>
+		<bodycontent>empty</bodycontent>
+		<info>HyperlinkDisplay Tag</info>
+		<attribute>
+			<name>groupname</name>
+			<required>true</required>
+		</attribute>
+		<attribute>
+			<name>name</name>
+			<required>true</required>
+		</attribute>
+		<attribute>
+			<name>content</name>
+			<required>true</required>
+		</attribute>
+		<attribute>
+			<name>style</name>
+			<required>true</required>
+		</attribute>
+		<attribute>
+			<name>url</name>
+			<required>true</required>
+		</attribute>
+		<attribute>
+			<name>menuid</name>
+			<required>true</required>
+		</attribute>
+	</tag>
+	<tag>
+		<name>displayErrorMessage</name>
+		<tag-class>com.infosys.mbanking.taglibs.ErrorTagHandler</tag-class>
+		<body-content>empty</body-content>
+	</tag>
+	<tag>
+		<name>out</name>
+		<tag-class>com.infosys.mbanking.taglibs.OutTag</tag-class>
+		<body-content>empty</body-content>
+		<attribute>
+			<name>object</name>
+			<required>false</required>
+		</attribute>
+		<attribute>
+			<name>name</name>
+			<required>false</required>
+		</attribute>
+		<attribute>
+			<name>scope</name>
+			<required>false</required>
+		</attribute>
+		<attribute>
+			<description>
+Expression to be evaluated.
+        </description>
+			<name>value</name>
+			<required>false</required>
+			<rtexprvalue>true</rtexprvalue>
+		</attribute>
+		<attribute>
+			<name>entity</name>
+			<required>false</required>
+		</attribute>
+	</tag>
+	
+	<tag>
+		<name>transactionDate</name>
+		<tag-class>com.infosys.mbanking.taglibs.TransactionDateTag</tag-class>
+		<body-content>empty</body-content>
+		<attribute>
+			<name>tagName</name>
+			<required>true</required>
+		</attribute>
+	</tag>
+	
+	<tag>
+		<name>currentDate</name>
+		<tag-class>com.infosys.mbanking.taglibs.CurrentDateTag</tag-class>
+		<body-content>empty</body-content>
+	</tag>
+	
+	<tag>
+		<name>mbparam</name>
+		<tag-class>com.infosys.mbanking.taglibs.MBParamTagHandler</tag-class>
+		<body-content>empty</body-content>
+	</tag>
+	<tag>
+		<description>
+	The basic iteration tag, accepting many different
+        collection types and supporting subsetting and other
+        functionality
+    </description>
+		<name>forEach</name>
+		<tag-class>org.apache.taglibs.standard.tag.rt.core.ForEachTag</tag-class>
+		<tei-class>org.apache.taglibs.standard.tei.ForEachTEI</tei-class>
+		<body-content>JSP</body-content>
+		<attribute>
+			<description>
+Collection of items to iterate over.
+        </description>
+			<name>items</name>
+			<required>false</required>
+			<rtexprvalue>true</rtexprvalue>
+			<type>java.lang.Object</type>
+		</attribute>
+		<attribute>
+			<description>
+If items specified:
+Iteration begins at the item located at the
+specified index. First item of the collection has
+index 0.
+If items not specified:
+Iteration begins with index set at the value
+specified.
+        </description>
+			<name>begin</name>
+			<required>false</required>
+			<rtexprvalue>true</rtexprvalue>
+			<type>int</type>
+		</attribute>
+		<attribute>
+			<description>
+If items specified:
+Iteration ends at the item located at the
+specified index (inclusive).
+If items not specified:
+Iteration ends when index reaches the value
+specified.
+        </description>
+			<name>end</name>
+			<required>false</required>
+			<rtexprvalue>true</rtexprvalue>
+			<type>int</type>
+		</attribute>
+		<attribute>
+			<description>
+Iteration will only process every step items of
+the collection, starting with the first one.
+        </description>
+			<name>step</name>
+			<required>false</required>
+			<rtexprvalue>true</rtexprvalue>
+			<type>int</type>
+		</attribute>
+		<attribute>
+			<description>
+Name of the exported scoped variable for the
+current item of the iteration. This scoped
+variable has nested visibility. Its type depends
+on the object of the underlying collection.
+        </description>
+			<name>var</name>
+			<required>false</required>
+			<rtexprvalue>false</rtexprvalue>
+		</attribute>
+		<attribute>
+			<description>
+Name of the exported scoped variable for the
+status of the iteration. Object exported is of type
+javax.servlet.jsp.jstl.core.LoopTagStatus. This scoped variable has nested
+visibility.
+        </description>
+			<name>varStatus</name>
+			<required>false</required>
+			<rtexprvalue>false</rtexprvalue>
+		</attribute>
+	</tag>
+	<tag>
+		<description>
+        Sets the result of an expression evaluation in a 'scope'
+    </description>
+		<name>set</name>
+		<tag-class>org.apache.taglibs.standard.tag.rt.core.SetTag</tag-class>
+		<body-content>JSP</body-content>
+		<attribute>
+			<description>
+Name of the exported scoped variable to hold the value
+specified in the action. The type of the scoped variable is
+whatever type the value expression evaluates to.
+        </description>
+			<name>var</name>
+			<required>false</required>
+			<rtexprvalue>false</rtexprvalue>
+		</attribute>
+		<attribute>
+			<description>
+Expression to be evaluated.
+        </description>
+			<name>value</name>
+			<required>false</required>
+			<rtexprvalue>true</rtexprvalue>
+		</attribute>
+		<attribute>
+			<description>
+Target object whose property will be set. Must evaluate to
+a JavaBeans object with setter property property, or to a
+java.util.Map object.
+        </description>
+			<name>target</name>
+			<required>false</required>
+			<rtexprvalue>true</rtexprvalue>
+		</attribute>
+		<attribute>
+			<description>
+Name of the property to be set in the target object.
+        </description>
+			<name>property</name>
+			<required>false</required>
+			<rtexprvalue>true</rtexprvalue>
+		</attribute>
+		<attribute>
+			<description>
+Scope for var.
+        </description>
+			<name>scope</name>
+			<required>false</required>
+			<rtexprvalue>false</rtexprvalue>
+		</attribute>
+	</tag>
+	<tag>
+		<description>
+	Simple conditional tag that establishes a context for
+	mutually exclusive conditional operations, marked by
+	&lt;when&gt; and &lt;otherwise&gt;
+    </description>
+		<name>choose</name>
+		<tag-class>org.apache.taglibs.standard.tag.common.core.ChooseTag</tag-class>
+		<body-content>JSP</body-content>
+	</tag>
+	<tag>
+		<description>
+	Subtag of &lt;choose&gt; that includes its body if its
+	condition evalutes to 'true'
+    </description>
+		<name>when</name>
+		<tag-class>org.apache.taglibs.standard.tag.rt.core.WhenTag</tag-class>
+		<body-content>JSP</body-content>
+		<attribute>
+			<description>
+The test condition that determines whether or not the
+body content should be processed.
+        </description>
+			<name>test</name>
+			<required>true</required>
+			<rtexprvalue>true</rtexprvalue>
+			<type>boolean</type>
+		</attribute>
+	</tag>
+	<tag>
+		<description>
+        Subtag of &lt;choose&gt; that follows &lt;when&gt; tags
+        and runs only if all of the prior conditions evaluated to
+        'false'
+    </description>
+		<name>otherwise</name>
+		<tag-class>org.apache.taglibs.standard.tag.common.core.OtherwiseTag</tag-class>
+		<body-content>JSP</body-content>
+	</tag>
+	<tag>
+		<description>
+	Simple conditional tag, which evalutes its body if the
+	supplied condition is true and optionally exposes a Boolean
+	scripting variable representing the evaluation of this condition
+    </description>
+		<name>if</name>
+		<tag-class>org.apache.taglibs.standard.tag.rt.core.IfTag</tag-class>
+		<body-content>JSP</body-content>
+		<attribute>
+			<description>
+The test condition that determines whether or
+not the body content should be processed.
+        </description>
+			<name>test</name>
+			<required>true</required>
+			<rtexprvalue>true</rtexprvalue>
+			<type>boolean</type>
+		</attribute>
+		<attribute>
+			<description>
+Name of the exported scoped variable for the
+resulting value of the test condition. The type
+of the scoped variable is Boolean.        
+        </description>
+			<name>var</name>
+			<required>false</required>
+			<rtexprvalue>false</rtexprvalue>
+		</attribute>
+		<attribute>
+			<description>
+Scope for var.
+        </description>
+			<name>scope</name>
+			<required>false</required>
+			<rtexprvalue>false</rtexprvalue>
+    </attribute>
+  </tag>
+  <tag>
+		<name>alert</name>
+		<tagclass>com.infosys.mbanking.taglibs.AlertTag</tagclass>
+		<info>Alert Tag</info>
+		<attribute>
+			<name>message</name>
+			<required>true</required>
+		</attribute>
+		<attribute>
+			<name>buttonvalue</name>
+			<required>true</required>
+		</attribute>
+	</tag>
+	<tag>
+		<name>authorization</name>
+		<tag-class>com.infosys.mbanking.taglibs.TransactionAuthorizationTag</tag-class>
+		<body-content>empty</body-content>
+	</tag>
+	<tag>
+		<name>secondaryauthentication</name>
+		<tag-class>com.infosys.mbanking.taglibs.SecondaryAuthenticationTag</tag-class>
+		<body-content>empty</body-content>
+	</tag>
+	<tag>
+		<name>include</name>
+		<tag-class>com.infosys.mbanking.taglibs.IncludeTag</tag-class>
+		<body-content>empty</body-content>
+	</tag>
+	<tag>
+		<name>dateUtil</name>
+		<tag-class>com.infosys.mbanking.taglibs.DateUtilTag</tag-class>
+		<body-content>empty</body-content>		
+		<attribute>
+			<name>tname</name>
+			<required>true</required>
+		</attribute>
+	</tag>
+	
+	<tag>
+			<name>favorite</name>
+			<tag-class>com.infosys.mbanking.taglibs.FavoriteTag</tag-class>
+			<body-content>empty</body-content>
+		
+	</tag>
+	
+	<tag>
+					<name>Help</name>
+					<tag-class>com.infosys.mbanking.taglibs.ContextHelpHyperlinkTag</tag-class>
+					<body-content>empty</body-content>
+		<attribute>
+			<name>isforpassword</name>
+			<required>false</required>
+		</attribute>
+		<attribute>
+			<name>isforTxnType</name>
+			<required>false</required>
+		</attribute>
+		<attribute>
+			<name>isforMpin</name>
+			<required>false</required>
+		</attribute>
+	</tag>
+	
+  	<!-- tag lib to get cache objects into page scope - start -->
+	<tag>
+		<name>cget</name>
+		<description>tag lib to get cache objects into page scope</description>
+		<tag-class>com.infosys.mbanking.taglibs.CacheGet</tag-class>
+		<body-content>empty</body-content>		
+		<attribute>
+			<name>name</name>
+			<required>true</required>
+		</attribute>
+		<attribute>
+			<name>var</name>
+			<required>true</required>
+		</attribute>
+		<attribute>
+			<name>type</name>
+			<required>false</required>
+		</attribute>
+	</tag>
+	<!-- tag lib to get cache objects into page scope - start -->
+	
+	
+	<tag>
+	    <description>
+	        Maps key to localized message and performs parametric replacement
+	    </description>
+	    <name>message</name>
+	    <tag-class>org.apache.taglibs.standard.tag.rt.fmt.MessageTag</tag-class>
+	    <body-content>JSP</body-content>
+	    <attribute>        
+	        <name>key</name>
+	        <required>false</required>
+	        <rtexprvalue>true</rtexprvalue>
+	    </attribute>
+	    <attribute>
+	        
+	        <name>bundle</name>
+	        <required>false</required>
+	        <rtexprvalue>true</rtexprvalue>
+	    </attribute>
+	    <attribute>
+	        
+	        <name>var</name>
+	        <required>false</required>
+	        <rtexprvalue>false</rtexprvalue>
+	    </attribute>
+	    <attribute>
+	        
+	        <name>scope</name>
+	        <required>false</required>
+	        <rtexprvalue>false</rtexprvalue>
+	    </attribute>
+	  </tag>
+	  
+	  <tag>
+	    <description>
+	        Stores the given locale in the locale configuration variable
+	    </description>
+	    <name>setLocale</name>
+	    <tag-class>org.apache.taglibs.standard.tag.rt.fmt.SetLocaleTag</tag-class>
+	    <body-content>empty</body-content>
+	    <attribute>
+	       
+	        <name>value</name>
+	        <required>true</required>
+	        <rtexprvalue>true</rtexprvalue>
+	    </attribute>
+	    <attribute>
+	        
+	        <name>variant</name>
+	        <required>false</required>
+	        <rtexprvalue>true</rtexprvalue>
+	    </attribute>
+	    <attribute>
+	       
+	        <name>scope</name>
+	        <required>false</required>
+	        <rtexprvalue>false</rtexprvalue>
+	    </attribute>
+	  </tag>
+	  
+	  <tag>
+	    <description>
+	        Loads a resource bundle and stores it in the named scoped variable or
+	        the bundle configuration variable
+	    </description>
+	    <name>setBundle</name>
+	    <tag-class>org.apache.taglibs.standard.tag.rt.fmt.SetBundleTag</tag-class>
+	    <body-content>empty</body-content>
+	    <attribute>
+	        
+	        <name>basename</name>
+	        <required>true</required>
+	        <rtexprvalue>true</rtexprvalue>
+	    </attribute>
+	    <attribute>
+	       
+	        <name>var</name>
+	        <required>false</required>
+	        <rtexprvalue>false</rtexprvalue>
+	    </attribute>
+	    <attribute>
+	       
+	        <name>scope</name>
+	        <required>false</required>
+	        <rtexprvalue>false</rtexprvalue>
+	    </attribute>
+	  </tag>
+	  
+	  <tag>
+		<name>fpmtc</name>
+		<tag-class>com.infosys.mbanking.taglibs.FilePropertyReaderTag</tag-class>
+		<body-content>empty</body-content>
+		<attribute>
+			<name>property</name>
+			<required>true</required>
+		</attribute>
+		<attribute>
+			<name>fileName</name>
+			<required>true</required>
+		</attribute>
+	</tag>
+	
+	 <tag>
+	    <description>
+	        Renders the menu in the UI based on the JSP page
+	    </description>
+	    <name>menuDisplay</name>
+	    <tag-class>com.infosys.mbanking.taglibs.RenderMenuTag</tag-class>
+	    <body-content>empty</body-content>
+	    <attribute>
+			<name>page</name>
+			<required>true</required>
+		</attribute>
+		<attribute>
+			<name>buildType</name>
+			<required>false</required>
+			<rtexprvalue>true</rtexprvalue>
+		</attribute>
+		<attribute>
+			<name>scope</name>
+			<required>false</required>
+		</attribute>
+		<attribute>
+			<description>
+				Expression to be evaluated.
+        </description>
+			<name>value</name>
+			<required>false</required>
+			<rtexprvalue>true</rtexprvalue>
+		</attribute>
+		<attribute>
+			<name>entity</name>
+			<required>false</required>
+		</attribute>
+
+	  </tag>
+
+	<tag>
+		<name>hook</name>
+		<tag-class>com.infosys.mbanking.taglibs.hookTag</tag-class>
+		<body-content>empty</body-content>
+		<attribute>
+			<name>key</name>
+			<required>true</required>
+		</attribute>
+		<attribute>
+			<name>pageName</name>
+			<required>true</required>
+		</attribute>
+		<attribute>
+			<name>index</name>
+			<required>false</required>
+			<rtexprvalue>true</rtexprvalue>
+		</attribute>
+	</tag>
+	<tag>
+		<name>widget</name>
+		<tag-class>com.infosys.mbanking.taglibs.WidgetTag</tag-class>
+		<body-content>empty</body-content>
+		<attribute>
+			<name>id</name>
+			<required>true</required>
+		</attribute>
+		<attribute>
+			<name>name</name>
+			<required>true</required>
+		</attribute>
+		<attribute>
+			<name>pageName</name>
+			<required>false</required>
+		</attribute>
+	</tag>
+
+
+ <tag>
+	    <description>
+	        Renders the menu in the UI based  for panels on the JSP page
+	    </description>
+	    <name>panelMenuDisplay</name>
+	    <tag-class>com.infosys.mbanking.taglibs.PanelMenuTag</tag-class>
+	    <body-content>empty</body-content>
+	    <attribute>
+			<name>page</name>
+			<required>true</required>
+		</attribute>
+		<attribute>
+			<name>buildType</name>
+			<required>false</required>
+		</attribute>
+		<attribute>
+			<name>scope</name>
+			<required>false</required>
+		</attribute>
+		<attribute>
+			<description>
+				Expression to be evaluated.
+        </description>
+			<name>value</name>
+			<required>false</required>
+			<rtexprvalue>true</rtexprvalue>
+		</attribute>
+		<attribute>
+			<name>entity</name>
+			<required>false</required>
+		</attribute>
+	  </tag>
+	  
+	   <tag>
+	    <description>
+	        Used for adding the java-script encryption key in case of browser JSPs
+	    </description>
+	    <name>JSEncryptKey</name>
+	    <tag-class>com.infosys.mbanking.taglibs.JSEncryptKey</tag-class>
+	    <body-content>empty</body-content>
+	  </tag>
+	
+</taglib>

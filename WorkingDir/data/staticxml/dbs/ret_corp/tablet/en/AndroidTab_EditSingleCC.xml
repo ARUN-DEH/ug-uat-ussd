@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>AndroidTab_EditSingleCC</pageName>
+        <Header>AndroidTab_EditSingleCC</Header>
+	<Record>	
+		<Question>What is AndroidTab_EditSingleCC</Question>
+		<Answer>AndroidTab_EditSingleCC</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

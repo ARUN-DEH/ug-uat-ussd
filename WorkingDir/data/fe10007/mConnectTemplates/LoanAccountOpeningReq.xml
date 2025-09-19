@@ -1,0 +1,148 @@
+
+<LoadRs>
+<LineBreak><Type>LineBreak</Type></LineBreak>
+  <!--  <Line>
+    <Type>LineBreak</Type>
+  </Line>-->
+  
+  
+  <LoanStartDate>
+    <Type>Text</Type>
+    <Title>Loan Start Date :</Title>
+    <Value>%CURRENT_DATE%</Value>
+    <Size>25</Size>
+    <Rqd>True</Rqd>
+    <New_Header>
+			<Type>Display</Type>
+			<Content>%ACT_USER_DATE_FORMAT%</Content>
+			<Style>BodyText</Style>
+		</New_Header>
+  </LoanStartDate>
+  <LineBreak><Type>LineBreak</Type></LineBreak>
+  <LoanAmount>
+    <Type>Text</Type>
+    <Title>Loan Amount :</Title>
+    <Size>15</Size>
+    <Rqd>True</Rqd>
+  </LoanAmount>
+  <LineBreak><Type>LineBreak</Type></LineBreak> 
+  <LoanCurrency>
+	<Type>Options</Type>	
+    <Title>Loan Currency :</Title>
+    <Rqd>True</Rqd>
+    <Options>
+      <Option>
+        <Content>Select</Content>
+        <Value>-1</Value>
+      </Option>%CURRENCYLIST%</Options>
+    </LoanCurrency>
+
+  <LineBreak><Type>LineBreak</Type></LineBreak>
+  <DisbursementMode>
+    <Type>Options</Type>
+    <Title>Disbursement Mode :</Title>
+    <Options>
+      <Option>
+        <Content>Select</Content>
+        <Value>-1</Value>
+      </Option>	
+      <Option>
+        <Content>Credit to Account</Content>
+        <Value>1</Value>
+      </Option>
+      <Option>
+        <Content>By Cheque</Content>
+        <Value>2</Value>
+      </Option>
+    </Options>
+  </DisbursementMode>
+  
+  <LineBreak><Type>LineBreak</Type></LineBreak>
+  
+  <DisAccountId>
+    <Type>Options</Type>
+    <Title>Note : Select account Id from this drop down when Credit to Account option is chosen</Title>
+    <Options>
+      <Option>
+        <Content>Select</Content>
+        <Value>-1</Value>
+      </Option>
+      <LORLIST>
+        <Option>
+          <Content>%ACC_ID_LOR%</Content>
+          <Value>%ACC_ID_LOR%</Value>
+        </Option>
+      </LORLIST>
+    </Options>
+  </DisAccountId>
+  <LineBreak><Type>LineBreak</Type></LineBreak>
+  <InterestRate>
+    <Type>Options</Type>
+    <Rqd>True</Rqd>
+    <Title>Interest Rate :</Title>
+    <Options>
+      <Option>
+        <Content>Select</Content>
+        <Value>0</Value>
+        <Selected>0</Selected>        
+      </Option>
+      <Option>
+        <Content>18%</Content>
+        <Value>1</Value>
+      </Option>
+      <Option>
+        <Content>Prime lending rate + 4% </Content>
+        <Value>2</Value>
+      </Option>
+      <Option>
+        <Content>Preferential interest rate</Content>
+        <Value>3</Value>
+      </Option>
+      <Option>
+        <Content>Prime lending rate + Preferential interest rate</Content>
+        <Value>4</Value>
+      </Option>
+    </Options>
+  </InterestRate>
+  <LineBreak><Type>LineBreak</Type></LineBreak>
+  <PrefRate>
+    <Type>Text</Type>
+    <Title>Note: Enter value when 'Pref.int. rate' or 'Prime lending rate + Pref. int. rate' is chosen</Title>
+    <Size>25</Size>
+    <Rqd>False</Rqd>
+  </PrefRate>
+  <REQUESTID>
+    <Type>HiddenDisplay</Type>
+    <Content>LOR</Content>
+  </REQUESTID>
+  <SessKey>%SESSKEY%</SessKey>
+  <LineBreak><Type>LineBreak</Type></LineBreak>
+  <Combo1>
+    <Type>Combo</Type>
+    <ComboList>
+      <List>
+        <NextRq>
+          <Type>Button</Type>
+          <DisplayType>Submit</DisplayType>
+          <BtnValue>Submit</BtnValue>
+          <Style>CancelButton</Style>
+        </NextRq>
+      </List>
+      <List>
+        <Space>
+          <Type>Space</Type>
+          <Value>&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;</Value>
+        </Space>
+      </List>
+      <List>
+        <CancelRq>
+          <Type>Button</Type>
+          <DisplayType>Submit</DisplayType>
+          <BtnValue>Back</BtnValue>
+          <ValidationEnabled>False</ValidationEnabled>
+          <Style>CancelButton</Style>
+        </CancelRq>
+      </List>
+    </ComboList>
+  </Combo1>
+</LoadRs>

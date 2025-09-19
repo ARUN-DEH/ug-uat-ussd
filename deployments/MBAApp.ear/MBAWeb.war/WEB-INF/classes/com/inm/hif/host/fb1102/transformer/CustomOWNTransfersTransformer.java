@@ -1,0 +1,140 @@
+package com.inm.hif.host.fb1102.transformer;
+
+import com.infosys.mba.framework.cachemanager.ICacheManager;
+import com.infosys.mba.framework.commonweb.context.OpContext;
+import com.infosys.mba.framework.controller.MbaPropertyLoader;
+import com.infosys.mba.utils.FilePropertyManager;
+import com.infosys.radien6.subframework.integration.config.HostMessageConfig;
+import com.infosys.radien6.subframework.integration.core.MessageTransformer;
+import com.infosys.radien6.subframework.integration.core.error.MessageTransformerException;
+import com.infosys.radien6.subframework.integration.model.HostMessage;
+import com.infosys.radien6.subframework.integration.model.Message;
+import com.infosys.radien6.subframework.integration.model.MessageBody;
+import com.infosys.radien6.subframework.integration.model.impl.HostMessageImpl;
+import com.infosys.radien6.subframework.integration.model.impl.MessageBodyImpl;
+import com.infosys.radien6.subframework.integration.model.impl.MessageImpl;
+
+import java.text.SimpleDateFormat;
+import java.util.Date;
+
+import org.json.JSONArray;
+import org.json.JSONObject;
+
+public class CustomOWNTransfersTransformer implements MessageTransformer {
+	private HostMessageConfig hostMessageConfig;
+
+	public Message fromHostMessage(HostMessage paramHostMessage) {
+
+		HostMessageImpl hostMessageImpl = (HostMessageImpl) paramHostMessage;
+		MessageImpl messageImpl = new MessageImpl();
+		String responseFromHost = (String) hostMessageImpl.getMessage();
+		StringBuffer stringBuffer = new StringBuffer();
+		ICacheManager iCacheManager = hostMessageImpl.getCacheManager();
+		
+		try {
+			JSONObject response = new JSONObject(responseFromHost);
+			// Error handling REST
+			if(response.getString("response_status")==null || !"200".equalsIgnoreCase(response.getString("response_status"))) {
+				if (response.get("response_msg") instanceof String) {
+					stringBuffer.append("<ResponseMsg>" +response.getString("response_msg") + "</ResponseMsg>");					
+				} else if (response.get("response_msg") instanceof JSONObject) {
+					stringBuffer.append("<ResponseMsg>" +(response.getJSONObject("response_msg").getJSONObject("status")).getJSONArray("message").getJSONObject(0).getString("messageDesc") + "</ResponseMsg>");
+				}
+				
+				iCacheManager.put("ERROR_MESSAGE", stringBuffer.toString());
+		        iCacheManager.put("SMS_MESG", stringBuffer.toString());
+		        messageImpl.setMessageBody(null);
+		        return (Message)messageImpl;
+			} else {
+				// success case
+				stringBuffer.append("<ResponseCode>0000</ResponseCode>");
+				stringBuffer.append("<SessionId>" + iCacheManager.getSessionData("EBANKING_SESSION_ID").toString());
+				stringBuffer.append("</SessionId>");
+				stringBuffer.append("<FormId>" + iCacheManager.getSessionData("USSD_FORM_ID").toString());
+				stringBuffer.append("</FormId>");
+				
+				JSONObject responseMsg = response.getJSONObject("response_msg");
+				String status = "";
+				if(response.has("channelContext")) {
+					status = response.getJSONObject("channelContext").getJSONObject("status").getJSONArray("message").getJSONObject(0).getString("messageDesc");
+				} else {
+					status = responseMsg.getJSONObject("commonSection").getJSONObject("transactionStatus").getString("codeDescription");
+				}
+				
+				
+				
+				String respFormat = FilePropertyManager.getProperty("OWN_TRANSFER_SUBMIT_UG", (String)MbaPropertyLoader.propertiesMap.get("USSD_MB_MSG_PROPERTIES"));
+				respFormat=respFormat.replace("%OWN_TRANSFER_SUBMIT_UG_MSG%", status);
+				stringBuffer.append(respFormat.toString());
+			
+				iCacheManager.put("SMS_MESG", stringBuffer.toString());
+				iCacheManager.put("OWN_TRANSFER_SUBMIT_UG_MSG", stringBuffer.toString());
+				iCacheManager.put("RESPONSE_XML", stringBuffer.toString());
+			}
+		} catch (Exception e) {
+			e.printStackTrace();
+			stringBuffer.append("<ResponseMsg>" + e.getMessage() + "</ResponseMsg>");
+			iCacheManager.put("ERROR_MESSAGE", stringBuffer.toString());
+	        iCacheManager.put("SMS_MESG", stringBuffer.toString());
+	        throw new MessageTransformerException(e.getMessage());
+		}
+		
+		MessageBodyImpl messageBodyImpl = new MessageBodyImpl();
+		messageBodyImpl.setObject(iCacheManager);
+		messageImpl.setMessageBody((MessageBody) messageBodyImpl);
+		return (Message) messageImpl;
+	}
+
+	public HostMessageConfig getHostMessageConfig() {
+		return this.hostMessageConfig;
+	}
+
+	public void setMessageConfig(HostMessageConfig paramHostMessageConfig) {
+		this.hostMessageConfig = paramHostMessageConfig;
+	}
+
+	public HostMessage toHostMessage(Message paramMessage) {
+		MessageImpl messageImpl = (MessageImpl) paramMessage;
+		ICacheManager iCacheManager = (ICacheManager) messageImpl.getMessageBody().getObject();
+		StringBuilder stringBuilder = new StringBuilder();
+		HostMessageImpl hostMessageImpl = new HostMessageImpl();
+		hostMessageImpl.setMessageName(messageImpl.getMessageName());
+		OpContext opContext = null;
+		opContext = (OpContext) iCacheManager.getSessionData("__MBA_CONTEXT__");
+
+		hostMessageImpl.setMessage(stringBuilder.toString());
+		SimpleDateFormat df = new SimpleDateFormat("yyyy-MM-dd'T00:00:00'");
+		String formattedDate = df.format(new Date());
+
+		String actualUserId = (String)iCacheManager.get("actualUserId");
+		// TODO: End points should come from proeprty file or PRPM .
+		String endPoint = "/deh/rest/v2/banks/" + (opContext.getContextData().get("BANK_ID")) + "/users/"+ actualUserId +"/multientrytransactionsrequests";
+		iCacheManager.put("END_POINT_URL", endPoint);
+		iCacheManager.put("REQUEST_METHOD", "POST");
+		iCacheManager.put("CONTENT_TYPE", "application/json");
+		// following to be added for submit
+		iCacheManager.put("ChannelContext", "{\"authorizationDetails\":{\"primaryAccessCode\":\""+iCacheManager.getSessionData("actualUssdPin").toString()+
+				"\",\"secondaryAccessCode\":\"\",\"userId\":\""+opContext.getContextData().get("SMS_DEVICEID").toString()+
+				"\",\"acceptTermsAndConditions\":\"\",\"isConfirmationMode\":\"Y\"}}");
+		
+		
+		// fetch request string from properties file USSDMessage.properties
+		String smsMsgProperties = null;
+		smsMsgProperties = (String) MbaPropertyLoader.propertiesMap.get("USSD_MB_MSG_PROPERTIES");
+		String requestBody = FilePropertyManager.getProperty("REST_OWN_TRANSFER_REQ",smsMsgProperties);
+		
+		// replace placeholders with actual data
+		requestBody=requestBody.replace("%FROM_ACCOUNT%", (String)iCacheManager.get("FROM_ACCOUNT"));
+		requestBody=requestBody.replace("%TXN_DATE%", formattedDate);
+		requestBody=requestBody.replace("%AMOUNT%", (String)iCacheManager.get("AMOUNT"));
+		requestBody=requestBody.replace("%TO_ACCOUNT%", (String)iCacheManager.get("BNF_ACCT"));
+		
+		iCacheManager.put("REQUEST_BODY", requestBody);
+		
+		stringBuilder.append(endPoint);
+		 System.out.println("CustomOWNTransfersTransformer: Request Content: "+ stringBuilder.toString());
+
+		hostMessageImpl.setCacheManager(iCacheManager);
+		return (HostMessage) hostMessageImpl;
+	}
+}

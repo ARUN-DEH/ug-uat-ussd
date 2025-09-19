@@ -1,0 +1,126 @@
+﻿<mHindi1>
+<banner1>
+	  <Type>Image</Type> 
+	  <ImgSrc>Logo\logoTab.png</ImgSrc> 
+	  <AltText>image not found</AltText> 		   
+</banner1>
+
+<Name>
+	  <Type>Text</Type>
+	  <Title>नाम</Title> 
+	  <Value>जब आज मेरे सामने</Value > 
+	  <Size>40</Size> 
+	  <TSize>15</TSize>
+	  <Rqd>True</Rqd>	  
+</Name>
+
+
+<Break11>
+	<Type>LineBreak</Type> 
+</Break11>
+
+
+
+<Address>
+	  <Type>TextArea</Type> 
+	  <Title>नाम</Title> 
+	  <Size>100</Size> 
+	  <TRows>5</TRows> 
+	  <TCols>10</TCols> 
+	  <Value>नाम</Value> 
+	  <Rqd>True</Rqd> 
+	  </Address>
+
+<dob>
+	  <Type>Date</Type> 
+	  <Title>नाम</Title> 
+	  <DefDay>12</DefDay> 
+	  <DefMonth>8</DefMonth> 
+	  <DefYear>1983</DefYear> 	
+	  <Rqd>True</Rqd> 	  
+	  
+  </dob>
+
+
+<Gender>
+  <Type>RadioButton</Type> 
+  <Title>नाम</Title> 
+  <DisplayStyle>C</DisplayStyle>  `
+   <Options>
+	<Option>
+	  <Content>नाम</Content> 
+	  <Value>नाम</Value>
+	  <Checked>0</Checked> 
+	  </Option>
+	<Option>
+	  <Content>नाम</Content> 
+	  <Value>नाम</Value> 
+	  <Checked>0</Checked>
+	</Option>	
+	
+  </Options>  
+  
+  
+ </Gender>
+
+<Interests>
+	  <Type>CheckBox</Type> 
+	  <DisplayStyle>C</DisplayStyle> 
+	  <Title>नाम</Title> 	  
+	   <Options>
+		<Option>
+		  <Content>नाम</Content> 
+		  <Value>नाम</Value> 
+		  <Checked>1</Checked> 
+		</Option>
+		<Option>
+		  <Content>नाम-नाम</Content> 
+		  <Value>नाम-नाम</Value> 
+		  <Checked>0</Checked> 
+		</Option>
+		<Option>
+		<Content>नाम</Content> 
+		<Value>नाम</Value> 
+		<Checked>1</Checked> 
+		</Option>
+		<Option>
+		<Content>नाम</Content> 
+		<Value>नाम</Value> 
+		<Checked>0</Checked> 
+		</Option>
+	  </Options>
+</Interests>
+  
+
+<Version>
+	<Type>Display</Type> 	  
+	<Content>नाम: 1.2</Content> 	   
+</Version>
+
+<tag8>
+  	  	<Type>LineBreak</Type> 
+</tag8>
+
+<Update>
+	  <Type>Button</Type> 
+	  <DisplayType>Submit</DisplayType> 
+	  <BtnValue>नाम टाईप</BtnValue >	
+	  	<MethodOnClick /> 
+</Update>
+
+<Back>
+	  <Type>Button</Type> 
+	  <DisplayType>Submit</DisplayType> 
+	  <BtnValue>टाईप</BtnValue >
+	  <MethodOnClick /> 
+ <AccessKey>2</AccessKey> 
+</Back>
+
+<submit_lang1>
+        <Type>HiddenDisplay</Type>
+        <Content>yes</Content>
+</submit_lang1>
+
+
+</mHindi1>
+

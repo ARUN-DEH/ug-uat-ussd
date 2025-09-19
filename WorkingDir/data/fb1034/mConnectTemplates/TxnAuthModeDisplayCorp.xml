@@ -1,0 +1,100 @@
+<TransModeCorp>
+
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<BtnValue></BtnValue>
+					<Style>btnBack</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__BACK__>
+			</List>
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>%HEADER%</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue></BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>btnLogOut</Style>
+					<ValidationEnabled>False</ValidationEnabled>
+				</LogOut>
+			</List>
+			<List>
+				<__HOME__>
+					<Type>Button</Type>
+					<BtnValue></BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>btnHome</Style>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__HOME__>
+			</List>
+
+		</ComboList>
+	</Combo1>
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+	%REPLACE%
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+	<REMARKS>
+		<Type>Text</Type>
+		<Title>Remarks</Title>
+		<Value></Value>
+		<Size>64</Size>
+		<Rqd>%REM%</Rqd>
+		<Style>BodyText</Style>
+	</REMARKS>
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+	<Mode>
+		<Type>Password</Type>
+		<Title>%MODE%</Title>
+		<Value></Value>
+		<Size>21</Size>
+		<Rqd>True</Rqd>
+		<Style>BodyText</Style>
+	</Mode>
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+
+	<TransRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Submit</BtnValue>
+		<ValidationEnabled>True</ValidationEnabled>
+		<Style>selectButton</Style>
+	</TransRq>
+
+
+	<MB_TXN_TYPE>
+		<Type>HiddenDisplay</Type>
+		<Content>%TYPE%</Content>
+	</MB_TXN_TYPE>
+
+
+
+	<SessKey>%SESSKEY%</SessKey>
+</TransModeCorp>

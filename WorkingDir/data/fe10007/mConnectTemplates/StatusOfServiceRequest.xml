@@ -1,0 +1,125 @@
+
+<LoadRs>
+	<Status>
+		<Type>Options</Type>
+		<Style>BodyText</Style>
+		<Title>Status :</Title>
+		<Rqd>True</Rqd>
+		<Options>
+			<Option>
+				<Content>Select</Content>
+				<Value>-1</Value>
+			</Option>
+			<Option>
+				<Content>ALL</Content>
+				<Value>All</Value>
+			</Option>
+			<Option>
+				<Content>Pending</Content>
+				<Value>PEN</Value>
+			</Option>
+			<Option>
+				<Content>Approved</Content>
+				<Value>FAP</Value>
+			</Option>
+			<Option>
+				<Content>Cancelled</Content>
+				<Value>CAN</Value>
+			</Option>
+			<Option>
+				<Content>Rejected</Content>
+				<Value>REJ</Value>
+			</Option>
+			<Option>
+				<Content>Success</Content>
+				<Value>SUC</Value>
+			</Option>
+			<Option>
+				<Content>Closed</Content>
+				<Value>CLO</Value>
+			</Option>
+		</Options>
+	</Status>
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<FromDate>
+		<Type>Text</Type>
+		<Title>From Date :</Title>
+		<Value>%Current_Date%</Value>
+		<Size>25</Size>
+		<Rqd>True</Rqd>	
+	</FromDate>
+	
+	<New_Header>
+            <Type>Display</Type>          
+            <Content>%ACT_USER_DATE_FORMAT%</Content> 
+            <Style>BodyText</Style>
+      </New_Header>
+
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<ToDate>
+		<Type>Text</Type>
+		<Title>To Date :</Title>
+		<Value>%Current_Date%</Value>
+		<Size>25</Size>
+		<Rqd>True</Rqd>
+	</ToDate>
+	
+	<New_Header>
+            <Type>Display</Type>          
+            <Content>%ACT_USER_DATE_FORMAT%</Content> 
+            <Style>BodyText</Style>
+      </New_Header>
+
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<ReferenceId>
+		<Type>Text</Type>
+		<Title>Reference Id :</Title>
+		<Size>25</Size>
+		<Rqd>False</Rqd>
+	</ReferenceId>
+	<REQUESTID>
+		<Type>HiddenDisplay</Type>
+		<Content>SRS</Content>
+	</REQUESTID>
+	<SessKey>%SESSKEY%</SessKey>
+	<line5>
+		<Type>LineBreak</Type>
+	</line5>
+	<Combo2>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<SubmitOfflineRq>
+					<Type>Button</Type>
+					<DisplayType>Submit</DisplayType>
+					<BtnValue>Search</BtnValue>
+					<Style>CancelButton</Style>
+				</SubmitOfflineRq>
+			</List>
+			<List>
+				<Space>
+					<Type>Space</Type>
+					<Value>
+						&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;
+					</Value>
+				</Space>
+			</List>
+			<List>
+				<CancelRq>
+					<Type>Button</Type>
+					<DisplayType>Submit</DisplayType>
+					<BtnValue>Back</BtnValue>
+					<Style>CancelButton</Style>
+					<ValidationEnabled>False</ValidationEnabled>
+				</CancelRq>
+
+			</List>
+		</ComboList>
+	</Combo2>
+</LoadRs>

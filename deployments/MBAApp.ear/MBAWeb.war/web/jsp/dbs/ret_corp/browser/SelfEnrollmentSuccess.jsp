@@ -1,0 +1,57 @@
+<%@ include file="CommonInclude.jsp" %>
+<SelfEnrollmentSuccess>
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>User Registration</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+
+			<mba:Help/>
+		</ComboList>
+	</Combo1>
+
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+
+	<SuccessMessage>
+		<Type>Display</Type>
+		<Content>Registration is Completed. Your user id is <mba:out name="USER_ID" object="cache"/></Content>
+		<Style>Bodytext</Style>
+	</SuccessMessage>
+
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+
+	<CancelRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<Value>Go to Login page</Value>
+		<Style>selectButton</Style>
+	</CancelRq>
+
+	<CancelPage>
+		<Type>HiddenDisplay</Type>
+		<Content>HomePage.xml</Content>		
+	</CancelPage>
+	
+	<helpPage>
+		<Type>HiddenDisplay</Type>
+		<Content>SelfEnrollmentSuccess</Content>
+	</helpPage>
+	
+	<SessKey><mba:out name="SESSION_KEY" object="cache" /></SessKey>
+	<mba:mbparam/>
+
+</SelfEnrollmentSuccess>

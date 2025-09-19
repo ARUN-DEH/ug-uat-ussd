@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>AndroidTab_ServiceDemandDraftContinuePage</pageName>
+        <Header>AndroidTab_ServiceDemandDraftContinue</Header>
+	<Record>	
+		<Question>What is AndroidTab_ServiceDemandDraftContinue</Question>
+		<Answer>AndroidTab_ServiceDemandDraftContinue</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

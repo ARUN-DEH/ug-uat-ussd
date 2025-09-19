@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_AdhocPayments_ListBillersPage</pageName>
+        <Header>Panel_AdhocPayments_ListBillers</Header>
+	<Record>	
+		<Question>What is Panel_AdhocPayments_ListBillers</Question>
+		<Answer>Panel_AdhocPayments_ListBillers</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

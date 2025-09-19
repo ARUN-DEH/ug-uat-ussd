@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>AndroidTab_ServiceStatementRequestDetailPage</pageName>
+        <Header>AndroidTab_ServiceStatementRequestDetail</Header>
+	<Record>	
+		<Question>What is AndroidTab_ServiceStatementRequestDetail</Question>
+		<Answer>AndroidTab_ServiceStatementRequestDetail</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

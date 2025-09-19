@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_PreviewEditBeneficiaryPage</pageName>
+        <Header>Panel_PreviewEditBeneficiary</Header>
+	<Record>	
+		<Question>What is Panel_PreviewEditBeneficiary</Question>
+		<Answer>Panel_PreviewEditBeneficiary</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

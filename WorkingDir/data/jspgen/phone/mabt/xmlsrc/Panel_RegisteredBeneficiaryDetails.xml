@@ -1,0 +1,82 @@
+
+
+<Viewcontainer id="Panel_RegisteredBeneficiaryDetails" pagetype="New" styleclass="clsFMBViewcontainer" bgcolor="#FFFFFF" bordercolor="#000000" sepspacing="0">
+   <Panel id="masterPanel" styleclass="clsFMBmasterpanelstyle" layout="vertical" showscrollbar="both">
+     <Panel id="headerPanel" styleclass="clsFMBHeaderPanel" showscrollbar="both" sepspacing="0">
+      <IncludeJSP styleclass="sample" id="headerJSP"></IncludeJSP>
+      </Panel>
+     <Panel id="moduleHeader" styleclass="clsFMBModuleHeaderPanel" showscrollbar="both" sepspacing="0">
+       <Panel id="moduleLabelPanel" styleclass="clsFMBModulecontentpnl" showscrollbar="both" height="20%" width="50%">
+         <Label id="module_label" styleclass="clsFMBModuleLabel" textalignment="left" fontcolor="#000000">
+           Manage Beneficiary</Label>
+       </Panel>
+       <Panel id="favPanel" styleclass="clsFMBFavPanel" showscrollbar="both" height="20%" width="50%"><FAVORITE styleclass="clsFMBFavPanel" id="favorite"></FAVORITE></Panel>
+       <Panel id="helpPanel" showscrollbar="both" styleclass="clsFMBHelpPanel" height="20%" width="50%">
+       <HELP styleclass="clsFMBHelpPanel" id="help"></HELP>
+        </Panel>
+       
+     </Panel>
+     <Panel id="bodyPanel" styleclass="clsFMBBodyPanel" layout="vertical" showscrollbar="both" sepspacing="0">
+       <Panel id="benfNamePanel" styleclass="clsFMBRowStyle" layout="vertical" showscrollbar="both" sepspacing="0">
+         <Panel id="labelPanel1" styleclass="clsFMBElementStyle1" showscrollbar="both">
+           <Label id="benfNameLabel" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+             Beneficiary name</Label>
+         </Panel>
+         <Panel id="valuePanel1" styleclass="clsFMBElementStyle2" showscrollbar="both">
+           <Label id="benfNameValue" styleclass="clsFMBLabelMedium" left="3%" textalignment="left" fontcolor="#000000">
+             name</Label>
+         </Panel>
+       </Panel>
+       <Panel id="nickNamePanel" styleclass="clsFMBRowStyle" layout="vertical" showscrollbar="both" sepspacing="0">
+         <Panel id="labelPanel2" styleclass="clsFMBElementStyle1" showscrollbar="both">
+           <Label id="nickNameLabel" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+             Nick Name</Label>
+         </Panel>
+         <Panel id="valuePanel2" styleclass="clsFMBElementStyle2" showscrollbar="both">
+           <Label id="nickNameValue" styleclass="clsFMBLabelMedium" left="3%" textalignment="left" fontcolor="#000000">
+             nickname</Label>
+         </Panel>
+       </Panel>
+       <Panel id="bankNamePanel" styleclass="clsFMBRowStyle" layout="vertical" showscrollbar="both" sepspacing="0">
+         <Panel id="labelPanel3" styleclass="clsFMBElementStyle1" showscrollbar="both">
+           <Label id="bankNameLabel" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+             Bank Name</Label>
+         </Panel>
+         <Panel id="valuePanel3" styleclass="clsFMBElementStyle2" showscrollbar="both">
+           <Label id="bankNameValue" styleclass="clsFMBLabelMedium" left="3%" textalignment="left" fontcolor="#000000">
+             bank</Label>
+         </Panel>
+       </Panel>
+       <Panel id="RoutingNoPanel" styleclass="clsFMBRowStyle" layout="vertical" showscrollbar="both" sepspacing="0">
+         <Panel id="labelPanel4" styleclass="clsFMBElementStyle1" showscrollbar="both">
+           <Label id="routingNoLabel" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+             Routing No</Label>
+         </Panel>
+         <Panel id="valuePanel4" styleclass="clsFMBElementStyle2" showscrollbar="both">
+           <Label id="routingNoValue" styleclass="clsFMBLabelMedium" left="3%" textalignment="left" fontcolor="#000000">
+             123456789</Label>
+         </Panel>
+       </Panel>
+       <Panel id="accountNoPanel" styleclass="clsFMBRowStyle" showscrollbar="both" height="20%" width="50%">
+         <Panel id="labelPanel5" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+           <Label id="accNoLabel" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+             Account No</Label>
+         </Panel>
+         <Panel id="valuePanel5" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+           <Label id="accNoValue" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000">
+             Account Number</Label>
+         </Panel>
+       </Panel>
+       
+         <Label id="accessType" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+           Access Type</Label>
+      
+       <Panel id="buttonPanel" styleclass="clsFMBButtonPanel" layout="horizontal" showscrollbar="both" sepspacing="0">        
+           <Button id="EditBenfRq" styleclass="clsFMBContinueButton" type="submit" name="EditBenfRq" left="8" top="8">             
+            Modify</Button>        
+           <Button id="DelBenfRq" styleclass="clsFMBButtonCancel" halign="center" name="DelBenfRq" type="submit" left="2" top="11">             
+            Delete</Button>        
+       </Panel>
+     </Panel>
+   </Panel>
+ </Viewcontainer>

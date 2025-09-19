@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>AndroidTab_StopImmTf_SubmitPage</pageName>
+        <Header>AndroidTab_StopImmTf_Submit</Header>
+	<Record>	
+		<Question>What is AndroidTab_StopImmTf_Submit</Question>
+		<Answer>AndroidTab_StopImmTf_Submit</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

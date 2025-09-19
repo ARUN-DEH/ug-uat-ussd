@@ -1,0 +1,48 @@
+
+
+<Viewcontainer id="Panel_BranchViewDetails" styleclass="clsFMBViewcontainer" pagetype="New">
+  <Panel id="master_panel" styleclass="clsFMBmasterpanelstyle" showscrollbar="both" sepspacing="0">
+    <Panel id="header_panel" styleclass="clsFMBHeaderPanel" showscrollbar="both">
+     <IncludeJSP styleclass="sample" id="headerJSP"></IncludeJSP>
+     </Panel>
+    <Panel id="module_header_panel" styleclass="clsFMBModuleHeaderPanel" showscrollbar="both">
+    <Panel id="module_content_panel" styleclass="clsFMBModulecontentpnl" showscrollbar="both">
+       <Label id="module_label" styleclass="clsFMBModuleLabel" textalignment="left" fontcolor="#000000">
+         Location Search</Label>
+     </Panel>
+      <Panel id="search_panel" styleclass="clsFMBHelpPanel" showscrollbar="both">
+       <Button id="search" styleclass="clsFMBHelpbutton" type="button" anchor="PanelAdvancedSearchURL" name="search" bgimagesrc="ic_search.png" height="45" width="300"></Button>
+     </Panel>
+      <Panel id="help_panel" styleclass="clsFMBHelpPanel" showscrollbar="both">
+       <HELP styleclass="clsFMBHelpPanel" id="help"></HELP>
+       </Panel>
+    </Panel>
+    <Panel id="body_panel" styleclass="clsFMBBodyPanel" showscrollbar="both">
+      <Panel id="panel1" styleclass="clsFMBCurrLocPanel" showscrollbar="both">
+       <Label id="currLoc" styleclass="clsFMBLabelWideRightLoc" textalignment="left" fontcolor="#000000">
+         Current Location:</Label>
+     </Panel>
+     
+      
+      <Label id="detailsLabel" styleclass="clsFMBLabelWideRightLoc" textalignment="left" fontcolor="#000000">
+         Current Location:</Label>
+      
+      <Panel id="panel2" styleclass="clsFMBCurrLocPanel" showscrollbar="both">
+       <Label id="oprtime" styleclass="clsFMBLabelWideRightLoc" textalignment="left" fontcolor="#000000">
+     Current Location:</Label>
+       </Panel>
+ 
+      <Label id="timeLabel" styleclass="clsFMBLabelWideRightLoc" textalignment="left" fontcolor="#000000">
+         Current Location:</Label>
+      
+
+      <Panel id="panelviewmap" showscrollbar="both" styleclass="clsFMBCurrLocPanel">
+       <Label id="ViewBranchMap" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+         Label</Label>
+         <Events>
+			<Event type="click" action="anchor" pageid="PanelMapViewURL&amp;type=B&amp;position=${branch_map_position}"/>
+			</Events>
+     </Panel>
+    </Panel>
+  </Panel>
+</Viewcontainer>

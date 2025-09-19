@@ -1,0 +1,37 @@
+<Viewcontainer id="CptyApproval" styleclass="clsFMBViewcontainer" pagetype="New" bgcolor="#FFFFFF" bordercolor="#000000" sepspacing="0">
+   <Panel id="masterPanel" styleclass="clsFMBmasterpanelstyle" layout="vertical" showscrollbar="both" sepspacing="0">
+     <Panel id="headerPanel" styleclass="clsFMBHeaderPanel" showscrollbar="both" width="100%" height="15%" sepspacing="0">
+       <IncludeJSP styleclass="sample" id="customJSP"></IncludeJSP>
+       </Panel>
+     <Panel id="titlePanel" styleclass="clsFMBModuleHeaderPanel" showscrollbar="both" sepspacing="0">
+       <Panel id="moduleLabelPanel" styleclass="clsFMBModulecontentpnl" showscrollbar="both" height="20%" width="50%">
+         <Label id="module_label" styleclass="clsFMBModuleLabel" textalignment="left" fontcolor="#000000">
+           benf</Label>
+       </Panel>
+       <Panel id="helpPanel" styleclass="clsFMBHelpPanel" showscrollbar="both" height="20%" width="50%">
+         <Help styleclass="Sample" id="INC_HELP"></Help>
+         </Panel>
+       <Panel id="favPanel" styleclass="clsFMBFavPanel" showscrollbar="both" height="20%" width="50%"></Panel>
+       </Panel>
+     <Panel id="bodyPanel" styleclass="clsFMBBodyPanel" layout="vertical" showscrollbar="both" sepspacing="0" left="2" top="96">
+       <Panel id="benfListTable" styleclass="clsFMBoverallTablepanel" showscrollbar="both" height="20%" width="50%">
+         <Panel id="header" styleclass="clsFMBTable" showscrollbar="both" height="20%" width="50%">
+           <Panel id="benfidheader_panel" styleclass="clsFMBTableHeader33pc" showscrollbar="both" height="20%" width="50%">
+             <Label id="benfid_lbl" styleclass="clsFMBTableHeaderLabel" textalignment="left" fontcolor="#000000">
+               Beneficiary ID</Label>
+           </Panel>
+           <Panel id="benfnameheader_panel" styleclass="clsFMBTableHeader33pc" showscrollbar="both" height="20%" width="50%">
+             <Label id="benfname_lbl" styleclass="clsFMBTableHeaderLabel" textalignment="left" fontcolor="#000000">
+               Beneficiary Name</Label>
+           </Panel>
+           <Panel id="benfnicknameheader_panel" styleclass="clsFMBTableHeader33pc" showscrollbar="both" height="20%" width="50%">
+             <Label id="benfnicname_lbl" styleclass="clsFMBTableHeaderLabel" textalignment="left" fontcolor="#000000">
+               Beneficiary Nickname</Label>
+           </Panel>           
+         </Panel>
+         <Label id="benfdata_lbl_hook" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+           Label</Label>
+       </Panel>
+     </Panel>
+   </Panel>
+ </Viewcontainer>

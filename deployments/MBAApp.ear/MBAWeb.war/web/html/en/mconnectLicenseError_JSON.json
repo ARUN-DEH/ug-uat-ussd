@@ -1,0 +1,5 @@
+{ "Error":
+	{ "Message":"Your transaction is Failed due to error code IMC_G01_001_VALIDATE",
+	  "Response":"Failure"
+	}
+}

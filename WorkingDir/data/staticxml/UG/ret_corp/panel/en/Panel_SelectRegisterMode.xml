@@ -1,0 +1,10 @@
+<Help>
+    	<pageName>Panel_SelectRegisterMode</pageName>
+        <Header>Panel_SelectRegisterMode</Header>
+	<Record>	
+		<Question>What is Panel_SelectRegisterMode</Question>
+		<Answer>this is  Panel_SelectRegisterMode page. </Answer>		
+	</Record>
+        <Footer>this is help page Panel_SelectRegisterMode</Footer>
+</Help>
+

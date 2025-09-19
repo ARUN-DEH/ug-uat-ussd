@@ -1,0 +1,29 @@
+<XService>
+
+	<response>
+	<header>
+		<ERRORS>
+		<ERROR>
+			<ERROR_CODE>0000</ERROR_CODE>
+			<ERROR_DESC>SUCCESS</ERROR_DESC>
+			<ERROR_TYPE>SU</ERROR_TYPE>
+		</ERROR>
+		</ERRORS>
+		 <PAGINATION>
+			<CURRENT_PAGE_SIZE>2</CURRENT_PAGE_SIZE>
+			<NUM_REC_RETURNED>10</NUM_REC_RETURNED>
+			<HAS_MORE_RECORDS>false</HAS_MORE_RECORDS>
+		</PAGINATION>
+	</header>
+	
+  <body>
+  <BILLARRAY>
+ <BILLARRAY_REC>
+    <BillPresentmentListSFG.BNF_NICKNAME_ARRAY>12346</BillPresentmentListSFG.BNF_NICKNAME_ARRAY>
+    <BillPresentmentListSFG.PAYEELIST_ID_ARRAY>66773</BillPresentmentListSFG.PAYEELIST_ID_ARRAY>
+    <BillPresentmentListSFG.BILL_ID_ARRAY>21673</BillPresentmentListSFG.BILL_ID_ARRAY>
+    </BILLARRAY_REC>
+    </BILLARRAY>
+ </body>
+ </response>
+ </XService>

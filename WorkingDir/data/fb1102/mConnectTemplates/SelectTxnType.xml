@@ -1,0 +1,188 @@
+<SelectTxnType>
+<Header>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<WelcomeNote>
+					<Type>Display</Type>
+					<Content>%CURRENT_PROFILE_LABEL%</Content>
+					<Style>userNameStyle</Style>
+				</WelcomeNote>
+			</List>
+
+			<List>
+				<Space1>
+					<Type>Space</Type>
+					<Value>&amp;#32;</Value>
+				</Space1>
+			</List>
+
+			<List>
+				<CurrentProfileDisp>
+					%USER_ALIAS_NAME%
+				</CurrentProfileDisp>
+			</List>
+		</ComboList>
+	</Header>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<BackBtn>
+					<Type>Button</Type>
+					<Value>%BACK%</Value>
+					<BtnValue>%BACK%</BtnValue>
+					<Style>%btnBack%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ScaleFactor>.2</ScaleFactor>					
+					<ValidationEnabled>False</ValidationEnabled>
+				</BackBtn>
+			</List>
+
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>View Scheduled Txns</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<Value>%LOGOUT%</Value>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnLogOut%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</LogOut>
+			</List>
+<List>
+				
+			   <Help>
+      <Type>Button</Type>
+      <Value>%HELP%</Value>
+      <BtnValue>%HELP%</BtnValue>
+      <Style>%btnhelp%</Style>
+      <ScaleFactor>.2</ScaleFactor>
+      <ValidationEnabled>False</ValidationEnabled>
+      <DisplayType>Submit</DisplayType>
+    </Help>
+</List>
+			<List>
+				<__HOME__>
+					<Type>Button</Type>
+					<BtnValue>%HOME%</BtnValue>
+					<Value>%HOME%</Value>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnHome%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__HOME__>
+			</List>
+			%FAVORITES%
+		</ComboList>
+	</Combo1>
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<!-- recon : 1024SUP ; Ticket 685998 : Styling Issue Fixes -->
+	<CHANNEL_G>
+		<TXN_TYPE_DISPLAY>
+			<Style>Bodytext</Style>
+			<Type>Display</Type>
+			<Content>Txn. Type</Content>
+		</TXN_TYPE_DISPLAY>
+		<TXN_TYPE_VAL>
+			<Type>RadioButton</Type>
+			<Options>
+				<Option>
+					<Content>Self Transfer</Content>
+					<Value>SFT</Value>
+					<Checked>1</Checked>
+				</Option>
+				<Option>
+					<Content>Beneficiary Transfer</Content>
+					<Value>TPT</Value>
+				</Option>
+				<Option>
+					<Content>Bill Payment</Content>
+					<Value>BPMT</Value>
+				</Option>
+				<Option>
+					<Content>Credit Card Transfer</Content>
+					<Value>CCFT</Value>
+				</Option>
+			</Options>
+			<DisplayStyle>C</DisplayStyle>
+		</TXN_TYPE_VAL>
+	</CHANNEL_G>
+
+	<FREQ_DATA_TABLE border="0">
+		<Type>Table</Type>
+		<FREQ_DATA>
+			<Column1>
+				<FREQ_TYPE_DISPLAY>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+					<Type>Display</Type>
+					<Content>Txn. Type</Content>
+				</FREQ_TYPE_DISPLAY>
+			</Column1>
+			<Column2 colspan="2">
+				<TXN_TYPE_VAL>
+					<Type>RadioButton</Type>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+					<Options>
+						<Option>
+							<Content>Self Transfer</Content>
+							<Value>SFT</Value>
+							<Checked>1</Checked>
+						</Option>
+						<Option>
+							<Content>Beneficiary Transfer</Content>
+							<Value>TPT</Value>
+						</Option>
+						<Option>
+							<Content>Bill Payment</Content>
+							<Value>BPMT</Value>
+						</Option>
+						<Option>
+							<Content>Credit Card Transfer</Content>
+							<Value>CCFT</Value>
+						</Option>
+					</Options>
+					<DisplayStyle>OBO</DisplayStyle>
+				</TXN_TYPE_VAL>
+			</Column2>
+		</FREQ_DATA>
+	</FREQ_DATA_TABLE>
+	<l5>
+		<Type>LineBreak</Type>
+	</l5>
+
+	<ContinueRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<Value>Ok</Value>
+		<Style>selectButton</Style>
+	</ContinueRq>
+
+	<Line20>
+		<Type>LineBreak</Type>
+	</Line20>
+<helpPage>
+      <Type>HiddenDisplay</Type>
+      <Content>SelectTxnType</Content>
+     </helpPage>
+
+	<SessKey>%SESSKEY%</SessKey>
+
+</SelectTxnType>

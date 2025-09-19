@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>PreviewEditSingleCCTransferPage</pageName>
+        <Header>PreviewEditSingleCCTransfer</Header>
+	<Record>	
+		<Question>What is PreviewEditSingleCCTransfer</Question>
+		<Answer>PreviewEditSingleCCTransfer</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

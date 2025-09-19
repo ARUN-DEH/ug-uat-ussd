@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_IMPSIFSCFTResultPage</pageName>
+        <Header>Panel_IMPSIFSCFTResult</Header>
+	<Record>	
+		<Question>What is Panel_IMPSIFSCFTResult</Question>
+		<Answer>Panel_IMPSIFSCFTResult</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

@@ -1,0 +1,561 @@
+<PANEL_INITIATESELFFUNDSTRANSFER>
+<PROPFILERECORD>
+	<KEY>SELECT|#document.Panel_InitiateSelfFundsTransfer.pnl_master.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.pnl_currency.pnl_seg1currency.TXN_CRN</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>ValueObject2$#code$#description</VALUE>
+	<TYPE>Select</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+	<EDIT_VAL>defaultValue$#true</EDIT_VAL>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INPUT|#document.Panel_InitiateSelfFundsTransfer.pnl_master.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.pnl_CORP_TXN_TYPE1.CORP_TXN_TYPE1</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>SCHSLF</VALUE>
+	<TYPE>Input</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_InitiateSelfFundsTransfer.pnl_master.body_panel.PivotId.Seg2.Seg2_Details.Seg2_Panel.pnl_Amount1.pnllbl_amt1.lbl_amount1</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Payment.BillPayment.AmountLabel</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_InitiateSelfFundsTransfer.pnl_master.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.pnl_To.pnllbl_to.lbl_To</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Payment.BillPayment.ToLabel</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INPUT|#document.Panel_InitiateSelfFundsTransfer.pnl_master.body_panel.PivotId.Seg2.Seg2_Details.Seg2_Panel.pnl_holidays.pnl_lblholidaysvalue.HOL_CRIT|RADIOLIST</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Input</TYPE>
+	<LIST>radiolist</LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE>ValueObject3|code</ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INPUT|#document.Panel_InitiateSelfFundsTransfer.pnl_master.body_panel.PivotId.Seg2.Seg2_Details.Seg2_Panel.pnl_Amount1.pnl_seg2Amount.ENTRY_AMT1</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Input</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>HELP|#document.Panel_InitiateSelfFundsTransfer.pnl_master.module_header.pnl_help.help</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>HELP</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>BUTTON|#document.Panel_InitiateSelfFundsTransfer.pnl_master.body_panel.PivotId.Seg2.Seg2_Details.Seg2_Panel.pnl_buttons1.RecTransferRq</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Payment.BillPayment.ContinueButton</VALUE>
+	<TYPE>Button</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INPUT|#document.Panel_InitiateSelfFundsTransfer.pnl_master.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.pnl_Amount.pnl_seg1amt.ENTRY_AMT</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Input</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>BUTTON|#document.Panel_InitiateSelfFundsTransfer.pnl_master.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.pnl_buttons.ButtonConfirm</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Payment.BillPayment.CancelButton</VALUE>
+	<TYPE>Button</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_InitiateSelfFundsTransfer.pnl_master.body_panel.PivotId.Seg2.Seg2_Details.Seg2_Panel.pnl_Date1.pnllbl_date1.lbl_date1</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Payment.BillPayment.DateLabel</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_InitiateSelfFundsTransfer.pnl_master.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.pnl_Date.pnllbl_date.lbl_date</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Payment.BillPayment.DateLabel</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_InitiateSelfFundsTransfer.pnl_master.body_panel.PivotId.Seg2.Seg2_Details.Seg2_Panel.pbl_FromDetails1.pnllbnl_from1.lbl_from1</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Payment.BillPayment.FromLabel</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_InitiateSelfFundsTransfer.pnl_master.body_panel.PivotId.Seg2.Seg2_Details.Seg2_Panel.pnl_To1.pnllbl_to1.lbl_To1</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Payment.BillPayment.ToLabel</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INPUT|#document.Panel_InitiateSelfFundsTransfer.pnl_master.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.pnl_Remarks.pnl_seg1remarks.REMARKS</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Input</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_InitiateSelfFundsTransfer.pnl_master.body_panel.PivotId.Seg2.Seg2_Details.Seg2_Panel.pnl_holidays.lbl_Holiday</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Payment.BillPayment.HolidayLabel</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>FAVORITE|#document.Panel_InitiateSelfFundsTransfer.pnl_master.module_header.module_fav_panel.favorite</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>FAVORITE</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INCLUDEJSP|#document.Panel_InitiateSelfFundsTransfer.pnl_master.header_panel.INC_HEADER</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Panel_Header.jsp</VALUE>
+	<TYPE>IncludeJSP</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>SELECT|#document.Panel_InitiateSelfFundsTransfer.pnl_master.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.pbl_FromDetails.pnl_seg1from.DEBIT_ACCOUNT</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>ValueObject1$#index$#accountNumber@MASK|accountBalance</VALUE>
+	<TYPE>Select</TYPE>
+	<LIST></LIST>
+	<MASK>ACCOUNTID</MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+	<EDIT_VAL>accountNumber$#PRIMARY_ACCOUNTID</EDIT_VAL>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_InitiateSelfFundsTransfer.pnl_master.body_panel.PivotId.Seg1.SummaryId1.Seg1</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Transfer.SingleTransferLabel</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK>ACCOUNTID</MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>SELECT|#document.Panel_InitiateSelfFundsTransfer.pnl_master.body_panel.PivotId.Seg2.Seg2_Details.Seg2_Panel.pnl_To1.pnl_seg2To.CREDIT_ACCOUNT1</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>ValueObject1$#index$#accountNumber</VALUE>
+	<TYPE>Select</TYPE>
+	<LIST></LIST>
+	<MASK>ACCOUNTID</MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+	<EDIT_VAL></EDIT_VAL>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>SELECT|#document.Panel_InitiateSelfFundsTransfer.pnl_master.body_panel.PivotId.Seg2.Seg2_Details.Seg2_Panel.pnl_Frequency.pnl_seg2freq.REC_FREQ</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>ValueObject4$#code$#description</VALUE>
+	<TYPE>Select</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+	<EDIT_VAL></EDIT_VAL>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_InitiateSelfFundsTransfer.pnl_master.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.pnl_currency.pnllbl_currency.lbl_currency</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Payment.BillPayment.CurrencyLabel</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INPUT|#document.Panel_InitiateSelfFundsTransfer.pnl_master.body_panel.PivotId.Seg2.Seg2_Details.Seg2_Panel.pnl_installments.pnl_seg2installments.REC_INSTLMNT</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Input</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_InitiateSelfFundsTransfer.pnl_master.body_panel.PivotId.Seg2.Seg2_Details.Seg2_Panel.pnl_currency1.pnllbl_currency1.lbl_currency1</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Payment.BillPayment.CurrencyLabel</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>DATE|#document.Panel_InitiateSelfFundsTransfer.pnl_master.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.pnl_Date.pnl_seg1date.TXN_DATE</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>${fn:parseCurrentDateWithFormat(cm, MBPanel_DateFormat)}</VALUE>
+	<TYPE>Date</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>SELECT|#document.Panel_InitiateSelfFundsTransfer.pnl_master.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.pnl_To.pnl_seg1To.CREDIT_ACCOUNT</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>ValueObject1$#index$#accountNumber</VALUE>
+	<TYPE>Select</TYPE>
+	<LIST></LIST>
+	<MASK>ACCOUNTID</MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+	<EDIT_VAL></EDIT_VAL>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_InitiateSelfFundsTransfer.pnl_master.module_header.pnl_modulelabel.module_label</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Transfer.AccountTransferLabel</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INPUT|#document.Panel_InitiateSelfFundsTransfer.pnl_master.body_panel.PivotId.Seg2.Seg2_Details.Seg2_Panel.pnl_Remarks1.pnl_seg2remarks.REMARKS1</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Input</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>SELECT|#document.Panel_InitiateSelfFundsTransfer.pnl_master.body_panel.PivotId.Seg2.Seg2_Details.Seg2_Panel.pnl_currency1.pnl_seg2Currency.TXN_CRN1</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>ValueObject2$#code$#description</VALUE>
+	<TYPE>Select</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+	<EDIT_VAL>defaultValue$#true</EDIT_VAL>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INPUT|#document.Panel_InitiateSelfFundsTransfer.pnl_master.body_panel.PivotId.Seg2.Seg2_Details.Seg2_Panel.pnl_days.pnl_seg2Days.REC_NDAYS</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Input</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_InitiateSelfFundsTransfer.pnl_master.body_panel.PivotId.Seg2.Seg2_Details.Seg2_Panel.pnl_holidays.pnl_lblholidaysvalue.lbl_holiday1|RADIOLIST</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>ValueObject3|description</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST>radiolist</LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>SELECT|#document.Panel_InitiateSelfFundsTransfer.pnl_master.body_panel.PivotId.Seg2.Seg2_Details.Seg2_Panel.pbl_FromDetails1.pnl_seg2from.DEBIT_ACCOUNT1</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>ValueObject1$#index$#accountNumber@MASK|accountBalance</VALUE>
+	<TYPE>Select</TYPE>
+	<LIST></LIST>
+	<MASK>ACCOUNTID</MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+	<EDIT_VAL>accountNumber$#PRIMARY_ACCOUNTID</EDIT_VAL>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_InitiateSelfFundsTransfer.pnl_master.body_panel.PivotId.Seg2.Seg2_Details.Seg2_Panel.pnl_Frequency.pnllbl_freq.lbl_frequency</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Payment.FrequencyLabel</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_InitiateSelfFundsTransfer.pnl_master.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.pnl_Remarks.pnllbl_remarks.lbl_remarks</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Payment.BillPayment.RemarkLabel</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INPUT|#document.Panel_InitiateSelfFundsTransfer.pnl_master.body_panel.PivotId.Seg2.Seg2_Details.Seg2_Panel.pnl_txntype.CORP_TXN_TYPE</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>SCHRSLF</VALUE>
+	<TYPE>Input</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>BUTTON|#document.Panel_InitiateSelfFundsTransfer.pnl_master.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.pnl_buttons.TransferRq</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Payment.BillPayment.ContinueButton</VALUE>
+	<TYPE>Button</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_InitiateSelfFundsTransfer.pnl_master.body_panel.PivotId.Seg2.SummaryId2.Seg2</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Transfer.RecurringTransferLabel</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_InitiateSelfFundsTransfer.pnl_master.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.pbl_FromDetails.pnllbl_from.lbl_from</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Payment.BillPayment.FromLabel</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>BUTTON|#document.Panel_InitiateSelfFundsTransfer.pnl_master.body_panel.PivotId.Seg2.Seg2_Details.Seg2_Panel.pnl_buttons1.ButtonConfirm1</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Payment.BillPayment.CancelButton</VALUE>
+	<TYPE>Button</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_InitiateSelfFundsTransfer.pnl_master.body_panel.PivotId.Seg2.Seg2_Details.Seg2_Panel.pnl_days.pnllbl_days.lbl_days</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Payment.NoofDaysLabel</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INPUT|#document.Panel_InitiateSelfFundsTransfer.pnl_master.pnl_usertype.UserType</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>1</VALUE>
+	<TYPE>Input</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_InitiateSelfFundsTransfer.pnl_master.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.pnl_Amount.pnllbl_amt.lbl_amount</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Payment.BillPayment.AmountLabel</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>DATE|#document.Panel_InitiateSelfFundsTransfer.pnl_master.body_panel.PivotId.Seg2.Seg2_Details.Seg2_Panel.pnl_Date1.pnl_seg2Date.TXN_DATE1</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>${fn:parseCurrentDateWithFormat(cm, MBPanel_DateFormat)}</VALUE>
+	<TYPE>Date</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_InitiateSelfFundsTransfer.pnl_master.body_panel.PivotId.Seg2.Seg2_Details.Seg2_Panel.pnl_Remarks1.pnllbl_remarks1.lbl_remarks1</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Payment.BillPayment.RemarkLabel</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_InitiateSelfFundsTransfer.pnl_master.body_panel.PivotId.Seg2.Seg2_Details.Seg2_Panel.pnl_installments.pnllbl_installments.lbl_Installments</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Payment.InstallmentLabel</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+</PANEL_INITIATESELFFUNDSTRANSFER>

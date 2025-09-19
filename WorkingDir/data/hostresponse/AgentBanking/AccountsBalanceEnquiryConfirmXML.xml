@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Response>
+<text>Balance Enquiry</text>
+<errCode />
+<scenarioCode>01</scenarioCode>
+<sessionDestroyFlag>True</sessionDestroyFlag>
+<serviceResponse>
+	<BALENQ>
+		<currencyCode>ZAR</currencyCode>
+		<date>12/10/2012</date>
+		<availableBalance>1000</availableBalance>
+		<ledgerBalance>1500</ledgerBalance>
+	</BALENQ>
+</serviceResponse>
+</Response>

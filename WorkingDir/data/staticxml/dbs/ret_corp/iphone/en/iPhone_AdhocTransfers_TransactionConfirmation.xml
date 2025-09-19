@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>DashboardPagea</pageName>
+        <Header>Adhoc Transfer</Header>
+	<Record>	
+		<Question>What is Adhoc Transfer</Question>
+		<Answer>Adhoc Transfer</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

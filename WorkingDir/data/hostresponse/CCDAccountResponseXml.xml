@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XService xmlns="http://www.infosys.org/xservice" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.infosys.org/xservice ACCTSResponse.xsd">
+    <response>
+        <header>
+            <ERRORS>
+                <ERROR>
+                    <ERROR_CODE>0000</ERROR_CODE>
+                    <ERROR_DESC>SUCCESS</ERROR_DESC>
+                    <ERROR_TYPE>SU</ERROR_TYPE>
+                </ERROR>
+            </ERRORS>
+            <SESSION>
+                <SESSION_ID>0000jJJ2twmyEKQYzBUBMg7Kzic:-1</SESSION_ID>
+                <FORM_ID>2</FORM_ID>
+            </SESSION>
+            <PAGINATION>
+                <CURRENT_PAGE_SIZE>1</CURRENT_PAGE_SIZE>
+                <NUM_REC_RETURNED>10</NUM_REC_RETURNED>
+                <HAS_MORE_RECORDS>true</HAS_MORE_RECORDS>
+            </PAGINATION>
+        </header>
+        <body>
+            <ACCTS>
+                <ACCTS_REC>
+                    <AccountSummarySFG.ACCOUNT_INDICATOR_ARRAY>INT</AccountSummarySFG.ACCOUNT_INDICATOR_ARRAY>
+                    <AccountSummarySFG.CUSTOMER_ID_ARRAY>CIF1</AccountSummarySFG.CUSTOMER_ID_ARRAY>
+                    <AccountSummarySFG.ACCOUNT_NICKNAME_ARRAY>CIF1</AccountSummarySFG.ACCOUNT_NICKNAME_ARRAY>
+                    <AccountSummarySFG.ACCOUNT_TYPE_ARRAY>SBA</AccountSummarySFG.ACCOUNT_TYPE_ARRAY>
+                    <AccountSummarySFG.ACCOUNT_NUMBER_ARRAY>SB3SBVA0073USD</AccountSummarySFG.ACCOUNT_NUMBER_ARRAY>
+                    <AccountSummarySFG.CURRENCY_ARRAY>USD</AccountSummarySFG.CURRENCY_ARRAY>
+                    <AccountSummarySFG.BALANCE_ARRAY>USD|990.0</AccountSummarySFG.BALANCE_ARRAY>
+                    <AccountSummarySFG.AS_OF_DATE_ARRAY>14-02-2011 14:36:50</AccountSummarySFG.AS_OF_DATE_ARRAY>
+                    <AccountSummarySFG.FUND_ACCESS_INDICATOR_ARRAY>N</AccountSummarySFG.FUND_ACCESS_INDICATOR_ARRAY>
+                    <AccountSummarySFG.MAIN_ACCOUNT_TYPE_ARRAY>OPR</AccountSummarySFG.MAIN_ACCOUNT_TYPE_ARRAY>
+                </ACCTS_REC>
+                <ACCTS_REC>
+                    <AccountSummarySFG.ACCOUNT_INDICATOR_ARRAY>INT</AccountSummarySFG.ACCOUNT_INDICATOR_ARRAY>
+                    <AccountSummarySFG.CUSTOMER_ID_ARRAY>CIF1</AccountSummarySFG.CUSTOMER_ID_ARRAY>
+                    <AccountSummarySFG.ACCOUNT_NICKNAME_ARRAY>CIF1</AccountSummarySFG.ACCOUNT_NICKNAME_ARRAY>
+                    <AccountSummarySFG.ACCOUNT_TYPE_ARRAY>CAA</AccountSummarySFG.ACCOUNT_TYPE_ARRAY>
+                    <AccountSummarySFG.ACCOUNT_NUMBER_ARRAY>CALM5</AccountSummarySFG.ACCOUNT_NUMBER_ARRAY>
+                    <AccountSummarySFG.CURRENCY_ARRAY>USD</AccountSummarySFG.CURRENCY_ARRAY>
+                    <AccountSummarySFG.BALANCE_ARRAY>USD|60000.0</AccountSummarySFG.BALANCE_ARRAY>
+                    <AccountSummarySFG.AS_OF_DATE_ARRAY>14-02-2011 14:36:50</AccountSummarySFG.AS_OF_DATE_ARRAY>
+                    <AccountSummarySFG.FUND_ACCESS_INDICATOR_ARRAY>N</AccountSummarySFG.FUND_ACCESS_INDICATOR_ARRAY>
+                    <AccountSummarySFG.MAIN_ACCOUNT_TYPE_ARRAY>OPR</AccountSummarySFG.MAIN_ACCOUNT_TYPE_ARRAY>
+                </ACCTS_REC>
+                <ACCTS_REC>
+                    <AccountSummarySFG.ACCOUNT_INDICATOR_ARRAY>INT</AccountSummarySFG.ACCOUNT_INDICATOR_ARRAY>
+                    <AccountSummarySFG.CUSTOMER_ID_ARRAY>CIF1</AccountSummarySFG.CUSTOMER_ID_ARRAY>
+                    <AccountSummarySFG.ACCOUNT_NICKNAME_ARRAY>SB NS 13</AccountSummarySFG.ACCOUNT_NICKNAME_ARRAY>
+                    <AccountSummarySFG.ACCOUNT_TYPE_ARRAY>SBA</AccountSummarySFG.ACCOUNT_TYPE_ARRAY>
+                    <AccountSummarySFG.ACCOUNT_NUMBER_ARRAY>SBNS1-13</AccountSummarySFG.ACCOUNT_NUMBER_ARRAY>
+                    <AccountSummarySFG.CURRENCY_ARRAY>USD</AccountSummarySFG.CURRENCY_ARRAY>
+                    <AccountSummarySFG.BALANCE_ARRAY>USD|-120.0</AccountSummarySFG.BALANCE_ARRAY>
+                    <AccountSummarySFG.AS_OF_DATE_ARRAY>14-02-2011 14:36:50</AccountSummarySFG.AS_OF_DATE_ARRAY>
+                    <AccountSummarySFG.FUND_ACCESS_INDICATOR_ARRAY>N</AccountSummarySFG.FUND_ACCESS_INDICATOR_ARRAY>
+                    <AccountSummarySFG.MAIN_ACCOUNT_TYPE_ARRAY>OPR</AccountSummarySFG.MAIN_ACCOUNT_TYPE_ARRAY>
+                </ACCTS_REC>
+                <ACCTS_REC>
+                    <AccountSummarySFG.ACCOUNT_INDICATOR_ARRAY>INT</AccountSummarySFG.ACCOUNT_INDICATOR_ARRAY>
+                    <AccountSummarySFG.CUSTOMER_ID_ARRAY>CIF1</AccountSummarySFG.CUSTOMER_ID_ARRAY>
+                    <AccountSummarySFG.ACCOUNT_NICKNAME_ARRAY>CIF1</AccountSummarySFG.ACCOUNT_NICKNAME_ARRAY>
+                    <AccountSummarySFG.ACCOUNT_TYPE_ARRAY>SBA</AccountSummarySFG.ACCOUNT_TYPE_ARRAY>
+                    <AccountSummarySFG.ACCOUNT_NUMBER_ARRAY>SBGE3_2</AccountSummarySFG.ACCOUNT_NUMBER_ARRAY>
+                    <AccountSummarySFG.CURRENCY_ARRAY>USD</AccountSummarySFG.CURRENCY_ARRAY>
+                    <AccountSummarySFG.BALANCE_ARRAY>USD|249978.0</AccountSummarySFG.BALANCE_ARRAY>
+                    <AccountSummarySFG.AS_OF_DATE_ARRAY>14-02-2011 14:36:51</AccountSummarySFG.AS_OF_DATE_ARRAY>
+                    <AccountSummarySFG.FUND_ACCESS_INDICATOR_ARRAY>N</AccountSummarySFG.FUND_ACCESS_INDICATOR_ARRAY>
+                    <AccountSummarySFG.MAIN_ACCOUNT_TYPE_ARRAY>OPR</AccountSummarySFG.MAIN_ACCOUNT_TYPE_ARRAY>
+                </ACCTS_REC>             
+            </ACCTS>
+        </body>
+        <footer>
+            <CODEDESCRIPTION/>
+        </footer>
+    </response>
+</XService>

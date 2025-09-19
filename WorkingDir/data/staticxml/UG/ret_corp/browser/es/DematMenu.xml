@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>DEMAT</pageName>
+        <Header>DEMAT</Header>
+	<Record>	
+		<Question>What is DEMAT_es</Question>
+		<Answer>DEMAT_es</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

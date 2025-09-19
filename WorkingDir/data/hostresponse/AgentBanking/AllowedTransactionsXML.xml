@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Response>
+<text>OPERATIONDETAILS</text>
+<errCode/>
+<scenarioCode>01</scenarioCode>
+<sessionDestroyFlag>True</sessionDestroyFlag>
+<serviceResponse>
+<OPERATIONDETAILS>
+<menuOption>
+<optionId>CW</optionId>
+<description>Cash Withdrawal</description>
+</menuOption>
+<menuOption>
+<optionId>UM-VH</optionId>
+<description>View Hierarchy</description>
+</menuOption>
+<menuOption>
+<optionId>FT-BPA</optionId>
+<description>Bill Payment-Account</description>
+</menuOption>
+<menuOption>
+<optionId>MINIST</optionId>
+<description>Mini Statement</description>
+</menuOption>
+<menuOption>
+<optionId>UM-View</optionId>
+<description>View User</description>
+</menuOption>
+<menuOption>
+<optionId>R-LOAN</optionId>
+<description>Initiate Lead</description>
+</menuOption>
+<menuOption>
+<optionId>CUSTREG</optionId>
+<description>Customer Registration</description>
+</menuOption>
+<menuOption>
+<optionId>FT-IA</optionId>
+<description>Inter Bank Transfer</description>
+</menuOption>
+<menuOption>
+<optionId>CD</optionId>
+<description>Cash Deposit</description>
+</menuOption>
+<menuOption>
+<optionId>VI-A3</optionId>
+<description>Account to BCV</description>
+</menuOption>
+<menuOption>
+<optionId>VR-VA</optionId>
+<description>BCV to Account</description>
+</menuOption>
+<menuOption>
+<optionId>VR-VC</optionId>
+<description>BCV to Cash</description>
+</menuOption>
+<menuOption>
+<optionId>PA-AMOB</optionId>
+<description>Mobile Top Up-Account</description>
+</menuOption>
+<menuOption>
+<optionId>FT-BPC</optionId>
+<description>Bill Payment-Cash</description>
+</menuOption>
+<menuOption>
+<optionId>FT-IB</optionId>
+<description>Intra Bank Transfer</description>
+</menuOption>
+<menuOption>
+<optionId>30DAYST</optionId>
+<description>30 Days Statement</description>
+</menuOption>
+<menuOption>
+<optionId>PA-CMOB</optionId>
+<description>Mobile Top Up-Cash</description>
+</menuOption>
+<menuOption>
+<optionId>BALINQ</optionId>
+<description>Balance Enquiry</description>
+</menuOption>
+<menuOption>
+<optionId>VI-C3</optionId>
+<description>Cash to BCV</description>
+</menuOption>
+<menuOption>
+<optionId>FT-S</optionId>
+<description>Self Fund Transfer</description>
+</menuOption>
+</OPERATIONDETAILS>
+</serviceResponse>
+</Response>

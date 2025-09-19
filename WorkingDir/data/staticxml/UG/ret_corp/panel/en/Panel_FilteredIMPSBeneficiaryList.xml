@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_FilteredIMPSBeneficiaryListPage</pageName>
+        <Header>Panel_FilteredIMPSBeneficiaryList</Header>
+	<Record>	
+		<Question>What is Panel_FilteredIMPSBeneficiaryList</Question>
+		<Answer>Panel_FilteredIMPSBeneficiaryList</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

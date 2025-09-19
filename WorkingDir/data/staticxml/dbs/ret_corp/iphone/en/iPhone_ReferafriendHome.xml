@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>DashboardPagea</pageName>
+        <Header>Refer A friend</Header>
+	<Record>	
+		<Question>What is IPhone_ReferafriendHome</Question>
+		<Answer>IPhone_ReferafriendHome</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

@@ -1,0 +1,328 @@
+<IMPSMMIDFundsTransfer>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<BtnValue>%BACK%</BtnValue>
+					<Value>%BACK%</Value>
+					<Style>%btnBack%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<ValidationEnabled>False</ValidationEnabled>
+					<DisplayType>Submit</DisplayType>
+				</__BACK__>
+			</List>
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Funds Transfer using MMID</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<Value>%LOGOUT%</Value>
+					<Style>%btnLogOut%</Style>
+					<ScaleFactor>.2</ScaleFactor>					
+					<ValidationEnabled>False</ValidationEnabled>
+					<DisplayType>Submit</DisplayType>
+				</LogOut>
+			</List>
+				<List>%FAVORITES%</List>
+
+			<List>
+
+				
+			   <Help>
+      <Type>Button</Type>
+      <Value>%HELP%</Value>
+      <BtnValue>%HELP%</BtnValue>
+      <Style>%btnhelp%</Style>
+      <ScaleFactor>.2</ScaleFactor>
+      <ValidationEnabled>False</ValidationEnabled>
+      <DisplayType>Submit</DisplayType>
+    </Help>
+</List>
+
+			<List>
+				<DashBoard>
+					<Type>Button</Type>
+					<Value>%DASHBOARD%</Value>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnDashboard%</Style>
+					<ValidationEnabled>False</ValidationEnabled>
+					<DisplayType>Submit</DisplayType>
+				</DashBoard>
+				<__HOME__>
+					<Type>Button</Type>
+					<Value>%HOME%</Value>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnHome%</Style>
+					<ValidationEnabled>False</ValidationEnabled>
+					<DisplayType>Submit</DisplayType>
+				</__HOME__>
+			</List>
+		</ComboList>
+	</Combo1>
+
+	<line7>
+		<Type>LineBreak</Type>
+	</line7>
+
+	<DR_ACC>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+				<Text>
+					<Type>Display</Type>
+					<Content>Select A/c No. :</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+				</Text>
+			</List>
+			<List>
+				<account>
+					<Type>Options</Type>
+					<Rqd>True</Rqd>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+					<InputFieldStyle>dropdown_large</InputFieldStyle>
+					<Options>
+						<Option>
+							<Content>Select</Content>
+							<Value>-1</Value>
+						</Option>
+						%accountList%
+					</Options>
+				</account>
+			</List>
+		</ComboList>
+	</DR_ACC>
+
+	<DR_ACC_DISP>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+				<Text>
+					<Type>Display</Type>
+					<Content>Register IMPS for the A/c No :</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+				</Text>
+			</List>
+			<List>
+				<Text>
+					<Type>Display</Type>
+					<Content>%maskFromAccount%</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+				</Text>
+			</List>
+		</ComboList>
+	</DR_ACC_DISP>
+
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+
+	<!--added  for ticket 685998-->
+	<Combo4>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+				<Text>
+					<Type>Display</Type>
+					<Content>Amount</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+				</Text>
+			</List>
+			<List>
+				<ENTRY_AMT>
+					<Type>Number</Type>
+					<Value></Value>
+					<Size>16</Size>
+					<Rqd>True</Rqd>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+					<InputFieldStyle>txt_large</InputFieldStyle>
+				</ENTRY_AMT>
+			</List>
+		</ComboList>
+	</Combo4>
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+
+	<!--added  for ticket 685998-->
+	<Combo4>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+				<Text>
+					<Type>Display</Type>
+					<Content>Beneficiary MMID</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+
+				</Text>
+			</List>
+			<List>
+
+				<MMID>
+					<Type>Number</Type>
+					<Value></Value>
+					<Size>7</Size>
+					<Rqd>True</Rqd>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+					<InputFieldStyle>txt_large</InputFieldStyle>
+				</MMID>
+			</List>
+		</ComboList>
+	</Combo4>
+
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+
+	<!--added  for ticket 685998-->
+	<Combo4>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+				<Text>
+					<Type>Display</Type>
+					<Content>
+						Beneficiary Mobile Number(10 Digit)
+					</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+
+				</Text>
+			</List>
+			<List>
+
+				<MobileNumber>
+					<Type>Number</Type>
+					<Value></Value>
+					<Size>10</Size>
+					<Rqd>True</Rqd>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+					<InputFieldStyle>txt_large</InputFieldStyle>
+				</MobileNumber>
+			</List>
+		</ComboList>
+	</Combo4>
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+	<!-- <Authorization>
+		<Mode>
+		<Type>Password</Type>
+		<Title>%MODE%</Title>
+		<Value></Value>
+		<Size>21</Size>
+		<Rqd>True</Rqd>
+		<Style>BodyText</Style>
+		</Mode>
+		</Authorization> -->
+
+
+	<!--added  for ticket 685998-->
+	<Combo4>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+				<Text>
+					<Type>Display</Type>
+					<Content>Remarks</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+				</Text>
+			</List>
+			<List>
+				<Remarks>
+					<Type>Text</Type>
+					<Value></Value>
+					<Size>16</Size>
+					<Rqd>False</Rqd>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+					<InputFieldStyle>txt_large</InputFieldStyle>
+				</Remarks>
+			</List>
+		</ComboList>
+	</Combo4>
+	<ADD_IMPSBENEFICIARY>
+		<Type>CheckBox</Type>
+		<Options>
+			<Option>
+				<Content>Add to IMPS Beneficiary List</Content>
+				<Style>Bodytext</Style>
+				<Value>Y</Value>
+				<Checked>0</Checked>
+			</Option>
+		</Options>
+	</ADD_IMPSBENEFICIARY>
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<Combo5>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+				<Text>
+					<Type>Display</Type>
+					<Content>Nick Name</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+				</Text>
+			</List>
+			<List>
+
+				<NICK_NAME>
+					<Type>Text</Type>
+					<Size>25</Size>
+					<Rqd>False</Rqd>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+					<InputFieldStyle>txt_large</InputFieldStyle>
+				</NICK_NAME>
+			</List>
+		</ComboList>
+	</Combo5>
+
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<SubmitRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Submit</BtnValue>
+		<ValidationEnabled>True</ValidationEnabled>
+		<Value>Submit</Value>
+		<Style>selectButton</Style>
+	</SubmitRq>
+
+	<Update>
+		<Type>HiddenDisplay</Type>
+		<Content>%acct%</Content>
+	</Update>
+
+	<SessKey>%SESSKEY%</SessKey>
+
+	<helpPage>
+		<Type>HiddenDisplay</Type>
+		<Content>IMPSMMIDFundsTransfer</Content>
+	</helpPage>
+</IMPSMMIDFundsTransfer>

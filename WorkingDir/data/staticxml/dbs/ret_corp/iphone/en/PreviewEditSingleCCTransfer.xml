@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>PreviewEditSingleCCTransfer</pageName>
+        <Header>Confirmation page</Header>
+	<Record>	
+		<Question></Question>
+		<Answer></Answer>		
+	</Record>
+        <Footer>this is help page of confirmation</Footer>
+</Help>

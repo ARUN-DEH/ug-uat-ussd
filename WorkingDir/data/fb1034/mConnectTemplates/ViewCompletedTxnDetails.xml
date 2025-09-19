@@ -1,0 +1,211 @@
+<ViewCompTxnListDetails>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<BtnValue>%BACK%</BtnValue>
+					<Style>%btnBack%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__BACK__>
+			</List>
+
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>View Completed Txns</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnLogOut%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</LogOut>
+			</List>
+
+			<List>
+				<__HOME__>
+					<Type>Button</Type>
+					<BtnValue>%HOME%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnHome%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__HOME__>
+
+			</List>
+
+		</ComboList>
+	</Combo1>
+
+	<Line2>
+		<Type>LineBreak</Type>
+	</Line2>
+
+
+	<Combo1>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<dis1>
+					<Type>Display</Type>
+					<Content>Initiator's A/c. No. :</Content>
+					<Style>BodytextCol1</Style>
+				</dis1>
+			</List>
+			<List>
+				<dis2>
+					<Type>Display</Type>
+					<Content>%fromAcct%</Content>
+					<Style>BodytextCol2</Style>
+				</dis2>
+			</List>
+		</ComboList>
+	</Combo1>
+
+	<Combo2>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<dis3>
+					<Type>Display</Type>
+					<Content>To A/c. No. :</Content>
+					<Style>BodytextCol1</Style>
+				</dis3>
+			</List>
+			<List>
+				<dis4>
+					<Type>Display</Type>
+					<Content>%toAcct%</Content>
+					<Style>BodytextCol2</Style>
+				</dis4>
+			</List>
+		</ComboList>
+	</Combo2>
+
+	<Combo3>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<dis5>
+					<Type>Display</Type>
+					<Content>Txn. Date :</Content>
+					<Style>BodytextCol1</Style>
+				</dis5>
+			</List>
+			<List>
+				<dis6>
+					<Type>Display</Type>
+					<Content>%recDate%</Content>
+					<Style>BodytextCol2</Style>
+				</dis6>
+			</List>
+		</ComboList>
+	</Combo3>
+
+	<Combo4>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<dis7>
+					<Type>Display</Type>
+					<Content>Currency :</Content>
+					<Style>BodytextCol1</Style>
+				</dis7>
+			</List>
+			<List>
+				<dis8>
+					<Type>Display</Type>
+					<Content>%curr%</Content>
+					<Style>BodytextCol2</Style>
+				</dis8>
+			</List>
+		</ComboList>
+	</Combo4>
+
+	<Combo5>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<dis9>
+					<Type>Display</Type>
+					<Content>Amt. :</Content>
+					<Style>BodytextCol1</Style>
+				</dis9>
+			</List>
+			<List>
+				<dis10>
+					<Type>Display</Type>
+					<Content>%amt%</Content>
+					<Style>BodytextCol2</Style>
+				</dis10>
+			</List>
+		</ComboList>
+	</Combo5>
+	
+	<Combo5>
+			<Type>Combo</Type>
+			<ComboList>
+				<List>
+					<dis9>
+						<Type>Display</Type>
+						<Content>Txn. Type :</Content>
+						<Style>BodytextCol1</Style>
+					</dis9>
+				</List>
+				<List>
+					<dis10>
+						<Type>Display</Type>
+						<Content>%type%</Content>
+						<Style>BodytextCol2</Style>
+					</dis10>
+				</List>
+			</ComboList>
+	</Combo5>
+
+	<Line3>
+		<Type>LineBreak</Type>
+	</Line3>
+
+	<SampleDivStart>
+		<Type>DIVStart</Type>
+		<Value>successLinkBar</Value>
+	</SampleDivStart>
+	<message>
+		<Type>Display</Type>
+		<Content>You may like to browse other related services</Content>
+	</message>
+	<SampleDivEnd>
+		<Type>DIVEnd</Type>
+	</SampleDivEnd>
+	<LoanAc>
+		<Type>HyperlinkDisplay</Type>
+		<Content>View Completed Txns</Content>
+		<URL>ViewTxns</URL>
+		<Style>TabStyle</Style>
+	</LoanAc>
+	
+	<LoanAc>
+		<Type>HyperlinkDisplay</Type>
+		<Content>View Incomplete Requests</Content>
+		<URL>ViewInCompTxns</URL>
+		<Style>TabStyle</Style>
+	</LoanAc>
+
+	<SessKey>%SESSKEY%</SessKey>
+</ViewCompTxnListDetails>

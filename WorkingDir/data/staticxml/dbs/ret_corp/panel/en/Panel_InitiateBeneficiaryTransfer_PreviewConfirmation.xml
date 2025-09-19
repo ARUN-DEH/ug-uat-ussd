@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_InitiateBeneficiaryTransfer_PreviewConfirmationPage</pageName>
+        <Header>Panel_InitiateBeneficiaryTransfer_PreviewConfirmation</Header>
+	<Record>	
+		<Question>What is Panel_InitiateBeneficiaryTransfer_PreviewConfirmation</Question>
+		<Answer>Panel_InitiateBeneficiaryTransfer_PreviewConfirmation</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

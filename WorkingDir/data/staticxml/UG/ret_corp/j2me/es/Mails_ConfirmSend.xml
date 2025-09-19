@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Mails_ConfirmSend</pageName>
+        <Header>Mails</Header>
+	<Record>	
+		<Question>_es</Question>
+		<Answer>_es</Answer>		
+	</Record>
+        <Footer>this is help page of details of Send Confirmation</Footer>
+</Help>

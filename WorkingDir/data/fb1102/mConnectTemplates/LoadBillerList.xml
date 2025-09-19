@@ -1,0 +1,303 @@
+<ListBillers>
+<Header>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<WelcomeNote>
+					<Type>Display</Type>
+					<Content>%CURRENT_PROFILE_LABEL%</Content>
+					<Style>userNameStyle</Style>
+				</WelcomeNote>
+			</List>
+
+			<List>
+				<Space1>
+					<Type>Space</Type>
+					<Value>&amp;#32;</Value>
+				</Space1>
+			</List>
+
+			<List>
+				<CurrentProfileDisp>%USER_ALIAS_NAME%</CurrentProfileDisp>
+			</List>
+		</ComboList>
+	</Header>
+	<LineBreak>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak>
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<BtnValue>%BACK%</BtnValue>
+					<Value>%BACK%</Value>
+					<Style>%btnBack%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__BACK__>
+			</List>
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Schedule Bill Payment</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<Value>%LOGOUT%</Value>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnLogOut%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</LogOut>
+			</List>
+			<List>
+							
+			   <Help>
+      <Type>Button</Type>
+      <Value>%HELP%</Value>
+      <BtnValue>%HELP%</BtnValue>
+      <Style>%btnhelp%</Style>
+      <ScaleFactor>.2</ScaleFactor>
+      <ValidationEnabled>False</ValidationEnabled>
+      <DisplayType>Submit</DisplayType>
+    </Help>
+</List>
+			<List>%ButtonDisplay%</List>
+
+		</ComboList>
+	</Combo1>
+
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+
+	<!-- Ticket id : 685998 
+		Fix	   : 1.	Modified to structured combo .Modified Style for the UI element seen below the header, 
+		for drop down along with Style added BlockStyle and InputFieldStyle.  -->
+	<DispAcc1>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+
+				<DispBenf_TYPE_DISPLAY>
+
+				<Type>Display</Type>
+				<Content>To Biller</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+			</DispBenf_TYPE_DISPLAY>
+
+			</List>
+			<List>
+			<CP>
+				<Type>Display</Type>
+				<Content>%BillerName%</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+			</CP>
+			</List>
+		</ComboList>
+	</DispAcc1>
+
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+
+	
+	%FromAccountDisplay%
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+	%FREQUENCY_TYPE%
+
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+	<Combo4>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+				<Text>
+					<Type>Display</Type>
+					<Content>Currency</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+				</Text>
+			</List>
+			<List>
+	<TXN_CRN>
+		<Type>Options</Type>
+		<Rqd>True</Rqd>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+					<InputFieldStyle>dropdown_large</InputFieldStyle>
+		<Options>
+			<Option>
+				<Content>Select</Content>
+				<Value>-1</Value>
+			</Option>
+			%CURRENCYLIST%
+		</Options>
+	</TXN_CRN>
+			</List>
+		</ComboList>
+	</Combo4>
+
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+	<Combo4>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+				<Text>
+					<Type>Display</Type>
+					<Content>Amt.</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+				</Text>
+			</List>
+			<List>
+	<ENTRY_AMT>
+					<Type>Number</Type>
+					<Value>%AMOUNT%</Value>
+					<Size>16</Size>
+					<Rqd>True</Rqd>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+					<InputFieldStyle>txt_large</InputFieldStyle>
+	</ENTRY_AMT>
+			</List>
+		</ComboList>
+	</Combo4>
+		<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+	
+	<Combo4>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+				<Text>
+					<Type>Display</Type>
+					<Content>Txn. Date</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+				</Text>
+			</List>
+			<List>
+	
+		<TXN_DATE>
+					<Type>Text</Type>
+					<Value>%CURR_DATE%</Value>
+					<Rqd>True</Rqd>
+					<Style>BodytextCol2</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+					<InputFieldStyle>txt_large</InputFieldStyle>
+	</TXN_DATE>
+			</List>
+		</ComboList>
+	</Combo4>
+	<Disp>
+		<Type>Display</Type>
+		<Content>%DATE_FORMAT%</Content>
+		<Style>clsBodyText</Style>
+		<BlockStyle>SCBodytextCol1</BlockStyle>
+	</Disp>
+
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+	<Combo4>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+				<Text>
+					<Type>Display</Type>
+					<Content>On Holiday</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+				</Text>
+			</List>
+			<List>
+				<HOL_CRIT>
+					<Type>Options</Type>
+					<Rqd>False</Rqd>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+					<InputFieldStyle>dropdown_large</InputFieldStyle>
+		<Options>%HOLIDAY_CRITERIA%</Options>
+	</HOL_CRIT>
+			</List>
+		</ComboList>
+	</Combo4>
+
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+	<Combo4>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+				<Text>
+					<Type>Display</Type>
+					<Content>Remarks</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+
+				</Text>
+			</List>
+			<List>
+				<ENTRY_REMARKS>
+					<Type>Text</Type>
+
+					<Value>%REMARKS%</Value>
+					<Size>25</Size>
+					<Rqd>False</Rqd>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+					<InputFieldStyle>txt_large</InputFieldStyle>
+	</ENTRY_REMARKS>
+			</List>
+		</ComboList>
+	</Combo4>
+
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+
+
+	<MakePmtRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Proceed</BtnValue>
+		<Value>Proceed</Value>
+		<Style>selectButton</Style>
+	</MakePmtRq>
+	<SessKey>%SESSION_KEY%</SessKey>
+	%HIDDEN_ACT%
+	<HiddenHead>
+		<Type>HiddenDisplay</Type>
+		<Content>Schedule Bill Payment</Content>
+	</HiddenHead>
+
+    <helpPage>
+      <Type>HiddenDisplay</Type>
+      <Content>LoadBillerList</Content>
+     </helpPage>
+</ListBillers>

@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>View Completed Txns</pageName>
+        <Header>View Completed Txns</Header>
+	<Record>	
+		<Question>What is View Completed Txns</Question>
+		<Answer>View Completed Txns</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

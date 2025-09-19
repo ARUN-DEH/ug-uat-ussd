@@ -1,0 +1,56 @@
+<CheqBookInqRq>
+	<FROM_DATE>
+		<Type>Text</Type>
+		<Title>From Date</Title>
+		<Value>%SYSDATE%</Value>
+		<Size>12</Size>
+		<Rqd>True</Rqd>
+
+	</FROM_DATE>
+
+<New_Header>
+            <Type>Display</Type>          
+            <Content>%ACT_USER_DATE_FORMAT%</Content> 
+            <Style>BodyText</Style>
+      </New_Header>
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+	<TO_DATE>
+		<Type>Text</Type>
+		<Title>To Date</Title>
+		<Value>%SYSDATE%</Value>
+		<Size>12</Size>
+		<Rqd>True</Rqd>
+	</TO_DATE>
+	<New_Header>
+            <Type>Display</Type>          
+            <Content>%ACT_USER_DATE_FORMAT%</Content> 
+            <Style>BodyText</Style>
+      </New_Header>
+	<ACCOUNT_ID>
+		<Type>HiddenDisplay</Type>
+		<Content>%ACCOUNTID%</Content>
+	</ACCOUNT_ID>
+<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+	<GetCheqBooksRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Get Cheq Books</BtnValue>
+		<Style>SelectButton</Style>
+	</GetCheqBooksRq>
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+	<CancelRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<ValidationEnabled>False</ValidationEnabled>
+		<BtnValue>Back</BtnValue>
+		<Style>SelectButton</Style>
+	</CancelRq>
+	<SessKey>%SESSKEY%</SessKey>
+
+</CheqBookInqRq>

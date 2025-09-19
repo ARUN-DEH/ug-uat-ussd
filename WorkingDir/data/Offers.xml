@@ -1,0 +1,22 @@
+<!--Offers XML-->
+<Offers>
+<Offer>
+<OfferID>1</OfferID>
+<Name>Mercedes Benz</Name>
+<Details>Next Gen Bank has a special marketing arrangement with telco for booking the cars. You could also avail our special Auto loan scheme to finance this car.</Details>
+<Image>car1.jpg</Image>
+<JSPDetails>IncludeContent.jsp</JSPDetails>
+<Amount>USD|892358</Amount>
+</Offer>
+<Offer>
+<OfferID>2</OfferID>
+<Name>Audi</Name>
+<Details>This festival season give a precious present to your loved ones. Hanson company offers world class watches with  20-30% discount to e-banking customers.</Details>
+<Image>car2.jpg</Image>
+<JSPDetails>IncludeContent.jsp</JSPDetails>
+<Amount>USD|123456</Amount>
+</Offer>
+</Offers>
+
+
+

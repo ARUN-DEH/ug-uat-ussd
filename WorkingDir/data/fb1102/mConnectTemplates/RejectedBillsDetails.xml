@@ -1,0 +1,307 @@
+<DetailsRejectedBillsRq>
+<Header>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<WelcomeNote>
+					<Type>Display</Type>
+					<Content>%CURRENT_PROFILE_LABEL%</Content>
+					<Style>userNameStyle</Style>
+				</WelcomeNote>
+			</List>
+
+			<List>
+				<Space1>
+					<Type>Space</Type>
+					<Value>&amp;#32;</Value>
+				</Space1>
+			</List>
+
+			<List>
+				<CurrentProfileDisp>%USER_ALIAS_NAME%</CurrentProfileDisp>
+			</List>
+		</ComboList>
+	</Header>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+<!-- Prathamesh-->
+				<__BACK__>
+					<Type>Button</Type>
+					<Value>%BACK%</Value>
+					<BtnValue>%BACK%</BtnValue>
+					<Style>%btnBack%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__BACK__>
+
+			</List>
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Rejected Bills</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<Value>%LOGOUT%</Value>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnLogOut%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</LogOut>
+			</List>
+			<List>
+							
+			   <Help>
+      <Type>Button</Type>
+      <Value>%HELP%</Value>
+      <BtnValue>%HELP%</BtnValue>
+      <Style>%btnhelp%</Style>
+      <ScaleFactor>.2</ScaleFactor>
+      <ValidationEnabled>False</ValidationEnabled>
+      <DisplayType>Submit</DisplayType>
+    </Help>
+</List>
+			<List>
+				<__HOME__>
+					<Type>Button</Type>
+					<Value>%HOME%</Value>
+					<BtnValue>%HOME%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnHome%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__HOME__>
+
+			</List>
+		</ComboList>
+	</Combo1>
+
+
+
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+
+	<BILL_ID>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+				<BILL_ID_VALUE>
+					<Type>Display</Type>
+					<Content>Bill Id</Content>
+					<Style>BodytextCol1</Style>
+				</BILL_ID_VALUE>
+			</List>
+			<List>
+				<BILL_ID_VALUE>
+					<Type>Display</Type>
+					<Content>%BILLID%</Content>
+					<Style>BodytextCol2</Style>
+				</BILL_ID_VALUE>
+			</List>
+		</ComboList>
+	</BILL_ID>
+
+	<NICKNAME>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+
+			<List>
+				<NICKNAME_VALUE>
+					<Type>Display</Type>
+					<Content>Nickname</Content>
+					<Style>BodytextCol1</Style>
+				</NICKNAME_VALUE>
+			</List>
+			<List>
+				<NICKNAME_VALUE>
+					<Type>Display</Type>
+					<Content>%NICKNAME%</Content>
+					<Style>BodytextCol2</Style>
+				</NICKNAME_VALUE>
+			</List>
+		</ComboList>
+	</NICKNAME>
+
+
+	<PAYEE_LIST_ID>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+				<PAYEE_LIST_ID_VALUE>
+					<Type>Display</Type>
+					<Content>Payee List Id</Content>
+					<Style>BodytextCol1</Style>
+				</PAYEE_LIST_ID_VALUE>
+			</List>
+			<List>
+				<PAYEE_LIST_ID_VALUE>
+					<Type>Display</Type>
+					<Content>%PAYEE_LIST_ID%</Content>
+					<Style>BodytextCol2</Style>
+				</PAYEE_LIST_ID_VALUE>
+			</List>
+		</ComboList>
+	</PAYEE_LIST_ID>
+
+
+	<BILL_AMT>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+
+			<List>
+				<BILL_AMT_VALUE>
+					<Type>Display</Type>
+					<Content>Bill Amt</Content>
+					<Style>BodytextCol1</Style>
+				</BILL_AMT_VALUE>
+			</List>
+			<List>
+				<BILL_AMT_VALUE>
+					<Type>Display</Type>
+					<Content>%BILL_AMT%</Content>
+					<Style>BodytextCol2</Style>
+				</BILL_AMT_VALUE>
+			</List>
+		</ComboList>
+	</BILL_AMT>
+
+<!-- 
+	<TIME>
+		<Type>Combo</Type>
+		<ComboList>
+
+			<List>
+				<BILL_AMT_VALUE>
+					<Type>Display</Type>
+					<Content>Time</Content>
+					<Style>BodytextCol1</Style>
+				</BILL_AMT_VALUE>
+			</List>
+			<List>
+				<BILL_AMT_VALUE>
+					<Type>Display</Type>
+					<Content>%TIME% %AM_PM%</Content>
+					<Style>BodytextCol2</Style>
+				</BILL_AMT_VALUE>
+			</List>
+		</ComboList>
+	</TIME>
+-->
+	<BILL_DUE_DATE>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+
+			<List>
+				<BILL_DUE_DATE_VALUE>
+					<Type>Display</Type>
+					<Content>Bill Due Date</Content>
+					<Style>BodytextCol1</Style>
+				</BILL_DUE_DATE_VALUE>
+			</List>
+			<List>
+				<BILL_DUE_DATE_VALUE>
+					<Type>Display</Type>
+					<Content>%BILL_DUE_DATE%</Content>
+					<Style>BodytextCol2</Style>
+				</BILL_DUE_DATE_VALUE>
+			</List>
+		</ComboList>
+	</BILL_DUE_DATE>
+
+	<CURRENCY>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+
+			<List>
+				<CURRENCY_VALUE>
+					<Type>Display</Type>
+					<Content>Currency</Content>
+					<Style>BodytextCol1</Style>
+				</CURRENCY_VALUE>
+			</List>
+			<List>
+				<CURRENCY_VALUE>
+					<Type>Display</Type>
+					<Content>%CURRENCY%</Content>
+					<Style>BodytextCol2</Style>
+				</CURRENCY_VALUE>
+			</List>
+		</ComboList>
+	</CURRENCY>
+
+	<SessKey>%SESSKEY%</SessKey>
+
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+	<SampleDivStart>
+		<Type>DIVStart</Type>
+		<Value>successLinkBar</Value>
+	</SampleDivStart>
+	<message>
+		<Type>Display</Type>
+		<Content>You May like to browse other related services</Content>
+	</message>
+	<SampleDivEnd>
+		<Type>DIVEnd</Type>
+	</SampleDivEnd>
+
+	<MENU_ID id='RINPMT,CINPMT,RMANB,CMANB'>
+	<MBMenuList>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Bills</Content>
+		<Style>TabStyle</Style>
+		<URL>BillsMainUrlRq</URL>
+	</MBMenuList>
+	</MENU_ID>
+	
+	
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+
+	<MENU_ID id='RINFT,CINFT'>
+	<MBMenuList>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Transaction</Content>
+		<Style>TabStyle</Style>
+		<URL>TransactionUrlRq</URL>
+	</MBMenuList>
+	</MENU_ID>
+
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+
+	<MENU_ID id='RMANCP,CMANCP,RVSTXN,CVSTXN,RVRTXN,CVRTXN,RVCTXN,CVCTXN,RVITXN,CVITXN'>
+	<MBMenuList>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Transaction Support</Content>
+		<Style>TabStyle</Style>
+		<URL>TransactionSupUrlRq</URL>
+	</MBMenuList>
+	</MENU_ID>
+
+
+    <helpPage>
+      <Type>HiddenDisplay</Type>
+      <Content>RejectedBillsDetails</Content>
+     </helpPage>
+</DetailsRejectedBillsRq>

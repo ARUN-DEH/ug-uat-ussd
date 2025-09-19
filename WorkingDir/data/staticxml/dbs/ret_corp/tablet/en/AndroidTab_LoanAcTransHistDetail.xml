@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>AndroidTab_LoanAcTransHistDetailPage</pageName>
+        <Header>AndroidTab_LoanAcTransHistDetail</Header>
+	<Record>	
+		<Question>What is AndroidTab_LoanAcTransHistDetail</Question>
+		<Answer>AndroidTab_LoanAcTransHistDetail</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

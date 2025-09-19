@@ -1,0 +1,90 @@
+<ContactUs> 	
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+		
+
+		%BACK_DETAILS%
+
+			</List>
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>24hr Customer Care Numbers</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>		
+			<List>
+			%LOGOUTBUTTON%
+			</List>
+		</ComboList>
+	</Combo1>
+
+	
+	
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+<!--  <JavaScriptFile>SampleJavaScript.js</JavaScriptFile>
+<LoadScript>
+			<ScriptOverride>cat_BB,cat_AJAX,cat_HIGH,cat_iP,cat_android</ScriptOverride>
+			<OnLoad>testscript()</OnLoad>
+</LoadScript> --> <!-- 1024 recon -->
+	<MCon_Ads name="ContextBasedAd_1" height="height" width="width"
+		scalefactor="90">
+	</MCon_Ads>
+
+	<CONTACT_RESPONSE>
+	 <Type>Combo</Type>
+	    <ComboList>
+	        <Style>Combo</Style>
+	        <List>     
+		  <Header>		
+	             <Type>Display</Type> 
+	             <Content>Please contact 24-hour Customer care at:</Content>                
+	             <Style>Bodytext</Style>            
+	      </Header>	
+	      </List>
+	       <LineBreak>
+			<Type>LineBreak</Type>
+		 </LineBreak>
+	      
+	     
+		 
+	      
+	      <!-- 
+		  <CONTACT_NUMBERS>	
+	             <Type>Display</Type>
+	             <Content>%CONTACTNOS%</Content> 
+	             <Style>Bodytext</Style>
+	     </CONTACT_NUMBERS>	
+	      -->
+	     
+	    </ComboList>
+	    %CONTACTNOS%
+	</CONTACT_RESPONSE>
+		
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+
+	%HOMEORMENULINK%
+	
+	<MBLocale>
+		<Type>HiddenDisplay</Type>
+		<Content>%LANG_ID%</Content>
+	</MBLocale>
+	<USER_TYPE>
+		<Type>HiddenDisplay</Type>
+		<Content>1</Content>
+	</USER_TYPE>
+	<AUTHENTICATION_REQUEST>
+		<Type>HiddenDisplay</Type>
+		<Content>True</Content>
+	</AUTHENTICATION_REQUEST>
+ 	%NONLOGGEDCANCEL%
+ 	
+ <SessKey>%SESSKEY%</SessKey>
+</ContactUs>

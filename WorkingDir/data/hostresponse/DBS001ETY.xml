@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<XService xmlns="http://www.infosys.org/xservice" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.infosys.org/xservice GETAPPResponse.xsd">
+	<response>
+		<header>
+			<ERRORS>
+				<ERROR>
+					<ERROR_CODE>0000</ERROR_CODE>
+					<ERROR_DESC>SUCCESS</ERROR_DESC> 
+					<ERROR_TYPE>SU</ERROR_TYPE>
+				</ERROR>
+			</ERRORS>
+		</header>
+		<body>
+			<ApplicationDataSFG.REFRESH_TIME>03-09-2110 00:51:40</ApplicationDataSFG.REFRESH_TIME>
+			<PRPMCODE/>
+			<LANGCODE/>
+			<COMMONCODE>
+				<COMMONCODE_REC>
+					<ApplicationDataSFG.CM_CODE_ARRAY>CB</ApplicationDataSFG.CM_CODE_ARRAY>
+					<ApplicationDataSFG.CD_DESC_ARRAY>Corporate Both</ApplicationDataSFG.CD_DESC_ARRAY>
+				</COMMONCODE_REC>
+				<COMMONCODE_REC>
+					<ApplicationDataSFG.CM_CODE_ARRAY>CC</ApplicationDataSFG.CM_CODE_ARRAY>
+					<ApplicationDataSFG.CD_DESC_ARRAY>Corporate Creditor</ApplicationDataSFG.CD_DESC_ARRAY>
+				</COMMONCODE_REC>
+				<COMMONCODE_REC>
+					<ApplicationDataSFG.CM_CODE_ARRAY>CD</ApplicationDataSFG.CM_CODE_ARRAY>
+					<ApplicationDataSFG.CD_DESC_ARRAY>Corporate Debtor</ApplicationDataSFG.CD_DESC_ARRAY>
+				</COMMONCODE_REC>
+				<COMMONCODE_REC>
+					<ApplicationDataSFG.CM_CODE_ARRAY>RB</ApplicationDataSFG.CM_CODE_ARRAY>
+					<ApplicationDataSFG.CD_DESC_ARRAY>Retail Both</ApplicationDataSFG.CD_DESC_ARRAY>
+				</COMMONCODE_REC>
+				<COMMONCODE_REC>
+					<ApplicationDataSFG.CM_CODE_ARRAY>RC</ApplicationDataSFG.CM_CODE_ARRAY>
+					<ApplicationDataSFG.CD_DESC_ARRAY>Retail Creditor</ApplicationDataSFG.CD_DESC_ARRAY>
+				</COMMONCODE_REC>
+				<COMMONCODE_REC>
+					<ApplicationDataSFG.CM_CODE_ARRAY>RD</ApplicationDataSFG.CM_CODE_ARRAY>
+					<ApplicationDataSFG.CD_DESC_ARRAY>Retail Debtor</ApplicationDataSFG.CD_DESC_ARRAY>
+				</COMMONCODE_REC>
+			</COMMONCODE>
+		</body>
+		<footer>
+			<CODEDESCRIPTION/>
+		</footer>
+	</response>
+</XService>

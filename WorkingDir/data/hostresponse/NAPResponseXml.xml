@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<NAPRs>
+    <Header>
+        <ERRORS>
+            <ERROR_CODE>0000</ERROR_CODE>
+            <ERROR_DESC>SUCCESS</ERROR_DESC>
+			<ERROR_TYPE>SU</ERROR_TYPE>
+        </ERRORS>
+    </Header>
+    <PAGINATION>
+        <CURRENT_PAGE_SIZE>2</CURRENT_PAGE_SIZE>
+        <NUM_REC_RETURNED>10</NUM_REC_RETURNED>
+        <HAS_MORE_RECORDS>true</HAS_MORE_RECORDS>
+    </PAGINATION>
+    <RESPONSE>
+        <MESSAGE>New ATM Pin Request submitted successfully. Reference ID is 'NAP1234'</MESSAGE>
+    </RESPONSE>
+</NAPRs>

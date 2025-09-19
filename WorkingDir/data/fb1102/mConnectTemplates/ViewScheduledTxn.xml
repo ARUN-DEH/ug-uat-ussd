@@ -1,0 +1,262 @@
+<ViewSchTxnRq>
+<Header>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<WelcomeNote>
+					<Type>Display</Type>
+					<Content>%CURRENT_PROFILE_LABEL%</Content>
+					<Style>userNameStyle</Style>
+				</WelcomeNote>
+			</List>
+
+			<List>
+				<Space1>
+					<Type>Space</Type>
+					<Value>&amp;#32;</Value>
+				</Space1>
+			</List>
+
+			<List>
+				<CurrentProfileDisp>
+					%USER_ALIAS_NAME%
+				</CurrentProfileDisp>
+			</List>
+		</ComboList>
+	</Header>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<BtnValue>%BACK%</BtnValue>
+					<Value>%BACK%</Value>
+					<Style>%btnBack%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ScaleFactor>.2</ScaleFactor>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__BACK__>
+			</List>
+
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>View Scheduled Txns</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<Value>%LOGOUT%</Value>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnLogOut%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</LogOut>
+			</List>
+<List>
+				
+			   <Help>
+      <Type>Button</Type>
+      <Value>%HELP%</Value>
+      <BtnValue>%HELP%</BtnValue>
+      <Style>%btnhelp%</Style>
+      <ScaleFactor>.2</ScaleFactor>
+      <ValidationEnabled>False</ValidationEnabled>
+      <DisplayType>Submit</DisplayType>
+    </Help>
+</List>
+			<List>
+				<__HOME__>
+					<Type>Button</Type>
+					<BtnValue>%HOME%</BtnValue>
+					<Value>%HOME%</Value>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnHome%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__HOME__>
+			</List>
+
+		</ComboList>
+	</Combo1>
+
+	<Header>
+		<Type>Display</Type>
+		<Content>Scheduled Transaction Details</Content>
+		<Style>clsBodyText</Style>
+		
+	</Header>
+
+	<Line1>
+		<Type>LineBreak</Type>
+	</Line1>
+	
+	<Combo1>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+
+			<List>
+				<AcctNo>
+					<Type>Display</Type>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+					<Content>Initiator's Account No:</Content>
+				</AcctNo>
+			</List>
+
+			<List>
+				<AcctNo>
+					<Type>Display</Type>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+					<Content>%Initiator_Acct%</Content>
+				</AcctNo>
+			</List>
+
+		</ComboList>
+	</Combo1>
+
+	<Combo1>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+
+			<List>
+				<AcctNo>
+					<Type>Display</Type>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+					<Content>Reference id:</Content>
+				</AcctNo>
+			</List>
+
+			<List>
+				<AcctNo>
+					<Type>Display</Type>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+					<Content>%REFID%</Content>
+				</AcctNo>
+			</List>
+
+		</ComboList>
+	</Combo1>
+	<!-- ref id -->
+	
+	
+
+	%BENEF_NAME%
+	<!-- benef name -->
+	<Combo3>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+
+			<List>
+				<Curr>
+					<Type>Display</Type>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+					<Content>Currency: </Content>
+				</Curr>
+			</List>
+			
+			<List>
+				<AcctNo>
+					<Type>Display</Type>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+					<Content>%CURRENCY%</Content>
+				</AcctNo>
+			</List>
+
+		</ComboList>
+	</Combo3>
+	<Combo4>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+
+			<List>
+				<TxnDate>
+					<Type>Display</Type>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+					<Content>Txn. Date: </Content>
+				</TxnDate>
+			</List>
+			
+			<List>
+				<DateDisp>
+					<Type>Display</Type>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+					<Content>%DATE%</Content>
+				</DateDisp>
+			</List>
+
+		</ComboList>
+	</Combo4>
+	<Combo4>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+
+			<List>
+				<Amt>
+					<Type>Display</Type>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+					<Content>Amt. :</Content>
+				</Amt>
+			</List>
+
+			<List>
+				<AmtDisp>
+					<Type>Display</Type>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+					<Content>%AMOUNT%</Content>
+				</AmtDisp>
+			</List>
+
+		</ComboList>
+	</Combo4>
+	<Line74>
+		<Type>LineBreak</Type>
+	</Line74>
+
+
+	<ModifyRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Modify</BtnValue>
+		<Value>Modify</Value>
+		<Style>selectButton</Style>
+	</ModifyRq>
+
+	<Line74>
+		<Type>LineBreak</Type>
+	</Line74>
+
+
+	<Hidden>
+		<Type>HiddenDisplay</Type>
+		<Content>%TXN_TYPE%</Content>
+	</Hidden>
+
+	<SessKey>%SESSKEY%</SessKey>
+
+
+
+    <helpPage>
+      <Type>HiddenDisplay</Type>
+      <Content>ViewScheduledTxn</Content>
+     </helpPage>
+</ViewSchTxnRq>

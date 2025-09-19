@@ -1,0 +1,111 @@
+<AB_UserMgmtRegister_BreadCrumb_Step3>
+
+<AGENTMGMT_BREADCRUMB_STEP3>
+	<Combo1>
+			<Type>Combo</Type>
+			<Style>AB_breadcrumbBar</Style>
+			<ComboList>
+				<List>
+					<Image1>
+						<Type>Image</Type>
+						<ImgSrc>green1.png</ImgSrc>
+						<Style>breadcrumbImage</Style>
+					</Image1>
+					
+				</List>
+				<List>
+					<Image1>
+						<Type>Image</Type>
+						<ImgSrc>line.png</ImgSrc>
+						<Style>breadcrumbLine</Style>
+					</Image1>
+				</List>
+				<List>
+					<Image1>
+						<Type>Image</Type>
+						<ImgSrc>green2.png</ImgSrc>
+						<Style>breadcrumbImage</Style>
+					</Image1>
+				</List>
+				<List>
+					<Image1>
+						<Type>Image</Type>
+						<ImgSrc>line.png</ImgSrc>
+						<Style>breadcrumbLine</Style>
+					</Image1>
+				</List>
+				<List>
+					<Image1>
+						<Type>Image</Type>
+						<ImgSrc>unselected_three.png</ImgSrc>
+						<Style>breadcrumbImage</Style>
+					</Image1>
+				</List>
+				<List>
+					<Image1>
+						<Type>Image</Type>
+						<ImgSrc>line.png</ImgSrc>
+						<Style>breadcrumbLine</Style>
+					</Image1>
+				</List>
+				<List>
+					<Image1>
+						<Type>Image</Type>
+						<ImgSrc>unselected_four.png</ImgSrc>
+						<Style>breadcrumbImage</Style>
+					</Image1>
+				</List>
+				<List>
+					<Image1>
+						<Type>Image</Type>
+						<ImgSrc>line.png</ImgSrc>
+						<Style>breadcrumbLine</Style>
+					</Image1>
+				</List>
+				<List>
+					<Image1>
+						<Type>Image</Type>
+						<ImgSrc>unselected_five.png</ImgSrc>
+						<Style>breadcrumbImage</Style>
+					</Image1>
+				</List>
+				<List>
+					<Label>
+						<Type>Display</Type>
+						<Content>BASIC INFORMATION</Content>
+						<Style>breadCrumbLabel</Style>
+					</Label>
+				</List>
+				<List>
+					<Label>
+						<Type>Display</Type>
+						<Content>ALLOWED TRANSACTIONS</Content>
+						<Style>breadCrumbLabel</Style>
+					</Label>
+				</List>
+				<List>
+					<Label>
+						<Type>Display</Type>
+						<Content>ENABLER DEVICES</Content>
+						<Style>breadCrumbLabel</Style>
+					</Label>
+				</List>
+				<List>
+					<Label>
+						<Type>Display</Type>
+						<Content>CONFIRMATION</Content>
+						<Style>breadCrumbLabelUnselected</Style>
+					</Label>
+				</List>
+				<List>
+				<Label>
+					<Type>Display</Type>
+						<Content>COMPLETION</Content>
+						<Style>breadCrumbLastLabelUnselected</Style>
+					</Label>
+				</List>
+			</ComboList>
+		</Combo1>	
+</AGENTMGMT_BREADCRUMB_STEP3>
+
+</AB_UserMgmtRegister_BreadCrumb_Step3>

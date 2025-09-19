@@ -1,0 +1,102 @@
+body { color: #000000; font-family: sans-serif; font-size:10px; }
+p { font-family: sans-serif; font-size: 10px; text-indent: 0px; }
+span { font-family: sans-serif; font-size: 10px; text-indent: 0px; }
+option { font-family: sans-serif; font-size: 8px; }
+select { font-family: sans-serif; font-size: 8px; }
+text { font-family: sans-serif; font-size: 8px; }
+ul { margin-top:0px; margin-bottom:0px;  margin-left:0px; margin-right:0px; }
+li { list-style-type:square; }
+hr { width:96px;	}
+
+.DetailsLinkStyle{
+	background-color:grey;
+		color:white;
+		}
+	.clsMConError
+	{
+		color : red;
+	}
+	
+	
+.clsWordBreak{
+		word-break:break-all;
+	}
+
+.clsWordBreakWdw{
+		wrap-option:emergency;
+	}
+
+.clsWordBreakBB{
+		table-layout:fixed;
+	}
+    .CommonTableClass 
+	{
+		width: 96px; /* The width is same as the file name */
+        margin-left: 0px;
+       font-family: sans-serif; 
+	   font-size:10px;
+	}
+
+	.clsCenterAlign{
+            text-align: center;
+    }   
+	.clsLeftAlign{
+            text-align: left;
+    }
+	.clsRightAlign{
+            text-align: right;
+    }
+	.OptionDateClass 
+	{
+		width:auto;
+		font-size: 7px; 
+		font-family: Arial, Helvetica, sans-serif; 
+	}
+	.OptionYearClass 
+	{
+		width:auto;
+		font-size: 7px; 
+		font-family: Arial, Helvetica, sans-serif; 
+	}
+	
+	.MCon_CountryCode
+	{
+		width:14px;
+		font-size: 8px; 
+		font-family: Arial, Helvetica, sans-serif; 
+	}
+	
+	.MCon_AreaCode
+	{
+		width:19px;
+		font-size: 8px; 
+		font-family: Arial, Helvetica, sans-serif; 
+	}
+	
+	.MCon_Number
+	{
+		width:43px;
+		font-size: 8px; 
+		font-family: Arial, Helvetica, sans-serif; 
+	}
+	.SpecialCharacter 
+	{
+		font-size: 10px; 
+		font-family: Arial, Helvetica, sans-serif; 
+	}
+	.Mcon_SmallFont
+	{
+		font-size: 8px;
+	}
+	.mCon_noBorder{
+		border:0px;
+	}
+		.FullTable{
+		width:100%;
+	}
+	.clsArrow{
+	 border:0;
+	}
+	.clsPaginationLine2 {}
+	.clsPageNumStyle {}
+	.clsPaginationLine1 {}

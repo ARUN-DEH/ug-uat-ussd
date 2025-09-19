@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>iPhone_AlreadyEbankConfirm</pageName>
+        <Header>Confirmation for registration</Header>
+	<Record>	
+		<Question>What is Confirmation for registration?</Question>
+		<Answer>The screen takes user confirmation for registering other channels or asks user to navigate to login screen, if user is enrolled to rich client already.</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

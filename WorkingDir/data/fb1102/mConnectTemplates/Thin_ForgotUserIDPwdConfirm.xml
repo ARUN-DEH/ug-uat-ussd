@@ -1,0 +1,553 @@
+<ForgotUserIDPwdConfirm>
+
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Forgot UserID and Password</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+			<List>
+			
+				   <Help>
+      <Type>Button</Type>
+      <Value></Value>
+      <BtnValue></BtnValue>
+      <Style>btnhelp</Style>
+      <ScaleFactor>.2</ScaleFactor>
+      <ValidationEnabled>False</ValidationEnabled>
+      <DisplayType>Submit</DisplayType>
+    </Help>
+</List>
+
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<DisplayType>Submit</DisplayType>
+					<Style>btnBack</Style>
+					<ScaleFactor>.2</ScaleFactor>
+				</__BACK__>
+			</List>
+		</ComboList>
+	</Combo1>
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<DispAcc border='0'>
+
+		<Type>Table</Type>
+
+		<Disp_DATA>
+
+			<Column1>
+
+				<DispAcc_TYPE_DISPLAY>
+
+					<Style>TableBodyText</Style>
+
+					<Type>Display</Type>
+
+					<Content>First Name:</Content>
+
+				</DispAcc_TYPE_DISPLAY>
+
+			</Column1>
+
+			<Column2>
+
+				<Style>Bodytext</Style>
+
+				<UserFirstName>
+
+					<Type>Display</Type>
+
+					<Content>%USERFIRSTNAME%</Content>
+
+					<Style>Bodytext</Style>
+
+				</UserFirstName>
+
+			</Column2>
+
+		</Disp_DATA>
+
+		<LineBreak>
+			<Type>LineBreak</Type>
+		</LineBreak>
+
+		<Disp_DATA>
+
+			<Column1>
+
+				<DispAcc_TYPE_DISPLAY>
+
+					<Style>TableBodyText</Style>
+
+					<Type>Display</Type>
+
+					<Content>Mothers Maiden Name:</Content>
+
+				</DispAcc_TYPE_DISPLAY>
+
+			</Column1>
+
+			<Column2>
+
+				<Style>Bodytext</Style>
+
+				<UserFirstName>
+
+					<Type>Display</Type>
+
+					<Content>%MOTHERSMAIDENNAME%</Content>
+
+					<Style>Bodytext</Style>
+
+				</UserFirstName>
+
+			</Column2>
+
+		</Disp_DATA>
+
+		<LineBreak>
+			<Type>LineBreak</Type>
+		</LineBreak>
+
+		<Disp_DATA>
+
+			<Column1>
+
+				<DispAcc_TYPE_DISPLAY>
+
+					<Style>TableBodyText</Style>
+
+					<Type>Display</Type>
+
+					<Content>Card Number:</Content>
+
+				</DispAcc_TYPE_DISPLAY>
+
+			</Column1>
+
+			<Column2>
+
+				<Style>Bodytext</Style>
+
+				<UserFirstName>
+
+					<Type>Display</Type>
+
+					<Content>%CARDNUMBER%</Content>
+
+					<Style>Bodytext</Style>
+
+				</UserFirstName>
+
+			</Column2>
+
+		</Disp_DATA>
+
+		<LineBreak>
+			<Type>LineBreak</Type>
+		</LineBreak>
+
+		<Disp_DATA>
+
+			<Column1>
+
+				<DispAcc_TYPE_DISPLAY>
+
+					<Style>TableBodyText</Style>
+
+					<Type>Display</Type>
+
+					<Content>Last Name:</Content>
+
+				</DispAcc_TYPE_DISPLAY>
+
+			</Column1>
+
+			<Column2>
+
+				<Style>Bodytext</Style>
+
+				<UserLastName>
+
+					<Type>Display</Type>
+
+					<Content>%USERLASTNAME%</Content>
+
+					<Style>Bodytext</Style>
+
+				</UserLastName>
+
+			</Column2>
+
+		</Disp_DATA>
+
+		<LineBreak>
+			<Type>LineBreak</Type>
+		</LineBreak>
+
+		<Disp_DATA>
+
+			<Column1>
+
+				<DispAcc_TYPE_DISPLAY>
+
+					<Style>TableBodyText</Style>
+
+					<Type>Display</Type>
+
+					<Content>Date of Birth:</Content>
+
+				</DispAcc_TYPE_DISPLAY>
+
+			</Column1>
+
+			<Column2>
+
+				<Style>Bodytext</Style>
+
+				<UserDOB>
+
+					<Type>Display</Type>
+
+					<Content>%USERDOB%</Content>
+
+					<Style>Bodytext</Style>
+
+				</UserDOB>
+
+			</Column2>
+
+		</Disp_DATA>
+
+		<LineBreak>
+			<Type>LineBreak</Type>
+		</LineBreak>
+
+		<Disp_DATA>
+
+			<Column1>
+
+				<DispAcc_TYPE_DISPLAY>
+
+					<Style>TableBodyText</Style>
+
+					<Type>Display</Type>
+
+					<Content>Account ID:</Content>
+
+				</DispAcc_TYPE_DISPLAY>
+
+			</Column1>
+
+			<Column2>
+
+				<Style>Bodytext</Style>
+
+				<UserAccountId>
+
+					<Type>Display</Type>
+
+					<Content>%USERACCOUNTID%</Content>
+
+					<Style>Bodytext</Style>
+
+				</UserAccountId>
+
+			</Column2>
+
+		</Disp_DATA>
+
+		<LineBreak>
+			<Type>LineBreak</Type>
+		</LineBreak>
+
+		<Disp_DATA>
+
+			<Column1>
+
+				<DispAcc_TYPE_DISPLAY>
+
+					<Style>TableBodyText</Style>
+
+					<Type>Display</Type>
+
+					<Content>Address:</Content>
+
+				</DispAcc_TYPE_DISPLAY>
+
+			</Column1>
+
+			<Column2>
+
+				<Style>Bodytext</Style>
+
+				<UserAddress>
+
+					<Type>Display</Type>
+
+					<Content>%USERADDRESS%</Content>
+
+					<Style>Bodytext</Style>
+
+				</UserAddress>
+
+			</Column2>
+
+		</Disp_DATA>
+
+		<LineBreak>
+			<Type>LineBreak</Type>
+		</LineBreak>
+
+		<Disp_DATA>
+
+			<Column1>
+
+				<DispAcc_TYPE_DISPLAY>
+
+					<Style>TableBodyText</Style>
+
+					<Type>Display</Type>
+
+					<Content>City:</Content>
+
+				</DispAcc_TYPE_DISPLAY>
+
+			</Column1>
+
+			<Column2>
+
+				<Style>Bodytext</Style>
+
+				<UserCity>
+
+					<Type>Display</Type>
+
+					<Content>%USERCITY%</Content>
+
+					<Style>Bodytext</Style>
+
+				</UserCity>
+
+			</Column2>
+
+		</Disp_DATA>
+
+		<LineBreak>
+			<Type>LineBreak</Type>
+		</LineBreak>
+
+		<Disp_DATA>
+
+			<Column1>
+
+				<DispAcc_TYPE_DISPLAY>
+
+					<Style>TableBodyText</Style>
+
+					<Type>Display</Type>
+
+					<Content>State:</Content>
+
+				</DispAcc_TYPE_DISPLAY>
+
+			</Column1>
+
+			<Column2>
+
+				<Style>Bodytext</Style>
+
+				<UserState>
+
+					<Type>Display</Type>
+
+					<Content>%USERSTATE%</Content>
+
+					<Style>Bodytext</Style>
+
+				</UserState>
+
+			</Column2>
+
+		</Disp_DATA>
+
+		<LineBreak>
+			<Type>LineBreak</Type>
+		</LineBreak>
+
+		<Disp_DATA>
+
+			<Column1>
+
+				<DispAcc_TYPE_DISPLAY>
+
+					<Style>TableBodyText</Style>
+
+					<Type>Display</Type>
+
+					<Content>Country:</Content>
+
+				</DispAcc_TYPE_DISPLAY>
+
+			</Column1>
+
+			<Column2>
+
+				<Style>Bodytext</Style>
+
+				<UserCountry>
+
+					<Type>Display</Type>
+
+					<Content>%USERCOUNTRY%</Content>
+
+					<Style>Bodytext</Style>
+
+				</UserCountry>
+
+			</Column2>
+
+		</Disp_DATA>
+
+		<LineBreak>
+			<Type>LineBreak</Type>
+		</LineBreak>
+
+		<Disp_DATA>
+
+			<Column1>
+
+				<DispAcc_TYPE_DISPLAY>
+
+					<Style>TableBodyText</Style>
+
+					<Type>Display</Type>
+
+					<Content>Postal Code:</Content>
+
+				</DispAcc_TYPE_DISPLAY>
+
+			</Column1>
+
+			<Column2>
+
+				<Style>Bodytext</Style>
+
+				<UserPostalCode>
+
+					<Type>Display</Type>
+
+					<Content>%USERPOSTALCODE%</Content>
+
+					<Style>Bodytext</Style>
+
+				</UserPostalCode>
+
+			</Column2>
+
+		</Disp_DATA>
+
+		<LineBreak>
+			<Type>LineBreak</Type>
+		</LineBreak>
+
+		<Disp_DATA>
+
+			<Column1>
+
+				<DispAcc_TYPE_DISPLAY>
+
+					<Style>TableBodyText</Style>
+
+					<Type>Display</Type>
+
+					<Content>Email ID:</Content>
+
+				</DispAcc_TYPE_DISPLAY>
+
+			</Column1>
+
+			<Column2>
+
+				<Style>Bodytext</Style>
+
+				<UserEmailID>
+
+					<Type>Display</Type>
+
+					<Content>%USEREMAILID%</Content>
+
+					<Style>Bodytext</Style>
+
+				</UserEmailID>
+
+			</Column2>
+
+		</Disp_DATA>
+
+		<LineBreak>
+			<Type>LineBreak</Type>
+		</LineBreak>
+
+		<Disp_DATA>
+
+			<Column1>
+
+				<DispAcc_TYPE_DISPLAY>
+
+					<Style>TableBodyText</Style>
+
+					<Type>Display</Type>
+
+					<Content>Mobile No.:</Content>
+
+				</DispAcc_TYPE_DISPLAY>
+
+			</Column1>
+
+			<Column2>
+
+				<Style>Bodytext</Style>
+
+				<UserMobileNo>
+
+					<Type>Display</Type>
+
+					<Content>%USERMOBILENO%</Content>
+
+					<Style>Bodytext</Style>
+
+				</UserMobileNo>
+
+			</Column2>
+
+		</Disp_DATA>
+
+	</DispAcc>
+
+	<ContinueRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<Value>Submit</Value>
+		<Style>selectButton</Style>
+	</ContinueRq>
+
+	<SessKey>%SESSKEY%</SessKey>
+
+
+    <helpPage>
+      <Type>HiddenDisplay</Type>
+      <Content>Thin_ForgotUserIDPwdConfirm</Content>
+     </helpPage>
+</ForgotUserIDPwdConfirm>

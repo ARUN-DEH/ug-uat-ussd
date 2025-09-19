@@ -1,0 +1,11 @@
+<Header>
+	<HeaderImage>
+      <Type>Image</Type> 
+       <ImgSrc>./web/images/mConnect.jpg</ImgSrc> 
+       <AltText>image not found</AltText>
+	</HeaderImage>
+
+	<Line1>
+       <Type>Line</Type>
+	</Line1>
+</Header>

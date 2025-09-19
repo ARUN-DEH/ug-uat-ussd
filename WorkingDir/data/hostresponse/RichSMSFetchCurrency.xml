@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XService>
+ <response>
+	 <header>
+			 <ERRORS>
+				 <ERROR>
+					<ERROR_CODE>0000</ERROR_CODE>
+					<ERROR_DESC>SUCCESS</ERROR_DESC>
+					<ERROR_TYPE>SU</ERROR_TYPE>
+				</ERROR>
+			</ERRORS>
+		</header>
+		 <body><ACCTS>
+<ACCTS_REC>
+						<AccountSummarySFG.CURRENCY_ARRAY>xxx</AccountSummarySFG.CURRENCY_ARRAY>
+			<AccountSummarySFG.MAIN_ACCOUNT_TYPE />
+			</ACCTS_REC></ACCTS>
+		</body>
+		</response>
+</XService>

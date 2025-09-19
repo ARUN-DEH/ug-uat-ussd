@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>AndroidTab_PaymentMMIDPage</pageName>
+        <Header>AndroidTab_PaymentMMID</Header>
+	<Record>	
+		<Question>What is AndroidTab_PaymentMMID</Question>
+		<Answer>AndroidTab_PaymentMMID</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

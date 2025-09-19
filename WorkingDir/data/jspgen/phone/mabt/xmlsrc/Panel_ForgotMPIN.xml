@@ -1,0 +1,41 @@
+
+
+<Viewcontainer id="Panel_ForgotMPIN" styleclass="clsFMBViewcontainer" pagetype="New">
+   <Panel id="master_panel" styleclass="clsFMBmasterpanelstyle" showscrollbar="none">
+ <Panel id="header_panel" styleclass="clsFMBHeaderPanel" showscrollbar="both">
+      <IncludeJSP styleclass="sample" id="header_jsp"></IncludeJSP>
+      </Panel>
+     <Panel id="module_header" styleclass="clsFMBModuleHeaderPanel" showscrollbar="both">
+	 <Panel id="module_panel" styleclass="clsFMBModulecontentpnl" >
+    <Label id="module_label" styleclass="clsFMBModuleLabel" textalignment="left" fontcolor="#000000">
+        Forgot MPIN</Label>
+		</Panel>
+  <Panel id="help_panel" styleclass="clsFMBHelpPanel" >
+       <HELP styleclass="clsFMBHelpPanel" id="help"></HELP>
+      </Panel>  
+
+    </Panel>
+     <Panel id="body_panel" styleclass="clsFMBBodyPanel" showscrollbar="both">
+       <Panel id="username_panel" styleclass="clsFMBRowStyle" layout="vertical" showscrollbar="both" widget-id="PUsername_prathamesh_r">
+       <Panel id="username_label" styleclass="clsFMBElementStyle1" showscrollbar="both">
+        <Label id="label_username" styleclass="clsFMBLabel">
+            UserName</Label>
+        </Panel>
+         <Panel id="username_input" styleclass="clsFMBElementStyle2" showscrollbar="both">
+          <Input id="CorpId" styleclass="clsFMBTextbox" type="text" name="CorpId"></Input>
+        </Panel>
+       </Panel>
+       <Panel id="button_panel" styleclass="clsFMBButtonPanel" showscrollbar="both" widget-id="FMBFormTwoButton_sivanagaraju_k">
+         <Button id="CancelRq" styleclass="clsFMBButtonCancel" type="button" name="CancelRq" anchor="Panel_LoginRq"></Button>
+         <Button id="__AUTHENTICATE__" styleclass="clsFMBContinueButton" type="submit" name="__AUTHENTICATE__"></Button>
+       </Panel>
+     </Panel>
+   </Panel>
+   <Panel id="hidden_inputs" styleclass="sample" showscrollbar="both">
+     <Input id="USER_TYPE" name="USER_TYPE" value="1" type="text" widget-id="HiddenInputsWidget_prathamesh_r" styleclass="abc" hidden="1"></Input>
+     <Input id="MBLocale" styleclass="abc" name="MBLocale" value="en" type="text" hidden="1"></Input>
+     <Input id="AUTHENTICATION_REQUEST" styleclass="abc" value="True" type="text" name="AUTHENTICATION_REQUEST" hidden="1"></Input>
+     <Input id="__AUTHENTICATE_" name="__AUTHENTICATE__" value="1" type="text" styleclass="abc" hidden="1"></Input>
+     <Input id="Language" styleclass="abc" value="en" type="text" name="Language" hidden="1"></Input>
+   </Panel>
+ </Viewcontainer>

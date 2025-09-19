@@ -1,0 +1,101 @@
+
+
+<Viewcontainer id="Panel_MVAS" styleclass="clsFMBViewcontainer" pagetype="New" left="0" top="0">
+  <Panel id="master_panel" styleclass="clsFMBmasterpanelstyle" showscrollbar="both" sepspacing="0">
+    <Panel id="header_panel" styleclass="clsFMBHeaderPanel" showscrollbar="both">
+     <IncludeJSP styleclass="sample" id="header_jsp"></IncludeJSP>
+     </Panel>
+    <Panel id="module_header_panel" styleclass="clsFMBModuleHeaderPanel" showscrollbar="both">
+	<Panel id="module_panel" styleclass="clsFMBModulecontentpnl" >
+   <Label id="module_label" styleclass="clsFMBModuleLabel" textalignment="left" fontcolor="#000000">
+       MVAS</Label>
+	   </Panel>
+  <Panel id="help_panel" styleclass="clsFMBHelpPanel" >
+       <HELP styleclass="clsFMBHelpPanel" id="help"></HELP>
+      </Panel>  
+
+   </Panel>
+    <Panel id="body_panel" styleclass="clsFMBBodyPanel" showscrollbar="both">
+      <Panel id="SegmentPanel" styleclass="clsSegmentPanel" showscrollbar="both" widget-id="PUsername_prathamesh_r">
+        <Button id="Seg1" styleclass="clsFMBSegmentButton" type="button" height="45" width="300">
+          Mobile Recharge</Button>
+        <Button id="Seg2" styleclass="clsFMBSegmentButton" type="button" height="45" width="300">
+          Movie Tickets Booking</Button>
+      </Panel>
+      <Panel id="Seg1_Panel" styleclass="clsFMBMainList" layout="vertical" showscrollbar="both" widget-id="PUsername_prathamesh_r">
+    <Panel id="mobileno_panel" styleclass="clsFMBRowStyle" showscrollbar="both" widget-id="FMBAMOUNT_sumalatha_kotturu" width="270">
+        <Panel id="mobileno_display" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+         <Label id="mobileno_label" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+           Mobile No.</Label>
+       </Panel>
+        <Panel id="mobileno_value" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+         <Input id="Mobno" styleclass="clsFMBAmountTextbox" name="Mobno" type="number"></Input>
+       </Panel>
+      </Panel>
+      <Panel id="servicep_panel" styleclass="clsFMBRowStyle" showscrollbar="both" widget-id="FMBSELECTCURRENCYDROPDOWN_sumalatha_kotturu" height="20%" width="303">
+        <Panel id="servicep_display" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+       <Label id="servicep_label" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+           Service Provider</Label>
+       </Panel>
+        <Panel id="service_value" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+         <Select id="ServiceProvider" styleclass="clsFMBSelectCurrFreqDropDown" name="ServiceProvider" viewmode="picker" height="45" width="181" left="116" top="2">
+          <Option dvwidget="html.option" id="op1" value="Item 1">
+            Item 1</Option>
+        </Select>
+       </Panel>
+      </Panel>
+      <Panel id="rechargemode_panel" styleclass="clsFMBRowStyle" showscrollbar="both" widget-id="FMBACCOUNTNO_sumalatha_kotturu" width="303" height="321" left="17" top="12">
+        <Panel id="rechargemode_display" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+       <Label id="rechargemode_label" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+           Recharge Mode</Label>
+       </Panel>
+        <Panel id="rechargemode_value" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+         <Select id="RechargeMode" styleclass="clsFMBFromAcctDropDown" name="RechargeMode" viewmode="picker" height="45" width="300">
+           <Option dvwidget="html.option" id="op2" value="Item 1">
+           Item 1</Option>
+           </Select>
+       </Panel>
+      </Panel>
+      <Panel id="circle_panel" styleclass="clsFMBRowStyle" showscrollbar="both" widget-id="FMBSELECTCURRENCYDROPDOWN_sumalatha_kotturu" height="20%" width="303">
+        <Panel id="circle_display" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+       <Label id="circle_label" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+           Circle</Label>
+       </Panel>
+        <Panel id="circle_value" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+         <Select id="Circle" styleclass="clsFMBSelectCurrFreqDropDown" name="Circle" viewmode="picker" height="45" width="181" left="116" top="2">
+          <Option dvwidget="html.option" id="op3" value="Item 1">
+            Item 1</Option>
+        </Select>
+       </Panel>
+      </Panel>
+      <Panel id="acc_panel" styleclass="clsFMBRowStyle" showscrollbar="both" widget-id="FMBSELECTCURRENCYDROPDOWN_sumalatha_kotturu" height="20%" width="303">
+        <Panel id="acc_display" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+       <Label id="acc_label" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+           Debit Account</Label>
+       </Panel>
+        <Panel id="acc_val" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+          <Select id="DebitAcc" styleclass="clsFMBSelectCurrFreqDropDown" name="Circle" viewmode="picker" height="45" width="181" left="116" top="2">
+           <Option dvwidget="html.option" id="op4" value="Item 1">
+             Item 1</Option>
+         </Select>
+        </Panel>
+      </Panel>
+      <Panel id="amount_panel" styleclass="clsFMBRowStyle" showscrollbar="both" widget-id="FMBAMOUNT_sumalatha_kotturu" width="270">
+      <Panel id="amount_display" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+       <Label id="amount_label" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+           Amount</Label>
+       </Panel>
+        <Panel id="amount_value" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+         <Input id="ENTRY_AMT" styleclass="clsFMBAmountTextbox" name="ENTRY_AMT" type="number"></Input>
+       </Panel>
+      </Panel>
+      <Panel id="button_panel" styleclass="clsFMBButtonPanel" showscrollbar="both" widget-id="FMBFormTwoButton_sivanagaraju_k">
+        <Button id="Reset" styleclass="clsFMBButtonCancel" type="button" name="Reset" anchor="Panel_DashboardPageUSERPWD">
+    Cancel</Button>
+        <Button id="continueRecharge" styleclass="clsFMBContinueButton" type="button" name="continueRecharge">
+          Continue</Button>
+      </Panel>
+    </Panel>
+      </Panel>
+  </Panel>
+</Viewcontainer>

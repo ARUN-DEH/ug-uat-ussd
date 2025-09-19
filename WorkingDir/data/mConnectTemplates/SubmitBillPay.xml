@@ -1,0 +1,200 @@
+<SubmitBillPayRq>
+<Header>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<WelcomeNote>
+					<Type>Display</Type>
+					<Content>%CURRENT_PROFILE_LABEL%</Content>
+					<Style>userNameStyle</Style>
+				</WelcomeNote>
+			</List>
+
+			<List>
+				<Space1>
+					<Type>Space</Type>
+					<Value>&amp;#32;</Value>
+				</Space1>
+			</List>
+
+			<List>
+				<CurrentProfileDisp>%USER_ALIAS_NAME%</CurrentProfileDisp>
+			</List>
+		</ComboList>
+	</Header>
+		<LineBreak1>
+			<Type>Line</Type>
+			<Style>clsLine</Style>
+	</LineBreak1>
+	<FundsTransferDetailsTg>
+
+		<Combo1>
+			<Type>Combo</Type>
+			<Style>headerBarText</Style>
+			<ComboList>
+				<List>
+					<__BACK__>
+						<Type>%Image%</Type>
+						<ImgSrc>backg20x20.png</ImgSrc>
+						<AltText/>
+						<Style>backSuccessIcon</Style>
+					</__BACK__>
+
+				</List>
+
+				<List>
+					<Step1>
+						<Type>Display</Type>
+						<Content>Schedule Bill Payment</Content>
+						<Style>headerText</Style>
+					</Step1>
+				</List>
+				<List>
+					<LogOut>
+						<Type>Button</Type>
+						<Value>%LOGOUT%</Value>
+						<BtnValue>%LOGOUT%</BtnValue>
+						<ScaleFactor>.2</ScaleFactor>
+						<Style>%btnLogOut%</Style>
+						<DisplayType>Submit</DisplayType>
+						<ValidationEnabled>False</ValidationEnabled>
+					</LogOut>
+				</List>
+				
+				<List>
+					<__HOME__>
+						<Type>Button</Type>
+						<Value>%HOME%</Value>
+						<BtnValue>%HOME%</BtnValue>
+						<ScaleFactor>.2</ScaleFactor>
+						<Style>%btnHome%</Style>
+						<DisplayType>Submit</DisplayType>
+						<ValidationEnabled>False</ValidationEnabled>
+					</__HOME__>
+				</List>
+			</ComboList>
+		</Combo1>
+		<Type>Display</Type>
+		<Style>Bodytext</Style>
+		<Content>%SUCCMSG%</Content>
+	</FundsTransferDetailsTg>
+	<SessKey>%SESSKEY%</SessKey>
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+	
+	<Header>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<REC_BILLDATE>
+					<Type>Display</Type>
+					<Content>Bill Date:</Content>
+					<Size>5</Size>
+					<Style>Bodytext</Style>
+				</REC_BILLDATE>
+			</List>
+
+			<List>
+				<REC_AMOUNT>
+					<Type>Display</Type>
+					<Content>%BILL_DATE%</Content>
+					<Size>5</Size>
+					<Style>Bodytext</Style>
+				</REC_AMOUNT>
+			</List>
+			
+		</ComboList>
+	</Header>
+	
+	<Header>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<REC_BILLDATE>
+					<Type>Display</Type>
+					<Content>Bill Amount:</Content>
+					<Size>5</Size>
+					<Style>Bodytext</Style>
+				</REC_BILLDATE>
+			</List>
+
+			<List>
+				<REC_AMOUNT>
+					<Type>Display</Type>
+					<Content>%BILL_AMOUNT%</Content>
+					<Size>5</Size>
+					<Style>Bodytext</Style>
+				</REC_AMOUNT>
+			</List>
+			
+		</ComboList>
+	</Header>
+
+	
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+		<SampleDivStart>
+			<Type>DIVStart</Type>
+			<Value>successLinkBar</Value>
+		</SampleDivStart>
+		<message>
+			<Type>Display</Type>
+			<Content>
+				You May like to browse other related services
+			</Content>
+		</message>
+		<SampleDivEnd>
+			<Type>DIVEnd</Type>
+		</SampleDivEnd>
+<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+
+		<MENU_ID id='RINPMT,CINPMT,RMANB,CMANB'>
+	<MBMenuList>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Bills</Content>
+		<Style>TabStyle</Style>
+		<URL>BillsMainUrlRq</URL>
+	</MBMenuList>
+		</MENU_ID>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+
+		<MENU_ID id='RINFT,CINFT'>
+	<MBMenuList>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Transaction</Content>
+		<Style>TabStyle</Style>
+		<URL>TransactionUrlRq</URL>
+	</MBMenuList>
+		</MENU_ID>
+
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+
+		<MENU_ID id='RMANCP,CMANCP,RVSTXN,CVSTXN,RVRTXN,CVRTXN,RVCTXN,CVCTXN,RVITXN,CVITXN'>
+	<MBMenuList>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Transaction Support</Content>
+		<Style>TabStyle</Style>
+		<URL>TransactionSupUrlRq</URL>
+	</MBMenuList>
+		</MENU_ID>
+
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+
+
+    
+</SubmitBillPayRq>

@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>iPhone_EditRecTransfer</pageName>
+        <Header>Edit Transfer Details</Header>
+	<Record>	
+		<Question>What is Edit Recurring Transfer List_es</Question>
+		<Answer>Edit Recurring Transfer_es</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

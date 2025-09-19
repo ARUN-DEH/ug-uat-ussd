@@ -1,0 +1,28 @@
+ <ChangeLoginStatus> 	
+	 <Header> 
+	 <linebreak>
+	    <Type>LineBreak</Type>
+	  </linebreak>
+		 <Type>Combo</Type>
+		 <ComboList>
+			 <List>
+			 <UserName>
+				 <Type>Display</Type> 
+					<Content>Transaction password set successfully</Content> 
+			 </UserName> 
+			 </List>
+		 </ComboList> 
+	 </Header>
+
+	  <linebreak>
+	    <Type>LineBreak</Type>
+	  </linebreak>
+	 <SessKey>%SESSKEY%</SessKey>
+	<BackRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Home</BtnValue>
+		<Style>CancelButton</Style>
+		<ValidationEnabled>False</ValidationEnabled>
+	</BackRq>
+ </ChangeLoginStatus> 	

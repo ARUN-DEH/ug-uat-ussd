@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_StatementDetailsUpdatePage</pageName>
+        <Header>Panel_StatementDetailsUpdate</Header>
+	<Record>	
+		<Question>What is Panel_StatementDetailsUpdate</Question>
+		<Answer>Panel_StatementDetailsUpdate</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

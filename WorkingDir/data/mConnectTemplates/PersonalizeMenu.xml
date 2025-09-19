@@ -1,0 +1,130 @@
+<PersonalizeMenu>
+<Header>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<WelcomeNote>
+					<Type>Display</Type>
+					<Content>%CURRENT_PROFILE_LABEL%</Content>
+					<Style>userNameStyle</Style>
+				</WelcomeNote>
+			</List>
+
+			<List>
+				<Space1>
+					<Type>Space</Type>
+					<Value>&amp;#32;</Value>
+				</Space1>
+			</List>
+
+			<List>
+				<CurrentProfileDisp>%USER_ALIAS_NAME%</CurrentProfileDisp>
+			</List>
+		</ComboList>
+	</Header>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+
+
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<Value>%BACK%</Value>
+					<BtnValue>%BACK%</BtnValue>
+					<Style>%btnBack%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__BACK__>
+			</List>
+
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Personalize Menu</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<Value>%LOGOUT%</Value>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnLogOut%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</LogOut>
+			</List>
+			<List>
+				
+			   <Help>
+      <Type>Button</Type>
+      <Value>%HELP%</Value>
+      <BtnValue>%HELP%</BtnValue>
+      <Style>%btnhelp%</Style>
+      <ScaleFactor>.2</ScaleFactor>
+      <ValidationEnabled>False</ValidationEnabled>
+      <DisplayType>Submit</DisplayType>
+    </Help>
+</List>
+
+			<List>
+				<__HOME__>
+					<Type>Button</Type>
+					<Value>%HOME%</Value>
+					<BtnValue>%HOME%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnHome%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__HOME__>
+			</List>
+
+		</ComboList>
+	</Combo1>
+
+	<line7>
+		<Type>LineBreak</Type>
+	</line7>
+
+	<MENU_ID id='RMANCP,CMANCP'>
+	<AddCounterpartyRq>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Change Login Password</Content>
+		<Style>MainMenuStyle</Style>
+		<URL>ChangeLoginPassword&amp;menuId=CNGPWD</URL>
+	</AddCounterpartyRq>
+	</MENU_ID>
+	
+	<MENU_ID id='RMANCP,CMANCP'>
+	<AddCounterpartyRq>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Change Transaction Password</Content>
+		<Style>MainMenuStyle</Style>
+		<URL>ChangeTxnPassword&amp;menuId=CNGPWD</URL>
+	</AddCounterpartyRq>
+	</MENU_ID>
+	<MENU_ID id='FQNAQ,SQNAA'>           
+	         <SetQuestion>          
+	                 <Type>HyperlinkDisplay</Type>                  
+	                 <Content>Set Security Questions</Content>                  
+	                 <Style>MainMenuStyle</Style>                   
+	                 <URL>SetSecurityQuestions&amp;menuId=SETANS</URL>                 
+	         </SetQuestion>         
+	</MENU_ID>	
+
+	<SessKey>%SESSKEY%</SessKey>
+
+    <helpPage>
+      <Type>HiddenDisplay</Type>
+      <Content>PersonalizeMenu</Content>
+     </helpPage>
+</PersonalizeMenu>

@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Android_RegBillerList</pageName>
+        <Header>Manage Biller</Header>
+	<Record>	
+		<Question>What is the use</Question>
+		<Answer>This page gives you list of billers to register</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

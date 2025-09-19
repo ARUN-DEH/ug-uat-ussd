@@ -1,0 +1,27 @@
+
+<?xml version='1.0' encoding='UTF-8'?><RDADT><Header><ERRORS><ERROR_CODE>
+0000</ERROR_CODE><ERROR_DESC>invalid accont id</ERROR_DESC><ERROR_TYPE>SU</ERROR_TYPE></ERRORS></Header><RESPONSE> 
+<DpAccountDetailsSFG.ACCOUNT_ID>GOUSB1</DpAccountDetailsSFG.ACCOUNT_ID> 
+<DpAccountDetailsSFG.ACCOUNT_NIC_NAME>CIF1</DpAccountDetailsSFG.ACCOUNT_NIC_NAME> 
+<DpAccountDetailsSFG.ACCOUNT_NAME>D CIF</DpAccountDetailsSFG.ACCOUNT_NAME>  
+<DpAccountDetailsSFG.ACCOUNT_TYPE>SBA</DpAccountDetailsSFG.ACCOUNT_TYPE> 
+<DpAccountDetailsSFG.BRANCH_DESC>102</DpAccountDetailsSFG.BRANCH_DESC> 
+<DpAccountDetailsSFG.ACCOUNT_CAT>SBGEN</DpAccountDetailsSFG.ACCOUNT_CAT> 
+<DpAccountDetailsSFG.ACCOUNT_STATUS>007</DpAccountDetailsSFG.ACCOUNT_STATUS> 
+<DpAccountDetailsSFG.AC_OPN_DT>26-06-2001 00:00:00</DpAccountDetailsSFG.AC_OPN_DT> 
+<DpAccountDetailsSFG.CRN_CODE>USD</DpAccountDetailsSFG.CRN_CODE><DpAccountDetailsSFG.IS_PRIMARY_ACCOUNT/> 
+<DpAccountDetailsSFG.SANCTION_LIMIT>USD|0.0</DpAccountDetailsSFG.SANCTION_LIMIT> 
+<DpAccountDetailsSFG.ACCRUED_INTEREST>|0.0</DpAccountDetailsSFG.ACCRUED_INTEREST> 
+<DpAccountDetailsSFG.CUST_ID>CIF1</DpAccountDetailsSFG.CUST_ID><DpAccountDetailsSFG.CUST_NAME>CIF1</DpAccountDetailsSFG.CUST_NAME> 
+<DpAccountDetailsSFG.MODE_OF_OPERATION/><DpAccountDetailsSFG.JOINT_AC_HOLDER_1/> 
+<DpAccountDetailsSFG.JOINT_AC_HOLDER_2/><DpAccountDetailsSFG.JOINT_AC_HOLDER_3/> 
+<DpAccountDetailsSFG.DRAWING_POWER>USD|0.0</DpAccountDetailsSFG.DRAWING_POWER> 
+<DpAccountDetailsSFG.ACCOUNT_BAL>|0.0</DpAccountDetailsSFG.ACCOUNT_BAL> 
+<DpAccountDetailsSFG.LEDGER_BAL>USD|4667200.29</DpAccountDetailsSFG.LEDGER_BAL> 
+<DpAccountDetailsSFG.AVAILABLE_BAL>USD|4666930.29</DpAccountDetailsSFG.AVAILABLE_BAL> 
+<DpAccountDetailsSFG.FLOAT_BAL>USD|0.0</DpAccountDetailsSFG.FLOAT_BAL> 
+<DpAccountDetailsSFG.EFFECTIVE_BAL>USD|4666930.29</DpAccountDetailsSFG.EFFECTIVE_BAL> 
+<DpAccountDetailsSFG.LIEN_BAL>USD|270.0</DpAccountDetailsSFG.LIEN_BAL> 
+<DpAccountDetailsSFG.UNCLEAR_BAL>USD|0.0</DpAccountDetailsSFG.UNCLEAR_BAL> 
+<DpAccountDetailsSFG.OTHER_BAL>USD|0.0</DpAccountDetailsSFG.OTHER_BAL> 
+<DpAccountDetailsSFG.MAIN_ACCOUNT_TYPE/><DpAccountDetailsSFG.ERR_CODE>0</DpAccountDetailsSFG.ERR_CODE></RESPONSE></RDADT>

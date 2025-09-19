@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>FPUserIdPage</pageName>
+        <Header>FPUserId</Header>
+	<Record>	
+		<Question>What is FPUserId</Question>
+		<Answer>FPUserId</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

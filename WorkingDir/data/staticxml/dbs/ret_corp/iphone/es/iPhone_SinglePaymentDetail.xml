@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>iPhone_SinglePaymentDetail</pageName>
+        <Header>View Payment Details</Header>
+	<Record>	
+		<Question>What is Single Payment Detail_es</Question>
+		<Answer>Details of a Single Payment_es</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

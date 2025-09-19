@@ -1,0 +1,59 @@
+
+
+<Viewcontainer id="Panel_ATMBranchList" styleclass="clsFMBViewcontainer" pagetype="New" left="0" top="0">
+  <Panel id="master_panel" styleclass="clsFMBmasterpanelstyle" showscrollbar="both" sepspacing="0">
+    <Panel id="header_panel" styleclass="clsFMBHeaderPanel" showscrollbar="both">
+     <IncludeJSP styleclass="sample" id="headerJSP"></IncludeJSP>
+     </Panel>
+    <Panel id="module_header_panel" styleclass="clsFMBModuleHeaderPanel" showscrollbar="both">
+    <Panel id="module_content_panel" styleclass="clsFMBModulecontentpnl" showscrollbar="both">
+       <Label id="module_label" styleclass="clsFMBModuleLabel" textalignment="left" fontcolor="#000000">
+         Location Search</Label>
+     </Panel>
+      <Panel id="search_panel" styleclass="clsFMBHelpPanel" showscrollbar="both">
+      <Button id="search" styleclass="clsFMBHelpbutton" type="button" anchor="PanelAdvancedSearchURL" name="search" bgimagesrc="ic_search.png" height="45" width="300"></Button>
+      </Panel>
+      <Panel id="help_panel" styleclass="clsFMBHelpPanel" showscrollbar="both">
+       <HELP styleclass="clsFMBHelpPanel" id="help"></HELP>
+       </Panel>
+    </Panel>
+    <Panel id="body_panel" styleclass="clsFMBBodyPanel" showscrollbar="both">
+        
+          <Panel id="homebank"  styleclass="clsFMBATM_BranchListPanel">
+    <Image id="home_atm" imagesrc="ic_my_location.png" umeenabled="false" styleclass="clsFMBHelpbutton" />
+     <Label id="atm_bank_name" styleclass="clsFMBLabelLeft">Home BANK</Label>
+        <Image id="other_atm" imagesrc="ic_bank_location.png" umeenabled="false" styleclass="clsFMBHelpbutton" />
+     <Label id="atm_bank_name1" styleclass="clsFMBLabelLeft">Other BANK</Label>
+    </Panel> 
+    
+     <Pivot detailsheight="90%" id="PivotId" selectedpivot="0"
+	styleclass="abc" summaryheight="10%" type="pivotsegment">
+<Pivotview id="Seg1" styleclass="abc">
+<Summary id="SummaryId1" styleclass="pivotpanel_LOCATEUS">
+<Label id="Seg1" name="Seg1"
+	styleclass="clsFMBPivotTransfersSummaryLabel">Branch</Label>
+</Summary>
+<Details id="Seg1_Details" styleclass="abc">
+     <Panel id="Seg1_Panel" styleclass="clsFMBMainList" showscrollbar="both">
+   <Label id="bank_name_label" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+     Label</Label>
+    </Panel>
+    </Details>
+</Pivotview>
+<Pivotview id="Seg2" styleclass="abc">
+<Summary id="SummaryId2" styleclass="pivotpanel_LOCATEUS">
+<Label id="Seg2" name="Seg2"
+	styleclass="clsFMBPivotTransfersSummaryLabel">ATM</Label>
+</Summary>
+<Details id="Seg2_Details" styleclass="abc">
+     <Panel id="Seg2_Panel" styleclass="clsFMBMainList" showscrollbar="both">
+        <Label id="atm_bank_name_label" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+          Label</Label>
+    </Panel>
+          </Details>
+</Pivotview>
+</Pivot>
+     
+   </Panel>
+  </Panel>
+</Viewcontainer>

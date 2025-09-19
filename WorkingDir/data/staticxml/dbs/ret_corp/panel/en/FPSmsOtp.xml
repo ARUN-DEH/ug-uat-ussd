@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>FPSmsOtpPage</pageName>
+        <Header>FPSmsOtp</Header>
+	<Record>	
+		<Question>What is FPSmsOtp</Question>
+		<Answer>FPSmsOtp</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

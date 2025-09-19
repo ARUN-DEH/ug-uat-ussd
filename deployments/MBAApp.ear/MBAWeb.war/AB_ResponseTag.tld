@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?> 
+   <taglib version="2.0" xmlns="http://java.sun.com/xml/ns/j2ee" 
+     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+     xsi:schemaLocation="http://java.sun.com/xml/ns/j2ee/web-jsptaglibrary_2_0.xsd"> 
+     <tlib-version>1.0</tlib-version> 
+     <short-name>AB_Response</short-name> 
+     <uri>MBAParams</uri> 
+     <tag> 
+           <name>url</name> 
+           <tag-class>com.infosys.abanking.taglibs.MBAParamsResponseMBParamHandler</tag-class> 
+           <body-content>JSP</body-content> 
+           <info>This Tag includes the security parameter mbparam to the url</info> 
+     </tag> 
+     <tag> 
+           <name>mbparam</name> 
+           <tag-class>com.infosys.abanking.taglibs.MBAParamsHiddenMBParamHandler</tag-class> 
+           <body-content>empty</body-content> 
+           <info>This Tag includes the security parameter mbparam to the form</info> 
+     </tag> 
+     <tag> 
+           <name>sessionKey</name> 
+           <tag-class>com.infosys.abanking.taglibs.MBAParamsResponseSessionHandler</tag-class> 
+           <body-content>empty</body-content> 
+           <info>This Tag includes the session key in the response</info> 
+     </tag> 
+      <tag> 
+           <name>value</name> 
+           <tag-class>com.infosys.abanking.taglibs.MBAParamsResponseValueHandler</tag-class> 
+           <body-content>empty</body-content> 
+           <info>This Tag includes cache value associated with the key in the response</info> 
+           <attribute> 
+               <name>key</name> 
+               <required>true</required> 
+               <description>key to retrive the value</description> 
+               <rtexprvalue>false</rtexprvalue> 
+           </attribute> 
+     </tag> 
+     <tag> 
+        <name>include</name> 
+        <tag-class>com.infosys.abanking.taglibs.IncludeTag</tag-class> 
+         <body-content>empty</body-content> 
+     </tag> 
+     <tag> 
+           <name>ErrorMessageTag</name> 
+           <tag-class>com.infosys.abanking.taglibs.ErrorTagHandler</tag-class> 
+           <body-content>empty</body-content> 
+     </tag>
+    <tag> 
+          <name>decrementDate</name> 
+           <tag-class>com.infosys.abanking.taglibs.MBAParamsDecrementDateHandler</tag-class> 
+           <body-content>empty</body-content> 
+           <info>This Tag decrements the date with the value of date diff</info> 
+           <attribute> 
+               <name>dateDiff</name> 
+               <required>true</required> 
+               <description>no. of days between to be decremented</description> 
+               <rtexprvalue>false</rtexprvalue> 
+           </attribute>
+           <attribute> 
+               <name>dateFormat</name> 
+               <required>true</required> 
+               <description>date format</description> 
+               <rtexprvalue>false</rtexprvalue> 
+           </attribute>  
+     </tag>
+      <tag>
+     		<name>menuIdValue</name>
+     		<tagclass>com.infosys.abanking.taglibs.AB_MenuIDAccessor</tagclass>
+     		<bodycontent>JSP</bodycontent>
+     		<info>Multiple input Text Box Modify Tag</info>
+     		<attribute>
+     			<name>menuid</name>
+     			<required>true</required>
+     		</attribute>
+     </tag>
+
+   </taglib> 

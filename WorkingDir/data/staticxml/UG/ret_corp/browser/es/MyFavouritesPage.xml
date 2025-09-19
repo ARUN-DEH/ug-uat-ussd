@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>My Favourites</pageName>
+        <Header>My Favourites</Header>
+	<Record>	
+		<Question>What is My Favourites_es</Question>
+		<Answer>My Favourites_es</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

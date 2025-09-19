@@ -1,0 +1,19 @@
+<SampleHome>
+	<SampleTemplate>
+		<Type>Template</Type>
+		<MenuList>
+			<row>
+				<Item1>
+				<Content>Link1</Content>
+				<URL>SamplePage1</URL>
+				<Style>TemplateLinks</Style>
+				</Item1>
+				<Item2>
+				<Content>Link2</Content>
+				<URL>SamplePage2</URL>
+				<Style>TemplateLinks</Style>
+				</Item2>
+			</row>
+		</MenuList>
+	</SampleTemplate>		
+</SampleHome>

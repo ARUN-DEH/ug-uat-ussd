@@ -1,0 +1,80 @@
+
+<StopCheqSubmitRq>
+	<SELECT_ID>
+		<Type>Options</Type>
+		<Title>Select an Operative Account :</Title>
+		<Rqd>True</Rqd>
+		<Options>
+			<Option>
+				<Content>Select</Content>
+				<Value>-1</Value>
+			</Option>
+			<ACCOUNTLIST><Option>
+				<Content>%ACCOUNTID%</Content>
+				<Value>%ACCOUNTID%</Value>
+			</Option></ACCOUNTLIST>
+		</Options>
+	</SELECT_ID>
+	<Line1>
+		<Type>LineBreak</Type>
+	</Line1>
+	<CHEQUE_NUMBER>
+		<Type>Text</Type>
+		<Title>Cheque Number :</Title>
+		<Rqd>True</Rqd>
+		<Value>%CHEQUENO%</Value>
+		<Size>8</Size>
+		<Rqd>True</Rqd>
+	</CHEQUE_NUMBER>
+	<Line1>
+		<Type>LineBreak</Type>
+	</Line1>
+	<REASON_CODE>
+		<Type>Options</Type>
+		<Title>Reason :</Title>
+		<Rqd>True</Rqd>
+		<Options>
+			<Option>
+				<Content>Select</Content>
+				<Value>-1</Value>
+			</Option>
+			%REASONS_LIST%
+		</Options>
+	</REASON_CODE>
+	<REQUESTID>
+		<Type>HiddenDisplay</Type>
+		<Content>SCR</Content>
+	</REQUESTID>
+	<line5>
+		<Type>LineBreak</Type>
+	</line5>
+	<Combo2>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<SubmitOnlineRq>
+					<Type>Button</Type>
+					<DisplayType>Submit</DisplayType>
+					<BtnValue>Submit Offline</BtnValue>
+					<Style>SelectButton</Style>
+				</SubmitOnlineRq>
+			</List>
+			<List>
+				<Space>
+					<Type>Space</Type>
+					<Value>&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;</Value>
+				</Space>
+			</List>
+			<List>
+				<CancelRq>
+					<Type>Button</Type>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+					<BtnValue>Back</BtnValue>
+					<Style>CancelButton</Style>
+				</CancelRq>
+				<SessKey>%SESSKEY%</SessKey>
+			</List>
+		</ComboList>
+	</Combo2>
+</StopCheqSubmitRq>

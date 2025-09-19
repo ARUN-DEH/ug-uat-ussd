@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>AndroidTab_TxnRejectPage</pageName>
+        <Header>AndroidTab_TxnReject</Header>
+	<Record>	
+		<Question>What is AndroidTab_TxnReject</Question>
+		<Answer>AndroidTab_TxnReject</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

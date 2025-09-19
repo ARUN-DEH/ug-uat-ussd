@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Transaction Enquiry</pageName>
+        <Header>Transaction Enquiry</Header>
+	<Record>	
+		<Question>What is Transaction Enquiry_es</Question>
+		<Answer>Transaction Enquiry_es</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

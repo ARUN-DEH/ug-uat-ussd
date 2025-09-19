@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XService>
+<response>
+    <header>
+        <ERRORS>
+        <ERROR>
+            <ERROR_CODE>0000</ERROR_CODE>
+            <ERROR_DESC>Loan Request submitted successfully. Reference ID is 'CHK12'</ERROR_DESC>
+			<ERROR_TYPE>SU</ERROR_TYPE>
+			</ERROR>
+        </ERRORS>
+    </header>
+    <RESPONSE>
+    <MESSAGE>Loan Request submitted successfully. Reference ID is 'CHK12'</MESSAGE>
+    </RESPONSE>
+    </response>
+</XService>

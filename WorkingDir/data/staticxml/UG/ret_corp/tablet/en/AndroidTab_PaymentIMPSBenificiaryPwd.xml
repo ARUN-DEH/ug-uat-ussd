@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>AndroidTab_PaymentIMPSBenificiaryPwdPage</pageName>
+        <Header>AndroidTab_PaymentIMPSBenificiaryPwd</Header>
+	<Record>	
+		<Question>What is AndroidTab_PaymentIMPSBenificiaryPwd</Question>
+		<Answer>AndroidTab_PaymentIMPSBenificiaryPwd</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

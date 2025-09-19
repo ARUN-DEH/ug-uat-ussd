@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Stop_ScheduledRecurringTxnInstancePage</pageName>
+        <Header>Stop_ScheduledRecurringTxnInstance</Header>
+	<Record>	
+		<Question>What is Stop_ScheduledRecurringTxnInstance</Question>
+		<Answer>Stop_ScheduledRecurringTxnInstance</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

@@ -1,0 +1,99 @@
+<RegistrationUrlRq>
+	<LineBreak1>
+            <Type>Line</Type>
+            <Style>clsLine</Style>
+      </LineBreak1>
+      <Combo1>
+            <Type>Combo</Type>
+            <Style>headerBarText</Style>
+
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<BtnValue>%BACK%</BtnValue>
+					<Style>%btnBack%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__BACK__>
+			</List>
+			
+
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Mobile Banking Registration</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+		
+
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnLogOut%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</LogOut>
+			</List>
+
+			<List>
+				<__HOME__>
+					<Type>Button</Type>
+					<BtnValue>%HOME%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnHome%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__HOME__>
+			</List>
+
+
+		</ComboList>
+	</Combo1>
+	<l1>
+		<Type>LineBreak</Type>
+	</l1>
+	<Header>
+		<Type>Display</Type>
+		<Content>
+			Choose the mobile banking flavors 
+		</Content>
+		<Style>BodyText</Style>
+	</Header>
+
+
+	<l2>
+		<Type>LineBreak</Type>
+	</l2>
+	
+	<MyData>
+		<Type>CheckBox</Type>
+		<Style>Bodytext</Style>
+		<DisplayStyle>OBO</DisplayStyle>
+
+		<Options>
+		<REGISTRATIONFLAVORS>
+		<Option>
+				<Content>%FLAVOR%</Content>
+				<Value>%CHANNEL_VALUE%</Value>
+				<Checked>%CHECKED_VALUE%</Checked>
+			</Option>
+			
+		</REGISTRATIONFLAVORS>
+		</Options>
+	</MyData>
+	<l4>
+		<Type>LineBreak</Type>
+	</l4>
+	<UpdateRq>
+					<Type>Button</Type>
+					<DisplayType>Submit</DisplayType>
+					<BtnValue>Update</BtnValue>
+					<Style>selectButton</Style>
+				</UpdateRq>
+	<SessKey>%SESSKEY%</SessKey>
+</RegistrationUrlRq>

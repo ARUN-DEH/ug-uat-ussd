@@ -1,0 +1,194 @@
+<PANEL_DEMATISINOUTPUT>
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_DematISINOutput.master_panel.Moduleheaderpanel.module_panel.moduleheaderlabel</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>dematisinoutput.label.moduleheader</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_DematISINOutput.master_panel.body_panel.isindetaillbl_panel.isindtllbl</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>dematisinoutput.label.isindetail</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_DematISINOutput.master_panel.body_panel.result_panel.isin_panel.companynamelbl_panel.compnamelbl|ISINLIST</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>dematisinoutput.label.companyname</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST>isinList</LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_DematISINOutput.master_panel.body_panel.result_panel.isin_panel.isinlbl_panel.isinlbl|ISINLIST</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>dematisinoutput.label.isin</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST>isinList</LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_DematISINOutput.master_panel.body_panel.result_panel.isin_panel.scripnamelbl_panel.scripval|ISINLIST</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>DEMATISININQUIRY|scripName</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST>isinList</LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_DematISINOutput.master_panel.body_panel.result_panel.isin_panel.facevaluelbl_panel.facevallbl|ISINLIST</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>dematisinoutput.label.facevalue</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST>isinList</LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_DematISINOutput.master_panel.body_panel.result_panel.isin_panel.companynamelbl_panel.companynameval|ISINLIST</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>DEMATISININQUIRY|compName</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST>isinList</LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_DematISINOutput.master_panel.body_panel.result_panel.isin_panel.scripnamelbl_panel.scripnamelbl|ISINLIST</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>dematisinoutput.label.scripname</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST>isinList</LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_DematISINOutput.master_panel.body_panel.result_panel.isin_panel.statuslbl_panel.statuslbl|ISINLIST</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>dematisinoutput.label.status</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST>isinList</LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_DematISINOutput.master_panel.body_panel.result_panel.isin_panel.isinlbl_panel.isinval|ISINLIST</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>DEMATISININQUIRY|isinNo</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST>isinList</LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INCLUDEJSP|#document.Panel_DematISINOutput.master_panel.header_panel.include_jsp</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Panel_Header.jsp</VALUE>
+	<TYPE>IncludeJSP</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_DematISINOutput.master_panel.body_panel.result_panel.isin_panel.statuslbl_panel.statusval|ISINLIST</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>DEMATISININQUIRY|dematStatus</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST>isinList</LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_DematISINOutput.master_panel.body_panel.result_panel.isin_panel.dematstatuslbl_panel.dematstatuslbl|ISINLIST</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>dematisinoutput.label.dematstatus</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST>isinList</LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_DematISINOutput.master_panel.body_panel.result_panel.isin_panel.facevaluelbl_panel.faceval|ISINLIST</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>DEMATISININQUIRY|faceVal</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST>isinList</LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_DematISINOutput.master_panel.body_panel.result_panel.isin_panel.dematstatuslbl_panel.dematstatusval|ISINLIST</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>DEMATISININQUIRY|dematStatus</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST>isinList</LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>BUTTON|#document.Panel_DematISINOutput.master_panel.body_panel.button_panel.ButtonConfirm</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>dematisinoutput.button.ok</VALUE>
+	<TYPE>Button</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR>Panel_AccountHome</ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+</PANEL_DEMATISINOUTPUT>

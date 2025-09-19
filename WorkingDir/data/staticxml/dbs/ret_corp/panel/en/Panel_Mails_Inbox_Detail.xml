@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_Mails_Inbox_DetailPage</pageName>
+        <Header>Panel_Mails_Inbox_Detail</Header>
+	<Record>	
+		<Question>What is Panel_Mails_Inbox_Detail</Question>
+		<Answer>Panel_Mails_Inbox_Detail</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

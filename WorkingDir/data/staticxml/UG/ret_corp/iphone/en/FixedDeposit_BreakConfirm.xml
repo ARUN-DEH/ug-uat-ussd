@@ -1,0 +1,17 @@
+<Help>
+    	<pageName>FixedDeposit_BreakConfirm</pageName>
+        <Header>Break Fixed Deposit</Header>
+	<Record>	
+		<Question>What is FD break</Question>
+		<Answer>You can break the Fixed Deposit before maturiy date</Answer>		
+	</Record>
+	<Record>	
+			<Question>What is online submit</Question>
+			<Answer>your request will be submitted to host</Answer>		
+	</Record>
+	<Record>	
+				<Question>What is RM submit</Question>
+				<Answer>your request will be submitted to Relationship manager.RM will process the request</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_CompleteTxnResultsPage</pageName>
+        <Header>Panel_CompleteTxnResults</Header>
+	<Record>	
+		<Question>What is Panel_CompleteTxnResults</Question>
+		<Answer>Panel_CompleteTxnResults</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

@@ -1,0 +1,58 @@
+
+
+<Viewcontainer id="Panel_Cheque_SearchCriteria" pagetype="New" styleclass="clsFMBViewcontainer" bgcolor="#FFFFFF" bordercolor="#000000" bgimagesrc="marker_default.png" left="0" top="0">
+  <Panel id="pnl_master" styleclass="clsFMBmasterpanelstyle" showscrollbar="both" height="467" width="302" left="1" top="10">
+    <Panel id="header_panel" styleclass="clsFMBHeaderPanel" showscrollbar="none" widget-id="LoggedInHeaderWidget_prathamesh_r" width="100%">
+      <IncludeJSP styleclass="sample" id="INC_HEADER"></IncludeJSP>
+      </Panel>
+    <Panel id="module_header" styleclass="clsFMBModuleHeaderPanel" showscrollbar="both" width="278" height="31">
+      <Panel id="pnl_modullabel" styleclass="clsFMBModulecontentpnl" showscrollbar="both" height="20%" width="50%">
+  <Label id="module_label" styleclass="clsFMBModuleLabel" textalignment="left" fontcolor="#000000">
+          Cheques Inquiry</Label>
+      </Panel>
+	  <Panel id="favPanel" styleclass="clsFMBFavPanel">
+		<FAVORITE styleclass="clsFMBFavPanel" id="favorite"></FAVORITE>
+	   </Panel>
+      <Panel id="module_help_panel" styleclass="clsFMBHelpPanel" showscrollbar="both" height="20%" width="50%">
+       <HELP styleclass="clsFMBHelpPanel" id="help"></HELP>
+       </Panel>
+    </Panel>
+    <Panel id="body_panel" styleclass="clsFMBBodyPanel" layout="vertical" showscrollbar="both" width="304" height="466">
+      <Panel id="pnl_from" styleclass="clsFMBRowStyle" showscrollbar="both" widget-id="FMBACCOUNTNO_sumalatha_kotturu" width="303" height="321" left="17" top="12">
+        <Panel id="pnllbl_from" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+          <Label id="lbl_from" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+            Label</Label>
+        </Panel>
+        <Panel id="pnl_fromvalue" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+        <Select id="ACCOUNT_ID" styleclass="clsFMBFromAcctDropDown" name="ACCOUNT_ID" viewmode="picker" height="45" width="300">
+            <Option dvwidget="html.option" id="1" value="Item 1">
+              Item 1</Option>
+            <Option dvwidget="html.option" id="2" value="Item 2">
+              Item 2</Option>
+            <Option dvwidget="html.option" id="3" value="Item 3">
+              Item 3</Option>
+          </Select>
+        </Panel>
+        </Panel>
+      <Panel id="pnl_dates" styleclass="clsFMBRowStyle" showscrollbar="none" widget-id="FMBFROMTODATES_sumalatha_kotturu">
+        <Panel id="pnllbl_date1" styleclass="clsFMBElementStyle1" showscrollbar="both" width="14" height="5">
+          <Label id="lbl_date1" styleclass="clsFMBLabel">
+            DATE</Label>
+        </Panel>
+        <Panel id="datepicker_panel" styleclass="clsFMBElementStyle3" showscrollbar="both" height="20%" width="50%">
+          <Panel id="pnl_datefrom" styleclass="clsFMBHalfHorizontalPanel" showscrollbar="both" height="20%" width="50%">
+            <Date id="FROM_DATE" styleclass="clsFMBDatePicker" format="dd-mm-yyyy" name="FROM_DATE">mar-10-2014</Date>
+          </Panel>
+          <Panel id="pnl_dateto" styleclass="clsFMBHalfHorizontalPanel" showscrollbar="both" height="20%" width="50%">
+            <Date id="TO_DATE" styleclass="clsFMBDatePicker" format="dd-mm-yyyy" name="TO_DATE">Mar-10-2015</Date>
+          </Panel>
+        </Panel>
+      </Panel>
+      <Panel id="pnl_btn" styleclass="clsFMBSingleButtonPanel" showscrollbar="both" widget-id="FMBFORMTWOBUTTONS_sumalatha_kotturu" width="322" height="194">
+        <Button id="ChequeInq" styleclass="clsFMBSingleButton" type="submit" name="ChequeInq" height="45" width="300">
+          Inquire</Button>
+      </Panel>
+      
+    </Panel>
+  </Panel>
+</Viewcontainer>

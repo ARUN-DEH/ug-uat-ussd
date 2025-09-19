@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>DashBoard Transaction Menu</pageName>
+        <Header>DashBoard Transaction Menu</Header>
+	<Record>	
+		<Question>What is DashBoard Transaction Menu_es</Question>
+		<Answer>DashBoard Transaction Menu_es</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

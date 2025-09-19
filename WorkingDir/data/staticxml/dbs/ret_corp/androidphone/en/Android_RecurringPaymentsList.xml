@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Android_RecurringPaymentsList</pageName>
+        <Header>View Payment Details</Header>
+	<Record>	
+		<Question>what does Recurring Payments List return</Question>
+		<Answer>List of recurring payments</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

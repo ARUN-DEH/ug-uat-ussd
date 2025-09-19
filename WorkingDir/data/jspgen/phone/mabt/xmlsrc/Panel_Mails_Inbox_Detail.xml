@@ -1,0 +1,64 @@
+
+
+<Viewcontainer id="Panel_Mails_Inbox_Detail" styleclass="clsFMBViewcontainer" pagetype="new" bgcolor="#FFFFFF" bordercolor="#000000" left="0" top="0">
+  <Panel id="master_panel" showscrollbar="both" styleclass="clsFMBmasterpanelstyle" width="321" height="465">
+   <Panel id="header_panel" showscrollbar="both" styleclass="clsFMBHeaderPanel" width="316" height="45" left="2" top="6">
+<IncludeJSP styleclass="sample" id="header"></IncludeJSP>
+</Panel>
+   <Panel id="Moduleheaderpanel" showscrollbar="both" styleclass="clsFMBModuleHeaderPanel" left="2" top="58" width="314" height="50">
+<Panel id="module_panel" showscrollbar="both" styleclass="clsFMBModulecontentpnl" width="50%" height="22" left="1" top="14">
+ <Label id="moduleheaderlabel" styleclass="clsFMBModuleLabel" textalignment="left" fontcolor="#000000">
+       Inbox</Label>
+   </Panel>
+   <Panel id="module_delete_panel" showscrollbar="both" styleclass="clsFMBFavPanel" left="171" top="14" width="87" height="25">
+     <Button id="Mails_Delete" styleclass="clsFavoriteButton" type="button" name="Mails_Delete" bgimagesrc="mails_delete.png" width="66" height="18" left="14" top="6" anchor="Panel_Mails_Inbox_DeleteMail">
+       Delete</Button>
+   </Panel>
+    <Panel id="module_help_panel" showscrollbar="both" styleclass="clsFMBHelpPanel" width="49" height="40" left="265" top="5">
+     <HELP styleclass="clsFMBHelpPanel" id="help"></HELP>
+     </Panel>
+    
+  </Panel>
+   <Panel id="body_panel" showscrollbar="both" styleclass="clsFMBBodyPanel" left="3" top="108" width="312" height="247">
+<Panel id="from_panel" showscrollbar="both" styleclass="clsFMBMailsDetailsPanel" left="4" top="7" width="301" height="118">
+ <Panel id="fromelement_panel" showscrollbar="both" styleclass="clsFMBRowStyle_Accounts" left="1" top="2" width="295" height="105">
+      <Panel id="fromlbl_panel" showscrollbar="both" styleclass="clsFMBElementStyle1_mnstmt" width="295" height="31">
+       <Label id="from_lbl" styleclass="clsFMBLabelLeft_smallwidth" textalignment="left" fontcolor="#000000">
+         From</Label>
+       <Label id="FROM_ID" styleclass="clsFMBLabelLeft_blue" textalignment="left" fontcolor="#000000" height="17" left="152" top="1">
+         From ID</Label>
+     </Panel>
+      <Panel id="subject_panel" showscrollbar="both" styleclass="clsFMBElementStyle1_mnstmt" left="1" top="31" width="290" height="30">
+   <Label id="subject_label" styleclass="clsFMBLabelLeft_smallwidth" textalignment="left" fontcolor="#000000">
+   Subject</Label>
+       <Label id="MAIL_SUBJECT" styleclass="clsFMBLabelLeft_blue" textalignment="left" fontcolor="#000000" left="145" top="5">
+         Subject value</Label>
+     </Panel>
+      <Panel id="date_panel" styleclass="clsFMBElementStyle1_mnstmt" showscrollbar="both" width="289" left="1" top="66" height="27">
+        <Label id="date_lbl" styleclass="clsFMBLabelLeft_smallwidth" textalignment="left" fontcolor="#000000" width="46" height="19">
+          Date</Label>
+        <Label id="MAIL_DATE" styleclass="clsFMBLabelLeft_blue" textalignment="left" fontcolor="#000000" left="146" top="2">
+          Date value</Label>
+      </Panel>
+    </Panel>
+   </Panel>
+    <Panel id="message_panel" showscrollbar="both" styleclass="clsFMBRowStyle_compose" left="6" top="132" width="296" height="81">
+ <Panel id="messagelbl_panel" showscrollbar="both" styleclass="clsFMBElementStyle1" width="294" height="21">
+  <Label id="message_lbl" styleclass="clsFMBLabelLeft_blue" textalignment="left" fontcolor="#000000">
+        Message</Label>
+    </Panel>
+     <Panel id="messagevalue_panel" showscrollbar="both" styleclass="clsFMBElementStyle2_InboxDetails" left="2" top="24" width="288" height="50">
+      <Label id="MAIL_BODY" styleclass="clsFMBLabelRight_list" textalignment="left" fontcolor="#000000">
+        Mail body</Label>
+    </Panel>
+   </Panel>
+    <Line id="line2" styleclass="clsFMBLineStyle_login" width="79" height="4" left="2" top="226"></Line>
+    <Panel id="button_panel" showscrollbar="both" styleclass="clsFMBButtonPanel" height="20%" left="3" top="365" width="307">
+      <Button id="BackToInbox" styleclass="clsFMBButtonCancel" name="BackToInbox" type="submit" height="45" width="109">
+        Go to Inbox</Button>
+      <Button id="ReplyMail" styleclass="clsFMBContinueButton" name="ReplyMail" type="button" width="85" height="37" left="191" top="2" anchor="Panel_Mails_Reply">
+        Reply</Button>
+    </Panel>
+  </Panel>
+   </Panel>
+</Viewcontainer>

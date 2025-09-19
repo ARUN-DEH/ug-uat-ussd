@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Credit card Transaction Details</pageName>
+        <Header>Credit card Transaction Details</Header>
+	<Record>	
+		<Question>What is iPhone_CCDetails</Question>
+		<Answer>Credit card Transaction Details</Answer>		
+	</Record>
+        <Footer>this is help page is used show the details of the transactions</Footer>
+</Help>

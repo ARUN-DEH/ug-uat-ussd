@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>ListCounterparties</pageName>
+        <Header>Third Party Transfer</Header>
+	<Record>	
+		<Question>What is Third Party Transfer_es</Question>
+		<Answer>Third Party Transfer_es</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

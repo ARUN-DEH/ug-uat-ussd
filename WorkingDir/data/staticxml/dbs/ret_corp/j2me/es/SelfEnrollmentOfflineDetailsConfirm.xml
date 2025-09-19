@@ -1,0 +1,9 @@
+<Help>
+	<pageName>SelfEnrollmentOfflineDetailsConfirm</pageName>
+	<Header>Customer Confirmation Details</Header>
+	<Record>
+		<Question>What is Customer Confirmation Details?</Question>
+		<Answer>The screen where user can view his details for self-enrollment process!</Answer>
+	</Record>
+	<Footer>This is help page</Footer>
+</Help>

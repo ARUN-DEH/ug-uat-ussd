@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8" ?> 
+<XService xmlns="http://www.infosys.org/xservice" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.infosys.org/xservice GETAPPResponse.xsd">
+	<response>
+		<header>
+			<ERRORS>
+				<ERROR>
+					<ERROR_CODE>0000</ERROR_CODE> 
+					<ERROR_DESC>SUCCESS</ERROR_DESC>  
+					<ERROR_TYPE>SU</ERROR_TYPE>
+			 	</ERROR>
+			</ERRORS>
+	  	</header>
+		<body>
+			<ApplicationDataSFG.REFRESH_TIME>31-10-2110 20:26:59</ApplicationDataSFG.REFRESH_TIME> 
+			<PRPMCODE /> 
+			<LANGCODE /> 
+			<COMMONCODE>
+				<COMMONCODE_REC>
+					<ApplicationDataSFG.CM_CODE_ARRAY>BillPay</ApplicationDataSFG.CM_CODE_ARRAY> 
+					<ApplicationDataSFG.CD_DESC_ARRAY>Pay Credit Card Bill</ApplicationDataSFG.CD_DESC_ARRAY> 
+				</COMMONCODE_REC>
+				<COMMONCODE_REC>
+					<ApplicationDataSFG.CM_CODE_ARRAY>NAP</ApplicationDataSFG.CM_CODE_ARRAY> 
+					<ApplicationDataSFG.CD_DESC_ARRAY>New ATM Pin Request</ApplicationDataSFG.CD_DESC_ARRAY> 
+				</COMMONCODE_REC>
+							
+				
+			</COMMONCODE>
+		</body>
+		<footer>
+			<CODEDESCRIPTION /> 
+		</footer>
+	</response>
+</XService>

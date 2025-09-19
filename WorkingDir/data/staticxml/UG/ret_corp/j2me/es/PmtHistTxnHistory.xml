@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>DashboardPage</pageName>
+        <Header>PMT History</Header>
+	<Record>	
+		<Question>What is PMT History_es</Question>
+		<Answer>PMT History_es</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

@@ -1,0 +1,176 @@
+<IMPSSuccessRegMMID>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Register IMPS</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<Value>%LOGOUT%</Value>
+					<Style>%btnLogOut%</Style>
+					<ScaleFactor>.2</ScaleFactor>					
+					<ValidationEnabled>False</ValidationEnabled>
+					<DisplayType>Submit</DisplayType>
+				</LogOut>
+			</List>
+			<List>%ButtonDisplay%</List>
+		</ComboList>
+	</Combo1>
+
+	<line7>
+		<Type>LineBreak</Type>
+	</line7>
+
+	<message>
+		<Type>Display</Type>
+		<Content>IMPS Registration Successful!!!</Content>
+		<!-- added style  for ticket 685998 	 -->
+		<Style>clsBodyText</Style>
+	</message>
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<message>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+				<AccountNumber_TYPE_DISPLAY>
+		<Type>Display</Type>
+					<Content>A/c. No.</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+				</AccountNumber_TYPE_DISPLAY>
+			</List>
+			<List>
+				<AC>
+					<Type>Display</Type>
+					<Content>%account%</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+				</AC>
+			</List>
+		</ComboList>
+	</message>
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<message>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+				<MMID_TYPE_DISPLAY>
+					<Type>Display</Type>
+					<Content>MMID.</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+				</MMID_TYPE_DISPLAY>
+			</List>
+			<List>
+				<MMID>
+					<Type>Display</Type>
+					<Content>%MMID%</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+				</MMID>
+			</List>
+		</ComboList>
+	</message>
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<message>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+				<Mobile_TYPE_DISPLAY>
+		<Type>Display</Type>
+					<Content>Mobile No.</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+				</Mobile_TYPE_DISPLAY>
+			</List>
+			<List>
+				<Mobile>
+					<Type>Display</Type>
+					<Content>%MobNo%</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+				</Mobile>
+			</List>
+		</ComboList>
+	</message>
+	
+
+	<Line1>
+		<Type>LineBreak</Type>
+	</Line1>
+	<Line1>
+		<Type>LineBreak</Type>
+	</Line1>
+	<Line1>
+		<Type>LineBreak</Type>
+	</Line1>
+	<Line1>
+		<Type>LineBreak</Type>
+	</Line1>
+
+
+	<SampleDivStart>
+		<Type>DIVStart</Type>
+		<Value>successLinkBar</Value>
+	</SampleDivStart>
+	<message>
+		<Type>Display</Type>
+		<Content>You may like to browse other related services</Content>
+	</message>
+	<SampleDivEnd>
+		<Type>DIVEnd</Type>
+	</SampleDivEnd>
+	<MBMenuList>
+		<Type>HyperlinkDisplay</Type>
+  		<Content>IMPS</Content>
+		<Style>TabStyle</Style>
+  		<URL>IMPSMenu</URL>
+	</MBMenuList>
+
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+
+	<!-- <MBMenuList>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Transaction</Content>
+		<Style>TabStyle</Style>
+		<URL>TransactionUrlRq</URL>
+		</MBMenuList>
+		
+		<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+		</LineBreak1>
+		
+		<MBMenuList>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Bills</Content>
+		<Style>TabStyle</Style>
+		<URL>BillsMainUrlRq</URL>
+		</MBMenuList> -->
+
+
+
+	<SessKey>%SESSKEY%</SessKey>
+</IMPSSuccessRegMMID>
+

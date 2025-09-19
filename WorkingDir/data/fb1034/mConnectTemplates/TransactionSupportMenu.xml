@@ -1,0 +1,106 @@
+<TransactionSupUrlRq>
+
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+
+
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<BtnValue>%BACK%</BtnValue>
+					<Style>%btnBack%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__BACK__>
+			</List>
+
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Transaction Support Menu</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnLogOut%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</LogOut>
+			</List>
+
+			<List>
+				<__HOME__>
+					<Type>Button</Type>
+					<BtnValue>%HOME%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnHome%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__HOME__>
+			</List>
+
+		</ComboList>
+	</Combo1>
+
+	<line7>
+		<Type>LineBreak</Type>
+	</line7>
+
+	<AddCounterpartyRq>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Add Counterparty</Content>
+		<Style>MainMenuStyle</Style>
+		<URL>AddCounterpartyRq</URL>
+	</AddCounterpartyRq>
+	
+	<ViewCounterpartyRq>
+		<Type>HyperlinkDisplay</Type>
+		<Content>View Counterparty</Content>
+		<Style>MainMenuStyle</Style>
+		<URL>ViewCounterpartyList</URL>
+	</ViewCounterpartyRq>
+
+	<ViewScheduledTxn>
+		<Type>HyperlinkDisplay</Type>
+		<Content>View Scheduled Transactions</Content>
+		<Style>MainMenuStyle</Style>
+		<URL>SelectTxnType</URL>
+	</ViewScheduledTxn>
+
+
+	<ViewRecTxnRq>
+		<Type>HyperlinkDisplay</Type>
+		<Content>View Recurring Transactions</Content>
+		<Style>MainMenuStyle</Style>
+		<URL>ViewRecTxn</URL>
+	</ViewRecTxnRq>
+
+
+	<ViewCompTxnRq>
+		<Type>HyperlinkDisplay</Type>
+		<Content>View Completed Transactions</Content>
+		<Style>MainMenuStyle</Style>
+		<URL>ViewTxns</URL>
+	</ViewCompTxnRq>
+
+	<ViewIncompRq>
+		<Type>HyperlinkDisplay</Type>
+		<Content>View Incomplete Requests</Content>
+		<Style>MainMenuStyle</Style>
+		<URL>ViewInCompTxns</URL>
+	</ViewIncompRq>
+
+	<SessKey>%SESSKEY%</SessKey>
+</TransactionSupUrlRq>

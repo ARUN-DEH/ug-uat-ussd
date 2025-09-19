@@ -1,0 +1,262 @@
+<LoadRs>
+
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<BtnValue>%BACK%</BtnValue>
+					<Style>%btnBack%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__BACK__>
+
+			</List>
+
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Opening Loan A/C</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnLogOut%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</LogOut>
+
+			</List>
+
+			<List>
+				<__HOME__>
+					<Type>Button</Type>
+					<BtnValue>%HOME%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnHome%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__HOME__>
+			</List>
+
+		</ComboList>
+	</Combo1>
+<line8>
+		<Type>LineBreak</Type>
+	</line8>
+<Page>
+		<Combo1>
+			<Type>Combo</Type>
+			<Style>breadcrumbBar</Style>
+			<ComboList>
+				<List>
+					<Step1>
+						<Type>HyperlinkDisplay</Type>
+						<Content>Step1</Content>
+						<URL>Step_1</URL>
+						<Style>breadcrumbTextLink</Style>
+					</Step1>
+				</List>
+				<List>
+					<Image1>
+						<Type>Image</Type>
+						<ImgSrc>default_iNav_INAVIcon.png</ImgSrc>
+						<AltText>>></AltText>
+						<Style>breadcrumbActiveText</Style>
+					</Image1>
+				</List>
+				<List>
+					<Step1>
+						<Type>Display</Type>
+						<Content>Step2</Content>
+						<Style>breadcrumbActiveText</Style>
+					</Step1>
+				</List>
+
+				<List>
+					<Image1>
+						<Type>Image</Type>
+						<ImgSrc>default_iNav_INAVIcon.png</ImgSrc>
+						<AltText>>></AltText>
+						<Style>breadcrumbActiveText</Style>
+					</Image1>
+				</List>
+
+				<List>
+					<Step3>
+						<Type>Display</Type>
+						<Content>Step3</Content>
+						<Style>breadcrumbText</Style>
+					</Step3>
+				</List>
+				<List>
+					<Image1>
+						<Type>Image</Type>
+						<ImgSrc>default_iNav_INAVIcon.png</ImgSrc>
+						<AltText>>></AltText>
+						<Style>breadcrumbActiveText</Style>
+					</Image1>
+				</List>
+				<List>
+					<Step4>
+						<Type>Display</Type>
+						<Content>Step4</Content>
+						<Style>breadcrumbText</Style>
+					</Step4>
+				</List>
+			</ComboList>
+		</Combo1>
+
+	</Page>
+	<Line>
+		<Type>LineBreak</Type>
+	</Line>
+
+
+	<LoanStartDate>
+		<Type>Text</Type>
+		<Title>Start Date</Title>
+		<Value>%DATE%</Value>
+		<Size>25</Size>
+		<TSize></TSize>
+		<Rqd>True</Rqd>
+		<Style>BodyText</Style>
+	</LoanStartDate>
+
+	<Line>
+		<Type>LineBreak</Type>
+	</Line>
+
+	<LoanAmount>
+		<Type>Text</Type>
+		<Title>Opening Amt.</Title>
+		<Size>10</Size>
+		<TSize>10</TSize>
+		<Rqd>True</Rqd>
+		<Style>BodyText</Style>
+	</LoanAmount>
+	
+	<Line5>
+		<Type>LineBreak</Type>
+	</Line5>
+
+	<LoanCurrency>
+		<Type>Options</Type>
+		<Title>Currency</Title>
+		<Style>BodyText</Style>
+		<Rqd>True</Rqd>
+		<Options>
+			<Option>
+				<Content>Select</Content>
+				<Value>-1</Value>
+			</Option>
+			%CRN%
+		</Options>
+	</LoanCurrency>
+
+
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+
+	<DisbursementMode>
+		<Type>Options</Type>
+		<Title>Disbursement Mode</Title>
+		<Style>BodyText</Style>
+		<Rqd>True</Rqd>
+		<Options>
+			<Option>
+				<Content>Select</Content>
+				<Value>-1</Value>
+			</Option>
+			%DMOD%
+		</Options>
+	</DisbursementMode>
+
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+	<DisAccountId>
+		<Type>Options</Type>
+		<Title>For option Credit To Account,
+			select the value from dropdown
+		</Title>
+		<Style>BodyText</Style>
+		<Options>
+			<Option>
+				<Content>Select</Content>
+				<Value>-1</Value>
+			</Option>
+			%ACCIDS%
+		</Options>
+	</DisAccountId>
+
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+	<InterestRate>
+		<Type>Options</Type>
+		<Title>Interest Rate</Title>
+		<Style>BodyText</Style>
+		<Rqd>True</Rqd>
+		<Options>
+			<Option>
+				<Content>Select</Content>
+				<Value>-1</Value>
+			</Option>
+			%LIR%
+		</Options>
+		<InputFieldStyle>dropdown</InputFieldStyle>
+	</InterestRate>
+
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+	<PrefRate>
+		<Type>Text</Type>
+		<Title>Enter value when Preferred Interest Rate or Prime Lending
+			Rate+
+			Preferred Interest Rate is selected</Title>
+		<Size>25</Size>
+		<Rqd>False</Rqd>
+		<Style>BodyText</Style>
+	</PrefRate>
+
+	<REQUESTID>
+		<Type>HiddenDisplay</Type>
+		<Content>LOR</Content>
+	</REQUESTID>
+
+
+	<SessKey>%SESSKEY%</SessKey>
+
+	<Line5>
+		<Type>LineBreak</Type>
+	</Line5>
+
+
+	<NextRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Next</BtnValue>
+		<Style>SelectButton</Style>
+	</NextRq>
+
+</LoadRs>

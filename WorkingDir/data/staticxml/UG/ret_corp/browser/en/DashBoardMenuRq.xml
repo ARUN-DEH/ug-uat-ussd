@@ -1,0 +1,10 @@
+<Help>
+    	<pageName>DashBoardMenuRq</pageName>
+        <Header>Dashboard</Header>
+	<Record>	
+		<Question>WHat is Dashboard?</Question>
+		<Answer>Dashboard</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+
+</Help>

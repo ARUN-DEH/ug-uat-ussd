@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_ViewOtherTransferPage</pageName>
+        <Header>Panel_ViewOtherTransfer</Header>
+	<Record>	
+		<Question>What is Panel_ViewOtherTransfer</Question>
+		<Answer>Panel_ViewOtherTransfer</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

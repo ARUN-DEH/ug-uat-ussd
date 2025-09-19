@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Stop_ScheduledRecurringTxnInstance</pageName>
+        <Header>Stop Transaction or Payment</Header>
+	<Record>	
+		<Question>What is Stop_ScheduledRecurringTxnInstance</Question>
+		<Answer>Stopping a Scheduled Recurring Txn Instance</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

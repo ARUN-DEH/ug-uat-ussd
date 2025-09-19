@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Opening Operative A/C</pageName>
+        <Header>Opening Operative A/C</Header>
+	<Record>	
+		<Question>What is Opening Operative A/C</Question>
+		<Answer>Opening Operative A/C</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

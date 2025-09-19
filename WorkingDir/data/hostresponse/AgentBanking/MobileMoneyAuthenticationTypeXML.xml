@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Response>
+<text>AUTHENTICATIONTYPES_LIST</text>
+<errCode />
+<scenarioCode>01</scenarioCode>
+<sessiondestroyflag>True</sessiondestroyflag>
+<serviceResponse>
+	<AUTHENTICATIONTYPELIST>
+		<AuthenticationType>
+			<AuthenticationTypeName>Mobitoken</AuthenticationTypeName>
+			<AuthenticationTypeId>1</AuthenticationTypeId>
+			<AuthenticationTypeCategory>Category1</AuthenticationTypeCategory>
+			<AuthenticationTypeDescription>test</AuthenticationTypeDescription>
+			<Selected>true</Selected>
+		</AuthenticationType>
+		<AuthenticationType>
+			<AuthenticationTypeName>USSD</AuthenticationTypeName>
+			<AuthenticationTypeId>2</AuthenticationTypeId>
+			<AuthenticationTypeCategory>Category2</AuthenticationTypeCategory>
+			<AuthenticationTypeDescription>test</AuthenticationTypeDescription>
+			<Selected>true</Selected>
+		</AuthenticationType>
+	</AUTHENTICATIONTYPELIST>
+</serviceResponse>
+</Response>

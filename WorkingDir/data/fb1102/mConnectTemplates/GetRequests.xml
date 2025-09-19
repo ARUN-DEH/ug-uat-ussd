@@ -1,0 +1,262 @@
+<RequestLinksRq>
+<Header>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<WelcomeNote>
+					<Type>Display</Type>
+					<Content>%CURRENT_PROFILE_LABEL%</Content>
+					<Style>userNameStyle</Style>
+				</WelcomeNote>
+			</List>
+
+			<List>
+				<Space1>
+					<Type>Space</Type>
+					<Value>&amp;#32;</Value>
+				</Space1>
+			</List>
+
+			<List>
+				<CurrentProfileDisp>%USER_ALIAS_NAME%</CurrentProfileDisp>
+			</List>
+		</ComboList>
+	</Header>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<BtnValue>%BACK%</BtnValue>
+					<Value>%BACK%</Value>
+					<Style>%btnBack%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__BACK__>
+			</List>
+
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Requests</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<Value>%LOGOUT%</Value>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnLogOut%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</LogOut>
+
+			</List>
+			<List>
+				
+			   <Help>
+      <Type>Button</Type>
+      <Value>%HELP%</Value>
+      <BtnValue>%HELP%</BtnValue>
+      <Style>%btnhelp%</Style>
+      <ScaleFactor>.2</ScaleFactor>
+      <ValidationEnabled>False</ValidationEnabled>
+      <DisplayType>Submit</DisplayType>
+    </Help>
+</List>
+
+			<List>
+				<__HOME__>
+					<Type>Button</Type>
+					<BtnValue>%HOME%</BtnValue>
+					<Value>%HOME%</Value>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnHome%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__HOME__>
+
+			</List>
+
+		</ComboList>
+	</Combo1>
+
+	%SUBHEADER%
+
+	<!-- <Combo1>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<Btn>
+					<Type>Button</Type>
+					<DisplayType>Submit</DisplayType>
+					<BtnValue>A/c Opening</BtnValue>
+					<ValidationEnabled>False</ValidationEnabled>
+					<Style>%style1%</Style>
+				</Btn>
+			</List>
+			<List>
+				<Btn>
+					<Type>Button</Type>
+					<DisplayType>Submit</DisplayType>
+					<BtnValue>A/c Renewal</BtnValue>
+					<ValidationEnabled>False</ValidationEnabled>
+					<Style>%style2%</Style>
+				</Btn>
+			</List>
+			
+			<List>
+				<Btn>
+					<Type>Button</Type>
+					<DisplayType>Submit</DisplayType>
+					<BtnValue>Cheques</BtnValue>
+					<Value>Cheques</Value>
+					<ValidationEnabled>False</ValidationEnabled>
+					<Style>%style5%</Style>
+				</Btn>
+			</List>
+			
+				 1024 Drop3 browser flow Service requests changes start
+			<List>
+				<Btn>
+					<Type>Button</Type>
+					<DisplayType>Submit</DisplayType>
+					<BtnValue>Accounts</BtnValue>
+					<Value>Accounts</Value>
+					<ValidationEnabled>False</ValidationEnabled>
+					<Style>%style4%</Style>
+				</Btn>
+			</List>
+			<List>
+				<Btn>
+					<Type>Button</Type>
+					<DisplayType>Submit</DisplayType>
+					<Value>FixedDeposit</Value>
+					<ValidationEnabled>False</ValidationEnabled>
+					<Style>%style6%</Style>
+				</Btn>
+			</List>
+			<List>
+				<Btn>
+					<Type>Button</Type>
+					<DisplayType>Submit</DisplayType>
+					<BtnValue>Credit card</BtnValue>
+					<Value>Credit card</Value>
+					<ValidationEnabled>False</ValidationEnabled>
+					<Style>%style3%</Style>
+				</Btn>
+			</List>
+			 1024 Drop3 browser flow Service requests changes End
+		</ComboList>
+	</Combo1>
+
+	<Line3>
+		<Type>LineBreak</Type>
+	</Line3>
+	<MENU_ID id='RSREQ,CSREQ'>
+	<TEST>
+		<Request>
+			<Type>HyperlinkDisplay</Type>
+			<Content>%CONTENT%</Content>
+			<Style>MainMenuStyle</Style>
+			<URL>%URL%</URL>
+		</Request>
+
+	</TEST>
+	</MENU_ID>
+
+	<SessKey>%SESSKEY%</SessKey>
+
+	<Line5>
+		<Type>LineBreak</Type>
+	</Line5>
+
+	 <MENU_ID id="RSREQ,CSREQ">
+	<StatusOfRequests>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Check Status of Requests</Content>
+		<Style>MenuStyle</Style>
+		<URL>SRS&amp;menuId=RSREQ,CSREQ</URL>
+	</StatusOfRequests>
+	</MENU_ID> -->  
+<MENU_ID id="RSREQ,CSREQ">
+		<MBMenuList>
+			<Type>HyperlinkDisplay</Type>
+			<Content>Operative Accounts</Content>
+			<Style>MainMenuStyle</Style>
+			<URL>OperativeRequestsLink</URL>
+		</MBMenuList>
+	</MENU_ID>
+
+	<MENU_ID id="RSREQ,CSREQ">
+	<MBMenuList>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Deposit Accounts</Content>
+		<Style>MainMenuStyle</Style>
+		<URL>DepositRequestsLink</URL>
+	</MBMenuList>
+	</MENU_ID>
+
+	<MENU_ID id="RSREQ,CSREQ">
+	<MBMenuList>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Loan Accounts</Content>
+		<Style>MainMenuStyle</Style>
+		<URL>LoanRequestsLink</URL>
+	</MBMenuList>
+	</MENU_ID>
+
+	<MENU_ID id="RSREQ,CSREQ">
+	<MBMenuList>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Credit Cards</Content>
+		<Style>MainMenuStyle</Style>
+		<URL>CCRequestsLink</URL>
+	</MBMenuList>
+	</MENU_ID> 
+	<MENU_ID id="RSREQ,CSREQ">
+	<MBMenuList>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Cheques</Content>
+		<Style>MainMenuStyle</Style>
+		<URL>ChequesRequestsLink</URL>
+	</MBMenuList>
+	</MENU_ID>
+	<MENU_ID id="RSREQ,CSREQ">
+	<MBMenuList>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Account Statement Request</Content>
+		<Style>MainMenuStyle</Style>
+		<URL>ACCSTMT&amp;menuId=ACCSTM</URL>
+	</MBMenuList>
+	</MENU_ID>
+	<MENU_ID id="RSREQ,CSREQ">
+	<MBMenuList>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Check Status of Requests</Content>
+		<Style>MainMenuStyle</Style>
+		<URL>SRS&amp;menuId=SREQ</URL>
+	</MBMenuList>
+	</MENU_ID>
+<SessKey>%SESSKEY%</SessKey>
+
+    <helpPage>
+      <Type>HiddenDisplay</Type>
+      <Content>GetRequests</Content>
+     </helpPage>
+     <MBLocale>
+		<Type>HiddenDisplay</Type>
+		<Content>%LOCALE%</Content>
+	</MBLocale>
+</RequestLinksRq>

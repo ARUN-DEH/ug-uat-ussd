@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Mails_Compose</pageName>
+        <Header>Compose</Header>
+	<Record>	
+		<Question>What is Compose mail?</Question>
+		<Answer>Writing</Answer>		
+	</Record>
+        <Footer>this is help page for compose new mail</Footer>
+</Help>

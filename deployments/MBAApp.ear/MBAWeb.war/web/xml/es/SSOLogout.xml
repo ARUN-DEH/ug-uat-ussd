@@ -1,0 +1,86 @@
+<LogOutRs>
+
+
+	<Header>
+		<Type>Display</Type>
+		<Content>You have successfully signed out_es.</Content>
+	</Header>
+
+	<Header>
+		<Type>Display</Type>
+		<Content>Thank you for using Finacle Mobile Banking_es</Content>
+	</Header>
+
+	<line1>
+		<Type>LineBreak</Type>
+	</line1>
+
+	<Language>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<Link>
+					<Type>Display</Type>
+					<Content>Spansih</Content>
+					<Style>Language_Selected</Style>
+				</Link>
+			</List>
+			<List>
+				<Space>
+					<Type>Space</Type>
+					<Value>&amp;#160;</Value>
+				</Space>
+			</List>
+			<List>
+				<Link>
+					<Type>HyperlinkDisplay</Type>
+					<Content>Hindi(ÃÂ ÃÂ¤ÃÂ¹ÃÂ ÃÂ¤ÃÂ¿ÃÂ ÃÂ¤ÃÂ¨ÃÂ ÃÂ¥Ã?ÃÂ ÃÂ¤ÃÂ¢ÃÂ ÃÂ¥ÃÂ)</Content>
+					<URL>HomePage.xml&amp;MBLocale=hi</URL>
+					<Style>Language</Style>
+				</Link>
+			</List>
+			
+		</ComboList>
+	</Language>
+	
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<message>
+		<Type>Display</Type>
+		<Content>About the Bank_es</Content>
+		<Style>AboutBank_Head</Style>
+		<Rqd>True</Rqd>
+	</message>
+	
+	<message>
+		<Type>Display</Type>
+		<Content>This Bank offers a wide range of banking products and financial
+			services to corporate and retail customers through a variety of
+			delivery channels and through its specialised subsidiaries in the
+			areas of investment banking, life and non-life insurance, venture
+			capital and asset management._es </Content>
+		<Style>Bodytext</Style>
+		<Rqd>True</Rqd>
+	</message>
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<Signin>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Login_es</Content>
+		<URL>ThinSSOSignOnRq.xml&amp;MBLocale=es&amp;UserType=1</URL>
+		<Style>MainMenuStyle</Style>
+	</Signin>
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<Register>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Register_es</Content>
+		<URL>Ota_SSOSignOnRetRq.xml&amp;MBLocale=es</URL>
+		<Style>MainMenuStyle</Style>
+	</Register>
+	
+	
+</LogOutRs>

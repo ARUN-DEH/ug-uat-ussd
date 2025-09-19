@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_PreviewAddOtherBankBeneficiaryPage</pageName>
+        <Header>Panel_PreviewAddOtherBankBeneficiary</Header>
+	<Record>	
+		<Question>What is Panel_PreviewAddOtherBankBeneficiary</Question>
+		<Answer>Panel_PreviewAddOtherBankBeneficiary</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

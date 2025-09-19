@@ -1,0 +1,458 @@
+<PANEL_LON_BALANCE_MINISTATEMENT>
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Lon_Balance_Ministatement.master_panel.body_panel.containerPanel.middlePanel.accounttype_panel.accounttypeval_panel.accounttype_value</KEY>
+	<SCOPE>Cache</SCOPE>
+	<VALUE>ACCOUNT_TYPE_DESCRIPTION</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Lon_Balance_Ministatement.master_panel.body_panel.containerPanel.middlePanel.Account_no_panel.accountnolbl_panel.Account_label</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>LoanAcDet.label.Accountno</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Lon_Balance_Ministatement.master_panel.body_panel.containerPanel.middlePanel.loanSAmt_panel.loanSAmt_lbl_panel.loanSAmt_lbl</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>accountdetails.label.sanamount</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Lon_Balance_Ministatement.master_panel.body_panel.containerPanel.middlePanel.loanSAmt_panel.loanSAmt_val_panel.loanSAmt_val</KEY>
+	<SCOPE>Cache</SCOPE>
+	<VALUE>SANCTION_AMT</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Lon_Balance_Ministatement.master_panel.body_panel.containerPanel.middlePanel.emiAmt_panel.emiAmt_lbl_panel.emiAmt_lbl</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>accountdetails.label.emiamount</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Lon_Balance_Ministatement.master_panel.body_panel.containerPanel.middlePanel.legBal_panel.legBal_value_panel.legBal_value</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION>Y</CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Lon_Balance_Ministatement.master_panel.body_panel.containerPanel.middlePanel.Nick_name_panel.nicknamelbl_panel.Nick_name_label</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>LoanAcDet.label.Nickname</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Lon_Balance_Ministatement.master_panel.body_panel.containerPanel.rightNav</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION>Y</CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Lon_Balance_Ministatement.master_panel.body_panel.containerPanel.middlePanel.emiAmt_panel.emiAmt_val_panel.emiAmt_val</KEY>
+	<SCOPE>Cache</SCOPE>
+	<VALUE>INSTALLMENT_AMT</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Lon_Balance_Ministatement.master_panel.body_panel.containerPanel.middlePanel.nxtinstallmentdate_panel.nxtinstallmentdatelbl_panel.nextinstallmentdate_label</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>LoanAcDet.label.Nextinstallmentdate</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>HELP|#document.Panel_Lon_Balance_Ministatement.master_panel.Moduleheaderpanel.module_help_panel.help</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>HELP</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Lon_Balance_Ministatement.master_panel.body_panel.containerPanel.middlePanel.interest_panel.interest_lbl_panel.interest_lbl</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>accountdetails.label.interestrate</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Lon_Balance_Ministatement.master_panel.body_panel.containerPanel.middlePanel.loanperiod_panel.loanperiodvalue_panel.loanperiod_value</KEY>
+	<SCOPE>Cache</SCOPE>
+	<VALUE>LOAN_PERIOD_MONTHS</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION>Y</CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Lon_Balance_Ministatement.master_panel.body_panel.containerPanel.middlePanel.nxtinstallmentdate_panel.nxtinstallmentdateval_panel.nextinstallmentdate_value</KEY>
+	<SCOPE>Cache</SCOPE>
+	<VALUE>NEXT_INSTALLMENT_DATE</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Lon_Balance_Ministatement.master_panel.body_panel.containerPanel.middlePanel.interest_panel.interest_val_panel.interest_val</KEY>
+	<SCOPE>Cache</SCOPE>
+	<VALUE>INTEREST_RATE</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Lon_Balance_Ministatement.master_panel.body_panel.containerPanel.middlePanel.Avlbal_panel.availablelbl_panel.Avlbal_label</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>LoanAcDet.label.Avlbal</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Lon_Balance_Ministatement.master_panel.body_panel.containerPanel.middlePanel.Nick_name_panel.nicknameval_panel.Nick_name_value</KEY>
+	<SCOPE>Cache</SCOPE>
+	<VALUE>ACCOUNT_NICKNAME</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Lon_Balance_Ministatement.master_panel.body_panel.containerPanel.middlePanel.accounttype_panel.accounttypelbl_panel.accounttype_label</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>LoanAcDet.label.AcctType</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Lon_Balance_Ministatement.master_panel.body_panel.containerPanel.middlePanel.loanSDate_panel.loanSDate_lbl_panel.loanSDate_lbl</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>accountdetails.label.sandate</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Lon_Balance_Ministatement.master_panel.body_panel.containerPanel.middlePanel.Account_no_panel.accountnovalue_panel.Account_value</KEY>
+	<SCOPE>Cache</SCOPE>
+	<VALUE>ACCOUNT_ID</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK>ACCOUNT_ID</MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Lon_Balance_Ministatement.master_panel.body_panel.containerPanel.middlePanel.status_panel.status_value_panel.status_value</KEY>
+	<SCOPE>Cache</SCOPE>
+	<VALUE>ACCOUNT_STATUS</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Lon_Balance_Ministatement.master_panel.body_panel.containerPanel.middlePanel.loanSDate_panel.loanSDate_val_panel.loanSDate_val</KEY>
+	<SCOPE>Cache</SCOPE>
+	<VALUE>SANCTION_DATE</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Lon_Balance_Ministatement.master_panel.Moduleheaderpanel.module_panel.moduleheaderlabel</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>LoanAcDet.label.moduleheader</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Lon_Balance_Ministatement.master_panel.body_panel.containerPanel.middlePanel.status_panel.status_lbl_panel.status_lbl</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>accountdetails.label.status</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Lon_Balance_Ministatement.master_panel.body_panel.containerPanel.middlePanel.legBal_panel.legBal_lbl_panel.legBal_lbl</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>accountdetails.label.ledbal</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Lon_Balance_Ministatement.master_panel.body_panel.containerPanel.middlePanel.overdueamount_panel.overdueAmntval_panel.overdueAmnt_value</KEY>
+	<SCOPE>Cache</SCOPE>
+	<VALUE>OVERDUE_AMT</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Lon_Balance_Ministatement.master_panel.body_panel.containerPanel.middlePanel.Avlbal_panel.availableval_panel.Avlbal_value</KEY>
+	<SCOPE>Cache</SCOPE>
+	<VALUE>AVAILABLE_BAL</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION>Y</CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>BUTTON|#document.Panel_Lon_Balance_Ministatement.master_panel.body_panel.button_panel.Display_MiniStatement</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>DepAcDet.Button.MiniStatement</VALUE>
+	<TYPE>Button</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Lon_Balance_Ministatement.master_panel.body_panel.containerPanel.leftNav</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION>Y</CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Lon_Balance_Ministatement.master_panel.body_panel.containerPanel.middlePanel.loanperiod_panel.loanperiodlbl_panel.loanperiod_label</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>LoanAcDet.label.Loanperiod</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>BUTTON|#document.Panel_Lon_Balance_Ministatement.master_panel.body_panel.button_panel.Search_Transactions</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>DepAcDet.Button.TransactionHistory</VALUE>
+	<TYPE>Button</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INCLUDEJSP|#document.Panel_Lon_Balance_Ministatement.master_panel.header_panel.include_header</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Panel_Header.jsp</VALUE>
+	<TYPE>IncludeJSP</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Lon_Balance_Ministatement.master_panel.body_panel.containerPanel.middlePanel.loanDAmt_panel.loanDAmt_lbl_panel.loanDAmt_lbl</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>accountdetails.label.disamount</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Lon_Balance_Ministatement.master_panel.body_panel.containerPanel.middlePanel.loanDAmt_panel.loanDAmt_val_panel.loanDAmt_val</KEY>
+	<SCOPE>Cache</SCOPE>
+	<VALUE>DISBURSE_AMT</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>FAVORITE|#document.Panel_Lon_Balance_Ministatement.master_panel.Moduleheaderpanel.module_fav_panel.favorite</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>FAVORITE</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Lon_Balance_Ministatement.master_panel.body_panel.containerPanel.middlePanel.amountype_panel.amounttype_lbl_panel.amounttype_lbl</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>accountdetails.label.amounttype</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Lon_Balance_Ministatement.master_panel.body_panel.containerPanel.middlePanel.amountype_panel.amounttype_value_panel.amounttype_value</KEY>
+	<SCOPE>Cache</SCOPE>
+	<VALUE>AMOUNT_TYPE</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Lon_Balance_Ministatement.master_panel.body_panel.containerPanel.middlePanel.overdueamount_panel.overdueAmntlabl_panel.overdueAmnt_label</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>accountdetails.label.overdueamount</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+</PANEL_LON_BALANCE_MINISTATEMENT>

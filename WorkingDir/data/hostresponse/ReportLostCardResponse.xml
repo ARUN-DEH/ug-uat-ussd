@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XService>
+<response>
+    <header>
+        <ERRORS>
+         <ERROR>
+            <ERROR_CODE>0000</ERROR_CODE>
+            <ERROR_DESC>Report Lost Card Request submitted successfully. Reference ID is 'LCR99'</ERROR_DESC>
+			<ERROR_TYPE>SU</ERROR_TYPE>
+			 </ERROR>
+        </ERRORS>
+    </header>
+    <RESPONSE>
+    <MESSAGE>Report Lost Card Request submitted successfully. Reference ID is 'LCR99'</MESSAGE>
+    </RESPONSE>
+    </response>
+</XService>

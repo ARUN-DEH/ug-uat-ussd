@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>DashboardPagea</pageName>
+        <Header>Add Beneficiary</Header>
+	<Record>	
+		<Question>What is Add Beneficiary_es</Question>
+		<Answer>Add Beneficiary_es</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

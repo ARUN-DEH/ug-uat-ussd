@@ -1,0 +1,45 @@
+ <TransactionSupUrlRq> 
+	 <L1> 
+		 <Type>LineBreak</Type> 
+	 </L1> 
+	 <L2> 
+		 <Type>LineBreak</Type> 
+	 </L2> 
+	 <AddHomeBankCounterpartyRq> 
+		 <Type>HyperlinkDisplay</Type> 
+		 <Content>Add Home Bank Counterparty</Content> 
+		 <Style>MenuStyle</Style> 
+		 <URL>AddHomeCounterparty</URL> 
+	 </AddHomeBankCounterpartyRq> 
+	 <L3> 
+		<Type>LineBreak</Type> 
+	 </L3> 
+	 <AddOtherBankCounterpartyRq> 
+		 <Type>HyperlinkDisplay</Type> 
+		 <Content>Add Other Bank Counterparty</Content> 
+		 <Style>MenuStyle</Style> 
+		 <URL>AddOtherCounterparty</URL> 
+	 </AddOtherBankCounterpartyRq> 
+	 <L4> 
+		 <Type>LineBreak</Type> 
+	 </L4> 
+	 <ViewCounterpartyRq> 
+		 <Type>HyperlinkDisplay</Type> 
+		 <Content>View Counterparty</Content> 
+		 <Style>MenuStyle</Style> 
+		 <URL>ViewCounterpartyList</URL> 
+	 </ViewCounterpartyRq> 
+	 <L5> 
+		 <Type>LineBreak</Type> 
+	 </L5> 
+	 <L6> 
+		<Type>LineBreak</Type> 
+	 </L6> 
+	 <BackRq> 
+		 <Type>Button</Type> 
+		 <DisplayType>Submit</DisplayType> 
+		 <BtnValue>Back</BtnValue> 
+		 <Style>CancelButton</Style> 
+	 </BackRq> 
+	 <SessKey>%SESSKEY%</SessKey>
+ </TransactionSupUrlRq>

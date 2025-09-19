@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Response>
+	<text>WALLETLIST</text>
+	<errCode />
+	<scenarioCode>01</scenarioCode>
+	<sessionDestroyFlag>True</sessionDestroyFlag>
+		<serviceResponse>
+			<WALLETLIST>
+				<list>
+					<walletName>Super Agent</walletName>
+					<walletId>2456433</walletId>
+					<walletStatus>Active</walletStatus>
+				</list>
+				<list>
+					<walletName>Agent</walletName>
+					<walletId>122334456</walletId>
+					<walletStatus>Active</walletStatus>
+				</list>
+			</WALLETLIST>
+		</serviceResponse>
+</Response>

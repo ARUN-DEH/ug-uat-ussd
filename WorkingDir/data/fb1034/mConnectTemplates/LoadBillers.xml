@@ -1,0 +1,157 @@
+<LoadBillerIdRq>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<BtnValue>%BACK%</BtnValue>
+					<Style>%btnBack%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__BACK__>
+			</List>
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Bill Pay</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnLogOut%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</LogOut>
+			</List>
+			<List>%ButtonDisplay%</List>
+		</ComboList>
+	</Combo1>
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+	<ACT_INITOR_ID>
+		<Type>%Display1%</Type>
+		<Content>A/c No. %FromAccountDisplay%</Content>
+		<Style>Bodytext</Style>
+	</ACT_INITOR_ID>
+
+	%LineBreak1%
+	<BNF_NICKNAME_ARRAY>
+	<Type>Combo</Type>
+	<ComboList>
+		<List>
+			<Header>
+				<Type>Display</Type>
+				<Content>To Biller</Content>
+				<Style>BodytextCol1</Style>
+			</Header>
+		</List>
+		<List>
+			<CP>
+				<Type>Display</Type>
+				<Content>%BillerName%</Content>
+				<Style>BodytextCol2</Style>
+			</CP>
+		</List>
+	</ComboList>
+	</BNF_NICKNAME_ARRAY>
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+	<INITOR_ID>
+		<Type>%Options%</Type>
+		<Rqd>True</Rqd>
+		<Title>A/c No.</Title>
+		<Style>Bodytext</Style>
+		<Options>
+			<Option>
+				<Content>Select</Content>
+				<Value>-1</Value>
+			</Option>
+			%INITOR_ID_DATA%
+		</Options>
+	</INITOR_ID>
+
+	%LineBreak2%
+
+	<line7>
+		<Type>LineBreak</Type>
+	</line7>
+
+
+	<TXN_CRN>
+		<Type>Options</Type>
+		<Rqd>True</Rqd>
+		<Title>Currency</Title>
+		<Style>Bodytext</Style>
+		<Options>
+			<Option>
+				<Content>Select</Content>
+				<Value>-1</Value>
+			</Option>
+			%CURRENCYLIST%
+
+		</Options>
+	</TXN_CRN>
+
+	<Line4>
+		<Type>LineBreak</Type>
+	</Line4>
+
+	<ENTRY_AMT>
+		<Type>Number</Type>
+		<Title>Amt.</Title>
+		<Value>%AMOUNT%</Value>
+		<Size>16</Size>
+		<Rqd>True</Rqd>
+		<Style>BodyText</Style>
+	</ENTRY_AMT>
+
+	<Line3>
+		<Type>LineBreak</Type>
+	</Line3>
+
+
+	<REMARKS>
+		<Type>Text</Type>
+		<Title>Remarks</Title>
+		<Value>%REMARKS%</Value>
+		<Size>255</Size>
+		<Rqd>False</Rqd>
+		<Style>BodyText</Style>
+	</REMARKS>
+
+	<Line5>
+		<Type>LineBreak</Type>
+	</Line5>
+
+
+
+
+	<MakePmtRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Ok</BtnValue>
+		<Style>selectButton</Style>
+	</MakePmtRq>
+
+	<HiddenHead>
+		<Type>HiddenDisplay</Type>
+		<Content>Bill Pay</Content>
+	</HiddenHead>
+%HIDDEN_ACT%
+	<SessKey>%SESSION_KEY%</SessKey>
+</LoadBillerIdRq>

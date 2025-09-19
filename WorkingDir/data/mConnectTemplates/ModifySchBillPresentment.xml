@@ -1,0 +1,269 @@
+<ModifySchBillPresentmentRq>
+<Header>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<WelcomeNote>
+					<Type>Display</Type>
+					<Content>%CURRENT_PROFILE_LABEL%</Content>
+					<Style>userNameStyle</Style>
+				</WelcomeNote>
+			</List>
+
+			<List>
+				<Space1>
+					<Type>Space</Type>
+					<Value>&amp;#32;</Value>
+				</Space1>
+			</List>
+
+			<List>
+				<CurrentProfileDisp>
+					%USER_ALIAS_NAME%
+				</CurrentProfileDisp>
+			</List>
+		</ComboList>
+	</Header>
+
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<BtnValue>%BACK%</BtnValue>
+					<Value>%BACK%</Value>
+					<Style>%btnBack%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ScaleFactor>.2</ScaleFactor>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__BACK__>
+			</List>
+
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Modify Scheduled Txn</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<Value>%LOGOUT%</Value>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnLogOut%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</LogOut>
+			</List>
+<List>
+				
+			   <Help>
+      <Type>Button</Type>
+      <Value>%HELP%</Value>
+      <BtnValue>%HELP%</BtnValue>
+      <Style>%btnhelp%</Style>
+      <ScaleFactor>.2</ScaleFactor>
+      <ValidationEnabled>False</ValidationEnabled>
+      <DisplayType>Submit</DisplayType>
+    </Help>
+</List>
+			<List>
+				<__HOME__>
+					<Type>Button</Type>
+					<BtnValue>%HOME%</BtnValue>
+					<Value>%HOME%</Value>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnHome%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__HOME__>
+			</List>
+
+		</ComboList>
+	</Combo1>
+	
+	%MARKED_STOP%
+
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	
+	<BILL_NICK_NAME_ARRAY>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+
+			<List>
+				<BILL_NICK_NAME_VALUE>
+					<Type>Display</Type>
+					<Content>Biller Nick Name</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+				</BILL_NICK_NAME_VALUE>
+			</List>
+			<List>
+				<BILL_NICK_NAME_VALUE>
+					<Type>Display</Type>
+					<Content>%NICK_NAME%</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+				</BILL_NICK_NAME_VALUE>
+			</List>
+		</ComboList>
+	</BILL_NICK_NAME_ARRAY>
+
+	
+	<line8>
+		<Type>LineBreak</Type>
+	</line8>
+	
+	<Combo1>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+				<Text>
+					<Type>Display</Type>
+					<Content>From A/c No.</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+				</Text>
+			</List>
+			<List>
+	<DEBIT_ACCOUNT>
+		<Type>Options</Type>
+		<Rqd>True</Rqd>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+					<InputFieldStyle>dropdown_large</InputFieldStyle>
+		<Options>
+			<Option>
+				<Content>Select</Content>
+				<Value>-1</Value>
+			</Option>
+			%INITOR_ID_DATA%
+		</Options>
+	</DEBIT_ACCOUNT>
+			</List>
+		</ComboList>
+	</Combo1>
+
+	<line7>
+		<Type>LineBreak</Type>
+	</line7>
+
+	<Combo4>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+				<Text>
+					<Type>Display</Type>
+					<Content>Txn. Date</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+				</Text>
+			</List>
+			<List>
+				<TXN_DATE>
+					<Type>Text</Type>
+					<Rqd>True</Rqd>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+					<Value>%CURR_DATE%</Value>
+					<InputFieldStyle>txt_large</InputFieldStyle>
+				</TXN_DATE>
+			</List>
+		</ComboList>
+	</Combo4>
+
+	<line58>
+		<Type>LineBreak</Type>
+	</line58>
+
+	<Combo6>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+				<Text>
+					<Type>Display</Type>
+					<Content>Amt.</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+				</Text>
+			</List>
+			<List>
+				<ENTRY_AMT>
+					<Type>Number</Type>
+					<Rqd>True</Rqd>
+					<Size>16</Size>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+					<Value>%AMT%</Value>
+					<InputFieldStyle>txt_large</InputFieldStyle>
+	</ENTRY_AMT>
+			</List>
+		</ComboList>
+	</Combo6>
+
+	<Line3>
+		<Type>LineBreak</Type>
+	</Line3>
+
+	<Combo7>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+				<Text>
+					<Type>Display</Type>
+					<Content>Remarks</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+				</Text>
+			</List>
+			<List>
+				<REMARKS>
+					<Type>Text</Type>
+					<Rqd>False</Rqd>
+					<Size>25</Size>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+					<InputFieldStyle>txt_large</InputFieldStyle>
+				</REMARKS>
+			</List>
+		</ComboList>
+	</Combo7>
+
+	<Line5>
+		<Type>LineBreak</Type>
+	</Line5>
+
+	<TransferRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Proceed</BtnValue>
+		<Value>Proceed</Value>
+		<Style>selectButton</Style>
+	</TransferRq>
+
+	<HiddenHead>
+		<Type>HiddenDisplay</Type>
+		<Content>Modify Scheduled Txn</Content>
+	</HiddenHead>
+
+	<SessKey>%SESSKEY%</SessKey>
+
+
+
+    <helpPage>
+      <Type>HiddenDisplay</Type>
+      <Content>ModifySchBillPresentment</Content>
+     </helpPage>
+</ModifySchBillPresentmentRq>

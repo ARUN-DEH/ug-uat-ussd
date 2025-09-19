@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_Cheque_SearchCriteriaPage</pageName>
+        <Header>Panel_Cheque_SearchCriteria</Header>
+	<Record>	
+		<Question>What is Panel_Cheque_SearchCriteria</Question>
+		<Answer>Panel_Cheque_SearchCriteria</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

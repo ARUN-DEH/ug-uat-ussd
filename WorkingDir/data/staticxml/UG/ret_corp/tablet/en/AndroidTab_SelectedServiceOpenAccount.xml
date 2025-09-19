@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>AndroidTab_SelectedServiceOpenAccountPage</pageName>
+        <Header>AndroidTab_SelectedServiceOpenAccount</Header>
+	<Record>	
+		<Question>What is AndroidTab_SelectedServiceOpenAccount</Question>
+		<Answer>AndroidTab_SelectedServiceOpenAccount</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

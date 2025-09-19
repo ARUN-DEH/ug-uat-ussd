@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_RecurringSFTPreviewConfirmationPage</pageName>
+        <Header>Panel_RecurringSFTPreviewConfirmation</Header>
+	<Record>	
+		<Question>What is Panel_RecurringSFTPreviewConfirmation</Question>
+		<Answer>Panel_RecurringSFTPreviewConfirmation</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

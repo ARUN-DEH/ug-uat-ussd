@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>iPhone_EditSingleTransfer</pageName>
+        <Header>Edit Transfer Details</Header>
+	<Record>	
+		<Question>What is Edit Single Transfer List</Question>
+		<Answer>Edit Single Transfer</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

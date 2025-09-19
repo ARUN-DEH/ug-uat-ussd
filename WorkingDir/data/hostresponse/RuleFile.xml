@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--
+    Document   : Sample1.xml
+    Created on : September 22, 2010, 1:37 PM
+    Author     : Sanjeev_S02
+    Description:
+        Purpose of the document follows.
+-->
+<Ruledefinition xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="RuleFile.xsd">
+    <declaration>
+        <variable type="String">isRetail
+        </variable>
+        <variable type="String">isCorporate
+        </variable>
+        <variable type="String">CREDIT_CARD_BILL
+        </variable>
+        <variable type="String">UTILITY_BILL
+        </variable>
+        <variable type="String">DOMESTIC_GAS_BILL
+        </variable>
+        <variable type="String">INTERNET_BILL
+        </variable>
+        <variable type="String">GROCERY_BILL
+        </variable>
+        <variable type="String">TELEPHONE_BILL
+        </variable>
+        <variable type="String">ELECTRICITY_BILL
+        </variable>
+        <variable type="String">CHEQUE_BOOK_REQUEST
+        </variable>
+        <variable type="String">BALANCE_ENQUIRY
+        </variable>
+    </declaration>
+    <ruleset id="RuleSet1" isMainRuleSet="true" statickey="k0">
+        <rule id="Rule1" isMainRule="true">
+            <expression type="class">com.infosys.mba.rules.ruleengine.sampleclass.CheckRetailUserPg</expression>
+            <success>-1</success>
+            <failure>Rule2</failure>
+            <keyword>Retail:text</keyword>
+            <terminator>com.rules.terminators.Terminator</terminator>
+        </rule>
+        <rule id="Rule2" isMainRule="false">
+            <expression type="expr">PageName==Thin_SignOnCorpRq</expression>
+            <success>-1</success>
+            <failure>Rule3</failure>
+            <keyword>Garments:text</keyword>
+            <terminator>com.rules.terminators.Terminator</terminator>
+        </rule>
+        <rule id="Rule3" isMainRule="false">
+            <expression type="expr">PageName==HomePage</expression>
+            <success>-1</success>
+            <failure>null</failure>
+            <keyword>Miscellaneous:text</keyword>
+            <terminator>com.rules.terminators.Terminator</terminator>
+        </rule>
+    </ruleset>
+    <ruleset id="RuleSet2" isMainRuleSet="false" statickey="k0">
+        <rule id="Rule4" isMainRule="true">
+            <expression type="expr">UTILITY_BILL==true</expression>
+            <success>Rule5</success>
+            <failure>Rule10</failure>
+            <keyword>KEYWORD_UTILITY_BILL:banner</keyword>
+            <terminator>com.rules.terminators.Terminator</terminator>
+        </rule>
+        <rule id="Rule5" isMainRule="false">
+            <expression type="expr">DOMESTIC_GAS_BILL==true</expression>
+            <success>-1</success>
+            <failure>Rule6</failure>
+            <keyword>KEYWORD_DOMESTIC_GAS_BILL:banner</keyword>
+            <terminator>com.rules.terminators.Terminator</terminator>
+        </rule>
+        <rule id="Rule6" isMainRule="false">
+            <expression type="expr">INTERNET_BILL==true</expression>
+            <success>-1</success>
+            <failure>Rule7</failure>
+            <keyword>KEYWORD_INTERNET_BILL:banner</keyword>
+            <terminator>com.rules.terminators.Terminator</terminator>
+        </rule>
+        <rule id="Rule7" isMainRule="false">
+            <expression type="expr">GROCERY_BILL==true</expression>
+            <success>-1</success>
+            <failure>Rule8</failure>
+            <keyword>KEYWORD_GROCERY_BILL:banner</keyword>
+            <terminator>com.rules.terminators.Terminator</terminator>
+        </rule>
+        <rule id="Rule8" isMainRule="false">
+            <expression type="expr">TELEPHONE_BILL==true</expression>
+            <success>-1</success>
+            <failure>Rule9</failure>
+            <keyword>KEYWORD_TELEPHONE_BILL:banner</keyword>
+            <terminator>com.rules.terminators.Terminator</terminator>
+        </rule>
+        <rule id="Rule9" isMainRule="false">
+            <expression type="expr">ELECTRICITY_BILL==true</expression>
+            <success>-1</success>
+            <failure>-1</failure>
+            <keyword>KEYWORD_ELECTRICITY_BILL:banner</keyword>
+            <terminator>com.rules.terminators.Terminator</terminator>
+        </rule>
+        <rule id="Rule10" isMainRule="false">
+            <expression type="expr">CHEQUE_BOOK_REQUEST==true</expression>
+            <success>-1</success>
+            <failure>Rule11</failure>
+            <keyword>KEYWORD_CHEQUE_BOOK_REQUEST:banner</keyword>
+            <terminator>com.rules.terminators.Terminator</terminator>
+        </rule>
+        <rule id="Rule11" isMainRule="false">
+            <expression type="expr">BALANCE_ENQUIRY==true</expression>
+            <success>-1</success>
+            <failure>null</failure>
+            <keyword>KEYWORD_BALANCE_ENQUIRY:banner</keyword>
+            <terminator>com.rules.terminators.Terminator</terminator>
+        </rule>
+    </ruleset>
+    <ruleset id="RuleSet3" isMainRuleSet="false" statickey="k0">
+        <rule id="Rule12" isMainRule="true">
+            <expression type="expr">UserID==mb101tst1</expression>
+            <success>-1</success>
+            <failure>Rule13</failure>
+            <keyword>User1:text</keyword>
+            <terminator>com.rules.terminators.Terminator</terminator>
+        </rule>
+        <rule id="Rule13" isMainRule="false">
+            <expression type="expr">UserID==mb101tst2</expression>
+            <success>Rule14</success>
+            <failure>Rule15</failure>
+            <keyword>null</keyword>
+            <terminator>com.rules.terminators.Terminator</terminator>
+        </rule>
+            <rule id="Rule14" isMainRule="false">
+            <expression type="expr">PassWord==d%23demo</expression>
+            <success>-1</success>
+            <failure>Rule15</failure>
+            <keyword>User2:text</keyword>
+            <terminator>com.rules.terminators.Terminator</terminator>
+        </rule>
+        <rule id="Rule15" isMainRule="false">
+            <expression type="expr">UserID==mb101tst3</expression>
+            <success>Rule16</success>
+            <failure>-1</failure>
+            <keyword>null</keyword>
+            <terminator>com.rules.terminators.Terminator</terminator>
+        </rule>
+            <rule id="Rule16" isMainRule="false">
+            <expression type="expr">PassWord==d%23demo</expression>
+            <success>-1</success>
+            <failure>-1</failure>
+            <keyword>User3:text</keyword>
+            <terminator>com.rules.terminators.Terminator</terminator>
+        </rule>
+    </ruleset>
+</Ruledefinition>

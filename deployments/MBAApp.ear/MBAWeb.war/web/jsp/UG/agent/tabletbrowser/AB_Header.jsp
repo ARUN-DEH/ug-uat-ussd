@@ -1,0 +1,183 @@
+<%@ taglib uri="AB_Fmt" prefix="fmt"%>
+<%@ taglib prefix="mba" uri="/mba.tld"%>
+<AB_Header>
+<SampleDivStart>
+		<Type>DIVStart</Type>
+		<Style>headerBar</Style>
+	</SampleDivStart>
+	<Combo1>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<Step1>
+					<Type>Image</Type>
+					<ImgSrc>Finacle_Logo.png</ImgSrc>
+						<Style>logoStyle</Style>
+				</Step1>
+			</List>
+			<List>
+				<Step3>
+					<Type>Image</Type>
+					<ImgSrc>pipe.png</ImgSrc>
+					<Style>pipeStyle</Style>
+				</Step3>
+				<Step4>
+					<Type>Display</Type>
+					<Content><fmt:message key="Product.Name"/></Content>
+					<Style>colorStyle</Style>
+				</Step4>
+			</List>
+			<List>
+				<Step3>
+					<Type>HyperlinkDisplay</Type>
+					<mba:url>AB_LogOut</mba:url>
+					<Content></Content>
+					<Style>headerLabel3</Style>
+				</Step3>
+			</List>
+			
+		</ComboList>
+</Combo1>
+<Line1>
+	<Type>DIVEnd</Type>
+	<Value>Line1</Value>
+	<Style></Style>
+</Line1>
+
+<SampleDivStart>
+	<Type>DIVStart</Type>
+	<Style>headerSubBar</Style>
+</SampleDivStart>
+	
+
+	<SampleDivStart>
+		<Type>DIVStart</Type>
+		<Style>subMenuHeaderStyle</Style>
+	</SampleDivStart>
+	<Combo1>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content><mba:out value="${param.title}"/></Content>
+				</Step1>
+			</List>
+		</ComboList>
+	</Combo1>
+	<Line1>
+		<Type>DIVEnd</Type>
+		<Value>Line1</Value>
+		<Style></Style>
+	</Line1>
+	<SampleDivStart>
+		<Type>DIVStart</Type>
+		<Style>headerBarText</Style>
+	</SampleDivStart>
+	<Combo1>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content><fmt:message key="Available.Balance"/></Content>
+				</Step1>
+			</List>
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content><mba:out value="${sessionScope.loginVO.walletBalance}"/></Content>
+					<Style>balanceSubHeaderStyle</Style>
+				</Step1>
+			</List>
+		</ComboList>
+	</Combo1>
+	<Line1>
+		<Type>DIVEnd</Type>
+		<Value>Line1</Value>
+		<Style></Style>
+	</Line1>
+	<SampleDivStart>
+		<Type>DIVStart</Type>
+		<Style>headerBarText</Style>
+	</SampleDivStart>
+	<Combo1>
+		<Type>Combo</Type>
+		<ComboList>	
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content><fmt:message key="Available.Limit"/></Content>
+				</Step1>
+			</List>
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content><mba:out value="${sessionScope.loginVO.overallAvailableLimit}"/></Content>
+					<Style>balanceSubHeaderStyle</Style>
+				</Step1>
+			</List>
+		</ComboList>
+	</Combo1>
+	<Line1>
+		<Type>DIVEnd</Type>
+		<Value>Line1</Value>
+		<Style></Style>
+	</Line1>
+	<SampleDivStart>
+		<Type>DIVStart</Type>
+		<Style>headerBarText</Style>
+	</SampleDivStart>
+	<Combo1>
+		<Type>Combo</Type>
+		<ComboList>		
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content><fmt:message key="As.On"/></Content>
+				</Step1>
+			</List>
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content><mba:out value="${sessionScope.loginVO.date}"/></Content>
+					<Style>balanceSubHeaderStyle</Style>
+				</Step1>
+			</List>
+		</ComboList>
+	</Combo1>
+	<Line1>
+		<Type>DIVEnd</Type>
+		<Value>Line1</Value>
+		<Style></Style>
+	</Line1>
+	<SampleDivStart>
+		<Type>DIVStart</Type>
+		<Style>headerBarText</Style>
+	</SampleDivStart>
+	<mba:if test="${param.isSubMenu eq 'Y'}">
+	<Combo1>
+		<Type>Combo</Type>
+		<ComboList>		
+			<List>
+				<Step1> 
+					<Type>HyperlinkDisplay</Type>
+					<mba:url>AB_HomePage</mba:url>
+					<Content><fmt:message key="Home"/></Content>
+					<Style>subMenuHomeStyle</Style>
+				</Step1>
+			</List>
+		</ComboList>
+	</Combo1>
+	</mba:if>
+	<Line1>
+		<Type>DIVEnd</Type>
+		<Value>Line1</Value>
+		<Style></Style>
+	</Line1>
+ 	<Line1>
+		<Type>DIVEnd</Type>
+		<Value>Line1</Value>
+		<Style></Style>
+	</Line1>
+</AB_Header>		

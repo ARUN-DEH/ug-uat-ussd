@@ -1,0 +1,69 @@
+<SecurityQuestions>
+	
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Security Questions</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+
+		</ComboList>
+	</Combo1>
+
+	<l5>
+		<Type>LineBreak</Type>
+	</l5>
+
+	<PwdExpDisplay>
+		<Type>Display</Type>
+		<Content>Please Set the Answers to Security Questions</Content>
+		<Style>PwdExpDisplay</Style>
+	</PwdExpDisplay>
+
+	<Line20>
+		<Type>LineBreak</Type>
+	</Line20>
+
+	<Combo2>
+	<Type>Combo</Type>
+	<Style>buttonCombo</Style>
+	<ComboList>
+		<List>
+		        <CancelRq>
+				<Type>Button</Type>
+				<DisplayType>Submit</DisplayType>
+				<Value>Cancel</Value>
+				<Style>otpSelectButton</Style>
+			</CancelRq>
+		</List>
+		<List>
+			<Space>
+				<Type>Space</Type>
+				<Value>&amp;#160&amp;#160&amp;#160&amp;#160&amp;#160&amp;#160
+				</Value>
+			</Space>
+		</List>
+
+		<List>
+		        <SetQuestionsRq>
+				<Type>Button</Type>
+				<DisplayType>Submit</DisplayType>
+				<Value>Continue</Value>
+				<Style>otpSelectButton</Style>
+			</SetQuestionsRq>
+		</List>
+	</ComboList>
+</Combo2>
+
+	<SessKey>%SESSKEY%</SessKey>
+
+</SecurityQuestions>

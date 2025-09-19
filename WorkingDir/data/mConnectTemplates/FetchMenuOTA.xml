@@ -1,0 +1,68 @@
+		<LoginRs>
+
+		
+		<RegistrationLink>
+
+		<Type>
+		HyperlinkDisplay
+
+		</Type>
+		<Content>
+		Mobile Banking Registration
+
+		</Content>
+
+		<URL>
+		RegistrationUrlRq
+
+		</URL>
+		</RegistrationLink>
+		<DownloadLink>
+
+		<Type>
+		HyperlinkDisplay
+
+		</Type>
+
+		<Content>
+		Download Mobile Banking Client
+
+		</Content>
+
+		<URL>
+		DownloadUrlRq
+
+		</URL>
+		</DownloadLink>
+		<SignOffLink>
+
+		<Type>
+		HyperlinkDisplay
+
+		</Type>
+
+		<Content>
+		SignOff
+
+		</Content>
+
+		<URL>
+		SignOffUrlRq
+
+		</URL>
+		</SignOffLink>
+
+		
+		<SessKey>%SESSKEY%</SessKey>
+
+		
+		<Header>
+		<Type>Display</Type>
+		<Content>
+		Note: You can only download mobile banking client after the registration of Thick GPRS or SMS
+
+		</Content>
+
+		</Header>
+		
+		</LoginRs>

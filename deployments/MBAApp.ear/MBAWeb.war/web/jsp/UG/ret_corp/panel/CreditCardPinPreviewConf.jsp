@@ -1,0 +1,60 @@
+<%@ include file="CommonInclude.jsp"%><Viewcontainer
+	bgimagesrc="marker_default.png" id="CreditCardPinPreviewConf"
+	pagetype="new" styleclass="clsFMBViewcontainer">
+<Panel id="pnl_master" styleclass="clsFMBmasterpanelstyle">
+<Panel id="header_panel" styleclass="clsFMBHeaderPanel"><%@ include
+	file="Panel_Header.jsp"%></Panel>
+<Panel id="module_header" styleclass="clsFMBModuleHeaderPanel">
+<Panel id="pnl_modulelabel" styleclass="clsFMBModulecontentpnl">
+<Label id="module_label" styleclass="clsFMBModuleLabel"><mba:message
+	key="Panel.Label.ReissueATMPin" /></Label>
+</Panel>
+<Panel id="pnl_help" styleclass="clsFMBHelpPanel">
+<mba:Help />
+</Panel>
+</Panel>
+<Panel id="body_panel" styleclass="clsFMBBodyPanel">
+<Panel id="pnl_previewConf" styleclass="clsFMBRowStyle">
+<Label id="module_label_preview" styleclass="clsFMBLabelMedium"></Label>
+</Panel>
+<Panel id="Panel_accounts" styleclass="clsFMBRowStyle">
+<Panel id="accounts1" styleclass="clsFMBElementStyle1">
+<Label id="accountNumberLabel" styleclass="clsFMBLabel"><mba:message
+	key="Panel.Label.Cardno" /></Label>
+</Panel>
+<Panel id="account_input" styleclass="clsFMBElementStyle2">
+<Label id="accountNumberValue" styleclass="clsFMBLabelMedium"><mba:out
+	value="${ValueObject4[ccaccount_input].cardNo}" entity="CREDITCARDNO"/></Label>
+</Panel>
+</Panel>
+
+
+<Panel id="pnl_remarks" styleclass="clsFMBRowStyle">
+<Panel id="pnl_message" styleclass="clsFMBElementStyle1">
+<Label id="lbl_Message" styleclass="clsFMBLabel"><mba:message
+	key="Panel.Label.Remarks" /></Label>
+</Panel>
+<Panel id="pnl_remvalue" styleclass="clsFMBElementStyle2">
+<Label id="remarks_input" styleclass="clsFMBLabelMedium"><mba:out
+	name="Remarks" object="cache" /></Label>
+</Panel>
+</Panel>
+<Panel id="module_auth_panel" styleclass="clsFMBAuthPanel"
+	widget-id="FMBPASSWD_prathamesh_r">
+<mba:authorization />
+</Panel>
+<Panel id="panel_cancel" styleclass="clsFMBFormTwoButton">
+<Button anchor="Panel_ServiceRqs" id="cancel_button" name="Button"
+	styleclass="clsFMBButtonCancel" type="button"><mba:message
+	key="Panel.Button.Cancel" /></Button>
+<Button id="SubmitToRm" name="SubmitToRm"
+	styleclass="clsFMBContinueButton" type="submit"><mba:message
+	key="Panel.Button.Submit.RM" /></Button>
+</Panel>
+</Panel>
+</Panel>
+<SessKey>
+<mba:out name="SESSION_KEY" object="cache" />
+</SessKey>
+<mba:mbparam />
+</Viewcontainer>

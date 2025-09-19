@@ -1,0 +1,69 @@
+<SignOnCorpRq>
+	<Header>Welcome to Finacle Mobile Banking</Header>
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<CorporateId>
+		<Type>Text</Type>
+		<Title>Enter Corporate Id</Title>
+		<Value></Value>
+		<Size>25</Size>
+		<Rqd>True</Rqd>
+		<Style>TextInputBox</Style>
+	</CorporateId>
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<CorpId>
+		<Type>Text</Type>
+		<Title>Enter User Name</Title>
+		<Value></Value>
+		<Size>25</Size>
+		<Rqd>True</Rqd>
+		<Style>TextInputBox</Style>
+	</CorpId>
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<PassWord>
+		<Type>Password</Type>
+		<Title>Enter Password</Title>
+		<Value></Value>
+		<Size>25</Size>
+		<Rqd>True</Rqd>
+		<Style>TextInputBox</Style>
+	</PassWord>
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<Type>Combo</Type>
+	<ComboList>
+		<List>
+			<LoginRq>
+				<Type>Button</Type>
+				<DisplayType>Submit</DisplayType>
+				<Value>Login</Value>
+				<Style>LoginButton</Style>
+			</LoginRq>
+		</List>
+		<List>
+			<Space>
+				<Type>Space</Type>
+				<Value>
+					&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;
+				</Value>
+			</Space>
+		</List>
+		<List>
+		%CORP_THIN_CANCEL%
+		</List>
+	</ComboList>
+	<UserType>
+		<Type>HiddenDisplay</Type>
+		<Content>2</Content>
+	</UserType>
+	<SessKey>%sesKey%</SessKey>
+</SignOnCorpRq>

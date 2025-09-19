@@ -1,0 +1,169 @@
+<Viewcontainer id="AndroidTab_LoginRq" layout="vertical" bgimagesrc="fb_login_bg.png">
+
+       <Panel id="AcOpDet_PNL_mastercanvas"  layout="vertical" styleclass="Page_PNL_mastercanvas" sepspacing="0" >
+              <Panel id="AcOpDet_PNL_Header" styleclass="Title_PNL_header" sepspacing="0" >                       
+                                                              
+                            <Image  imagesrc="fb_titlebar.png" umeenabled="false" styleclass="Title_IMG_titleBack" />
+                         <Image imagesrc="logo.png" umeenabled="false" styleclass="Title_IMG_Logo" />
+                         
+                            
+              </Panel>
+
+
+		<Panel id="AcOpDet_PNL_Body"  layout="horizontal" width="100%" left="0%" sepspacing="0">
+
+
+			
+			  <Panel id="QuickLinks" styleclass="QuickLink_PNL_Main" sepspacing="0">
+                        
+                        <Image styleclass="QL_IMG_mainBG" imagesrc="leftpane_bg.png" umeenabled="false" />
+                         
+                        <Panel id="AcOpDetail__PNL_operative" styleclass="QL_PNL_AcEnq" >
+                                    <Button id="QL_BTNid_AcEnq" styleclass="QL_BTN_all" type="button" value="login" anchor="AndroidTab_LoginRq"></Button>
+                              <Image  id="QL_imgid_Tab" styleclass="QL_IMG_Tab" imagesrc="tab_selected.jpg" umeenabled="false" /> 
+                                    <Image  id="QL_imgid_Img1" styleclass="QL_IMG_Img" imagesrc="login.png" umeenabled="false" />
+                                    <Label  styleclass="QL_LBL_lbl1"  >Login and Activation </Label>
+                              </Panel>
+                              
+                              <Panel id="AcOpDetail__PNL_operative1" styleclass="QL_PNL_FundTrnsfr"  >
+                                    <Button id="QL_BTNid_FundTrnfr" styleclass="QL_BTN_all" type="button" value="login" anchor="AndroidTab_LoanAcTransHist"></Button>
+                                  <!--   <Image  id="QL_imgid_Tab1" styleclass="QL_IMG_Tab" imagesrc="tab_unselected_bg.png" umeenabled="false" /> -->
+                                    <Image id="QL_imgid_Img2" styleclass="QL_IMG_Img" imagesrc="location.png" umeenabled="false" />
+                                    <Label   styleclass="QL_LBL_lbl1" >Locate US </Label>
+                              </Panel>
+                              
+                              <Panel id="AcOpDetail__PNL_operative2" styleclass="QL_PNL_BillPayment"  >
+                                    <Button id="QL_BTNid_BillPayment" styleclass="QL_BTN_all" type="button" value="login" anchor="AndroidTab_ContactUs&amp;__AUTHENTICATE__=__AUTHENTICATE__&amp;USER_TYPE=1&amp;AUTHENTICATION_REQUEST=True"></Button>
+
+
+                                  <!--   <Image id="QL_imgid_Tab2" styleclass="QL_IMG_Tab" imagesrc="tab_unselected_bg.png" umeenabled="false" /> -->
+                                    <Image id="QL_imgid_Img3" styleclass="QL_IMG_Img" imagesrc="contact.png" umeenabled="false" />
+                                    <Label styleclass="QL_LBL_lbl2"   >Contact US</Label>
+                              </Panel>
+                              
+                              <Panel id="AcOpDetail__PNL_operative3"  styleclass="QL_PNL_ImmediatePay"  >
+                                    <Button  id="QL_BTNid_BillPayment" styleclass="QL_BTN_all" type="button"  value="login" anchor="FB_Accounts_Savings"></Button>
+                                 <!--    <Image id="QL_imgid_Tab3" styleclass="QL_IMG_Tab" imagesrc="tab_unselected_bg.png" umeenabled="false" /> -->
+                                    <Image id="QL_imgid_Img4" styleclass="QL_IMG_Img" imagesrc="faqs.png" umeenabled="false" />
+                                    <Label  styleclass="QL_LBL_lbl1" >FAQ'S</Label>
+                              </Panel>
+                              
+                              <Panel id="AcOpDetail__PNL_operative4"  styleclass="QL_PNL_serReq"  >
+                                    <Button id="QL_BTNid_BillPayment" styleclass="QL_BTN_all" type="button"  value="login" anchor="FB_Accounts_Savings"></Button>
+                                   <!--  <Image  id="QL_imgid_Tab4" styleclass="QL_IMG_Tab" imagesrc="tab_unselected_bg.png" umeenabled="false" /> -->
+                                    <Image id="QL_imgid_Img5" styleclass="QL_IMG_Img" imagesrc="language.png" umeenabled="false" />
+                                    <Label styleclass="QL_LBL_lbl1"  >Language</Label>
+                              </Panel>
+                              
+                              
+                                             
+                </Panel>
+
+			<!-- Right Panel Top -->
+				<Panel id="BodyPanel" bgimagesrc="bg.jpg" sepspacing="0"  height="100%">
+				<!-- Panel for Welcome text -->
+				
+				<Panel id="WelcomeTXT" layout="vertical"  styleclass="Login_WelcomePanel"  sepspacing="0"  >
+					
+					<Label     styleclass="Login_BoldLabel1" >Welcome to
+					</Label>
+					<Label 
+						 styleclass="Login_BoldLabel2">
+						 Finacle Mobile Banking
+					</Label>
+				
+				</Panel>
+				<!-- Popup bottom panel -->
+			<Panel id="PopupPanel" layout="vertical"  styleclass="Login_PopupBox"
+						bgimagesrc="popup_bg.png"
+						 sepspacing="0">
+					
+					<!-- Panel for 1st label -->
+				<Panel id="Panel1"  styleclass="Login_Panel2" sepspacing="0" >
+
+						<Label id="Label1"  styleclass="Login_label_Question" >
+							Please Enter the Username and MPIN
+						</Label>
+				</Panel>
+
+					<!-- for username password -->
+				<Panel id="Panel2" layout="horizontal" styleclass="Login_Panel3" sepspacing="0">
+						<Label id="label2"   
+							 styleclass="Login_label_grey" >
+							UserName
+						</Label>
+
+						<Input id="CorpId" type="text"  styleclass="Login_TXTBox_Large"/>
+        	
+       		
+      			 
+			 </Panel>
+
+					<!-- forMPIN -->
+					 <Panel id="Panel3" layout="horizontal" styleclass="Login_Panel4" sepspacing="0">
+						<Label id="MPinLabel"  
+							 styleclass="Login_label_grey" >
+						MPIN
+						</Label>
+							<Input id="OTP" type="password" 
+								   styleclass="Login_TXTBox_Small" />
+
+							<Button id="__AUTHENTICATE__" type="submit" value="__AUTHENTICATE__" 
+								  styleclass="Login_BlueButton_Small" bgimagesrc="primary_action_blue.png"  >
+								Login
+							</Button>
+					</Panel> 
+
+
+					<!-- For Hyperlink -->
+					<Panel id="Panel4"  styleclass="Login_Panel_Heperlink"  sepspacing="0">
+						<Hyperlink id="FogotMpin" href="AndroidTab_ForgotMpin" 
+							styleclass="Login_Hyperlink_Mpin" >Forgot Mpin?</Hyperlink>
+							
+							<Hyperlink id="FogotPassword" href="AndroidTab_ForgotPassword" 
+							styleclass="Login_Hyperlink_Password" >Forgot Transaction Password?</Hyperlink>
+
+						<!-- MBK_008 : Self-Enrollment enhancement : Existing E-Banking User -->
+						<Hyperlink id="ExistingEBUser" name="ExistingEBUser"
+							href="AndroidTab_ExistingEBUser" styleclass="Login_Hyperlink_ExistingEBUser">
+							Existing E-Banking User?
+						</Hyperlink>
+					</Panel>
+
+
+					<!-- Forline -->
+						<Panel id="Panel5"     styleclass="Login_Panel_line"  sepspacing="0" >
+						
+						<Image id="line" imagesrc="fb_billpay_page_seperator.png" umeenabled="false" styleclass="Login_BuleSeparator"/>
+						
+						</Panel>
+					<!-- for last button -->
+
+					<Panel id="Panel6"   styleclass="Login_Panel_ActivateButton"  sepspacing="0" >
+					
+					<!-- 
+					 <Button id="Activate"  type="button" value="login" anchor="FB_Accounts_Savings"  halign="center" valign="middle" height="100%" width="353dp"   ></Button>
+                                    <Image  id="QL_imgid_Tab"  halign="center" valign="middle"  height="100%" width="353dp"  imagesrc="primaryactionblue.png" umeenabled="false"/>
+                                    <Image  id="QL_imgid_Img1" halign="center" valign="middle"  height="100%" width="353dp"  imagesrc="secondaryactiongrey.png" umeenabled="false"/>
+                                    <Label  halign="center" valign="middle"  height="100%" width="353dp" fontcolor="#ffffff" fontsize="12sp"  >Activate </Label> -->
+					
+						 <Button id="Activate" type="button" value="Login" 
+						anchor="AndroidTab_ActivationUser" 	styleclass="Login_BlueButton_Large"  bgimagesrc="primary_action_blue.png">
+							Activate 
+							</Button>
+						
+				</Panel>
+
+				</Panel>
+
+			
+			<Input type="text" id="USER_TYPE" value="1" hidden="1" />
+			<Input type="text" id="Language" value="en" hidden="1" />
+			<Input type="text" id="AUTHENTICATION_REQUEST" value="True" hidden="1" />
+			
+			</Panel>
+		</Panel>
+	</Panel>
+
+
+</Viewcontainer>

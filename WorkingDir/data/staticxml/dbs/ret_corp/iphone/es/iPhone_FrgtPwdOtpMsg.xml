@@ -1,0 +1,9 @@
+<iPhone_FrgtPwdOtpMsg>
+    	<pageName>DashboardPage</pageName>
+        <Header>Dash board</Header>
+	<Record>	
+		<Question>If you have not recieved the OTP, by clikcing No OTP will be sent your Mobile number_es</Question>
+		<Answer>If you have recieved the click on Yes to proceed_es</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</iPhone_FrgtPwdOtpMsg>

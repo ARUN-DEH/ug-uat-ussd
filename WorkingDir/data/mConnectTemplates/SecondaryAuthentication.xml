@@ -1,0 +1,97 @@
+<SecondaryAuthentication>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			
+
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Secondary Authentication</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+
+		</ComboList>
+	</Combo1>
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+	%AUTHMESSAGEDISPLAY%
+	
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+	
+	<Combo2>
+	<Type>Combo</Type>
+	<Style>buttonComboOtp</Style>
+	<ComboList>
+		<List>
+		      %SECONDARYAUTHMODE%
+		</List>
+		<List>
+			<Space>
+				<Type>Space</Type>
+				<Value>&amp;#160&amp;#160&amp;#160&amp;#160&amp;#160&amp;#160
+				</Value>
+			</Space>
+		</List>
+		
+		
+			%GENERATE_OTP%
+	
+		</ComboList>
+	</Combo2>
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+	<Combo3>
+	<Type>Combo</Type>
+	<Style>buttonCombo</Style>
+	<ComboList>
+		<List>
+		        <CancelRq>
+				<Type>Button</Type>
+				<DisplayType>Submit</DisplayType>
+				<Value>Cancel</Value>
+				<ValidationEnabled>False</ValidationEnabled>
+				<Style>otpSelectButton</Style>
+			</CancelRq>
+		</List>
+		
+		<List>
+			<Space>
+				<Type>Space</Type>
+				<Value>&amp;#160&amp;#160&amp;#160&amp;#160&amp;#160&amp;#160
+				</Value>
+			</Space>
+		</List>
+		
+		
+		<List>
+			<SecondaryAuthenticateRq>
+			<Type>Button</Type>
+			<DisplayType>Submit</DisplayType>
+			<Value>Submit</Value>
+			<Style>otpSelectButton</Style>
+			</SecondaryAuthenticateRq>	        
+		</List>
+	</ComboList>
+	</Combo3>
+	<SessKey>%SESSKEY%</SessKey>
+
+    <helpPage>
+      <Type>HiddenDisplay</Type>
+      <Content>SecondaryAuthentication</Content>
+     </helpPage>
+</SecondaryAuthentication>

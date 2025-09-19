@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Accounts Menu</pageName>
+        <Header>Accounts Menu</Header>
+	<Record>	
+		<Question>What is Accounts Menu</Question>
+		<Answer>Accounts Menu</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

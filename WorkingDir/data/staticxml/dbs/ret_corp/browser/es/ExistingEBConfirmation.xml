@@ -1,0 +1,9 @@
+<Help>
+	<pageName>ExistingEBConfirmation</pageName>
+	<Header>Confirmation</Header>
+	<Record>
+		<Question>What is Confirmation?</Question>
+		<Answer>The screen where user will know whether the channel is already registered or not. If not user can proceed the flow!</Answer>
+	</Record>
+	<Footer>This is help page</Footer>
+</Help>

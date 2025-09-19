@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Stop_ScheduledTxn_Submit</pageName>
+        <Header>Stop Scheduled Txn Submit</Header>
+	<Record>	
+		<Question>What is Stop_ScheduledTxn_Submit</Question>
+		<Answer>Preview confirmation , enter txn pwd</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

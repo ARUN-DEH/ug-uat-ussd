@@ -1,0 +1,27 @@
+
+
+<Viewcontainer id="ModifyBillerSuccess" styleclass="clsFMBViewcontainer" pagetype="New" bgcolor="#FFFFFF" bordercolor="#000000" sepspacing="0">
+   <Panel id="masterPanel" styleclass="clsFMBmasterpanelstyle" layout="vertical" showscrollbar="both" width="100%" height="100%">
+     <Panel id="headerPanel" styleclass="clsFMBHeaderPanel" showscrollbar="both" sepspacing="0">
+       <IncludeJSP styleclass="sample" id="customJSP"></IncludeJSP>
+       </Panel>
+     <Panel id="titlePanel" styleclass="clsFMBModuleHeaderPanel" showscrollbar="both" sepspacing="0">
+       <Panel id="ModuleLabelPanel" styleclass="clsFMBModulecontentpnl" showscrollbar="both" height="20%" width="50%">
+         <Label id="module_label" styleclass="clsFMBModuleLabel" textalignment="left" fontcolor="#000000">
+           Modify Biller</Label>
+       </Panel>
+       <Panel id="favPanel" styleclass="clsFMBFavPanel" showscrollbar="both" height="20%" width="50%"><FAVORITE styleclass="clsFMBFavPanel" id="favorite"></FAVORITE></Panel>
+     </Panel>
+     <Panel id="bodyPanel" styleclass="clsFMBBodyPanel" layout="vertical" showscrollbar="both" width="100%" sepspacing="0">
+       <Panel id="firstRowPanel" styleclass="clsFMBSummaryLabel" showscrollbar="both" sepspacing="0">
+         <Label id="lbl_sucessMessage" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000">
+           #message.success</Label>
+       </Panel>
+       <Panel id="sep_panel" styleclass="clsFMBLinePanelStyle" showscrollbar="both"></Panel>
+       <Panel id="buttonPanel" styleclass="clsFMBSingleButtonPanel" layout="horizontal" showscrollbar="both" sepspacing="2">
+        <Button id="ButtonOk" styleclass="clsFMBSingleButton" anchor="Panel_PaymentMenu" halign="center" valign="middle" type="button" name="ButtonOk">
+          Ok</Button>
+      </Panel>
+     </Panel>
+   </Panel>
+ </Viewcontainer>

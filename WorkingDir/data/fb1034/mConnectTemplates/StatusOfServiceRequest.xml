@@ -1,0 +1,117 @@
+<LoadRs>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<BtnValue>%BACK%</BtnValue>
+					<Style>%btnBack%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__BACK__>
+			</List>
+
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Check status of requests</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnLogOut%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</LogOut>
+
+			</List>
+
+			<List>
+				<__HOME__>
+					<Type>Button</Type>
+					<BtnValue>%HOME%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnHome%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__HOME__>
+			</List>
+
+		</ComboList>
+	</Combo1>
+
+	<Line>
+		<Type>LineBreak</Type>
+	</Line>
+	<Status>
+		<Type>RadioButton</Type>
+		<Title></Title>
+		<DisplayStyle>OBO</DisplayStyle>
+		<Rqd>True</Rqd>
+		<Style>BodyText</Style>
+		<Options>
+			%STATUS% </Options>
+	</Status>
+
+	<Line1>
+		<Type>LineBreak</Type>
+	</Line1>
+
+	<combo>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<OptionsRq>
+					<Type>Button</Type>
+					<DisplayType>Submit</DisplayType>
+					<BtnValue>Options</BtnValue>
+					<Style>SelectButton</Style>
+				</OptionsRq>
+			</List>
+
+			<List>
+				<Space>
+					<Type>Space</Type>
+					<Value>&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;
+					</Value>
+				</Space>
+			</List>
+
+			<List>
+				<SubmitOnlineRq>
+					<Type>Button</Type>
+					<DisplayType>Submit</DisplayType>
+					<BtnValue>View</BtnValue>
+					<Style>SelectButton</Style>
+				</SubmitOnlineRq>
+			</List>
+		</ComboList>
+	</combo>
+
+
+	<REQUESTID>
+		<Type>HiddenDisplay</Type>
+		<Content>SRS</Content>
+	</REQUESTID>
+
+	<SessKey>%SESSKEY%</SessKey>
+
+	<HiddenHead>
+		<Type>HiddenDisplay</Type>
+		<Content>Check status of requests</Content>
+	</HiddenHead>
+</LoadRs>
+	

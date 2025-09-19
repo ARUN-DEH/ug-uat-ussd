@@ -1,0 +1,10 @@
+<Help>
+    	<pageName>LinkCreditCard</pageName>
+        <Header>Link Credit Card</Header>
+	<Record>	
+		<Question>What is Link Credit Card?</Question>
+		<Answer>A user has to provide 16 digit credit number and mailing address to link his/her credit card to his/her account.</Answer>		
+	</Record>
+	
+        <Footer>This is help page</Footer>
+</Help>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Response>
+	<text>Your Transaction was completed Successfully!!Notification has been sent.</text>
+	<errCode />
+	<scenarioCode>01</scenarioCode>
+	<sessiondestroyflag>True</sessiondestroyflag>
+</Response>

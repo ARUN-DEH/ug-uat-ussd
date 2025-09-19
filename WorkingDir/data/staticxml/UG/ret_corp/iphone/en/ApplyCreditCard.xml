@@ -1,0 +1,10 @@
+<Help>
+    	<pageName>ApplyCreditCard</pageName>
+        <Header>Apply Credit Card</Header>
+	<Record>	
+		<Question>What is Apply New Credit Card?</Question>
+		<Answer>A user has to provide his personal details for requesting new credit card.</Answer>		
+	</Record>
+	
+        <Footer>This is help page</Footer>
+</Help>

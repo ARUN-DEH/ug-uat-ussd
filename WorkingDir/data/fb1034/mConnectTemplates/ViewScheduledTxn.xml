@@ -1,0 +1,193 @@
+<ViewSchTxnRq>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<BtnValue>%BACK%</BtnValue>
+					<Style>%btnBack%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ScaleFactor>.2</ScaleFactor>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__BACK__>
+			</List>
+
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>View Scheduled Txns</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnLogOut%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</LogOut>
+			</List>
+
+			<List>
+				<__HOME__>
+					<Type>Button</Type>
+					<BtnValue>%HOME%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnHome%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__HOME__>
+			</List>
+
+		</ComboList>
+	</Combo1>
+
+	<Header>
+		<Type>Display</Type>
+		<Content>Scheduled Transaction Details</Content>
+		<Style>Schedule_Head</Style>
+		
+	</Header>
+
+	<Line1>
+		<Type>LineBreak</Type>
+	</Line1>
+	<Line1>
+		<Type>LineBreak</Type>
+	</Line1>
+	
+	<Combo1>
+		<Type>Combo</Type>
+		<ComboList>
+
+			<List>
+				<AcctNo>
+					<Type>Display</Type>
+					<Style>BodytextCol1</Style>
+					<Content>Initiator's Account No:</Content>
+				</AcctNo>
+			</List>
+			
+			<List>
+				<AcctNo>
+					<Type>Display</Type>
+					<Style>BodytextCol2</Style>
+					<Content>%Initiator_Acct%</Content>
+				</AcctNo>
+			</List>
+
+		</ComboList>
+	</Combo1>
+	
+	<Line74>
+		<Type>LineBreak</Type>
+	</Line74>
+	<Combo3>
+		<Type>Combo</Type>
+		<ComboList>
+
+			<List>
+				<Curr>
+					<Type>Display</Type>
+					<Style>BodytextCol1</Style>
+					<Content>Currency: </Content>
+				</Curr>
+			</List>
+			
+			<List>
+				<AcctNo>
+					<Type>Display</Type>
+					<Style>BodytextCol2</Style>
+					<Content>%CURRENCY%</Content>
+				</AcctNo>
+			</List>
+
+		</ComboList>
+	</Combo3>
+	<Line74>
+		<Type>LineBreak</Type>
+	</Line74>
+	<Combo4>
+		<Type>Combo</Type>
+		<ComboList>
+
+			<List>
+				<TxnDate>
+					<Type>Display</Type>
+					<Style>BodytextCol1</Style>
+					<Content>Txn. Date: </Content>
+				</TxnDate>
+			</List>
+			
+			<List>
+				<DateDisp>
+					<Type>Display</Type>
+					<Style>BodytextCol2</Style>
+					<Content>%DATE%</Content>
+				</DateDisp>
+			</List>
+
+		</ComboList>
+	</Combo4>
+
+	<Line74>
+		<Type>LineBreak</Type>
+	</Line74>
+
+	<Combo4>
+		<Type>Combo</Type>
+		<ComboList>
+
+			<List>
+				<Amt>
+					<Type>Display</Type>
+					<Style>BodytextCol1</Style>
+					<Content>Amt. : </Content>
+				</Amt>
+			</List>
+			
+			<List>
+				<AmtDisp>
+					<Type>Display</Type>
+					<Style>BodytextCol2</Style>
+					<Content>%AMOUNT%</Content>
+				</AmtDisp>
+			</List>
+
+		</ComboList>
+	</Combo4>
+	<Line74>
+		<Type>LineBreak</Type>
+	</Line74>
+
+
+	<ModifyRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Modify</BtnValue>
+		<Style>selectButton</Style>
+	</ModifyRq>
+
+	<Line74>
+		<Type>LineBreak</Type>
+	</Line74>
+
+
+	<Hidden>
+		<Type>HiddenDisplay</Type>
+		<Content>%TXN_TYPE%</Content>
+	</Hidden>
+
+	<SessKey>%SESSKEY%</SessKey>
+
+
+</ViewSchTxnRq>

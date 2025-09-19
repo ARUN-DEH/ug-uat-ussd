@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Stop_ScheduledTxn_Success</pageName>
+        <Header>Stop Scheduled Payment</Header>
+	<Record>	
+		<Question>What is Stop_ScheduledTxn_Success_es</Question>
+		<Answer>Success page_es</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

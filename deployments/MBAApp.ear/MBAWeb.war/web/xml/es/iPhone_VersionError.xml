@@ -1,0 +1,29 @@
+
+<iPhone_VersionError>
+
+    <NavigationHeader>
+        <Type>Navigation</Type>
+        <Title></Title>
+        <ImgSrc>Finacle_Logo.png</ImgSrc>
+        <Style>PageTypeAlert</Style>
+    </NavigationHeader> 
+    
+     <EBErrorAlert>
+                <Type>Dialog</Type> 
+                <Title></Title>
+                <Style></Style>  
+                <Message>
+                    <Type>Display</Type>
+                    <Content>Version is not compatible.Kindly download App again_es</Content>
+                    <Style>dialogText</Style>
+                </Message>
+                
+                <EBErrorButton>
+                    <Type>Button</Type> 
+                    <DisplayType>DialogButton</DisplayType> 
+                    <Value>Ok</Value>
+                    <Target Action="Dismiss"></Target>
+                </EBErrorButton>
+            </EBErrorAlert> 
+
+</iPhone_VersionError>

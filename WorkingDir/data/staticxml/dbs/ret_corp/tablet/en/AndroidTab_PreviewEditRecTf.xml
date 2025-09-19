@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>AndroidTab_PreviewEditRecTfPage</pageName>
+        <Header>AndroidTab_PreviewEditRecTf</Header>
+	<Record>	
+		<Question>What is AndroidTab_PreviewEditRecTf</Question>
+		<Answer>AndroidTab_PreviewEditRecTf</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

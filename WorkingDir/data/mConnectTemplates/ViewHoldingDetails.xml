@@ -1,0 +1,177 @@
+<ViewHoldingDetails>
+<Header>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<WelcomeNote>
+					<Type>Display</Type>
+					<Content>%CURRENT_PROFILE_LABEL%</Content>
+					<Style>userNameStyle</Style>
+				</WelcomeNote>
+			</List>
+
+			<List>
+				<Space1>
+					<Type>Space</Type>
+					<Value>&amp;#32;</Value>
+				</Space1>
+			</List>
+
+			<List>
+				<CurrentProfileDisp>%USER_ALIAS_NAME%</CurrentProfileDisp>
+			</List>
+		</ComboList>
+	</Header>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+		<List>
+			<__BACK__>
+				<Type>Button</Type>
+				<BtnValue>%BACK%</BtnValue>
+				<Style>%btnBack%</Style>
+				<ScaleFactor>.2</ScaleFactor>
+				<Value>%BACK%</Value>
+				<DisplayType>Submit</DisplayType>
+				<ValidationEnabled>False</ValidationEnabled>
+			</__BACK__>
+		</List>
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>View Holding</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+		<List>
+			<LogOut>
+				<Type>Button</Type>
+				<BtnValue>%LOGOUT%</BtnValue>
+				<Style>%btnLogOut%</Style>
+				<ScaleFactor>.2</ScaleFactor>
+				<Value>%LOGOUT%</Value>
+				<ValidationEnabled>False</ValidationEnabled>
+				<DisplayType>Submit</DisplayType>
+			</LogOut>
+		</List>
+		<List>
+						
+			   <Help>
+      <Type>Button</Type>
+      <Value>%HELP%</Value>
+      <BtnValue>%HELP%</BtnValue>
+      <Style>%btnhelp%</Style>
+      <ScaleFactor>.2</ScaleFactor>
+      <ValidationEnabled>False</ValidationEnabled>
+      <DisplayType>Submit</DisplayType>
+    </Help>
+</List>
+		<List>
+			<__HOME__>
+				<Type>Button</Type>
+				<BtnValue>%HOME%</BtnValue>
+				<Value>Home</Value>
+				<ScaleFactor>.2</ScaleFactor>
+				<Style>%btnHome%</Style>
+				<ValidationEnabled>False</ValidationEnabled>
+				<DisplayType>Submit</DisplayType>
+			</__HOME__>
+		</List>
+		</ComboList>
+	</Combo1>
+	<L1>
+		<Type>LineBreak</Type>
+	</L1>
+	<VIEW_HOLDTABLE>
+		<Type>Table</Type>
+		<Style>AccountsDisplayTableStyle</Style>
+		<HeadingDisplay>
+			<Type>THeader</Type>
+			<Column1>
+				<db_acc2>
+					<Type>Display</Type>
+					<Content>Holding description</Content>
+					<Style>userNameStyle</Style>
+				</db_acc2>
+			</Column1>
+
+			<Column2>
+				<db_acc3>
+					<Type>Display</Type>
+					<Content>Scrip Name</Content>
+					<Style>userNameStyle</Style>
+				</db_acc3>
+			</Column2>
+			<Column3>
+				<db_acc3>
+					<Type>Display</Type>
+					<Content>Quantity</Content>
+					<Style>userNameStyle</Style>
+				</db_acc3>
+			</Column3>
+			<Column4>
+				<db_acc3>
+					<Type>Display</Type>
+					<Content>Market Price</Content>
+					<Style>userNameStyle</Style>
+				</db_acc3>
+			</Column4>
+			<Column5>
+				<db_acc3>
+					<Type>Display</Type>
+					<Content>Market Value</Content>
+					<Style>userNameStyle</Style>
+				</db_acc3>
+			</Column5>
+		</HeadingDisplay>
+		<VIEWHOLDING>
+			<HOLD_DETAIL>
+				<Column1>
+					<amount>
+						<Type>Display</Type>
+						<Content>%HOLDDESC%</Content>
+					</amount>
+				</Column1>
+
+				<Column2>
+					<amount>
+						<Type>Display</Type>
+						<Content>%SCRNAM%</Content>
+					</amount>
+				</Column2>
+				<Column3>
+					<amount>
+						<Type>Display</Type>
+						<Content>%QUAN%</Content>
+					</amount>
+				</Column3>
+				<Column4>
+					<amount>
+						<Type>Display</Type>
+						<Content>%MARPRICE%</Content>
+					</amount>
+				</Column4>
+				<Column5>
+					<amount>
+						<Type>Display</Type>
+						<Content>%MARVAL%</Content>
+					</amount>
+				</Column5>
+			</HOLD_DETAIL>
+		</VIEWHOLDING>
+	</VIEW_HOLDTABLE>
+
+
+	<SessKey>%SESSKEY%</SessKey>			
+				
+
+    <helpPage>
+      <Type>HiddenDisplay</Type>
+      <Content>ViewHoldingDetails</Content>
+     </helpPage>
+</ViewHoldingDetails>

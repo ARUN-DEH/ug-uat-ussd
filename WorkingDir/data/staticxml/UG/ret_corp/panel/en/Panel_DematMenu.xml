@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_DematMenuPage</pageName>
+        <Header>Panel_DematMenu</Header>
+	<Record>	
+		<Question>What is Panel_DematMenu</Question>
+		<Answer>Panel_DematMenu</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

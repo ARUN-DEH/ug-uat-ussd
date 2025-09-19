@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>AndroidTab_SelfEnrollmentOnlineDetails</pageName>
+        <Header>AndroidTab_SelfEnrollmentOnlineDetails</Header>
+	<Record>	
+		<Question>What is AndroidTab_SelfEnrollmentOnlineDetails</Question>
+		<Answer>AndroidTab_SelfEnrollmentOnlineDetails</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

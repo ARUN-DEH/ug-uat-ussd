@@ -1,0 +1,197 @@
+<ListBillers>
+
+	<LineBreak>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak>
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<BtnValue>%BACK%</BtnValue>
+					<Style>%btnBack%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__BACK__>
+			</List>
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Schedule Payment</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnLogOut%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</LogOut>
+			</List>
+			<List>
+				%ButtonDisplay% </List>
+
+		</ComboList>
+	</Combo1>
+
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+	<ACT_INITOR_ID>
+		<Type>%Display1%</Type>
+		<Content>A/c No. %FromAccountDisplay%</Content>
+		<Style>Bodytext</Style>
+	</ACT_INITOR_ID>
+
+	%LineBreak1%
+
+
+	<FREQ_TYPE>
+		<Type>RadioButton</Type>
+		<Title>Frequency Type</Title>
+		<Options>%FREQ_TYPE%</Options>
+		<Rqd>True</Rqd>
+		<Style>Bodytext</Style>
+	</FREQ_TYPE>
+
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+	<BNF_NICKNAME_ARRAY>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<Header>
+					<Type>Display</Type>
+					<Content>To Biller</Content>
+					<Style>BodytextCol1</Style>
+				</Header>
+			</List>
+			<List>
+				<CP>
+					<Type>Display</Type>
+					<Content>%BillerName%</Content>
+					<Style>BodytextCol2</Style>
+				</CP>
+			</List>
+		</ComboList>
+	</BNF_NICKNAME_ARRAY>
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+
+
+	<INITOR_ID>
+		<Type>%Options%</Type>
+		<Rqd>True</Rqd>
+		<Style>Bodytext</Style>
+		<Title>From A/c No.</Title>
+		<Options>
+			<Option>
+				<Content>Select</Content>
+				<Value>-1</Value>
+			</Option>
+			%INITOR_ID_DATA%
+		</Options>
+	</INITOR_ID>
+
+	%LineBreak2%
+
+	<TXN_CRN>
+		<Type>Options</Type>
+		<Title>Currency</Title>
+		<Rqd>True</Rqd>
+		<Style>Bodytext</Style>
+		<Options>
+			<Option>
+				<Content>Select</Content>
+				<Value>-1</Value>
+			</Option>
+			%CURRENCYLIST%
+		</Options>
+	</TXN_CRN>
+
+	%LineBreak2%
+
+	<ENTRY_AMT>
+		<Type>Text</Type>
+		<Title>Amount</Title>
+		<Value>%AMOUNT%</Value>
+		<Size>16</Size>		
+		<Rqd>True</Rqd>
+		<Style>BodyText</Style>
+
+	</ENTRY_AMT>
+
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+
+	<Holiday_Criteria>
+		<Type>Options</Type>
+		<Rqd>False</Rqd>
+		<Title>On Holiday</Title>
+		<Style>BodyText</Style>
+		<Options>%HOLIDAY_CRITERIA%</Options>
+	</Holiday_Criteria>
+
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+	<ENT_REMARKS>
+		<Type>Text</Type>
+		<Title>Remarks</Title>
+		<Value>%REMARKS%</Value>
+		<Size>255</Size>
+		<Rqd>False</Rqd>
+		<Style>Bodytext</Style>
+	</ENT_REMARKS>
+
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+
+
+	<TXN_DATE>
+		<Type>Text</Type>
+		<Title>Transaction Date</Title>
+		<Value>%CURR_DATE%</Value>
+		<Size>10</Size>
+		<Rqd>True</Rqd>
+		<Style>BodyText</Style>
+	</TXN_DATE>
+	<Disp>
+		<Type>Display</Type>
+		<Content>DD/MM/YYYY</Content>
+	</Disp>
+
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+	<MakePmtRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Proceed</BtnValue>
+		<Style>selectButton</Style>
+	</MakePmtRq>
+	<SessKey>%SESSION_KEY%</SessKey>
+	%HIDDEN_ACT%
+	<HiddenHead>
+		<Type>HiddenDisplay</Type>
+		<Content>Schedule Payment</Content>
+	</HiddenHead>
+</ListBillers>

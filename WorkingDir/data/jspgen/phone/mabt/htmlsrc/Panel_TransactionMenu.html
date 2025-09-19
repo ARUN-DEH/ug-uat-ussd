@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+<title>Untitled</title>
+<!--Srikanth_Dyapa_Using google maps--><script type="text/javascript" src="http://maps.google.com/maps/api/js?v=3&amp;sensor=false"></script>
+<script type="text/javascript" src="dojo/dojo.js" data-dojo-config="'parseOnLoad':true,'async':true,'packages':[{'name':'gridx','location':'../gridx'},{'name':'clipart','location':'../../clipart'},{'name':'maqettaSamples','location':'../../../samples'},{'name':'maqettaTemplates','location':'../../../templates'},{'name':'maqetta','location':'../../maqetta'},{'name':'shapes','location':'../../shapes'},{'name':'widgets','location':'../../custom'}],'themeMap':[['Android','',['themes/android/android.css']],['BlackBerry','',['themes/blackberry/blackberry.css']],['iPad','',['themes/ipad/ipad.css']],['iPhone','',['themes/iphone/iphone.css']],['.*','',['themes/iphone/iphone.css']]],'mblThemeFiles':[],'mblLoadCompatPattern':''"></script>
+<script type="text/javascript">
+require([
+  "dijit/dijit",
+  "dojo/parser",
+  "maqetta/space",
+  "maqetta/AppStates",
+  "dojox/mobile",
+  "dojox/mobile/deviceTheme",
+  "dojox/mobile/compat",
+  "dojox/mobile/Viewcontainer",
+  "dojox/mobile/Panel"
+]);
+</script>
+<style>@import "themes/claro/claro.css";@import "app.css";
+</style>
+<script type="text/javascript" src="app.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no"></meta>
+</head>
+<body class="claro" data-maq-device="iphone" data-maq-flow-layout="true" data-maq-comptype="mobile" data-maq-ws="collapse" id="myapp" data-maq-appstates="{}">
+ <div data-dojo-type="dojox.mobile.Viewcontainer" id="Panel_TransactionMenu" style="border-color: #000000; background-color: #FFFFFF; overflow: auto; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box; position: absolute; z-index: 900; left: 0px; top: 0px; " pagetype="New" styleclass="clsFMBViewcontainer">
+  <div data-dojo-type="dojox.mobile.Panel" id="pnl_master" styleclass="clsFMBmasterpanelstyle" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both">
+    <div data-dojo-type="dojox.mobile.Panel" id="header_panel" styleclass="clsFMBHeaderPanel" layout="none" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box; width: 303px; height: 51px;" showscrollbar="both">
+      <Custom dvwidget="html.custom" id="INC_HEADER" datatypename="IncludeJSP" name-valuepair="styleclass=sample" style="outline-width: 1px; outline-style: dotted; outline-color: #808080; width: 322px; height: 34px; left: 9px; top: 10px;" widget-id="IncludeJSPWidget_prathamesh_r"></Custom>
+    </div>
+    <div data-dojo-type="dojox.mobile.Panel" id="module_header" styleclass="clsFMBModuleHeaderPanel" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both">
+      <div data-dojo-type="dojox.mobile.Panel" id="pnl_modulelabel" styleclass="clsFMBModulecontentpnl" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both">
+        <Label dvwidget="html.label" id="module_label" styleclass="clsFMBModuleLabel" style="color:#000000; white-space:normal; word-wrap:break-word; text-align:left; overflow:hidden;">
+          Transfers</Label>
+      </div>
+      <div data-dojo-type="dojox.mobile.Panel" id="pnl_help" styleclass="clsFMBHelpPanel" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both">
+       <Custom dvwidget="html.custom" id="help" datatypename="HELP" name-valuepair="styleclass=clsFMBHelpPanel" style="outline-width:1px;outline-style: dotted;outline-color: #808080;height:0px; width:0px;" widget-id="HelpWidget_prathamesh_r"></Custom>
+     </div>
+    </div>
+    <div data-dojo-type="dojox.mobile.Panel" id="body_panel" styleclass="clsFMBBodyPanel" layout="none" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box; height: 401px; width: 305px;" showscrollbar="both">
+      <div data-dojo-type="dojox.mobile.Panel" id="pnl_btn0" styleclass="clsFMBVerticalPanel_buttons" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both">
+        <Button dvwidget="html.button" id="Button_00" styleclass="clsFMBListButtons" name="Button_00" anchor="Panel_InitiateSelfFundsTransfer&amp;amp;menuId=SLFT" style="background-size:100% 100%; height:45px; width:300px; background-position: center;overflow:hidden;type:button;">
+          Account Transfer</Button>
+      </div>
+      <div data-dojo-type="dojox.mobile.Panel" id="pnl_btn1" styleclass="clsFMBVerticalPanel_buttons" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both">
+        <Button dvwidget="html.button" id="Button_01" styleclass="clsFMBListButtons" name="Button_01" anchor="Panel_InitiateBeneficiaryTransfer&amp;amp;menuId=TPFT" style="background-size:100% 100%; height:45px; width:300px; background-position: center;overflow:hidden;type:button;">
+          Beneficiary</Button>
+      </div>
+      <div data-dojo-type="dojox.mobile.Panel" id="pnl_btn2" styleclass="clsFMBVerticalPanel_buttons" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both">
+        <Button dvwidget="html.button" id="Button_2" styleclass="clsFMBListButtons" name="Button_2" anchor="CreditCardPaymentInitiation&amp;amp;menuId=CCPY" style="background-size:100% 100%; height:45px; width:300px; background-position: center;overflow:hidden;type:button;">
+          Credit Cards</Button>
+      </div>
+      <div data-dojo-type="dojox.mobile.Panel" id="pnl_btn3" styleclass="clsFMBVerticalPanel_buttons" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both">
+        <Button dvwidget="html.button" id="Button_3" styleclass="clsFMBListButtons" name="Button_3" anchor="Panel_AdhocTransfers_BeneficiaryDetails&amp;amp;menuId=ADPAY" style="background-size:100% 100%; height:45px; width:300px; background-position: center;overflow:hidden;type:button;">
+          Adhoc Transfer</Button>
+      </div>
+      <div data-dojo-type="dojox.mobile.Panel" id="pnl_btn4" styleclass="clsFMBVerticalPanel_buttons" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both">
+        <Button dvwidget="html.button" id="Button_04" styleclass="clsFMBListButtons" name="Button_04" anchor="Panel_ViewSelfTransfer&amp;amp;menuId=VSCHFT" style="background-size:100% 100%; height:45px; width:300px; background-position: center;overflow:hidden;type:button;">
+          Self</Button>
+      </div>
+      <div data-dojo-type="dojox.mobile.Panel" id="pnl_btn5" styleclass="clsFMBVerticalPanel_buttons" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both">
+        <Button dvwidget="html.button" id="Button_05" styleclass="clsFMBListButtons" name="Button_05" anchor="Panel_ViewOtherTransfer&amp;amp;menuId=VOSCFT" style="background-size:100% 100%; height:45px; width:300px; background-position: center;overflow:hidden;type:button;">
+          To Other</Button>
+      </div>
+      <div data-dojo-type="dojox.mobile.Panel" id="pnl_btn6" styleclass="clsFMBVerticalPanel_buttons" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both">
+        <Button dvwidget="html.button" id="Button_06" styleclass="clsFMBListButtons" name="Button_1" anchor="ViewCreditCardTransfer&amp;amp;menuId=VCCFT" style="background-size:100% 100%; height:45px; width:300px; background-position: center;overflow:hidden;type:button;">
+          To Credit Card</Button>
+      </div>
+      <div data-dojo-type="dojox.mobile.Panel" id="pnl_btn7" styleclass="clsFMBVerticalPanel_buttons" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both">
+        <Button dvwidget="html.button" id="Button_07" styleclass="clsFMBListButtons" name="Button_07" anchor="Panel_IncompleteCompleteTxnCriteria&amp;amp;menuId=VTXCRT" style="background-size:100% 100%; height:45px; width:300px; background-position: center;overflow:hidden;type:button;">
+          Incomplete/Complete</Button>
+      </div>
+    
+      <div data-dojo-type="dojox.mobile.Panel" id="pnl_btn9" styleclass="clsFMBVerticalPanel_buttons" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both">
+        <Button dvwidget="html.button" id="Button_09" styleclass="clsFMBListButtons" name="Button_00" anchor="Panel_RegisteredBeneficiaryList&amp;amp;menuId=MANCP" style="background-size:100% 100%; height:45px; width:300px; background-position: center;overflow:hidden;type:button;">
+          Manage Beneficiary</Button>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

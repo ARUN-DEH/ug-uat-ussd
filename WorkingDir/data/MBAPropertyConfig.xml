@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<MBAPropertyConfig>
+	<Params id = "FileProperties">
+		<Param name = "mBanking" 	value = "mBanking.properties" />
+		<Param name = "hostResponse"	value = "HostResponse.properties" />
+		<Param name = "SecurityFilterRules"	value = "SecurityFilterRules.properties"/>
+		<Param name = "MBanking_HIF_Request_Properties"	value = "MBankingHIFRequestProperties.properties"/>	
+		<Param name = "Customization_Properties"	value = "Customization.properties"/>
+		<Param name = "USSDDomainNames"	value = "USSDDomainNames.properties"/>		
+		<Param name = "bankConfigUG"	value = "ME/UG/bankConfig.properties"/>
+	</Params>
+	<Params id = "StaticObjectLoaderProperties">
+			<Param name = "StaticObjectLoader"	value = "StaticObjectLoader.properties"/>	
+	</Params>
+</MBAPropertyConfig>
+

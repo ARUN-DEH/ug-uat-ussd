@@ -1,0 +1,91 @@
+<UpdateRq>
+	<title>
+		<Type>Display</Type>
+		<NameAnchor />
+		<Content>Mobile Banking Registration</Content>
+	</title>
+
+	<New_Header>
+		<Type>Display</Type>
+		<Content>
+			Kindly select the flavours you want to register and click on
+			update
+		</Content>
+		<Style>BodyText</Style>
+	</New_Header>
+
+
+
+	<FlavorsText>
+		<Type>Display</Type>
+		<NameAnchor />
+		<Content>Mobile Banking Flavors</Content>
+	</FlavorsText>
+	<MyData>
+		<Type>Combo</Type>
+		<ComboList>
+			<ManualSMS>
+				<Type>CheckBox</Type>
+				<DisplayStyle />
+				<Title />
+				<Options>
+					<Option>
+						<Content>Manual SMS</Content>
+						<Value>1</Value>
+
+						<Checked>%checkedM%</Checked>
+
+					</Option>
+				</Options>
+			</ManualSMS>
+			<New_Header>
+				<Type>Display</Type>
+				<Content>Mobile Number:=%MobileNumberM%</Content>
+				<Style>BodyText</Style>
+			</New_Header>
+		</ComboList>
+	</MyData>
+
+
+
+	<J2MEGPRS>
+		<Type>CheckBox</Type>
+		<DisplayStyle />
+		<Title />
+		<Options>
+			<Option>
+				<Content>J2ME Rich Client(GPRS)</Content>
+				<Value>1</Value>
+
+				<Checked>%checkedG%</Checked>
+
+			</Option>
+		</Options>
+	</J2MEGPRS>
+	<BROWSERGPRS>
+		<Type>CheckBox</Type>
+		<DisplayStyle />
+		<Title />
+		<Options>
+			<Option>
+				<Content>Browser based (GPRS)</Content>
+				<Value>1</Value>
+
+				<Checked>%checkedT%</Checked>
+
+			</Option>
+		</Options>
+	</BROWSERGPRS>
+
+	<UpdateRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Update</BtnValue>
+	</UpdateRq>
+	<CancelRq>
+		<Type>Button</Type>
+		<DisplayType>Button</DisplayType>
+		<BtnValue>Cancel</BtnValue>
+	</CancelRq>
+	<SessKey>%SESSKEY%</SessKey>
+</UpdateRq>

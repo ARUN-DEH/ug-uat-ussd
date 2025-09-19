@@ -1,0 +1,182 @@
+<PANEL_DEMAT_BILLENQUIRYDETAILS>
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Demat_BillEnquiryDetails.master_panel.boday_panel.result_panel.billenquirydtlsrowone_panel.billenquirydtlsrowthree_panel.amount_value|BILLENQUIRYLIST</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>BILL_DETAILS|amount</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST>billenquiryList</LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Demat_BillEnquiryDetails.master_panel.boday_panel.result_panel.billenquirydtlsrowone_panel.billenquirydtlsrowthree_panel.amount_lbl|BILLENQUIRYLIST</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>dematbillenquirydetails.label.amount</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST>billenquiryList</LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Demat_BillEnquiryDetails.master_panel.boday_panel.PageHeaderlbl_panel.pageheader_label</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>dematbillenquirydetails.label.billenq</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Demat_BillEnquiryDetails.master_panel.boday_panel.result_panel.billenquirydtlsrowone_panel.billenquirydtlsrowonelbl_panel.billno_lbl|BILLENQUIRYLIST</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>dematbillenquirydetails.label.billno</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST>billenquiryList</LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>HELP|#document.Panel_Demat_BillEnquiryDetails.master_panel.Moduleheaderpanel.module_help_panel.help</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>HELP</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Demat_BillEnquiryDetails.master_panel.boday_panel.result_panel.billenquirydtlsrowone_panel.billenquirydtlsrowonelbl_panel.billno_value|BILLENQUIRYLIST</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>BILL_DETAILS|billNo</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST>billenquiryList</LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Demat_BillEnquiryDetails.master_panel.Moduleheaderpanel.module_panel.moduleheaderlabel</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>dematbillenquirydetails.label.accounts</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Demat_BillEnquiryDetails.master_panel.boday_panel.result_panel.billenquirydtlsrowone_panel.billenquirydtlsrowtwovalue_panel.todate_lbl|BILLENQUIRYLIST</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>dematbillenquirydetails.label.todate</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST>billenquiryList</LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Demat_BillEnquiryDetails.master_panel.boday_panel.result_panel.billenquirydtlsrowone_panel.billenquirydtlsrowonevalue_panel.BillDate_value|BILLENQUIRYLIST</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>BILL_DETAILS|billDate</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST>billenquiryList</LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Demat_BillEnquiryDetails.master_panel.boday_panel.result_panel.billenquirydtlsrowone_panel.billenquirydtlsrowonevalue_panel.billdate_lbl|BILLENQUIRYLIST</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>dematbillenquirydetails.label.billdate</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST>billenquiryList</LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INCLUDEJSP|#document.Panel_Demat_BillEnquiryDetails.master_panel.header_panel.include_jsp</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Panel_Header.jsp</VALUE>
+	<TYPE>IncludeJSP</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Demat_BillEnquiryDetails.master_panel.boday_panel.result_panel.billenquirydtlsrowone_panel.billenquirydtlsrowtwolbl_panel.frmdate_value|BILLENQUIRYLIST</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>BILL_DETAILS|fromDate</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST>billenquiryList</LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Demat_BillEnquiryDetails.master_panel.boday_panel.result_panel.billenquirydtlsrowone_panel.billenquirydtlsrowtwolbl_panel.frodate_lbl|BILLENQUIRYLIST</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>dematbillenquirydetails.label.fromdate</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST>billenquiryList</LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>BUTTON|#document.Panel_Demat_BillEnquiryDetails.master_panel.boday_panel.button_panel.ButtonOK</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>dematbillenquirydetails.button.ok</VALUE>
+	<TYPE>Button</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR>Panel_AccountHome</ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Demat_BillEnquiryDetails.master_panel.boday_panel.result_panel.billenquirydtlsrowone_panel.billenquirydtlsrowtwovalue_panel.Todate_value|BILLENQUIRYLIST</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>BILL_DETAILS|toDate</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST>billenquiryList</LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+</PANEL_DEMAT_BILLENQUIRYDETAILS>

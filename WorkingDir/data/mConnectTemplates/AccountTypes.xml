@@ -1,0 +1,42 @@
+<AccountTypeSelectRq>
+<L1><Type>LineBreak</Type></L1>
+<AccountsType>
+<Type>Options</Type>
+<Rqd>True</Rqd>
+<Title>Select Account Type :</Title>
+<Options>
+<Option>
+<Content>Select</Content>
+<Value>-1</Value>
+</Option>
+<Option>
+<Content>Operative Accounts</Content>
+<Value>OPR</Value>
+</Option>
+<Option>
+<Content>Deposit Accounts</Content>
+<Value>DEP</Value>
+</Option>
+<Option>
+<Content>Loan Accounts</Content>
+<Value>LON</Value>
+</Option>
+</Options>
+</AccountsType>
+<linebreak><Type>LineBreak</Type></linebreak>
+<Type>Combo</Type>
+<ComboList>
+<List>
+<AccountTypeSelectRq>
+<Type>Button</Type>
+<DisplayType>Submit</DisplayType>
+<BtnValue>Go</BtnValue>
+<Style>CancelButton</Style>
+</AccountTypeSelectRq>
+</List>
+<List><Space><Type>Space</Type><Value>&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;</Value></Space></List>
+<List><CancelRq><Type>Button</Type><DisplayType>Submit</DisplayType><BtnValue>Back</BtnValue><ValidationEnabled>False</ValidationEnabled><Style>CancelButton</Style></CancelRq>
+</List>
+</ComboList>
+<SessKey>%SESSKEY%</SessKey>
+</AccountTypeSelectRq>

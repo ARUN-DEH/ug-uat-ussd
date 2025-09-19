@@ -1,0 +1,31 @@
+<AcceptBillDetRq>
+	<Success>
+		<Type>Display</Type>
+		<Content>Your Request has been successfully submitted.</Content>
+	</Success>	
+	<Success>
+		<Type>Combo</Type>
+		<ComboList>
+			<Style>Combo</Style>
+			<List>
+				<COMBO_VALUE>
+					<Type>Display</Type>
+					<Content>Your Request Id is : </Content>
+					<Style>BodyText</Style>
+				</COMBO_VALUE>
+				<COMBO_VALUE>
+					<Type>Display</Type>
+					<Content>%REFERENCE_NO%</Content>
+					<Style>BodyText</Style>
+				</COMBO_VALUE>
+			</List>
+		</ComboList>
+	</Success>
+	<OkRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Ok</BtnValue>
+		<Style>CancelButton</Style>
+	</OkRq>
+	<SessKey>%SESSKEY%</SessKey>
+</AcceptBillDetRq>

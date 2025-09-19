@@ -1,0 +1,200 @@
+<StatusOfReq>
+	<Header>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<WelcomeNote>
+					<Type>Display</Type>
+					<Content>%CURRENT_PROFILE_LABEL%</Content>
+					<Style>userNameStyle</Style>
+				</WelcomeNote>
+			</List>
+
+			<List>
+				<Space1>
+					<Type>Space</Type>
+					<Value>&amp;#32;</Value>
+				</Space1>
+			</List>
+
+			<List>
+				<CurrentProfileDisp>%USER_ALIAS_NAME%</CurrentProfileDisp>
+			</List>
+		</ComboList>
+	</Header>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<BtnValue>%BACK%</BtnValue>
+					<Value>%BACK%</Value>
+					<Style>%btnBack%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__BACK__>
+			</List>
+
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Check status of requests</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<Value>%LOGOUT%</Value>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnLogOut%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</LogOut>
+
+			</List>
+			<List>%FAVORITES%</List>
+<List>
+				
+			   <Help>
+      <Type>Button</Type>
+      <Value>%HELP%</Value>
+      <BtnValue>%HELP%</BtnValue>
+      <Style>%btnhelp%</Style>
+      <ScaleFactor>.2</ScaleFactor>
+      <ValidationEnabled>False</ValidationEnabled>
+      <DisplayType>Submit</DisplayType>
+    </Help>
+</List>
+			<List>
+				<__HOME__>
+					<Type>Button</Type>
+					<BtnValue>%HOME%</BtnValue>
+					<Value>%HOME%</Value>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnHome%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__HOME__>
+			</List>
+
+		</ComboList>
+	</Combo1>
+
+	<Line>
+		<Type>LineBreak</Type>
+	</Line>
+
+	<ChequeStatusTable>
+		<Type>Table</Type>
+	<!--  	<BNF_TD_HEAD>
+			<Type>THeader</Type>
+			<Column1>
+				<Style>counterPartyColumn1</Style>
+				<RULEAUTHORITY_ARRAY>
+					<Type>Display</Type>
+					<Content></Content>
+				</RULEAUTHORITY_ARRAY>
+			</Column1>
+
+			<Column2>
+				<Style>counterPartyColumn2</Style>
+				<BNFName>
+					<Type>Display</Type>
+					<Content></Content>
+				</BNFName>
+			</Column2>
+		</BNF_TD_HEAD>
+	-->
+		<Pagination_Status>
+			<BENF_NICK_NAMES>
+				<Column1>
+					<Style>counterPartyColumn1</Style>
+					<Status>
+						<Type>RadioButton</Type>
+						<Rqd>True</Rqd>
+						<Options>
+							<Option>
+								<Value>%VALUE%</Value>
+							</Option>
+						</Options>
+					</Status>
+				</Column1>
+
+				<Column2>
+					<Style>counterPartyColumn2</Style>
+					<BNFName>
+						<Type>Display</Type>
+						<Content>%CONTENT%</Content>
+					</BNFName>
+				</Column2>
+			</BENF_NICK_NAMES>
+		</Pagination_Status>
+	</ChequeStatusTable>
+
+	<Line1>
+		<Type>LineBreak</Type>
+	</Line1>
+
+	<combo>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<OptionsRq>
+					<Type>Button</Type>
+					<DisplayType>Submit</DisplayType>
+					<BtnValue>Options</BtnValue>
+					<Value>Options</Value>
+					<Style>SelectButton</Style>
+				</OptionsRq>
+			</List>
+
+			<List>
+				<Space>
+					<Type>Space</Type>
+					<Value>&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;
+					</Value>
+				</Space>
+			</List>
+
+			<List>
+				<SubmitOnlineRq>
+					<Type>Button</Type>
+					<DisplayType>Submit</DisplayType>
+					<BtnValue>View</BtnValue>
+					<Value>View</Value>
+					<Style>SelectButton</Style>
+				</SubmitOnlineRq>
+			</List>
+		</ComboList>
+	</combo>
+
+
+	<REQUESTID>
+		<Type>HiddenDisplay</Type>
+		<Content>SRS</Content>
+	</REQUESTID>
+
+	<SessKey>%SESSKEY%</SessKey>
+
+	<HiddenHead>
+		<Type>HiddenDisplay</Type>
+		<Content>Check status of requests</Content>
+	</HiddenHead>
+
+    <helpPage>
+      <Type>HiddenDisplay</Type>
+      <Content>StatusOfServiceRequest</Content>
+     </helpPage>
+</StatusOfReq>
+	

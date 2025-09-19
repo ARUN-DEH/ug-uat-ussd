@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>ReportLostCardPreviewConfirmPage</pageName>
+        <Header>ReportLostCardPreviewConfirm</Header>
+	<Record>	
+		<Question>What is ReportLostCardPreviewConfirm</Question>
+		<Answer>ReportLostCardPreviewConfirm</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>SuccessDelBenfPage</pageName>
+        <Header>SuccessDelBenf</Header>
+	<Record>	
+		<Question>What is SuccessDelBenf</Question>
+		<Answer>SuccessDelBenf</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

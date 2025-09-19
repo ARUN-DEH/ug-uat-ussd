@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>TxnAuthModeDisplay</pageName>
+        <Header>Transaction Mode</Header>
+	<Record>	
+		<Question>What is the txn mode_es</Question>
+		<Answer>Transaction password_es</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

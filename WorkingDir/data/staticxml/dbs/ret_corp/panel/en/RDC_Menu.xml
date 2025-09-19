@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>RDC_MenuPage</pageName>
+        <Header>RDC_Menu</Header>
+	<Record>	
+		<Question>What is RDC_Menu</Question>
+		<Answer>RDC_Menu</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

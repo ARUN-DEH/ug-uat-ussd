@@ -1,0 +1,154 @@
+<HomePage>
+	<MCon_Ads name="ContextBasedAd_1" height="height" width="width"
+		scalefactor="90">
+	</MCon_Ads>
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Welcome to Finacle Mobile Banking</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+			<List>
+			<Help>
+      <Type>Button</Type>
+      <Value></Value>
+      <BtnValue></BtnValue>
+      <Style>btnhelp</Style>
+      <ScaleFactor>.2</ScaleFactor>
+      <ValidationEnabled>False</ValidationEnabled>
+      <DisplayType>Submit</DisplayType>
+    </Help>
+		</List>
+		</ComboList>
+	</Combo1>
+	
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<Language>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<Link>
+					<Type>Display</Type>
+					<Content>English</Content>
+					<Style>Language_Selected</Style>
+				</Link>
+			</List>
+			<List>
+				<Space>
+					<Type>Space</Type>
+					<Value>&amp;#160;</Value>
+				</Space>
+			</List>
+			<List>
+				<Link>
+					<Type>HyperlinkDisplay</Type>
+					<Content>Spanish</Content>
+					<URL>HomePage.xml&amp;MBLocale=es&amp;language=es</URL>
+					<Style>Language</Style>
+				</Link>
+			</List>
+		</ComboList>
+	</Language>
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<message>
+		<Type>Display</Type>
+		<Content>About the Bank</Content>
+		<Style>AboutBank_Head</Style>
+		<Rqd>True</Rqd>
+	</message>
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<message>
+		<Type>Display</Type>
+		<Content>This Bank offers a wide range of banking products and financial
+			services to corporate and retail customers through a variety of
+			delivery channels and through its specialised subsidiaries in the
+			areas of investment banking, life and non-life insurance, venture
+			capital and asset management. </Content>
+		<Style>Bodytext</Style>
+		<Rqd>True</Rqd>
+	</message>
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<RetailUser>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Login</Content>
+		<URL>Thin_SignOnRetRq&amp;isFirstRequest=True&amp;MBLocale=en&amp;__AUTHENTICATE__=Authenticate&amp;USER_TYPE=1&amp;AUTHENTICATION_REQUEST=True</URL>
+		<Style>MainMenuStyle</Style>
+	</RetailUser>
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+   <!-- MBK_008 : Self-Enrollment enhancement - Browser-J2ME-BB - Start -->
+	<!-- <CorpUser>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Register</Content>
+		<URL>OtaSignOnRetRq&amp;isFirstRequest=True&amp;MBLocale=en&amp;__AUTHENTICATE__=Authenticate&amp;USER_TYPE=1&amp;AUTHENTICATION_REQUEST=True</URL>
+		<Style>MainMenuStyle</Style>
+	</CorpUser> -->
+ 	<SelfRegister>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Register</Content>
+		<URL>SelectRegistrationMode&amp;MBLocale=en&amp;__AUTHENTICATE__=True&amp;AUTHENTICATION_REQUEST=True&amp;USER_TYPE=1</URL>
+		<Style>MainMenuStyle</Style>
+	</SelfRegister>
+ 	<ExistingEBUser>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Existing E-Banking User?</Content>
+		<URL>ExistingEBUser&amp;MBLocale=en&amp;__AUTHENTICATE__=True&amp;AUTHENTICATION_REQUEST=True&amp;USER_TYPE=1</URL>
+		<Style>MainMenuStyle</Style>
+	</ExistingEBUser>
+    <!-- MBK_008 : Self-Enrollment enhancement - Browser-J2ME-BB - End -->
+	<!-- ContactUs Changes Start -->
+	<MBMenuList>
+	  <Type>HyperlinkDisplay</Type> 
+	  <Content>Contact Us</Content> 
+	  <URL>ContactUs&amp;__AUTHENTICATE__=__AUTHENTICATE__&amp;USER_TYPE=1&amp;AUTHENTICATION_REQUEST=True&amp;MBLocale=en</URL> 
+	  <Style>MainMenuStyle</Style> 
+	 </MBMenuList>
+	<!-- ContactUs Changes End -->
+	 <!-- ATM/Branch Locator Changes Start -->
+      <ATMBranchLocator>
+        <Type>HyperlinkDisplay</Type> 
+        <Content>Locate Us</Content> 
+        <URL>LocatorMenu&amp;AUTHENTICATION_REQUEST=True&amp;USER_TYPE=1&amp;__AUTHENTICATE__=True</URL> 
+        <Style>MainMenuStyle</Style>
+       </ATMBranchLocator>
+      <!-- ATM/Branch Locator Changes End -->
+	 <helpPage>
+
+<Type>HiddenDisplay</Type>
+
+<Content>HomePage</Content>
+
+</helpPage>
+	<__AUTHENTICATE__>
+		<Type>HiddenDisplay</Type>
+		<Content>True</Content>
+	</__AUTHENTICATE__>
+	
+	<AUTHENTICATION_REQUEST>
+		<Type>HiddenDisplay</Type>
+		<Content>True</Content>
+	</AUTHENTICATION_REQUEST>
+	<USER_TYPE>
+		<Type>HiddenDisplay</Type>
+		<Content>1</Content>
+	</USER_TYPE>
+		<MBLocale>
+		<Type>HiddenDisplay</Type>
+		<Content>en</Content>
+	</MBLocale>
+
+</HomePage>

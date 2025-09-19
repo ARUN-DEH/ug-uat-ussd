@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>AndroidTab_OpAcTransHistPage</pageName>
+        <Header>AndroidTab_OpAcTransHist</Header>
+	<Record>	
+		<Question>What is AndroidTab_OpAcTransHist</Question>
+		<Answer>AndroidTab_OpAcTransHist</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

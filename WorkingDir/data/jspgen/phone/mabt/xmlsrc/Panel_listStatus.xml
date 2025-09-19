@@ -1,0 +1,51 @@
+
+
+<Viewcontainer id="Panel_listStatus" styleclass="clsFMBViewcontainer" pagetype="New" bgcolor="#FFFFFF" bordercolor="#000000" left="2" top="2">
+   <Panel id="pnl_master" styleclass="clsFMBmasterpanelstyle" showscrollbar="both" left="5" top="10" width="313" height="466">
+     <Panel id="header_panel" styleclass="clsFMBHeaderPanel" showscrollbar="none" widget-id="LoggedInHeaderWidget_prathamesh_r" width="295" left="15" top="134" height="38">
+       <IncludeJSP styleclass="sample" id="INC_HEADER"></IncludeJSP>
+       </Panel>
+     <Panel id="module_header" styleclass="clsFMBModuleHeaderPanel" showscrollbar="both" widget-id="FMBModuleHeader_sumalatha_kotturu" height="47" width="300" left="2" top="17">
+       <Panel id="pnl_modullabel" styleclass="clsFMBModulecontentpnl" showscrollbar="both" height="20%" left="41" top="12" width="270">
+         <Label id="module_label" styleclass="clsFMBModuleLabel" fontcolor="#000000" width="293" height="44" left="2" top="13">
+           Cheques Inquiry</Label>
+       </Panel>
+       <Panel id="module_help_panel" styleclass="clsFMBHelpPanel" showscrollbar="both" height="20%" left="93" top="12" width="218">
+         <HELP styleclass="clsFMBHelpPanel" id="help"></HELP>
+         </Panel>
+     </Panel>
+     <Panel id="body_panel" styleclass="clsFMBBodyPanel" vscrollable="true" showscrollbar="both" sepspacing="0" height="332" width="297" left="2" top="67">
+       <Panel id="ministmnttbl" styleclass="clsFMBoverallTablepanel" showscrollbar="both" left="2" top="1" width="294" height="325">
+       <Panel id="header" styleclass="clsFMBTable" showscrollbar="both" height="20%" left="137" top="249" width="171">
+           <Panel id="headerdatelblpnl" styleclass="clsFMBTableHeader50pc" showscrollbar="both" height="20%" left="118" top="201" width="190">
+             <Label id="lbl_ChequeNumber" styleclass="clsFMBTableHeaderLabel" textalignment="left" fontcolor="#000000" left="31" top="226">
+               Cheque Number</Label>
+           </Panel>
+           <Panel id="headerdesclblpnl" styleclass="clsFMBTableHeader50pc" showscrollbar="both" height="20%" left="176" top="213" width="132">
+ <Label id="lbl_Status" styleclass="clsFMBTableHeaderLabel" textalignment="left" fontcolor="#000000" left="31" top="135">
+               Status</Label>
+           </Panel>
+           </Panel>
+         <Panel id="tRow" styleclass="clsFMBTable" showscrollbar="both" left="11" top="142" width="277" height="71" list="ValueObject3">
+           <Panel id="datadatelblpnl" styleclass="clsFMBTabledata50pc" showscrollbar="both" height="20%" left="99" top="182" width="209">
+             <Label id="lbl_ChequeNumberValue" styleclass="clsFMBTabledataLabel" textalignment="left" fontcolor="#000000" left="2" top="13">
+               Cheque Number</Label>
+           </Panel>
+           <Panel id="datadesclblpnl" styleclass="clsFMBTabledataLabelButton" showscrollbar="both" height="20%" left="72" top="182" width="236">
+             <Label id="lbl_Statusvalue" styleclass="clsFMBTablechequeLabel" textalignment="left" fontcolor="#000000" left="31" top="146">
+               Status</Label>
+               <Button id="chequeImage" type="button" name="chequeImage" styleclass="clsFavoriteButton" left="2" top="24" width="67" height="22">
+             Cheque image</Button>
+           </Panel>
+         </Panel>
+         <Panel id="button_panel" styleclass="clsFMBSingleButtonPanel" showscrollbar="both" height="20%" left="155" top="75" width="152">
+           <Label id="OkSingle" styleclass="clsChequeOkLabel" textalignment="left" fontcolor="#000000" left="53" top="43">
+             Ok</Label>
+           <Events>
+             <Event type="click" action="onbackkeypressed"></Event>
+           </Events>
+         </Panel>
+       </Panel>
+       </Panel>
+   </Panel>
+ </Viewcontainer>

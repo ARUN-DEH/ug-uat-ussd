@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Manage Activated Devices</pageName>
+        <Header>Manage Activated Devices</Header>
+	<Record>	
+		<Question>What is Manage Activated Devices</Question>
+		<Answer>Manage Activated Devices</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

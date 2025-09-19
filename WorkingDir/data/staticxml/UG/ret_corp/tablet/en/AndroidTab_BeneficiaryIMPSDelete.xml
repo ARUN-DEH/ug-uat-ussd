@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>AndroidTab_BeneficiaryIMPSDeletePage</pageName>
+        <Header>AndroidTab_BeneficiaryIMPSDelete</Header>
+	<Record>	
+		<Question>What is AndroidTab_BeneficiaryIMPSDelete</Question>
+		<Answer>AndroidTab_BeneficiaryIMPSDelete</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

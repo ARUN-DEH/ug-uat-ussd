@@ -1,0 +1,41 @@
+<MyFavouritesPage>
+	<Heading>
+		<Type>Display</Type>
+		<Content>My Favourites</Content>
+	</Heading>
+
+	<NewLine>
+		<Type>LineBreak</Type>
+	</NewLine>
+
+	<RadioButton_Transactions>
+		<Type>RadioButton</Type>
+		<Title>Select</Title>
+		<DisplayStyle>OBO</DisplayStyle>
+		<Rqd>True</Rqd>
+		<Options>
+			<Option>
+				<Content>DummyTransaction</Content>
+				<Value>DummyValue</Value>
+				<Checked>0</Checked>
+			</Option>
+		</Options>
+	</RadioButton_Transactions>
+
+	<NewLine>
+		<Type>LineBreak</Type>
+	</NewLine>
+
+	<ProceedBtn>
+		<Type>Button</Type>
+		<DisplayType>Button</DisplayType>
+		<Value>Proceed</Value>
+	</ProceedBtn>
+	<__BACK__>
+		<Type>Button</Type>
+		<DisplayType>Button</DisplayType>
+		<Value>Back</Value>
+		<ValidationEnabled>False</ValidationEnabled>
+	</__BACK__>
+	<SessKey>%SESSKEY%</SessKey>
+</MyFavouritesPage>

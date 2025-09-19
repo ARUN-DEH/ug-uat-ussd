@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Response>
+	<text>The transaction completed successfully</text>
+	<errCode />
+	<scenarioCode>01</scenarioCode>
+	<sessionDestroyFlag>True</sessionDestroyFlag>
+		<serviceResponse>
+			<ACCOUNTTOWALLET>
+				<transactionId>12344566</transactionId>
+				<retrievalRefNo>4575738209</retrievalRefNo>
+				<STAN>37456</STAN>
+				<txnRequestedDate>2013-01-20 09:00:15.000</txnRequestedDate>
+				<txnPostedDate>2013-01-20 09:00:00.000</txnPostedDate>
+			</ACCOUNTTOWALLET>
+		</serviceResponse>
+</Response>

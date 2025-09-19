@@ -1,0 +1,31 @@
+<Response>
+<text>SELECT_ACCOUNT_NUMBER</text>
+<errCode />
+<scenarioCode>01</scenarioCode>
+<sessiondestroyflag>True</sessiondestroyflag>
+	<serviceResponse>
+		<AccountList>
+			<Account>
+				<AccountName>Savings(xxxxxxx0123 ZAR)</AccountName>
+				<AccountId>1</AccountId>
+				<AccountCategory>category1</AccountCategory>
+				<AccountDescription>test</AccountDescription>
+				<Selected>true</Selected>
+			</Account>
+			<Account>
+				<AccountName>Savings(xxxxxxx0678 USD)</AccountName>
+				<AccountId>2</AccountId>
+				<AccountCategory>category2</AccountCategory>
+				<AccountDescription>test2</AccountDescription>
+				<Selected>false</Selected>
+			</Account>
+			<Account>
+				<AccountName>Savings(xxxxxxx0456 INR)</AccountName>
+				<AccountId>3</AccountId>
+				<AccountCategory>category3</AccountCategory>
+				<AccountDescription>test3</AccountDescription>
+				<Selected>true</Selected>
+			</Account>
+		</AccountList>
+	</serviceResponse>
+</Response>

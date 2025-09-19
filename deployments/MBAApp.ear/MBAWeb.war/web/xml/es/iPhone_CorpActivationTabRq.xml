@@ -1,0 +1,73 @@
+<iPhone_CorpActivationTabRq>
+    
+    <Templates WP7="tTab" iPhoneThick="tTab" iPhone="tTab" HighEndAjax="tTab" BB="tTab" HighEnd="tTab" Medium="tTab" CHTML6="tTab" Rest="tTab" J2ME="tTab" WML="tTab" />
+    <Menu>
+        <Type>Template</Type>
+        <defaultHighlight>ActivationPage</defaultHighlight>
+        
+        <row>
+            
+            <ActivationPage>
+                <Content>Activation_es</Content>
+                <URL>iPhone_Activation_CorpUserAndPassowrdRq.xml</URL>
+                <TemplateImages
+                tImages_Icon="activation_icon.png" tImage_ScaleFactor="" tImage_Width="" tImage_Height=""
+                tRss_Icon="activation_icon.png" tRss_ScaleFactor="" tRss_Width="" tRss_Height=""
+                tTile_Icon="activation_icon.png" tTile_ScaleFactor=".3" tTile_Width="" tTile_Height=""
+                tTab_On_Icon="activation_icon.png"
+                tTab_Off_Icon="activation_icon.png" tTab_Off_ScaleFactor=".1" tTab_Off_Width="" tTab_Off_Height=""
+                iNav_Icon="activation_icon.png" iNav_ScaleFactor="" iNav_Width="" iNav_Height=""
+                tBground_Icon="activation_icon.png" tBground_ScaleFactor="" tBground_Width="" tBground_Height=""
+				/>
+            </ActivationPage>
+            
+            <LocateUsPage>
+                <Content>Locate Us_es</Content>
+                <URL>iPhone_LocationSearchRq</URL>
+                <TemplateImages
+                tImages_Icon="locate_normal.png" tImage_ScaleFactor="" tImage_Width="" tImage_Height=""
+                tRss_Icon="locate_normal.png" tRss_ScaleFactor="" tRss_Width="" tRss_Height=""
+                tTile_Icon="locate_normal.png" tTile_ScaleFactor=".3" tTile_Width="" tTile_Height=""
+                tTab_On_Icon="locate_normal.png"
+                tTab_Off_Icon="locate_normal.png" tTab_Off_ScaleFactor=".1" tTab_Off_Width="" tTab_Off_Height=""
+                iNav_Icon="locate_normal.png" iNav_ScaleFactor="" iNav_Width="" iNav_Height=""
+                tBground_Icon="locate_normal.png" tBground_ScaleFactor="" tBground_Width="" tBground_Height=""
+				/>
+            </LocateUsPage>
+            
+            <ContactUsPage>
+                <Content>Contact Us_es</Content>
+                <URL>iPhone_ContactUSRq</URL>
+                <TemplateImages
+                tImages_Icon="contact_normal.png" tImage_ScaleFactor="" tImage_Width="" tImage_Height=""
+                tRss_Icon="contact_normal.png" tRss_ScaleFactor="" tRss_Width="" tRss_Height=""
+                tTile_Icon="contact_normal.png" tTile_ScaleFactor=".3" tTile_Width="" tTile_Height=""
+                tTab_On_Icon="contact_normal.png"
+                tTab_Off_Icon="contact_normal.png" tTab_Off_ScaleFactor=".1" tTab_Off_Width="" tTab_Off_Height=""
+                iNav_Icon="contact_normal.png" iNav_ScaleFactor="" iNav_Width="" iNav_Height=""
+                tBground_Icon="contact_normal.png" tBground_ScaleFactor="" tBground_Width="" tBground_Height=""
+                
+				/>
+            </ContactUsPage>
+            
+       <!--
+            <FAQsPage>
+                <Content>FAQs</Content>
+                <URL>iPhone_FAQRq</URL>
+                <TemplateImages
+                tImages_Icon="faq.png" tImage_ScaleFactor="" tImage_Width="" tImage_Height=""
+                tRss_Icon="faq.png" tRss_ScaleFactor="" tRss_Width="" tRss_Height=""
+                tTile_Icon="faq.png" tTile_ScaleFactor=".3" tTile_Width="" tTile_Height=""
+                tTab_On_Icon="faq.png"
+                tTab_Off_Icon="faq.png" tTab_Off_ScaleFactor=".1" tTab_Off_Width="" tTab_Off_Height=""
+                iNav_Icon="faq.png" iNav_ScaleFactor="" iNav_Width="" iNav_Height=""
+                tBground_Icon="faq.png" tBground_ScaleFactor="" tBground_Width="" tBground_Height=""
+                
+				/>
+            </FAQsPage>
+        -->
+            
+        </row>
+        
+    </Menu>
+</iPhone_CorpActivationTabRq>

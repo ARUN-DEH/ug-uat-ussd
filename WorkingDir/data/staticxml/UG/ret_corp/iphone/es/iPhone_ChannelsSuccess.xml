@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>iPhone_ChannelsSuccess</pageName>
+        <Header>Registration Success/Failure</Header>
+	<Record>	
+		<Question>What is Registration Success/Failure?</Question>
+		<Answer>The screen shows the success/failure messages of registration of already EB user.</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

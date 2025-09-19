@@ -1,0 +1,9 @@
+<Help>
+	<pageName>Gen_CreditCardPaymentInitiation</pageName>
+	<Header>Credit Card Payment</Header>
+	<Record>
+		<Question>Credit Card Payment Initiation_es</Question>
+		<Answer>_es</Answer>
+	</Record>
+	<Footer/>
+</Help>

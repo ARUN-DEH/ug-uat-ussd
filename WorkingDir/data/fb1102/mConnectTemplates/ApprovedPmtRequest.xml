@@ -1,0 +1,293 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ApprovedPmtReq>
+	<Header>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<WelcomeNote>
+					<Type>Display</Type>
+					<Content>%CURRENT_PROFILE_LABEL%</Content>
+					<Style>userNameStyle</Style>
+				</WelcomeNote>
+			</List>
+
+			<List>
+				<Space1>
+					<Type>Space</Type>
+					<Value>&amp;#32;</Value>
+				</Space1>
+			</List>
+
+			<List>
+				<CurrentProfileDisp>%USER_ALIAS_NAME%</CurrentProfileDisp>
+			</List>
+		</ComboList>
+	</Header>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<BtnValue>%BACK%</BtnValue>
+					<Value>%BACK%</Value>
+					<Style>%btnBack%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__BACK__>
+			</List>
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Incoming Payment Approvals</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<Value>%LOGOUT%</Value>
+					<Style>%btnLogOut%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<ValidationEnabled>False</ValidationEnabled>
+					<DisplayType>Submit</DisplayType>
+				</LogOut>
+			</List>
+			<List>
+							
+			   <Help>
+      <Type>Button</Type>
+      <Value>%HELP%</Value>
+      <BtnValue>%HELP%</BtnValue>
+      <Style>%btnhelp%</Style>
+      <ScaleFactor>.2</ScaleFactor>
+      <ValidationEnabled>False</ValidationEnabled>
+      <DisplayType>Submit</DisplayType>
+    </Help>
+</List>
+			<List>
+				%ButtonDisplay% </List>
+		</ComboList>
+	</Combo1>
+	<Header>
+		<Type>Display</Type>
+		<Content>List of Approved Requests</Content>
+		<Style>headerText</Style>
+	</Header>
+	<line8>
+		<Type>LineBreak</Type>
+	</line8>
+
+<TEST>
+		<APPROVEDREQ>
+
+			<REQ_LIST>
+				<Type>Combo</Type>
+				<ComboList>
+					<List>
+						<DATE_LIST_VALUE>
+							<Type>Display</Type>
+							<Content>Request No. :</Content>
+							<Style>BodytextCol1</Style>
+						</DATE_LIST_VALUE>
+						<DATE_LIST_VALUE>
+							<Type>Display</Type>
+							<Content>%REQ_NO%</Content>
+							<Style>BodytextCol2</Style>
+						</DATE_LIST_VALUE>
+					</List>
+				</ComboList>
+			</REQ_LIST>
+			
+			<ACC_LIST>
+				<Type>Combo</Type>
+				<ComboList>
+
+					<List>
+						<DATA_LIST_VALUE>
+							<Type>Display</Type>
+							<Content>Debit Account :</Content>
+							<Style>BodytextCol1</Style>
+						</DATA_LIST_VALUE>
+						<DATA_LIST_VALUE>
+							<Type>Display</Type>
+							<Content>%DEBIT_ACC%</Content>
+							<Style>BodytextCol2</Style>
+						</DATA_LIST_VALUE>
+					</List>
+				</ComboList>
+			</ACC_LIST>
+
+			<DESC_LIST>
+				<Type>Combo</Type>
+				<ComboList>
+					<List>
+						<DESC_LIST_VALUE>
+							<Type>Display</Type>
+							<Content>Payee Name :</Content>
+							<Style>BodytextCol1</Style>
+						</DESC_LIST_VALUE>
+						<DESC_LIST_VALUE>
+							<Type>Display</Type>
+							<Content>%PAYEE_NAME%</Content>
+							<Style>BodytextCol2</Style>
+						</DESC_LIST_VALUE>
+					</List>
+				</ComboList>
+			</DESC_LIST>
+
+			<DATA_LIST>
+				<Type>Combo</Type>
+				<ComboList>
+
+					<List>
+						<DATA_LIST_VALUE>
+							<Type>Display</Type>
+							<Content>Amount :</Content>
+							<Style>BodytextCol1</Style>
+						</DATA_LIST_VALUE>
+						<DATA_LIST_VALUE>
+							<Type>Display</Type>
+							<Content>%AMOUNT%</Content>
+							<Style>BodytextCol2</Style>
+						</DATA_LIST_VALUE>
+					</List>
+				</ComboList>
+			</DATA_LIST>
+			<DATE_LIST>
+				<Type>Combo</Type>
+				<ComboList>
+
+					<List>
+						<DATA_LIST_VALUE>
+							<Type>Display</Type>
+							<Content>Request Date :</Content>
+							<Style>BodytextCol1</Style>
+						</DATA_LIST_VALUE>
+						<DATA_LIST_VALUE>
+							<Type>Display</Type>
+							<Content>%REQ_DATE%</Content>
+							<Style>BodytextCol2</Style>
+						</DATA_LIST_VALUE>
+					</List>
+				</ComboList>
+			</DATE_LIST>
+			<EXPDATE_LIST>
+				<Type>Combo</Type>
+				<ComboList>
+
+					<List>
+						<DATA_LIST_VALUE>
+							<Type>Display</Type>
+							<Content>Expiry Date :</Content>
+							<Style>BodytextCol1</Style>
+						</DATA_LIST_VALUE>
+						<DATA_LIST_VALUE>
+							<Type>Display</Type>
+							<Content>%REQ_DATE%</Content>
+							<Style>BodytextCol2</Style>
+						</DATA_LIST_VALUE>
+					</List>
+				</ComboList>
+			</EXPDATE_LIST>
+			<LineBreak1>
+				<Type>Line</Type>
+				<Style>DBLine</Style>
+			</LineBreak1>
+		</APPROVEDREQ>
+	</TEST>
+
+
+	<Line1>
+		<Type>LineBreak</Type>
+	</Line1>
+	<Line1>
+		<Type>LineBreak</Type>
+	</Line1>
+	<Line1>
+		<Type>LineBreak</Type>
+	</Line1>
+
+
+	<SampleDivStart>
+		<Type>DIVStart</Type>
+		<Value>successLinkBar</Value>
+	</SampleDivStart>
+	<message>
+		<Type>Display</Type>
+		<Content>You may like to browse other related services</Content>
+	</message>
+	<SampleDivEnd>
+		<Type>DIVEnd</Type>
+	</SampleDivEnd>
+	<MENU_ID id='RMANCP,CMANCP'>
+		<AddCounterpartyRq>
+			<Type>HyperlinkDisplay</Type>
+			<Content>Add Counterparty</Content>
+			<Style>TabStyle</Style>
+			<URL>AddCounterpartyRq</URL>
+		</AddCounterpartyRq>
+	</MENU_ID>
+
+	<MENU_ID id='RMANCP,CMANCP'>
+		<ViewCounterpartyRq>
+			<Type>HyperlinkDisplay</Type>
+			<Content>View Counterparty</Content>
+			<Style>TabStyle</Style>
+			<URL>ViewCounterpartyList</URL>
+		</ViewCounterpartyRq>
+	</MENU_ID>
+
+	<MENU_ID id='RVSTXN,CVSTXN'>
+		<ViewScheduledTxn>
+			<Type>HyperlinkDisplay</Type>
+			<Content>View Scheduled Transactions</Content>
+			<Style>TabStyle</Style>
+			<URL>SelectTxnType</URL>
+		</ViewScheduledTxn>
+	</MENU_ID>
+
+	<MENU_ID id='RVRTXN,CVRTXN'>
+		<ViewRecTxnRq>
+			<Type>HyperlinkDisplay</Type>
+			<Content>View Recurring Transactions</Content>
+			<Style>TabStyle</Style>
+			<URL>ViewRecTxn</URL>
+		</ViewRecTxnRq>
+	</MENU_ID>
+
+	<MENU_ID id='RVCTXN,CVCTXN'>
+		<ViewCompTxnRq>
+			<Type>HyperlinkDisplay</Type>
+			<Content>View Completed Transactions</Content>
+			<Style>TabStyle</Style>
+			<URL>ViewTxns</URL>
+		</ViewCompTxnRq>
+	</MENU_ID>
+
+	<MENU_ID id='RVITXN,CVITXN'>
+		<ViewIncompRq>
+			<Type>HyperlinkDisplay</Type>
+			<Content>View Incomplete Requests</Content>
+			<Style>TabStyle</Style>
+			<URL>ViewInCompTxns</URL>
+		</ViewIncompRq>
+	</MENU_ID>
+
+
+	<SessKey>%SESSKEY%</SessKey>
+
+
+
+    <helpPage>
+      <Type>HiddenDisplay</Type>
+      <Content>ApprovedPmtRequest</Content>
+     </helpPage>
+</ApprovedPmtReq>

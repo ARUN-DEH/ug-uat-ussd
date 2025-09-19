@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>iPhone_TransactionMenu</pageName>
+        <Header>Transfers</Header>
+	<Record>	
+		<Question>What is iPhone_TransactionMenu</Question>
+		<Answer>iPhone_TransactionMenu</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

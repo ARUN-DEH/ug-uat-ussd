@@ -1,0 +1,159 @@
+
+
+<Viewcontainer id="Panel_Dep_Balance_Ministatement" styleclass="clsFMBViewcontainer" pagetype="New" bgcolor="#FFFFFF" bordercolor="#000000" left="0" top="0">
+   <Panel id="master_panel" styleclass="clsFMBmasterpanelstyle" showscrollbar="both" height="20%" width="50%">
+ <Panel id="header_panel" styleclass="clsFMBHeaderPanel" showscrollbar="both" width="466" height="77">
+       <IncludeJSP styleclass="sample" id="include_jsp"></IncludeJSP>
+       </Panel>
+     <Panel id="Moduleheaderpanel" styleclass="clsFMBModuleHeaderPanel" showscrollbar="both" width="459" height="33">
+       <Panel id="module_panel" styleclass="clsFMBModulecontentpnl" showscrollbar="both" height="20%" width="50%">
+         <Label id="moduleheaderlabel" styleclass="clsFMBModuleLabel" textalignment="left" fontcolor="#000000" width="147" height="24">
+           Account Details</Label>
+       </Panel>
+       <Panel id="module_help_panel" styleclass="clsFMBHelpPanel" showscrollbar="both" height="20%" width="50%">
+         <HELP styleclass="clsFMBHelpPanel" id="help"></HELP>
+         </Panel>
+
+     </Panel>
+     <Panel id="body_panel" styleclass="clsFMBBodyPanel" vscrollable="true" showscrollbar="both" height="467" width="436" left="27" top="87">
+       <Panel id="containerPanel" styleclass="clsFMBHorizontalPanel_NavMain" showscrollbar="both" height="20%" width="50%">
+         <Label id="leftNav" styleclass="sample" textalignment="left" fontcolor="#000000">
+           leftNav</Label>
+         <Panel id="middlePanel" styleclass="clsFMBPanel_Middle" showscrollbar="both" height="20%" width="50%">
+           <Panel id="Account_no_panel" styleclass="clsFMBRowStyle" showscrollbar="both" width="454" height="48" left="2" top="65">
+             <Panel id="accountnolbl_panel" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+               <Label id="accountno_lbl" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+                 Label</Label>
+             </Panel>
+             <Panel id="accountnovalue_panel" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+               <Label id="Account_value" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000" left="7" top="24" width="112" height="20">
+                 xxxxxxx02</Label>
+             </Panel>
+           </Panel>
+           <Panel id="Nick_name_panel" styleclass="clsFMBRowStyle" showscrollbar="both" width="459" height="52">
+             <Panel id="nicknamelbl_panel" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+               <Label id="Nicknamelbl" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+                 Label</Label>
+             </Panel>
+             <Panel id="nicknamevalue_panel" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+               <Label id="Nick_name_value" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000" left="6" top="26" width="83" height="21">
+                 Tom</Label>
+             </Panel>
+           </Panel>
+           <Panel id="Status_panel" styleclass="clsFMBRowStyle" showscrollbar="both" width="452" height="51">
+             <Panel id="statuslbl_panel" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+               <Label id="Status_label" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000" width="94">
+                 Status</Label>
+             </Panel>
+             <Panel id="statusvalue_panel" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+               <Label id="Status_value" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000" left="2" top="27" width="92" height="20">
+                 Active</Label>
+             </Panel>
+           </Panel>
+           <Panel id="type_panel" styleclass="clsFMBRowStyle" showscrollbar="both" width="443" height="124">
+             <Panel id="typelbl_panel" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+               <Label id="typelbl" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000" width="86" height="28">
+                 Type</Label>
+             </Panel>
+             <Panel id="typevalue_panel" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+               <Label id="termdeposit_value" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000" width="115" height="24" left="2" top="16">
+                 Term Deposit</Label>
+             </Panel>
+           </Panel>
+           <Panel id="ledAmt_panel" styleclass="clsFMBRowStyle" showscrollbar="both" height="20%" width="50%">
+             <Panel id="ledAmt_lbl_panel" showscrollbar="both" styleclass="clsFMBElementStyle1" height="20%" width="50%">
+              <Label id="ledAmt_lbl" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+                Label</Label>
+            </Panel>
+             <Panel id="ledAmt_val_panel" showscrollbar="both" styleclass="clsFMBElementStyle2" height="20%" width="50%">
+              <Label id="ledAmt_val" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000">
+                Label</Label>
+            </Panel>
+           </Panel>
+           <Panel id="amounttype_panel" styleclass="clsFMBRowStyle" showscrollbar="both" width="457" height="52">
+             <Panel id="amounttypelbl_panel" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+               <Label id="amounttype_label" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000" width="120" height="23">
+                 Amount Type</Label>
+             </Panel>
+             <Panel id="amounttypevalue_panel" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+               <Label id="amounttype_val" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000" left="2" top="31" width="60" height="19">
+                 CR</Label>
+             </Panel>
+           </Panel>
+           <Panel id="depositamnt_panel" styleclass="clsFMBRowStyle" showscrollbar="both" width="463" height="55" left="2" top="148">
+             <Panel id="depositamntlbl_panel" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+               <Label id="depositamnt_label" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000" width="148" height="18" left="39" top="140">
+                 Deposit Amount</Label>
+             </Panel>
+             <Panel id="depositamntvalue_panel" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+               <Label id="depositamnt_value" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000" width="127" height="22" left="2" top="26">
+                 INR 50,000.00</Label>
+             </Panel>
+           </Panel>
+           <Panel id="tenure_panel" styleclass="clsFMBRowStyle" showscrollbar="both" width="457" height="49" left="2" top="134">
+             <Panel id="tenurelbl_panel" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+               <Label id="tenure_label" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000" width="121" left="19" top="139">
+                 Tenure</Label>
+             </Panel>
+             <Panel id="tenurevalue_panel" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+               <Label id="tenure_value" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000" width="147" left="24" top="292">
+                 30 Months 20 Days</Label>
+             </Panel>
+           </Panel>
+           <Panel id="maturityamnt_panel" styleclass="clsFMBRowStyle" showscrollbar="both" width="458" height="43" left="2" top="176">
+             <Panel id="maturitylbl_panel" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+               <Label id="maturityamnt_label" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000" width="142" height="20" left="2" top="62">
+                 Maturity Amount</Label>
+             </Panel>
+             <Panel id="maturityvalue_panel" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+               <Label id="maturityamnt_value" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000" left="2" top="20">
+                 INR 40,00000.00</Label>
+             </Panel>
+           </Panel>
+           <Panel id="maturitydate_panel" styleclass="clsFMBRowStyle" showscrollbar="both" width="453" height="53" left="2" top="321">
+             <Panel id="maturitydatelbl_panel" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+               <Label id="maturitydate_label" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000" width="145" height="20">
+                 Maturity Date</Label>
+             </Panel>
+             <Panel id="maturitydateval_panel" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+               <Label id="maturitydate_value" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000" left="2" top="26">
+                 05/05/2013</Label>
+             </Panel>
+           </Panel>
+           <Panel id="interest_panel" showscrollbar="both" styleclass="clsFMBRowStyle" height="20%" width="50%">
+             <Panel id="interest_lbl_panel" showscrollbar="both" styleclass="clsFMBElementStyle1" height="20%" width="50%">
+              <Label id="interest_lbl" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+                Label</Label>
+            </Panel>
+             <Panel id="interest_val_panel" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+              <Label id="interest_val" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000">
+                Label</Label>
+            </Panel>
+           </Panel>
+           <Panel id="autorenew_panel" showscrollbar="both" styleclass="clsFMBRowStyle" height="20%" width="50%">
+             <Panel id="autorenew_lbl_panel" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+              <Label id="autorenew_lbl" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+                Label</Label>
+            </Panel>
+             <Panel id="autorenew_val_panel" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+              <Label id="autorenew_val" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000">
+                Label</Label>
+            </Panel>
+           </Panel>
+          
+         </Panel>
+         
+         <Label id="rightNav" styleclass="sample" textalignment="left" fontcolor="#000000">
+           rightNav</Label>
+       </Panel>
+       
+        <Panel id="button_panel" styleclass="clsFMBButtonPanel_middle" showscrollbar="both" width="448" height="98" left="11" top="685">
+             <Button id="Display_MiniStatement" styleclass="clsFMBContinueButton_oprbalance" type="submit" name="Display_MiniStatement" width="181" height="29" left="12" top="33">
+             Mini Statement</Button>
+             <Button id="Search_Transactions" styleclass="clsFMBContinueButton_oprbalance" type="submit" name="Search_Transactions" width="198" height="33" left="213" top="29">
+               Transaction History</Button>
+           </Panel>
+       
+     </Panel>
+   </Panel>
+   </Viewcontainer>

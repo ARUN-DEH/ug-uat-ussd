@@ -1,0 +1,471 @@
+input {
+	color: #000000;
+}
+
+select {
+	color: #000000;
+}
+
+body {
+	height: 320px;
+	width: 240px;
+	color: #1975a3;
+	font-family: verdana;
+	font-size: 12px;
+	/*background: url(../../web/images/en/background.png) no-repeat;*/
+	background-color: #ededed; /*#c4fbf4;*/
+	background-position: 10px 15px;
+	background-attachment: fixed;
+}
+
+p {
+	font-family: sans-serif;
+	font-size: 12px;
+	color: #990033;
+}
+
+option {
+	margin: 0;
+	width: 30em;
+	font-family: sans-serif;
+	font-size: 11px;
+	color: #000077;
+	font-weight: bold;
+	background-color: #C2E6F3;
+	background:url(../../web/images/en/drop_down.png) no-repeat;
+	
+}
+
+select {
+	font-family: sans-serif;
+	font-size: 11px;
+}
+
+text {
+	font-family: sans-serif;
+	font-size: 11px;
+	color: #990033;
+}
+
+ul {
+	margin-top: 0px;
+	margin-bottom: 0px;
+	margin-left: 0px;
+	margin-right: 0px;
+}
+
+li {
+	
+}
+
+hr {
+	height: 2px;
+	width: 240px;
+	/*color: #990033;*/
+}
+.WFMB {	
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 13px;
+	padding: 15px 5px 10px 5px;
+	color: #063164;
+	font-weight: bold;
+	background-color: #d6d5d5;/*#3c6275;*/	
+	height: 40px;
+	width: 240px;
+}
+.AboutBank_Head {	
+	font-family: verdana, Helvetica, sans-serif;
+	font-size: 11px;
+	padding: 15px 5px 10px 5px;
+	color: #666666;
+	font-weight: bold;
+	/*background-color: #d8e4f0;*/	
+	/*height: 160px;*/
+	width: 240px;
+}
+.AboutBank {	
+	font-family: verdana, Helvetica, sans-serif;
+	font-size: 11px;
+	padding: 1px 1px 11px 1px;
+	color: #666666;
+	font-weight: normal;
+	background-color: #d8e4f0;	
+	display: inline-block;
+	width: 240px;
+}
+
+.Header {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 13px;
+	padding-left: 5px;
+	font-weight: bold;
+	background-color: white;	
+	height: 22px;
+	width: 100px;
+}
+
+.Footer {
+	font-family: Arial, Helvetica, sans-serif;
+	margin-left: 0px;
+	text-align: left;
+	background-color: #860000;
+}
+
+.mapColor {
+	background-color: #860000;
+}
+
+.clsLine {
+	margin-left: 0px;
+	background-color: #C2E2F8;
+}
+
+.Bodytext {
+	background-color: #d8e4f0;
+	display:inline-block;
+	font-size: 13px; 
+	font-family: verdana;/*Arial, Helvetica, sans-serif;*/
+	color: #666666;
+	/*font-weight: bold;*/
+}
+
+.CancelButton {
+	/*background:url(../../web/images/en/Cancel.png) no-repeat; */
+	background-color: #216698;/*#6c90aa;*/
+	height: 24px;
+	width: 53px;
+	cursor:pointer;
+	font-weight: bold;
+	color: #ffffff;/*#000077;*/
+	text-align: center; 
+	padding:1 1 1 1;
+	border-width: 1px;
+	border-style:solid;
+	border-color:#a7d2f0;
+}
+.LoginButton {
+	/*background:url(../../web/images/en/Login.png) no-repeat; */
+	background-color: #216698;
+	height: 24px;
+	width: 53px;
+	cursor:pointer;
+	font-weight: bold;
+	color: #ffffff;/*#000077;*/
+	text-align: center; 
+	padding:1 1 1 1;
+	border-width: 1px;
+	border-style:solid;
+	border-color:#a7d2f0;
+}
+.SelectButton {
+	/*background:url(../../web/images/en/select.png) no-repeat;*/ 
+	background-color: #216698; 
+	height: 25px;
+	width: 125px;
+	cursor:pointer;
+	font-weight: bold;
+	color: #ffffff;/*#000077;*/
+	border-width: 1px;
+	border-style:solid;
+	border-color:#a7d2f0;
+	padding:1 1 1 1;
+	text-align: center; 
+}
+.SelectButton_Big {
+	/*background:url(../../web/images/en/select_big.png) no-repeat; */
+	background-color: #216698; 
+	height: 25px;
+	width: 180px;
+	cursor:pointer;
+	font-weight: bold;
+	color: #ffffff;/*#000077;*/
+	border-width: 1px;
+	border-style:solid;
+	border-color:#a7d2f0;
+	padding:1 1 1 1;
+	text-align: center; 
+}
+.ErrorTextBold {
+	font-size: 10px;
+	font-family: Arial, Helvetica, sans-serif;
+	font-weight: bold;
+	color: blue;
+}
+
+.MenuStyle {
+	/*background:url(../../web/images/en/tab_bar.png) no-repeat;*/
+	background-color: #a8c8df;
+	display:inline-block;
+	/*padding:2% 25%;*/
+	padding:3% 0% 3% 3%;
+	height: 20px;
+	width: 97%;
+	color: #216698; /*#1975a3;*/
+	text-decoration: none;
+	font-family: verdana;
+	font-size: 11px;
+	font-weight: bold;
+	border-width: 1px;
+	border-style:solid;
+	border-color:#a7d2f0;
+	font-align: center;
+}
+
+.MenuStyle:hover {
+	/*background:url(../../web/images/en/selected_tab_bar.png) no-repeat;*/
+	background-color: #216698;
+	display:inline-block;
+	/*padding:2% 25%;*/
+	padding:3% 0% 3% 3%;
+	height: 20px;
+	width: 97%;
+	color: white;
+	text-decoration: none;
+	/*text-decoration: underline;*/
+	font-family: verdana;/*'Times New Roman', Times, serif;*/
+	font-size: 11px;
+	font-weight: bold;
+	border-width: 1px;
+	border-style:solid;
+	border-color:#a7d2f0;
+	font-align: center;
+}
+.MainMenuStyle {
+	/*background:url(../../web/images/en/tab_bar.png) no-repeat;*/
+	background-color: #a8c8df;
+	display:inline-block;
+	/*padding:2% 30% 2% 14%;*/
+	padding:3% 0% 3% 3%;
+	height: 20px;
+	width: 97%;
+	color: #216698; /*#1975a3;*/
+	text-decoration: none;
+	font-family: verdana;
+	font-size: 11px;
+	font-weight: bold;
+	border-width: 1px;
+	border-style:solid;
+	border-color:#a7d2f0;
+	font-align: center;
+	
+}
+.MainMenuStyle:hover {
+	/*background:url(../../images/en/selected_tab_bar.png) no-repeat;*/
+	background-color: #216698;
+	display:inline-block;
+	padding:3% 0% 3% 3%;
+	height: 20px;
+	width: 97%;
+	color: white;
+	text-decoration: none;
+	/*text-decoration: underline;*/
+	font-family: verdana;/*'Times New Roman', Times, serif;*/
+	font-size: 11px;
+	font-weight: bold;
+	border-width: 1px;
+	border-style:solid;
+	border-color:#a7d2f0;
+	font-align: center;
+}
+.NormalBarStyle {
+	/*background:url(../../images/en/normal_bar.png) no-repeat;*/
+	background-color: #a8c8df;
+	display:inline-block;
+	/*padding:2% 30% 2% 14%;*/
+	padding:3% 0% 3% 3%;
+	height: 20px;
+	width: 97%;
+	color: #216698; /*#1975a3;*/
+	text-decoration: none;
+	font-family: verdana;
+	font-size: 11px;
+	font-weight: bold;
+	border-width: 1px;
+	border-style:solid;
+	border-color:#a7d2f0;
+	font-align: center;
+}
+.NormalBarStyle:hover {
+	/*background:url(../../web/images/en/normal_bar_selected.png) no-repeat;*/
+	background-color: #216698;
+	display:inline-block;
+	padding:3% 0% 3% 3%;
+	height: 20px;
+	width: 97%;
+	color: white;
+	text-decoration: none;
+	/*text-decoration: underline;*/
+	font-family: verdana;/*'Times New Roman', Times, serif;*/
+	font-size: 11px;
+	font-weight: bold;
+	border-width: 1px;
+	border-style:solid;
+	border-color:#a7d2f0;
+	font-align: center;
+}
+.Language {
+	/*background:url(../../images/en/normal_bar.png) no-repeat;*/
+	background-color: #e3e2e2;
+	display:inline-block;
+	/*padding:2% 30% 2% 14%;*/
+	padding:1% 1% 1% 1%;
+	height: 20px;
+	width: 30%;
+	color: #666666;
+	text-decoration: none;
+	font-family: verdana, Times, serif;
+	font-size: 11px;
+	/*font-weight: bold;	*/
+	text-align:center
+}
+.Language_Selected {
+	/*background:url(../../images/en/normal_bar.png) no-repeat;*/
+	background-color: #d8e4f0;
+	display:inline-block;
+	/*padding:2% 30% 2% 14%;*/
+	padding:1% 1% 1% 1%;
+	height: 20px;
+	width: 30%;
+	color: #063164;
+	text-decoration: none;
+	font-family: verdana, Times, serif;
+	font-size: 11px;
+	/*font-weight: bold;*/
+	text-align:center
+}
+.Language:hover {
+	/*background:url(../../web/images/en/normal_bar_selected.png) no-repeat;*/
+	background-color: #a8c8df;
+	display:inline-block;
+	padding:1% 1% 1% 1%;
+	height: 20px;
+	width: 30%%;
+	color:#216698;
+	text-decoration: none;
+	font-family: verdana, Times, serif;
+	font-size: 11px;
+	/*font-weight: bold;*/
+	text-align:center
+}
+.ErrorText {
+	font-size: 10px;
+	font-family: Arial, Helvetica, sans-serif;
+	color: blue;
+}
+
+.TextInputBox {
+	width: 85px; /* The width is approx. 70% of the actual width */
+	font-size: 12px;
+	font-family: Arial, Helvetica, sans-serif;
+	padding-left: 2px;
+	font-weight: bold;
+	color: #000077;
+	/*focused-style: Textboxstyle;*/
+}
+/* Gradient 1 */
+.TextInputBox:focus {
+	/*background-image:url(../../web/images/en/text_field.png);*/
+	background-repeat:repeat-x;
+	border:1px solid #d1c7ac;
+	width: 85px;
+	color:#333333;
+	padding:3px;
+	margin-right:4px;
+	margin-bottom:8px;
+	font-family:tahoma, arial, sans-serif;
+}
+
+.TextDropDown {
+	width: 85px; /* The width is approx. 70% of the actual width */
+	font-size: 12px;
+	font-family: Arial, Helvetica, sans-serif;
+	font-weight: bold;	
+	color: #000077;
+	background-color: #C2E6F3;
+}
+
+.Footerlinks {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+}
+
+.clsCenterAlign {
+	text-align: center;
+}
+
+.HeaderLink {
+	margin-left: 0px;
+	font-weight: bold;
+	background-color: #860000;
+}
+
+	.clsLeftAlign{
+            text-align: left;
+    }
+	.clsRightAlign{
+            text-align: right;
+    }
+	.OptionDateClass 
+	{
+		width:20%;/* The width is approx. 20% of the actual width */
+		font-size: 11px; 
+		font-family: Arial, Helvetica, sans-serif; 
+	}
+	
+	.OptionYearClass 
+	{
+		width:40%;/* The width is approx. 40% of the actual width */
+		font-size: 11px; 
+		font-family: Arial, Helvetica, sans-serif; 
+	}
+	.SpecialCharacter 
+	{
+		font-size: 10px; 
+		font-family: Arial, Helvetica, sans-serif; 
+	}
+
+	.MCon_CountryCode
+	{
+		width:15%;
+		font-size: 11px; 
+		font-family: Arial, Helvetica, sans-serif; 
+	}
+	
+	.MCon_AreaCode
+	{
+		width:20%;
+		font-size: 11px; 
+		font-family: Arial, Helvetica, sans-serif; 
+	}
+	
+	.MCon_Number
+	{
+		width:45%;/* The width is approx. 20% of the actual width */
+		font-size: 11px; 
+		font-family: Arial, Helvetica, sans-serif; 
+	}
+	
+	.NewHeader{
+	/*background:url(../../images/en/finacle_logo_0.png) no-repeat;*/
+	font-weight: bold;
+	color: #000000;
+	text-indent:70px;
+	font-size: 27px;
+	background-position: 0px 55px;
+	background-attachment: fixed;
+	}
+.HyperlinkStyle {
+	height: 15px;
+	width: 100%;
+	color: #216698;
+	text-decoration: underline;
+	font-size: 13px;
+}
+.HyperlinkStyle:hover {
+	height: 15px;
+	width: 100%;
+	color: #216698;
+	text-decoration: underline;
+	font-size: 13px;
+	font-weight: bold;
+}

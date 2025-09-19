@@ -1,0 +1,170 @@
+ <CnfrmAddHmeBnfRq> 	
+<Header>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<WelcomeNote>
+					<Type>Display</Type>
+					<Content>%CURRENT_PROFILE_LABEL%</Content>
+					<Style>userNameStyle</Style>
+				</WelcomeNote>
+			</List>
+
+			<List>
+				<Space1>
+					<Type>Space</Type>
+					<Value>&amp;#32;</Value>
+				</Space1>
+			</List>
+
+			<List>
+				<CurrentProfileDisp>%USER_ALIAS_NAME%</CurrentProfileDisp>
+			</List>
+		</ComboList>
+	</Header>
+       <LineBreak1>
+            <Type>Line</Type>
+            <Style>clsLine</Style>
+      </LineBreak1>
+      <Combo1>
+            <Type>Combo</Type>
+            <Style>headerBarText</Style>
+
+		<ComboList>
+			<List>
+				<__BACK__>
+				                <Type>%Image%</Type>
+				               <ImgSrc>backg20x20.png</ImgSrc>
+				                <AltText/>
+				                <Style>backSuccessIcon</Style>
+				</__BACK__>
+			</List>
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Add Counterparty</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+
+
+
+			<List>
+				<LogOut>
+									<Type>Button</Type>
+									<BtnValue>%LOGOUT%</BtnValue>
+					<Value>%LOGOUT%</Value>
+									<ScaleFactor>.2</ScaleFactor>
+									<Style>%btnLogOut%</Style>
+									<DisplayType>Submit</DisplayType>
+									<ValidationEnabled>False</ValidationEnabled>
+				</LogOut>
+			</List>
+			
+			<List>
+				<__HOME__>
+									<Type>Button</Type>
+									<BtnValue>%HOME%</BtnValue>
+					<Value>%HOME%</Value>
+									<ScaleFactor>.2</ScaleFactor>
+									<Style>%btnHome%</Style>
+									<DisplayType>Submit</DisplayType>
+									<ValidationEnabled>False</ValidationEnabled>
+				</__HOME__>
+			</List>
+
+		</ComboList>
+	</Combo1>
+	
+	%SUCCMSG%
+					 <Line>
+				    	<Type>LineBreak</Type>
+				   	</Line>				
+			
+			
+	<SampleDivStart>
+            <Type>DIVStart</Type>
+            <Value>successLinkBar</Value>
+      </SampleDivStart>
+      <message>
+            <Type>Display</Type>
+            <Content>You may like to browse other related services</Content>
+      </message>
+      <SampleDivEnd>
+            <Type>DIVEnd</Type>
+      </SampleDivEnd>
+       <Line>
+				    	<Type>LineBreak</Type>
+				   	</Line>		
+	<MENU_ID id='RMANCP,CMANCP'>
+	<TxnSupportMenuList>
+		<Type>HyperlinkDisplay</Type>
+		<Content>View Counterparty</Content>
+		<URL>ViewCounterpartyList&amp;menuId=VIEWCP</URL>
+            <Style>TabStyle</Style>
+	</TxnSupportMenuList>
+	</MENU_ID>
+	
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	
+	<MENU_ID id='RVSTXN,CVSTXN'>
+	<TxnSupportMenuList>
+		<Type>HyperlinkDisplay</Type>
+		<Content>View Scheduled Transactions</Content>
+		<URL>SelectTxnType&amp;menuId=VSCHTX</URL>
+            <Style>TabStyle</Style>
+	</TxnSupportMenuList>
+	</MENU_ID>
+	
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	
+	<MENU_ID id='RVRTXN,CVRTXN'>
+	<TxnSupportMenuList>
+		<Type>HyperlinkDisplay</Type>
+		<Content>View Recurring Transactions</Content>
+		<URL>ViewRecTxn&amp;menuId=VRCTXN</URL>
+            <Style>TabStyle</Style>
+	</TxnSupportMenuList>
+	</MENU_ID>
+	
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	
+	<MENU_ID id='RVCTXN,CVCTXN'>
+	<TxnSupportMenuList>
+		<Type>HyperlinkDisplay</Type>
+            <Content>View Complete Transactions</Content>
+		<URL>ViewTxns&amp;menuId=VCOMTX</URL>
+            <Style>TabStyle</Style>
+	</TxnSupportMenuList>
+	</MENU_ID>
+	
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	
+	<MENU_ID id='RVITXN,CVITXN'>
+	<TxnSupportMenuList>
+		<Type>HyperlinkDisplay</Type>
+            <Content>View Incomplete Transactions</Content>
+		<URL>ViewInCompTxns&amp;menuId=VINCRQ</URL>
+            <Style>TabStyle</Style>
+	</TxnSupportMenuList>
+	</MENU_ID>
+	
+	<SessKey>%SESSKEY%</SessKey>
+ 
+    <helpPage>
+      <Type>HiddenDisplay</Type>
+      <Content>CnfHomeBank</Content>
+     </helpPage>
+</CnfrmAddHmeBnfRq> 	

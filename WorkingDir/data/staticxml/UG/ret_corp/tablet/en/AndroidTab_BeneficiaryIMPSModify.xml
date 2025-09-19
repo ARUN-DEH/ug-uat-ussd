@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>AndroidTab_BeneficiaryIMPSModifyPage</pageName>
+        <Header>AndroidTab_BeneficiaryIMPSModify</Header>
+	<Record>	
+		<Question>What is AndroidTab_BeneficiaryIMPSModify</Question>
+		<Answer>AndroidTab_BeneficiaryIMPSModify</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

@@ -1,0 +1,337 @@
+<ViewRecTxnDet>
+<Header>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<WelcomeNote>
+					<Type>Display</Type>
+					<Content>%CURRENT_PROFILE_LABEL%</Content>
+					<Style>userNameStyle</Style>
+				</WelcomeNote>
+			</List>
+
+			<List>
+				<Space1>
+					<Type>Space</Type>
+					<Value>&amp;#32;</Value>
+				</Space1>
+			</List>
+
+			<List>
+				<CurrentProfileDisp>%USER_ALIAS_NAME%</CurrentProfileDisp>
+			</List>
+		</ComboList>
+	</Header>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<BtnValue>%BACK%</BtnValue>
+					<Value>%BACK%</Value>
+					<Style>%btnBack%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__BACK__>
+			</List>
+
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>View Recurring Txns</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<Value>%LOGOUT%</Value>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnLogOut%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</LogOut>
+
+			</List>
+<List>
+				
+			   <Help>
+      <Type>Button</Type>
+      <Value>%HELP%</Value>
+      <BtnValue>%HELP%</BtnValue>
+      <Style>%btnhelp%</Style>
+      <ScaleFactor>.2</ScaleFactor>
+      <ValidationEnabled>False</ValidationEnabled>
+      <DisplayType>Submit</DisplayType>
+    </Help>
+</List>
+			<List>
+				<__HOME__>
+					<Type>Button</Type>
+					<BtnValue>%HOME%</BtnValue>
+					<Value>%HOME%</Value>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnHome%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__HOME__>
+			</List>
+
+		</ComboList>
+	</Combo1>
+
+	<Header>
+		<Type>Display</Type>
+		<Content>Recurring Transaction Details</Content>
+		<Style>clsBodyText</Style>
+		
+	</Header>
+	<Line1>
+		<Type>LineBreak</Type>
+	</Line1>
+
+	<DetailsCombo1>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+				<TXN_DATE>
+					<Type>Display</Type>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+					<Content>From A/c.</Content>
+				</TXN_DATE>
+			</List>
+			
+			<List>
+				<ACCOUNT>
+					<Type>Display</Type>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+					<Content>%DEBIT_ACCOUNT%</Content>
+				</ACCOUNT>
+			</List>
+
+		</ComboList>
+	</DetailsCombo1>
+	
+	
+	<DetailsCombo1>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+				<TXN_DATE>
+					<Type>Display</Type>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+					<Content>%TO_ACCOUNT%</Content>
+				</TXN_DATE>
+			</List>
+			
+			<List>
+				<ACCOUNTNO>
+					<Type>Display</Type>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+					<Content>%CREDIT_ACCOUNT%</Content>
+				</ACCOUNTNO>
+			</List>
+
+		</ComboList>
+	</DetailsCombo1>
+	
+	
+
+	<DetailsCombo1>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+				<TXN_DATE>
+					<Type>Display</Type>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+					<Content>Transaction Date</Content>
+				</TXN_DATE>
+			</List>
+			
+			<List>
+				<FREQ_IN_DAYS>
+					<Type>Display</Type>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+					<Content>%TXN_DATE%</Content>
+				</FREQ_IN_DAYS>
+			</List>
+
+		</ComboList>
+	</DetailsCombo1>
+	<Line5>
+		<Type>LineBreak</Type>
+	</Line5>
+	<DetailsCombo2>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+				<REC_FREQ_HDR>
+					<Type>Display</Type>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+					<Content>Frequency</Content>
+				</REC_FREQ_HDR>
+			</List>
+			
+			<List>
+				<REC_FREQ>
+					<Type>Display</Type>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+					<Content>%REC_FREQ%</Content>
+				</REC_FREQ>
+			</List>
+
+		</ComboList>
+	</DetailsCombo2>
+	<Line5>
+		<Type>LineBreak</Type>
+	</Line5>
+	<DetailsCombo3>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+				<TOT_NO_INST_HDR>
+					<Type>Display</Type>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+					<Content>No. of Installments</Content>
+				</TOT_NO_INST_HDR>
+			</List>
+			
+			<List>
+				<TOT_NO_INST>
+					<Type>Display</Type>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+					<Content>%TOT_NO_INST%</Content>
+				</TOT_NO_INST>
+			</List>
+
+		</ComboList>
+	</DetailsCombo3>
+	<Line5>
+		<Type>LineBreak</Type>
+	</Line5>
+	<DetailsCombo4>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+				<TXN_CRN_HDR>
+					<Type>Display</Type>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+					<Content>Currency</Content>
+				</TXN_CRN_HDR>
+			</List>
+			
+			<List>
+				<TXN_CRN>
+					<Type>Display</Type>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+					<Content>%TXN_CRN%</Content>
+				</TXN_CRN>
+			</List>
+
+		</ComboList>
+	</DetailsCombo4>
+	<Line5>
+		<Type>LineBreak</Type>
+	</Line5>
+	<DetailsCombo5>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+				<TOTAL_AMT_HDR>
+					<Type>Display</Type>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+					<Content>Amount</Content>
+				</TOTAL_AMT_HDR>
+			</List>
+			
+			<List>
+				<TOTAL_AMT>
+					<Type>Display</Type>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+					<Content>%TOTAL_AMT%</Content>
+				</TOTAL_AMT>
+			</List>
+
+		</ComboList>
+	</DetailsCombo5>
+	<Line5>
+		<Type>LineBreak</Type>
+	</Line5>
+	<DetailsCombo6>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+				<FREQ_IN_DAYS_HDR>
+					<Type>%No_Display%</Type>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+					<Content>No. of Days</Content>
+				</FREQ_IN_DAYS_HDR>
+			</List>
+			
+			<List>
+				<FREQ_IN_DAYS>
+					<Type>%No_Display%</Type>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+					<Content>%FREQ_IN_DAYS%</Content>
+				</FREQ_IN_DAYS>
+			</List>
+
+		</ComboList>
+	</DetailsCombo6>
+
+
+	<Line5>
+		<Type>LineBreak</Type>
+	</Line5>
+
+
+	<ModifyRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Modify</BtnValue>
+		<Value>Modify</Value>
+		<Style>SelectButton</Style>
+	</ModifyRq>
+
+	<Line75>
+		<Type>LineBreak</Type>
+	</Line75>
+
+	<TXN_TYPE>
+		<Type>HiddenDisplay</Type>
+		<Content>%TXNTYPE%</Content>
+	</TXN_TYPE>
+
+	<SessKey>%SESSKEY%</SessKey>
+
+    <helpPage>
+      <Type>HiddenDisplay</Type>
+      <Content>ViewRecTxnDetails</Content>
+     </helpPage>
+</ViewRecTxnDet>

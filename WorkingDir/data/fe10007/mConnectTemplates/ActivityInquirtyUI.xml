@@ -1,0 +1,65 @@
+<ActInqyUrlRq>
+	<Line1>
+		<Type>LineBreak</Type>
+	</Line1>
+	<ActInqFromDate>
+		<Type>Text</Type>
+		<Title>From Date:</Title>"
+		<Value>%CURRENT_DATE%</Value>			
+		<Size>12</Size>
+		<Rqd>True</Rqd>
+	</ActInqFromDate>
+	<New_Header>
+		<Type>Display</Type>		
+		<Content>%ACT_USER_DATE_FORMAT%</Content>	
+		<Style>BodyText</Style>
+	</New_Header>
+	<Line2>
+		<Type>LineBreak</Type>
+	</Line2>
+	<ActInqToDate>
+		<Type>Text</Type>
+		<Title>To Date:	</Title>
+		<Value>%CURRENT_DATE%</Value>		
+		<Size>12</Size>
+		<Rqd>True</Rqd>
+	</ActInqToDate>
+	<New_Header>
+		<Type>Display</Type>
+		<Content>%ACT_USER_DATE_FORMAT%</Content>			
+		<Style>BodyText</Style>
+	</New_Header>
+	<Line3>
+		<Type>LineBreak</Type>
+	</Line3>
+	<Combo1>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<ActInqyRq>
+					<Type>Button</Type>
+					<DisplayType>Submit</DisplayType>
+					<BtnValue>GO</BtnValue>
+					<Style>CancelButton</Style>
+				</ActInqyRq>
+			</List>
+			<List>
+				<Space>
+					<Type>Space</Type>
+					<Value>&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;</Value>
+				</Space>
+			</List>
+			<List>
+				<CancelRq>
+					<Type>Button</Type>
+					<DisplayType>Submit</DisplayType>
+					<BtnValue>Back</BtnValue>
+					<ValidationEnabled>False</ValidationEnabled>
+					<Style>CancelButton</Style>
+				</CancelRq>
+				<SessKey>%SESSKEY%</SessKey>
+			</List>
+		</ComboList>
+	</Combo1>
+</ActInqyUrlRq>
+

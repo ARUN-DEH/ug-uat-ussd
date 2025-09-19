@@ -1,0 +1,134 @@
+
+
+<Viewcontainer id="Panel_IncompleteCompletePmtCriteria" pagetype="New" styleclass="clsFMBViewcontainer" >
+  <Panel id="pnl_master" styleclass="clsFMBmasterpanelstyle" showscrollbar="both" height="20%" width="50%">
+  <Panel id="header_panel" styleclass="clsFMBHeaderPanel" showscrollbar="none" widget-id="LoggedInHeaderWidget_prathamesh_r" width="100%">
+      <IncludeJSP styleclass="sample" id="INC_HEADER"></IncludeJSP>
+      </Panel>
+    <Panel id="module_header" styleclass="clsFMBModuleHeaderPanel" showscrollbar="both" height="20%" width="50%">
+      <Panel id="pnl_modullabel" styleclass="clsFMBModulecontentpnl" showscrollbar="both" height="20%" width="50%">
+        <Label id="module_label" styleclass="clsFMBModuleLabel" textalignment="left" fontcolor="#000000">
+          Label</Label>
+      </Panel>
+      <Panel id="module_fav_panel" styleclass="clsFMBFavPanel" showscrollbar="both" height="20%" width="50%">
+       <FAVORITE styleclass="clsFMBFavPanel" id="favorite"></FAVORITE>
+       </Panel>
+      <Panel id="module_help_panel" styleclass="clsFMBHelpPanel" showscrollbar="both" height="20%" width="50%">
+       <HELP styleclass="clsFMBHelpPanel" id="help"></HELP>
+       </Panel>
+    </Panel>
+    <Panel id="body_panel" styleclass="clsFMBBodyPanel" layout="vertical" showscrollbar="both" width="304" height="466">
+      
+      
+     
+      
+      
+      
+      <Pivot detailsheight="90%" id="PivotId" selectedpivot="0"
+      	styleclass="abc" summaryheight="10%" type="pivotsegment">
+      <Pivotview id="Seg1" styleclass="abc">
+      <Summary id="SummaryId1" itemwidth="220px" styleclass="abc">
+      <Label id="Seg1" name="Seg1"
+      	styleclass="clsFMBPivotTransfersSummaryLabel">Incomplete</Label>
+      </Summary>
+<Details id="Seg1_Details" styleclass="abc">
+      
+      
+      <Panel id="Seg1_Panel" styleclass="clsFMBMainList" layout="vertical" showscrollbar="both" height="20%" width="50%">
+        <Panel id="pnl_actfrom" styleclass="clsFMBRowStyle" showscrollbar="both" widget-id="FMBACCOUNTNO_sumalatha_kotturu" width="303" height="321" left="17" top="12">
+          <Panel id="pnl_from" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+            <Label id="lbll_from" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+              Label</Label>
+          </Panel>
+          <Panel id="pnl_initior" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+            <Select id="INITOR_ID" styleclass="clsFMBFromAcctDropDown" name="INITOR_ID" viewmode="picker" height="45" width="300">
+              <Option dvwidget="html.option" id="1" value="Item 1">
+                Item 1</Option>
+              <Option dvwidget="html.option" id="2" value="Item 2">
+                Item 2</Option>
+              <Option dvwidget="html.option" id="3" value="Item 3">
+                Item 3</Option>
+            </Select>
+          </Panel>
+        </Panel>
+        <Panel id="pnl_to" styleclass="clsFMBRowStyle" showscrollbar="both" widget-id="FMBACCOUNTNO_sumalatha_kotturu" width="303" height="321" left="17" top="12">
+          <Panel id="pnllbl_to" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+            <Label id="lbl_to" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+              TO</Label>
+          </Panel>
+          <Panel id="pnllbl_tovalue" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+            <Select id="DEST_ID" styleclass="clsFMBFromAcctDropDown" name="DEST_ID" viewmode="picker" height="45" width="300">
+              <Option dvwidget="html.option" id="01" value="Item 1">
+                Item 1</Option>
+              <Option dvwidget="html.option" id="02" value="Item 2">
+                Item 2</Option>
+              <Option dvwidget="html.option" id="03" value="Item 3">
+                Item 3</Option>
+            </Select>
+          </Panel>
+        </Panel>
+        <Panel id="pnl_buttons" styleclass="clsFMBFormTwoButton" showscrollbar="both" widget-id="FMBFORMTWOBUTTONS_sumalatha_kotturu" width="322" height="194">
+          <Button id="CancelRq" styleclass="clsFMBButtonCancel" name="CancelRq" height="45" width="300" anchor="Panel_PaymentMenu">
+            Cancel</Button>
+          <Button id="IncompletePmtReq" styleclass="clsFMBContinueButton" type="submit" name="IncompletePmtReq" height="45" width="300">
+            Go</Button>
+        </Panel>
+      </Panel>
+      
+      
+      </Details></Pivotview>
+      
+      <Pivotview id="Seg2" styleclass="abc">
+      <Summary id="SummaryId2" itemwidth="190px" styleclass="abc">
+      <Label id="Seg2" name="Seg2"
+      	styleclass="clsFMBPivotTransfersSummaryLabel">Complete</Label>
+      </Summary>
+<Details id="Seg2_Details" styleclass="abc">
+      
+      
+      <Panel id="Seg2_Panel" styleclass="clsFMBMainList" layout="vertical" showscrollbar="both" height="20%" width="50%">
+        <Panel id="pnl_from1" styleclass="clsFMBRowStyle" showscrollbar="both" widget-id="FMBACCOUNTNO_sumalatha_kotturu" width="303" height="321" left="17" top="12">
+          <Panel id="pnllbl_from1" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+            <Label id="lbl_from1" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+              Label</Label>
+          </Panel>
+          <Panel id="pnlINITOR_ID1" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+            <Select id="INITOR_ID1" styleclass="clsFMBFromAcctDropDown" name="INITOR_ID1" viewmode="picker" height="45" width="300">
+              <Option dvwidget="html.option" id="d" value="Item 1">
+                Item 1</Option>
+              <Option dvwidget="html.option" id="e" value="Item 2">
+                Item 2</Option>
+              <Option dvwidget="html.option" id="f" value="Item 3">
+                Item 3</Option>
+            </Select>
+          </Panel>
+        </Panel>
+        <Panel id="pnl_to1" styleclass="clsFMBRowStyle" showscrollbar="both" widget-id="FMBACCOUNTNO_sumalatha_kotturu" width="303" height="321" left="17" top="12">
+          <Panel id="pnllbl_to1" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+            <Label id="lbl_to1" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+              Label</Label>
+          </Panel>
+          <Panel id="pnl_DEST_ID1" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+            <Select id="DEST_ID1" styleclass="clsFMBFromAcctDropDown" name="DEST_ID1" viewmode="picker" height="45" width="300">
+              <Option dvwidget="html.option" id="a" value="Item 1">
+                Item 1</Option>
+              <Option dvwidget="html.option" id="b" value="Item 2">
+                Item 2</Option>
+              <Option dvwidget="html.option" id="c" value="Item 3">
+                Item 3</Option>
+            </Select>
+          </Panel>
+        </Panel>
+        <Panel id="pnl_btns" styleclass="clsFMBFormTwoButton" showscrollbar="both" widget-id="FMBFORMTWOBUTTONS_sumalatha_kotturu" width="322" height="194">
+          <Button id="CancelRq1" styleclass="clsFMBButtonCancel" name="CancelRq1" height="45" width="300" anchor="Panel_PaymentMenu">
+            Cancel</Button>
+          <Button id="CompletePmtReq" styleclass="clsFMBContinueButton" type="submit" name="CompletePmtReq" height="45" width="300">
+            Go</Button>
+        </Panel>
+      </Panel>
+      
+      </Details></Pivotview></Pivot>
+      
+    </Panel>
+  </Panel>
+  </Viewcontainer>

@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>AndroidTab_ServiceLoanApplyPage</pageName>
+        <Header>AndroidTab_ServiceLoanApply</Header>
+	<Record>	
+		<Question>What is AndroidTab_ServiceLoanApply</Question>
+		<Answer>AndroidTab_ServiceLoanApply</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

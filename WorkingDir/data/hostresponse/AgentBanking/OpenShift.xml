@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" ?> 
+      <Response>
+           <text>Shift opened successfully</text>     
+        <errCode/>
+        <scenarioCode>01</scenarioCode>
+        <sessiondestroyflag>True</sessiondestroyflag>
+        <serviceResponse>
+              <OPENSHIFT>
+                 <shiftId>56</shiftId>
+                 <userName>Peter</userName>  
+                <userRole>cashier</userRole>
+                <status>open</status>
+                <DateTime>2/15/2012 9:33:27 AM</DateTime>                                        
+              </OPENSHIFT>
+        </serviceResponse>
+  </Response>

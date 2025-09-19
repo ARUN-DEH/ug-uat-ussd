@@ -1,0 +1,13 @@
+
+
+
+<LogOutRs>
+<Header>
+<Type>Display</Type>
+<Content>
+ You have been successfully signed off.  </Content>
+</Header>
+
+<SessKey>%SESSKEY%</SessKey>
+</LogOutRs>
+

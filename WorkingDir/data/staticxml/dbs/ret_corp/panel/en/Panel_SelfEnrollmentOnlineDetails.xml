@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_SelfEnrollmentOnlineDetails</pageName>
+        <Header>Panel_SelfEnrollmentOnlineDetails</Header>
+	<Record>	
+		<Question>What is Panel_SelfEnrollmentOnlineDetails</Question>
+		<Answer>this is  Panel_SelfEnrollmentOnlineDetails page. </Answer>		
+	</Record>
+        <Footer>this is help page Panel_SelfEnrollmentOnlineDetails</Footer>
+</Help>

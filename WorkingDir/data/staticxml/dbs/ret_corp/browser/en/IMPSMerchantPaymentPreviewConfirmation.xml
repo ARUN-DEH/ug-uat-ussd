@@ -1,0 +1,10 @@
+<Help>
+    	<pageName>IMPSMerchantPaymentPreviewConfirmation</pageName>
+        <Header>IMPS Merchant Payment</Header>
+	<Record>	
+		<Question>What is IMPS P2M</Question>
+		<Answer>You can transfer to any merchant using IMPS</Answer>		
+	</Record>
+	
+        <Footer>this is help page</Footer>
+</Help>

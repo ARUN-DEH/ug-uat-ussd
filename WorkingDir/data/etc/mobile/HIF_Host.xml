@@ -1,0 +1,58 @@
+<HIFConfig >
+	<implementationConfigList>
+		<implementationConfig>
+			<hostConfigList>
+				<hostConfig hostName="CRM">
+					<channelConfigList>
+						<channelConfig channelName="FI">
+							<protocolHandlerClassName>com.infosys.hif.host.fc101.protocolhandler.TestProtocolHandler</protocolHandlerClassName>
+							<propertyConfig>
+								<properties>
+									<property name="portNumber" value="10" />
+									<property name="hostName" value="localhost" />
+								</properties>
+							</propertyConfig>
+						</channelConfig>
+						<channelConfig channelName="URL">
+							<protocolHandlerClassName>com.infosys.hif.host.fc101.protocolhandler.CRMProtocolHandler</protocolHandlerClassName>
+							<propertyConfig>
+								<properties>
+								</properties>
+						   </propertyConfig>
+						</channelConfig>
+					</channelConfigList>
+					<propertyConfig>
+						<properties>
+							<property name="retryCount" value="1" />
+						</properties>
+					</propertyConfig>
+				</hostConfig>
+				<hostConfig hostName="Core">
+					<channelConfigList>
+						<channelConfig channelName="BC">
+							<protocolHandlerClassName>com.infosys.hif.protocolhandler.BCProtocolHandler</protocolHandlerClassName>
+							<propertyConfig>
+								<propertyConfigReaderClassName>com.infosys.hif.propertyconfig.BCProtocolHandlerPropertyConfigReader</propertyConfigReaderClassName>
+								<properties>		    
+								</properties>
+							</propertyConfig> 
+						</channelConfig>
+						<!--<channelConfig channelName="BCBATCH">
+							<protocolHandlerClassName>com.infosys.hif.host.fc101.protocolhandler.BCProtocolHandlerForBatch</protocolHandlerClassName>
+							<propertyConfig>
+								<propertyConfigReaderClassName>com.infosys.hif.propertyconfig.BCProtocolHandlerPropertyConfigReader</propertyConfigReaderClassName>
+								<properties>
+								</properties>
+							</propertyConfig>
+						</channelConfig>-->
+					</channelConfigList>
+					<propertyConfig>
+						<properties>
+							<property name="retryCount" value="1" />
+						</properties>
+					</propertyConfig>
+				</hostConfig>
+			</hostConfigList>
+		</implementationConfig>
+	</implementationConfigList>
+</HIFConfig>

@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Finacle Mobile Banking</pageName>
+        <Header>Finacle Mobile Banking</Header>
+	<Record>	
+		<Question>What is Finacle Mobile Banking</Question>
+		<Answer>Finacle Mobile Banking</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

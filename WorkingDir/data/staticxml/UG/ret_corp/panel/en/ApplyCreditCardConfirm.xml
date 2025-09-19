@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>ApplyCreditCardConfirmPage</pageName>
+        <Header>ApplyCreditCardConfirm</Header>
+	<Record>	
+		<Question>What is ApplyCreditCardConfirm</Question>
+		<Answer>ApplyCreditCardConfirm</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

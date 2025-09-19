@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>CommonHelp</pageName>
+        <Header>Common help</Header>
+	<Record>	
+		<Question>What is dashboard_es</Question>
+		<Answer>dashboard_es</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

@@ -1,0 +1,555 @@
+<CCDetailsRq>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<BtnValue>%BACK%</BtnValue>
+					<Style>%btnBack%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__BACK__>
+			</List>
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Credit Card Details</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnLogOut%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</LogOut>
+			</List>
+			<List>
+				<__HOME__>
+					<Type>Button</Type>
+					<BtnValue>%HOME%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnHome%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__HOME__>
+			</List>
+		</ComboList>
+	</Combo1>
+	<LineBreak1>
+		<Type>LineBreak</Type>
+	</LineBreak1>
+
+	<Combo2>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<Header>
+					<Type>Display</Type>
+					<Content>CARD NUMBER.</Content>
+					<Style>BodytextCol1</Style>
+				</Header>
+			</List>
+			<List>
+				<Header>
+					<Type>Display</Type>
+					<Content>%NO%</Content>
+					<Style>BodytextCol2</Style>
+				</Header>
+			</List>
+		</ComboList>
+	</Combo2>
+
+	<Combo3>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<Header>
+					<Type>Display</Type>
+					<Content>ACCOUNT NAME.</Content>
+					<Style>BodytextCol1</Style>
+				</Header>
+			</List>
+			<List>
+				<Header>
+					<Type>Display</Type>
+					<Content>%NAME%</Content>
+					<Style>BodytextCol2</Style>
+				</Header>
+			</List>
+		</ComboList>
+	</Combo3>
+
+	<Combo4>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<Header>
+					<Type>Display</Type>
+					<Content>Status.</Content>
+					<Style>BodytextCol1</Style>
+				</Header>
+			</List>
+			<List>
+				<Header>
+					<Type>Display</Type>
+					<Content>%STATUS%</Content>
+					<Style>BodytextCol2</Style>
+				</Header>
+			</List>
+		</ComboList>
+	</Combo4>
+
+	<Combo5>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<Header>
+					<Type>Display</Type>
+					<Content>Card Type.</Content>
+					<Style>BodytextCol1</Style>
+				</Header>
+			</List>
+			<List>
+				<Header>
+					<Type>Display</Type>
+					<Content>%TYPE%</Content>
+					<Style>BodytextCol2</Style>
+				</Header>
+			</List>
+		</ComboList>
+	</Combo5>
+
+	<Combo6>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<Header>
+					<Type>Display</Type>
+					<Content>Card Issuer.</Content>
+					<Style>BodytextCol1</Style>
+				</Header>
+			</List>
+			<List>
+				<Header>
+					<Type>Display</Type>
+					<Content>%ISSUER%</Content>
+					<Style>BodytextCol2</Style>
+				</Header>
+			</List>
+		</ComboList>
+	</Combo6>
+
+	<Combo7>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<Header>
+					<Type>Display</Type>
+					<Content>Available Credit Limit.</Content>
+					<Style>BodytextCol1</Style>
+				</Header>
+			</List>
+			<List>
+				<Header>
+					<Type>Display</Type>
+					<Content>%ACLIMIT%</Content>
+					<Style>BodytextCol2</Style>
+				</Header>
+			</List>
+		</ComboList>
+	</Combo7>
+
+	<Combo8>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<Header>
+					<Type>Display</Type>
+					<Content>Available Cash Limit.</Content>
+					<Style>BodytextCol1</Style>
+				</Header>
+
+			</List>
+			<List>
+				<Header>
+					<Type>Display</Type>
+					<Content>%ACL%</Content>
+					<Style>BodytextCol2</Style>
+				</Header>
+
+			</List>
+		</ComboList>
+	</Combo8>
+
+	<Combo9>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<Header>
+					<Type>Display</Type>
+					<Content>Total Amount Due</Content>
+					<Style>BodytextCol1</Style>
+				</Header>
+
+			</List>
+			<List>
+				<Header>
+					<Type>Display</Type>
+					<Content>%AMOUNT%</Content>
+					<Style>BodytextCol2</Style>
+				</Header>
+
+			</List>
+		</ComboList>
+	</Combo9>
+
+	<Combo10>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<Header>
+					<Type>Display</Type>
+					<Content>Last Billed Amount</Content>
+					<Style>BodytextCol1</Style>
+				</Header>
+
+			</List>
+			<List>
+				<Header>
+					<Type>Display</Type>
+					<Content>%LBA%</Content>
+					<Style>BodytextCol2</Style>
+				</Header>
+
+			</List>
+		</ComboList>
+	</Combo10>
+
+	<Combo11>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<Header>
+					<Type>Display</Type>
+					<Content>Total Credit Limit</Content>
+					<Style>BodytextCol1</Style>
+				</Header>
+
+			</List>
+			<List>
+				<Header>
+					<Type>Display</Type>
+					<Content>%TCL%</Content>
+					<Style>BodytextCol2</Style>
+				</Header>
+			</List>
+		</ComboList>
+	</Combo11>
+
+	<Combo12>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<Header>
+					<Type>Display</Type>
+					<Content>Total Cash Limit.</Content>
+					<Style>BodytextCol1</Style>
+				</Header>
+
+			</List>
+			<List>
+				<Header>
+					<Type>Display</Type>
+					<Content>%LIMIT%</Content>
+					<Style>BodytextCol2</Style>
+				</Header>
+			</List>
+		</ComboList>
+	</Combo12>
+
+	<Combo13>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<Header>
+					<Type>Display</Type>
+					<Content>Purchases.</Content>
+					<Style>BodytextCol1</Style>
+				</Header>
+
+			</List>
+			<List>
+				<Header>
+					<Type>Display</Type>
+					<Content>%PURCHASE%</Content>
+					<Style>BodytextCol2</Style>
+				</Header>
+			</List>
+		</ComboList>
+	</Combo13>
+
+	<Combo14>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<Header>
+					<Type>Display</Type>
+					<Content>Previous Balances.</Content>
+					<Style>BodytextCol1</Style>
+				</Header>
+
+			</List>
+			<List>
+				<Header>
+					<Type>Display</Type>
+					<Content>%PBAL%</Content>
+					<Style>BodytextCol2</Style>
+				</Header>
+			</List>
+		</ComboList>
+	</Combo14>
+
+
+	<Combo15>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<Header>
+					<Type>Display</Type>
+					<Content>Cash Advance.</Content>
+					<Style>BodytextCol1</Style>
+				</Header>
+
+			</List>
+			<List>
+				<Header>
+					<Type>Display</Type>
+					<Content>%CASH%</Content>
+					<Style>BodytextCol2</Style>
+				</Header>
+			</List>
+		</ComboList>
+	</Combo15>
+
+	<Combo16>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<Header>
+					<Type>Display</Type>
+					<Content>Payment Credit.</Content>
+					<Style>BodytextCol1</Style>
+				</Header>
+
+			</List>
+			<List>
+				<Header>
+					<Type>Display</Type>
+					<Content>%CREDIT%</Content>
+					<Style>BodytextCol2</Style>
+				</Header>
+			</List>
+		</ComboList>
+	</Combo16>
+
+	<Combo17>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<Header>
+					<Type>Display</Type>
+					<Content>Late Payment Charges.</Content>
+					<Style>BodytextCol1</Style>
+				</Header>
+
+			</List>
+			<List>
+				<Header>
+					<Type>Display</Type>
+					<Content>%LDUE%</Content>
+					<Style>BodytextCol2</Style>
+				</Header>
+			</List>
+		</ComboList>
+	</Combo17>
+
+	<Combo18>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<Header>
+					<Type>Display</Type>
+					<Content>Service Charges.</Content>
+					<Style>BodytextCol1</Style>
+				</Header>
+
+			</List>
+			<List>
+				<Header>
+					<Type>Display</Type>
+					<Content>%CHARGE%</Content>
+					<Style>BodytextCol2</Style>
+				</Header>
+			</List>
+		</ComboList>
+	</Combo18>
+
+	<Combo19>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<Header>
+					<Type>Display</Type>
+					<Content>Billing Date.</Content>
+					<Style>BodytextCol1</Style>
+				</Header>
+
+			</List>
+			<List>
+				<Header>
+					<Type>Display</Type>
+					<Content>%BDUE%</Content>
+					<Style>BodytextCol2</Style>
+				</Header>
+			</List>
+		</ComboList>
+	</Combo19>
+
+	<Combo20>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<Header>
+					<Type>Display</Type>
+					<Content>Payment Due Date.</Content>
+					<Style>BodytextCol1</Style>
+				</Header>
+
+			</List>
+			<List>
+				<Header>
+					<Type>Display</Type>
+					<Content>%PDUE%</Content>
+					<Style>BodytextCol2</Style>
+				</Header>
+			</List>
+		</ComboList>
+	</Combo20>
+
+	<Combo21>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<Header>
+					<Type>Display</Type>
+					<Content>Reward Points Closing Balance.</Content>
+					<Style>BodytextCol1</Style>
+				</Header>
+
+			</List>
+			<List>
+				<Header>
+					<Type>Display</Type>
+					<Content>%CBAL%</Content>
+					<Style>BodytextCol2</Style>
+				</Header>
+			</List>
+		</ComboList>
+	</Combo21>
+	<LineBreak8>
+		<Type>LineBreak</Type>
+	</LineBreak8>
+	<LineBreak8>
+		<Type>LineBreak</Type>
+	</LineBreak8>
+	<LineBreak8>
+		<Type>LineBreak</Type>
+	</LineBreak8>
+	<LineBreak8>
+		<Type>LineBreak</Type>
+	</LineBreak8>
+
+	<SampleDivStart>
+		<Type>DIVStart</Type>
+		<Value>successLinkBar</Value>
+	</SampleDivStart>
+	<message>
+		<Type>Display</Type>
+		<Content>You may like to browse other related services</Content>
+	</message>
+	<SampleDivEnd>
+		<Type>DIVEnd</Type>
+	</SampleDivEnd>
+	<AccountMenuList>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Balance Inquiry</Content>
+		<URL>BalanceInqRq</URL>
+		<Style>TabStyle</Style>
+	</AccountMenuList>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<AccountMenuList>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Mini Statement</Content>
+		<URL>MiniStatementRq</URL>
+		<Style>TabStyle</Style>
+	</AccountMenuList>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<AccountMenuList>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Transaction History</Content>
+		<URL>TranHistoryRq</URL>
+		<Style>TabStyle</Style>
+	</AccountMenuList>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<AccountMenuList>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Cheque Book Inquiry</Content>
+		<URL>ChequeInqRq</URL>
+		<Style>TabStyle</Style>
+	</AccountMenuList>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<AccountMenuList>
+		<Type>HyperlinkDisplay</Type>
+		<Content>New ATM Pin Request</Content>
+		<URL>NAP</URL>
+		<Style>TabStyle</Style>
+	</AccountMenuList>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<AccountMenuList>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Pay Credit Card Bills</Content>
+		<URL>BillsMainUrlRq</URL>
+		<Style>TabStyle</Style>
+	</AccountMenuList>
+
+
+	<SessKey>%SESSKEY%</SessKey>
+
+
+</CCDetailsRq>

@@ -1,0 +1,11 @@
+<Help>
+    	<pageName>ApplyCreditCardConfirm</pageName>
+        <Header>Apply Credit Card</Header>
+	<Record>	
+		<Question>What is Apply New Credit Card Confirmation page?_es</Question>
+		<Answer>This is confirmation page displaying all the required details provided by user for applying new credit card._es</Answer>		
+	</Record>
+	
+        <Footer>This is help page</Footer>
+</Help>
+

@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_Demat_ISINLookupPage</pageName>
+        <Header>Panel_Demat_ISINLookup</Header>
+	<Record>	
+		<Question>What is Panel_Demat_ISINLookup</Question>
+		<Answer>Panel_Demat_ISINLookup</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

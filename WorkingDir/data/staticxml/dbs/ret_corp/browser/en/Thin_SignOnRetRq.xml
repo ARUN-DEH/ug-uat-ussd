@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>DashboardPage</pageName>
+        <Header>Welcome to Finacle Mobile Banking</Header>
+	<Record>	
+		<Question>What is this screen about?</Question>
+		<Answer>The login screen to enter Password.</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

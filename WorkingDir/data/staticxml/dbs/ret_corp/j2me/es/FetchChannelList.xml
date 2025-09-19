@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Mobile Banking Registration</pageName>
+        <Header>Mobile Banking Registration</Header>
+	<Record>	
+		<Question>What is Mobile Banking Registration_es</Question>
+		<Answer>Mobile Banking Registration_es</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

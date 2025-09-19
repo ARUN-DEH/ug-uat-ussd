@@ -1,0 +1,10 @@
+<Help>
+    	<pageName>iPhone_RegisterOtherChannelsChannelSelection</pageName>
+        <Header>Channel Selection </Header>
+	<Record>	
+		<Question>What is Channel Selection ?</Question>
+		<Answer>This screen allows user to select channels to proceed the registration</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>
+

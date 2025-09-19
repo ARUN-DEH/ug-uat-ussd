@@ -1,0 +1,36 @@
+<HomePage>
+<LineBreak>
+      <Type>LineBreak</Type>
+ </LineBreak>
+
+<Header>
+
+<Type>Display</Type>
+
+<Content>
+You have reached the maximum retry attempts for this access mode. The usage of this access mode is being disabled. Kindly contact the bank for further information.
+</Content>
+
+</Header>
+
+
+<LineBreak>
+      <Type>LineBreak</Type>
+</LineBreak>
+    
+<CorpUser>
+
+<Type>HyperlinkDisplay</Type>
+
+<Content>Go to  Login Page </Content>
+
+<URL>HomePage&amp;MBLocale=en</URL>
+
+<Style>MainMenuStyle</Style>
+
+</CorpUser>
+
+
+<SessKey>%SESSKEY%</SessKey>
+
+</HomePage>

@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>ViewCreditCardTransfer</pageName>
+        <Header>View Credit Card Transfers</Header>
+	<Record>	
+		<Question></Question>
+		<Answer></Answer>		
+	</Record>
+        <Footer>this is help page of details of Credit Card Transfer</Footer>
+</Help>

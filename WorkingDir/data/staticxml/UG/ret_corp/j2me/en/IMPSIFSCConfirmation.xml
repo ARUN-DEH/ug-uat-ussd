@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Transfer funds using IFSC Code</pageName>
+        <Header>Transfer funds using IFSC Code</Header>
+	<Record>	
+		<Question>What is Transfer funds using IFSC Code</Question>
+		<Answer>Transfer funds using IFSC Code</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

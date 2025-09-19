@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>AndroidTab_ActivationSMSOTP</pageName>
+        <Header>AndroidTab_ActivationSMSOTP</Header>
+	<Record>	
+		<Question>What is AndroidTab_ActivationSMSOTP</Question>
+		<Answer>AndroidTab_ActivationSMSOTP</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

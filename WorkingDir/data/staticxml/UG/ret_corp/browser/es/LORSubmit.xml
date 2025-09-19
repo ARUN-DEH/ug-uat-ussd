@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Opening Loan A/C</pageName>
+        <Header>Opening Loan A/C</Header>
+	<Record>	
+		<Question>What is Opening Loan A/C_es</Question>
+		<Answer>Opening Loan A/C_es</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

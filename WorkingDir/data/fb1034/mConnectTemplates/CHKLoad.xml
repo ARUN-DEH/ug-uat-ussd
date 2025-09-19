@@ -1,0 +1,192 @@
+<LoadRs>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<BtnValue>%BACK%</BtnValue>
+					<Style>%btnBack%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__BACK__>
+			</List>
+
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>New Chequebook request</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnLogOut%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</LogOut>
+			</List>
+
+			<List>
+				<HOMETAG>
+					<Type>Button</Type>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%HOMESTYLE%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+					<BtnValue>%HOME%</BtnValue>
+				</HOMETAG>
+			</List>
+
+		</ComboList>
+	</Combo1>
+
+	<Line>
+		<Type>LineBreak</Type>
+	</Line>
+
+	<AccountID>
+		<Type>Options</Type>
+		<Title>A/c. ID</Title>
+		<Rqd>True</Rqd>
+		<Style>BodyText</Style>
+		<Options>
+			<Option>
+				<Content>Select</Content>
+				<Value>-1</Value>
+			</Option>
+			%ACCIDS%
+		</Options>
+	</AccountID>
+
+	<Line3>
+		<Type>LineBreak</Type>
+	</Line3>
+
+	<AddresseeName>
+		<Type>Text</Type>
+		<Title>Addressee Name</Title>
+		<Size>30</Size>
+		<Rqd>True</Rqd>
+		<Style>BodyText</Style>
+	</AddresseeName>
+
+	<Line4>
+		<Type>LineBreak</Type>
+	</Line4>
+
+	<Address1>
+		<Type>Text</Type>
+		<Title>Address</Title>
+		<Size>30</Size>
+		<Rqd>True</Rqd>
+		<Style>BodyText</Style>
+	</Address1>
+
+	<Address2>
+		<Type>Text</Type>
+		<Title></Title>
+		<Size>30</Size>
+		<Rqd>False</Rqd>
+		<Style>AddressBodyText</Style>
+	</Address2>
+
+	<Address3>
+		<Type>Text</Type>
+		<Title></Title>
+		<Size>30</Size>
+		<Rqd>False</Rqd>
+		<Style>AddressBodyText</Style>
+	</Address3>
+
+	<Address4>
+		<Type>Text</Type>
+		<Title></Title>
+		<Size>30</Size>
+		<Rqd>False</Rqd>
+		<Style>AddressBodyText</Style>
+	</Address4>
+
+	<Line5>
+		<Type>LineBreak</Type>
+	</Line5>
+
+	<Leaves>
+		<Type>Options</Type>
+		<Title>No. of Cheques</Title>
+		<Style>BodyText</Style>
+		<Options>
+			<Option>
+				<Content>Select</Content>
+				<Value>-1</Value>
+			</Option>
+			%LIST%
+		</Options>
+	</Leaves>
+
+	<Line6>
+		<Type>LineBreak</Type>
+	</Line6>
+
+	<Remarks>
+		<Type>Text</Type>
+		<Title>Txn. Remarks</Title>
+		<Size>80</Size>
+		<Rqd>False</Rqd>
+		<Style>BodyText</Style>
+	</Remarks>
+
+	<Line7>
+		<Type>LineBreak</Type>
+	</Line7>
+
+	<ChargeAccountID>
+		<Type>Options</Type>
+		<Title>Debit Service Charge A/c.</Title>
+		<Rqd>True</Rqd>
+		<Style>BodyText</Style>
+		<Options>
+			<Option>
+				<Content>Select</Content>
+				<Value>-1</Value>
+			</Option>
+			%ACCIDS%
+		</Options>
+	</ChargeAccountID>
+
+	<Line8>
+		<Type>LineBreak</Type>
+	</Line8>
+
+	<REQUESTID>
+		<Type>HiddenDisplay</Type>
+		<Content>CHK</Content>
+	</REQUESTID>
+
+
+	<SubmitOfflineRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Proceed</BtnValue>
+		<Style>SelectButton</Style>
+	</SubmitOfflineRq>
+
+	<HiddenHead>
+		<Type>HiddenDisplay</Type>
+		<Content>New Chequebook request</Content>
+	</HiddenHead>
+	
+	<SessKey>%SESSKEY%</SessKey>
+
+</LoadRs>

@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>AndroidTab_PaymentRecPage</pageName>
+        <Header>AndroidTab_PaymentRec</Header>
+	<Record>	
+		<Question>What is AndroidTab_PaymentRec</Question>
+		<Answer>AndroidTab_PaymentRec</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

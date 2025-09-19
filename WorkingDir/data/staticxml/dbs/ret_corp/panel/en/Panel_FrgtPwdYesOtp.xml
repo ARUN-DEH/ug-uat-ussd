@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_FrgtPwdYesOtpPage</pageName>
+        <Header>Panel_FrgtPwdYesOtp</Header>
+	<Record>	
+		<Question>What is Panel_FrgtPwdYesOtp</Question>
+		<Answer>Panel_FrgtPwdYesOtp</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

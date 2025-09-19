@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>DashboardPagea</pageName>
+        <Header>View Transfer Details</Header>
+	<Record>	
+		<Question>What is iPhone_IncompleteTxnResults</Question>
+		<Answer>iPhone_IncompleteTxnResults</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

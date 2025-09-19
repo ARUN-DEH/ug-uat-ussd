@@ -1,0 +1,65 @@
+<SignOffUrlRq>
+
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Finacle Mobile Banking</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+
+		</ComboList>
+	</Combo1>
+
+	<Line1>
+		<Type>LineBreak</Type>
+	</Line1>
+	<Header>
+		<Type>Display</Type>
+		<Content>Are you sure you want to Logout?</Content>
+	</Header>
+	<L1>
+		<Type>LineBreak</Type>
+	</L1>
+	<Type>Combo</Type>
+	<ComboList>
+		<List>
+			<__BACK__>
+				<Type>Button</Type>
+				<DisplayType>Submit</DisplayType>
+				<BtnValue>Cancel</BtnValue>
+				<Style>SelectButton</Style>
+			</__BACK__>
+		</List>
+
+		<List>
+			<Space>
+				<Type>Space</Type>
+				<Value>&amp;#160&amp;#160&amp;#160&amp;#160&amp;#160&amp;#160
+				</Value>
+			</Space>
+		</List>
+
+		<List>
+			<__LOGOUT__>
+				<Type>Button</Type>
+				<DisplayType>Submit</DisplayType>
+				<BtnValue>Logout</BtnValue>
+				<Style>SelectButton</Style>
+			</__LOGOUT__>
+
+		</List>
+	</ComboList>
+
+	<SessKey>%SESSKEY%</SessKey>
+
+</SignOffUrlRq>

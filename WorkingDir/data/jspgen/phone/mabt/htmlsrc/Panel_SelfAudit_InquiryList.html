@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+<title>Untitled</title>
+<!--Srikanth_Dyapa_Using google maps--><script type="text/javascript" src="http://maps.google.com/maps/api/js?v=3&amp;sensor=false"></script>
+<script type="text/javascript" src="dojo/dojo.js" data-dojo-config="'parseOnLoad':true,'async':true,'packages':[{'name':'gridx','location':'../gridx'},{'name':'clipart','location':'../../clipart'},{'name':'maqettaSamples','location':'../../../samples'},{'name':'maqettaTemplates','location':'../../../templates'},{'name':'maqetta','location':'../../maqetta'},{'name':'shapes','location':'../../shapes'},{'name':'widgets','location':'../../custom'}],'themeMap':[['Android','',['themes/android/android.css']],['BlackBerry','',['themes/blackberry/blackberry.css']],['iPad','',['themes/ipad/ipad.css']],['iPhone','',['themes/iphone/iphone.css']],['.*','',['themes/iphone/iphone.css']]],'mblThemeFiles':[],'mblLoadCompatPattern':''"></script>
+<script type="text/javascript">
+require([
+  "dijit/dijit",
+  "dojo/parser",
+  "maqetta/space",
+  "maqetta/AppStates",
+  "dojox/mobile",
+  "dojox/mobile/deviceTheme",
+  "dojox/mobile/compat",
+  "dojox/mobile/Viewcontainer",
+  "dojox/mobile/Panel",
+  "dojox/mobile/Tabcontainer",
+  "dojox/mobile/Tabview",
+  "dojox/mobile/Table",
+  "dojox/mobile/tHeader",
+  "dojox/mobile/tRow",
+  "dojox/mobile/tCell"
+]);
+</script>
+<style>@import "themes/claro/claro.css";@import "lib/dojo/dojox/mobile/themes/common/domButtons/DomButtonRedBadge.css";@import "app.css";
+</style>
+<script type="text/javascript" src="app.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no"></meta>
+</head>
+<body class="claro" data-maq-device="iphone" data-maq-flow-layout="false" data-maq-comptype="mobile" data-maq-ws="collapse" id="myapp" data-maq-appstates="{}">
+ <div data-dojo-type="dojox.mobile.Viewcontainer" id="Panel_SelfAudit_InquiryList" styleclass="clsFMBViewcontainer" pagetype="New" style="border-color: #000000; background-color: #FFFFFF; overflow: auto; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box; position: absolute; z-index: 900; left: 2px; top: 2px; background-image: url('img/marker_default.png');">
+   <div data-dojo-type="dojox.mobile.Panel" id="pnl_master" styleclass="clsFMBmasterpanelstyle" layout="none" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box; position: absolute; z-index: 900; left: 5.000024795532227px; top: 10px; width: 313.018518447876px; height: 466.0000305175781px;" showscrollbar="both">
+     <div data-dojo-type="dojox.mobile.Panel" id="header_panel" styleclass="clsFMBHeaderPanel" layout="none" showscrollbar="none" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box; position: absolute; z-index: 900; width: 295.05555534362793px; left: 15.981481552124023px; top: 134.3518524169922px; height: 38.962982177734375px;" widget-id="LoggedInHeaderWidget_prathamesh_r">
+       <Custom dvwidget="html.custom" id="INC_HEADER" datatypename="IncludeJSP" name-valuepair="styleclass=sample" style="outline-width: 1px; outline-style: dotted; outline-color: #808080; width: 322px; height: 34px; position: absolute; z-index: 900; left: -2px; top: 13px;" widget-id="IncludeJSPWidget_prathamesh_r"></Custom>
+     </div>
+     <div data-dojo-type="dojox.mobile.Panel" id="module_header" styleclass="clsFMBModuleHeaderPanel" layout="none" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box; height: 47px; position: absolute; z-index: 900; width: 300px; left: 2px; top: 17.018518447875977px;" showscrollbar="both" widget-id="FMBModuleHeader_sumalatha_kotturu">
+       <div data-dojo-type="dojox.mobile.Panel" id="pnl_modullabel" styleclass="clsFMBModulecontentpnl" layout="none" style="height: 20%; white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box; position: absolute; z-index: 900; left: 41.03703689575195px; top: 12.981481552124023px; width: 270.01851654052734px;" showscrollbar="both">
+         <Label dvwidget="html.label" id="module_label" styleclass="clsFMBModuleLabel" style="color: #000000; white-space: normal; word-wrap: break-word; overflow: hidden; width: 293px; height: 44px; left: 2px; top: 13px;">
+           Self Audit List</Label>
+       </div>
+       <div data-dojo-type="dojox.mobile.Panel" id="module_help_panel" styleclass="clsFMBHelpPanel" layout="none" style="height: 20%; white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box; position: absolute; z-index: 900; left: 93.03703689575195px; top: 12.981481552124023px; width: 218.01851654052734px;" showscrollbar="both">
+         <Custom dvwidget="html.custom" id="help" datatypename="HELP" name-valuepair="styleclass=clsFMBHelpPanel" style="outline-width: 1px; outline-style: dotted; outline-color: #808080; height: 103px; position: absolute; z-index: 900; left: -23px; top: 2px; width: 220px;" widget-id="Help_divey_chandra"></Custom>
+       </div>
+     </div>
+     <div data-dojo-type="dojox.mobile.Panel" id="body_panel" styleclass="clsFMBBodyPanel" layout="none" vscrollable="true" sepspacing="0" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box; position: absolute; z-index: 900; width: 306px; height: 332px; left: 5px; top: 106px;" showscrollbar="both">
+   <div data-dojo-type="dojox.mobile.Panel" id="ministmnttbl" styleclass="clsFMBoverallTablepanel" layout="none" style="height: 20%; white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box; position: absolute; z-index: 900; left: 67px; top: 9px; width: 241px;" showscrollbar="both">
+         <div data-dojo-type="dojox.mobile.Panel" id="header" styleclass="clsFMBTable" layout="none" style="height: 20%; white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box; position: absolute; z-index: 900; left: 80px; top: 42.5px; width: 231px;" showscrollbar="both">
+<div data-dojo-type="dojox.mobile.Panel" id="headerdatelblpnl" styleclass="clsFMBTableHeader50pc" layout="none" style="height: 20%; white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box; position: absolute; z-index: 900; left: 40px; top: 42px; width: 201px;" showscrollbar="both">
+  <Label dvwidget="html.label" id="DateColumn" style="color: #000000; white-space: normal; word-wrap: break-word; text-align: left; overflow: hidden; position: absolute; z-index: 900; left: 14px; top: 93px;" styleclass="clsFMBTableHeaderLabel">
+      abc</Label>
+  </div>
+   <div data-dojo-type="dojox.mobile.Panel" id="headerdesclblpnl" layout="none" style="height: 20%; white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box; position: absolute; z-index: 900; left: 2px; top: 11px; width: 159px;" showscrollbar="both" styleclass="clsFMBTableHeader50pc">
+     <Label dvwidget="html.label" id="DescColumn" styleclass="clsFMBTableHeaderLabel" style="color: #000000; white-space: normal; word-wrap: break-word; text-align: left; overflow: hidden; position: absolute; z-index: 900; left: 14px; top: 93px;">
+       abc</Label>
+   </div>
+ </div>
+         <div data-dojo-type="dojox.mobile.Panel" id="tRow" styleclass="clsFMBTable" name-valuepair="list=SelfAuditObject" layout="none" eventclick="anchor" pageid="Panel_SelfAudit_InquiryDetails&amp;SELECTED_INDEX=${position.index}" style="height: 20%; white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box; position: absolute; z-index: 900; left: 37px; top: 36px; width: 276px;" showscrollbar="both">
+           <div data-dojo-type="dojox.mobile.Panel" id="datadatelblpnl" styleclass="clsFMBTabledata50pc" layout="none" style="height: 20%; white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box; position: absolute; z-index: 900; left: 8px; top: 10px; width: 268px;" showscrollbar="both">
+             <Label dvwidget="html.label" id="DateCol" styleclass="clsFMBTabledataLabel" style="color: #000000; white-space: normal; word-wrap: break-word; text-align: left; overflow: hidden; position: absolute; z-index: 900; left: 32px; top: 35px;">
+               abc</Label>
+           </div>
+           <div data-dojo-type="dojox.mobile.Panel" id="datadesclblpnl" styleclass="clsFMBTabledata50pc" layout="none" style="height: 20%; white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box; position: absolute; z-index: 900; left: 81px; top: 61px; width: 227px;" showscrollbar="both">
+             <Label dvwidget="html.label" id="DescCol" styleclass="clsFMBTabledataLabel" style="color: #000000; white-space: normal; word-wrap: break-word; text-align: left; overflow: hidden; position: absolute; z-index: 900; left: 14px; top: 55px;">
+               abc</Label>
+           </div>
+         </div>
+       </div>
+     </div>
+     </div>
+ </div>
+</body>
+</html>

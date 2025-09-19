@@ -1,0 +1,349 @@
+<HIFConfig >
+	<implementationConfigList>
+		<implementationConfig>
+			<hostConfigList>			
+				<hostConfig hostName="EBanking">
+					<channelConfigList>
+						<channelConfig channelName="XML/HTTP">
+							<protocolHandlerClassName>com.infosys.hif.host.protocolhandler.impl.XmlHttpProtocolHandler</protocolHandlerClassName>
+							<propertyConfig>
+								<properties>
+									<property name="portNumber" value="32020" />
+
+									<property name="hostName" value="deh-uat.imbank.com" />
+
+									<property name="MessageFormat" value="XML"/>									
+
+									<property name="URL"	value="http://deh-uat.imbank.com/deh/XService"/>									
+									
+								</properties>
+							</propertyConfig>
+						</channelConfig>
+						
+						<channelConfig channelName="REST">
+							<protocolHandlerClassName>com.inm.hif.host.protocolhandler.impl.RESTProtocolHandler</protocolHandlerClassName>
+                          <propertyConfig>
+                                 <properties>
+                                    <property name="MessageFormat" value="JSON" />
+									<property name="CONNECT_TIMEOUT" value="2000000" />
+									<property name="REQUEST_TIMEOUT" value="2000000" />
+									<property name="BASE_URL"		value="http://deh-uat.imbank.com/deh" />
+                                 </properties>
+                          </propertyConfig>
+						</channelConfig>
+						
+						<channelConfig channelName="XML/UPLOAD/HTTP">
+							<protocolHandlerClassName>com.infosys.hif.host.protocolhandler.impl.XmlHttpUploadProtocolHandler</protocolHandlerClassName>
+							<propertyConfig>
+								<properties>
+								<property name="URL"	value="http://deh-uat.imbank.com/deh/XService"/>									
+								</properties>
+							</propertyConfig>
+						</channelConfig>
+						
+						
+
+						<channelConfig channelName="SOAP">
+							<protocolHandlerClassName>com.infosys.hif.host.protocolhandler.impl.SOAPProtocolHandler</protocolHandlerClassName>
+							<propertyConfig>
+								<properties>
+									<property name="URL"	value="http://10.66.49.120:8080/RDCWebService/services/BasicHttpBinding_IInstitutionDepositServiceV402"/> 
+								</properties>
+							</propertyConfig>
+						</channelConfig>
+						
+						<channelConfig channelName="EJB">
+							<protocolHandlerClassName>com.infosys.hif.host.protocolhandler.impl.EJBProtocolHandler</protocolHandlerClassName>
+							<propertyConfig>
+								<properties>
+									<property name="bootStrap" value="" />
+									<property name="helperPackage" value="com.infosys.hif.host.fb1102.servicehelper.impl." />
+								</properties>
+							</propertyConfig>
+						</channelConfig>	
+						
+						<channelConfig channelName="STATIC">
+							<protocolHandlerClassName>com.infosys.hif.host.protocolhandler.impl.NoHostProtocolHandler</protocolHandlerClassName>
+							<propertyConfig>
+								<properties>
+									<property name="bootStrap" value="" />																	
+								</properties>
+							</propertyConfig>
+						</channelConfig>
+							
+						<channelConfig channelName="SSO/STATIC">
+							<protocolHandlerClassName>com.infosys.hif.host.protocolhandler.impl.NoHostProtocolHandler</protocolHandlerClassName>
+							<propertyConfig>
+								<properties>
+									<property name="bootStrap" value="" />																	
+								</properties>
+							</propertyConfig>
+						</channelConfig>
+						<channelConfig channelName="STUB">
+							<protocolHandlerClassName>com.infosys.mba.framework.protocolhandler.impl.StubProtocolHandler</protocolHandlerClassName>
+							<propertyConfig>
+								<properties>
+									<property name="portNumber" value="10" />
+									<property name="hostName" value="localhost" />
+									<property name="MessageFormat" value="XML"/>														
+								</properties>
+							</propertyConfig>
+						</channelConfig>	
+						<channelConfig channelName="SSO/XML/HTTP">
+							<protocolHandlerClassName>com.infosys.hif.host.protocolhandler.impl.TAMXmlHttpProtocolHandler</protocolHandlerClassName>
+							<propertyConfig>
+								<properties>
+									<property name="portNumber" value="81" />
+									<property name="hostName" value="vchnarj2cbb2-05.ad.infosys.com" />
+									<property name="MessageFormat" value="XML"/>									
+									<property name="URL" value= "http://vchnarj2cbb2-05.ad.infosys.com:81/EB1102/corp/XService"/>  									
+								</properties>
+							</propertyConfig>
+						</channelConfig>
+                         <channelConfig channelName="MVAS">
+					<protocolHandlerClassName>com.infosys.hif.host.protocolhandler.impl.MVASProtocolHandler</protocolHandlerClassName>
+							<propertyConfig>
+								<properties>
+							<property name="helperPackage" value="com.infosys.hif.host.mvas01.servicehelper.impl." />
+									<property name="URL"	value="http://mngnet309714d:8080/mVAS/mVAS?wsdl"/>
+									<property name="QNAME"	value="http://mVAS.infosys.com/"/>
+									<property name="SERVICE"	value="MVASImplService"/>
+							</properties>
+							</propertyConfig>
+						</channelConfig>								
+					</channelConfigList>
+					<propertyConfig>
+						<properties>
+							<property name="retryCount" value="1" />
+						</properties>
+					</propertyConfig>
+				</hostConfig>				
+				<hostConfig hostName="EBankingUG">
+					<channelConfigList>
+						<channelConfig channelName="XML/HTTP">
+							<protocolHandlerClassName>com.infosys.hif.host.protocolhandler.impl.XmlHttpProtocolHandler</protocolHandlerClassName>
+							<propertyConfig>
+								<properties>
+									<property name="portNumber" value="32020" />
+
+									<property name="hostName" value="deh-uat.imbank.com" />
+
+									<property name="MessageFormat" value="XML"/>									
+
+									   <!-- <property name="URL" value="http://10.66.118.228:58080/corp/XService"/>--><!--
+									    <property name="URL" value="http://blp4ux08:12696/corp/XService"/>
+									  --><!--  <property name="URL" value="http://dwaraka:26100/corp/XService"/> -->
+									<property name="URL"	value="http://deh-uat.imbank.com/deh/XService"/>									
+									
+								</properties>
+							</propertyConfig>
+						</channelConfig>
+						<channelConfig channelName="REST">
+							<protocolHandlerClassName>com.inm.hif.host.protocolhandler.impl.RESTProtocolHandler</protocolHandlerClassName>
+                          <propertyConfig>
+                                 <properties>
+                                    <property name="MessageFormat" value="JSON" />
+									<property name="CONNECT_TIMEOUT" value="2000000" />
+									<property name="REQUEST_TIMEOUT" value="2000000" />
+									<property name="BASE_URL"		value="http://deh-uat.imbank.com" />
+									<property name="REQUEST_FORMAT" 	  value="JSON" />
+								    <property name="AUTH_END_POINT_URL"   value="/openauth/v2/oauth/token" />		                                	                                
+								    <property name="CONTENT_TYPE" 		  value="application/json" />
+                                 </properties>
+                          </propertyConfig>
+						</channelConfig>
+						<channelConfig channelName="XML/UPLOAD/HTTP">
+							<protocolHandlerClassName>com.infosys.hif.host.protocolhandler.impl.XmlHttpUploadProtocolHandler</protocolHandlerClassName>
+							<propertyConfig>
+								<properties>
+								<property name="URL"	value="http://deh-uat.imbank.com/deh/XService"/>									
+								</properties>
+							</propertyConfig>
+						</channelConfig>
+
+						<channelConfig channelName="SOAP">
+							<protocolHandlerClassName>com.infosys.hif.host.protocolhandler.impl.SOAPProtocolHandler</protocolHandlerClassName>
+							<propertyConfig>
+								<properties>
+									<property name="URL"	value="http://10.66.49.120:8080/RDCWebService/services/BasicHttpBinding_IInstitutionDepositServiceV402"/> 
+								</properties>
+							</propertyConfig>
+						</channelConfig>
+						
+						<channelConfig channelName="EJB">
+							<protocolHandlerClassName>com.infosys.hif.host.protocolhandler.impl.EJBProtocolHandler</protocolHandlerClassName>
+							<propertyConfig>
+								<properties>
+									<property name="bootStrap" value="" />
+									<property name="helperPackage" value="com.infosys.hif.host.fb1102.servicehelper.impl." />
+								</properties>
+							</propertyConfig>
+						</channelConfig>	
+						
+						<channelConfig channelName="STATIC">
+							<protocolHandlerClassName>com.infosys.hif.host.protocolhandler.impl.NoHostProtocolHandler</protocolHandlerClassName>
+							<propertyConfig>
+								<properties>
+									<property name="bootStrap" value="" />																	
+								</properties>
+							</propertyConfig>
+						</channelConfig>
+							
+						<channelConfig channelName="SSO/STATIC">
+							<protocolHandlerClassName>com.infosys.hif.host.protocolhandler.impl.NoHostProtocolHandler</protocolHandlerClassName>
+							<propertyConfig>
+								<properties>
+									<property name="bootStrap" value="" />																	
+								</properties>
+							</propertyConfig>
+						</channelConfig>
+						<channelConfig channelName="STUB">
+							<protocolHandlerClassName>com.infosys.mba.framework.protocolhandler.impl.StubProtocolHandler</protocolHandlerClassName>
+							<propertyConfig>
+								<properties>
+									<property name="portNumber" value="10" />
+									<property name="hostName" value="localhost" />
+									<property name="MessageFormat" value="XML"/>														
+								</properties>
+							</propertyConfig>
+						</channelConfig>	
+						<channelConfig channelName="SSO/XML/HTTP">
+							<protocolHandlerClassName>com.infosys.hif.host.protocolhandler.impl.TAMXmlHttpProtocolHandler</protocolHandlerClassName>
+							<propertyConfig>
+								<properties>
+									<property name="portNumber" value="81" />
+									<property name="hostName" value="vchnarj2cbb2-05.ad.infosys.com" />
+									<property name="MessageFormat" value="XML"/>									
+									<property name="URL" value= "http://vchnarj2cbb2-05.ad.infosys.com:81/EB1102/corp/XService"/>  									
+								</properties>
+							</propertyConfig>
+						</channelConfig>
+                         <channelConfig channelName="MVAS">
+					<protocolHandlerClassName>com.infosys.hif.host.protocolhandler.impl.MVASProtocolHandler</protocolHandlerClassName>
+							<propertyConfig>
+								<properties>
+							<property name="helperPackage" value="com.infosys.hif.host.mvas01.servicehelper.impl." />
+									<property name="URL"	value="http://mngnet309714d:8080/mVAS/mVAS?wsdl"/>
+									<property name="QNAME"	value="http://mVAS.infosys.com/"/>
+									<property name="SERVICE"	value="MVASImplService"/>
+							</properties>
+							</propertyConfig>
+						</channelConfig>								
+					</channelConfigList>
+					<propertyConfig>
+						<properties>
+							<property name="retryCount" value="1" />
+						</properties>
+					</propertyConfig>
+				</hostConfig>	
+				<hostConfig hostName="EBankingDEFAULT">
+					<channelConfigList>
+						<channelConfig channelName="XML/HTTP">
+							<protocolHandlerClassName>com.infosys.hif.host.protocolhandler.impl.XmlHttpProtocolHandler</protocolHandlerClassName>
+							<propertyConfig>
+								<properties>
+									<property name="portNumber" value="12696" />
+
+									<property name="hostName" value="blp4ux08:12696" />
+
+									<property name="MessageFormat" value="XML"/>									
+
+									   <!-- <property name="URL" value="http://10.66.118.228:58080/corp/XService"/>--><!--
+									    <property name="URL" value="http://blp4ux08:12696/corp/XService"/>
+									  --><!--  <property name="URL" value="http://dwaraka:26100/corp/XService"/> -->
+									<property name="URL" value="http://deh-uat.imbank.com/deh/XService"/> 
+									
+								</properties>
+							</propertyConfig>
+						</channelConfig>
+
+						<channelConfig channelName="REST">
+							<protocolHandlerClassName>com.inm.hif.host.protocolhandler.impl.RESTProtocolHandler</protocolHandlerClassName>
+                          <propertyConfig>
+                                 <properties>
+                                    <property name="MessageFormat" value="JSON" />
+									<property name="CONNECT_TIMEOUT" value="2000000" />
+									<property name="REQUEST_TIMEOUT" value="2000000" />
+									<property name="BASE_URL"		value="http://deh-uat.imbank.com/deh" />
+                                 </properties>
+                          </propertyConfig>
+						</channelConfig>
+						<channelConfig channelName="SOAP">
+							<protocolHandlerClassName>com.infosys.hif.host.protocolhandler.impl.SOAPProtocolHandler</protocolHandlerClassName>
+							<propertyConfig>
+								<properties>
+									<property name="URL"	value="http://10.66.49.120:8080/RDCWebService/services/BasicHttpBinding_IInstitutionDepositServiceV402"/> 
+								</properties>
+							</propertyConfig>
+						</channelConfig>
+						
+						<channelConfig channelName="EJB">
+							<protocolHandlerClassName>com.infosys.hif.host.protocolhandler.impl.EJBProtocolHandler</protocolHandlerClassName>
+							<propertyConfig>
+								<properties>
+									<property name="bootStrap" value="" />
+									<property name="helperPackage" value="com.infosys.hif.host.fb1102.servicehelper.impl." />
+								</properties>
+							</propertyConfig>
+						</channelConfig>	
+						
+						<channelConfig channelName="STATIC">
+							<protocolHandlerClassName>com.infosys.hif.host.protocolhandler.impl.NoHostProtocolHandler</protocolHandlerClassName>
+							<propertyConfig>
+								<properties>
+									<property name="bootStrap" value="" />																	
+								</properties>
+							</propertyConfig>
+						</channelConfig>
+							
+						<channelConfig channelName="SSO/STATIC">
+							<protocolHandlerClassName>com.infosys.hif.host.protocolhandler.impl.NoHostProtocolHandler</protocolHandlerClassName>
+							<propertyConfig>
+								<properties>
+									<property name="bootStrap" value="" />																	
+								</properties>
+							</propertyConfig>
+						</channelConfig>
+						<channelConfig channelName="STUB">
+							<protocolHandlerClassName>com.infosys.mba.framework.protocolhandler.impl.StubProtocolHandler</protocolHandlerClassName>
+							<propertyConfig>
+								<properties>
+									<property name="portNumber" value="10" />
+									<property name="hostName" value="localhost" />
+									<property name="MessageFormat" value="XML"/>														
+								</properties>
+							</propertyConfig>
+						</channelConfig>	
+						<channelConfig channelName="SSO/XML/HTTP">
+							<protocolHandlerClassName>com.infosys.hif.host.protocolhandler.impl.TAMXmlHttpProtocolHandler</protocolHandlerClassName>
+							<propertyConfig>
+								<properties>
+									<property name="portNumber" value="81" />
+									<property name="hostName" value="vchnarj2cbb2-05.ad.infosys.com" />
+									<property name="MessageFormat" value="XML"/>									
+									<property name="URL" value= "http://vchnarj2cbb2-05.ad.infosys.com:81/EB1102/corp/XService"/>  									
+								</properties>
+							</propertyConfig>
+						</channelConfig>
+                         <channelConfig channelName="MVAS">
+					<protocolHandlerClassName>com.infosys.hif.host.protocolhandler.impl.MVASProtocolHandler</protocolHandlerClassName>
+							<propertyConfig>
+								<properties>
+							<property name="helperPackage" value="com.infosys.hif.host.mvas01.servicehelper.impl." />
+									<property name="URL"	value="http://mngnet309714d:8080/mVAS/mVAS?wsdl"/>
+									<property name="QNAME"	value="http://mVAS.infosys.com/"/>
+									<property name="SERVICE"	value="MVASImplService"/>
+							</properties>
+							</propertyConfig>
+						</channelConfig>								
+					</channelConfigList>
+					<propertyConfig>
+						<properties>
+							<property name="retryCount" value="1" />
+						</properties>
+					</propertyConfig>
+				</hostConfig>	
+			</hostConfigList>
+		</implementationConfig>
+	</implementationConfigList>
+</HIFConfig>

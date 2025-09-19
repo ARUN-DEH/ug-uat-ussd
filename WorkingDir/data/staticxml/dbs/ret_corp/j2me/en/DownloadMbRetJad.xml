@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Download Application</pageName>
+        <Header>Download Application</Header>
+	<Record>	
+		<Question>What is Download Application</Question>
+		<Answer>Download Application</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

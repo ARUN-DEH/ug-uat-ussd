@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ISINDetailsRequest xmlns="http://www.infosys.com/request/ISINDetails"
+                xmlns:hd="http://www.infosys.com/request/header"
+                xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                xsi:schemaLocation="http://www.infosys.com/request/ISINDetails ISINDetailsRequest.xsd">
+
+                <hd:header>
+                                <hd:BANK_ID>%BANK_ID%</hd:BANK_ID>
+                                <hd:LANGUAGE_ID>%LANGUAGE_ID%</hd:LANGUAGE_ID>
+                                <hd:CHANNEL_ID>I</hd:CHANNEL_ID>
+                                <hd:LOGIN_FLAG>1</hd:LOGIN_FLAG>
+                                <hd:__SRVCID__>ISIHYP</hd:__SRVCID__>
+                                <hd:STATEMODE>N</hd:STATEMODE>
+                                <hd:OPFMT>XML</hd:OPFMT>
+                                <hd:IPFMT>XML</hd:IPFMT>
+                                <hd:USER_PRINCIPAL>%USER_PRINCIPAL%</hd:USER_PRINCIPAL>
+                                <hd:CORP_PRINCIPAL>%CORP_PRINCIPAL%</hd:CORP_PRINCIPAL>
+                                <hd:ACCESS_CODE>%ACCESS_CODE%</hd:ACCESS_CODE>
+                </hd:header>
+       <ISINDetails>
+        <ISININPUT>%ISIN%</ISININPUT>
+       </ISINDetails>
+</ISINDetailsRequest>
+

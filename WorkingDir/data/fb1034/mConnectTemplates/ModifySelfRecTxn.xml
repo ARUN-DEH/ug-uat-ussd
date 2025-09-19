@@ -1,0 +1,210 @@
+<ModifySelfRecTxn>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<BtnValue>%BACK%</BtnValue>
+					<Style>%btnBack%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__BACK__>
+			</List>
+
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Modify Recurring Txn</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnLogOut%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</LogOut>
+
+			</List>
+
+			<List>
+				<__HOME__>
+					<Type>Button</Type>
+					<BtnValue>%HOME%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnHome%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__HOME__>
+			</List>
+
+		</ComboList>
+	</Combo1>
+
+	<Line7>
+		<Type>LineBreak</Type>
+	</Line7>
+
+
+	<INITOR_ID>
+		<Type>Options</Type>
+		<Rqd>True</Rqd>
+		<Title>From A/c.</Title>
+		<Style>BodyText</Style>
+		<Options>
+			<Option>
+				<Content>Select</Content>
+				<Value>-1</Value>
+			</Option>
+			%INITOR_ID_DATA%
+		</Options>
+	</INITOR_ID>
+	<line8>
+		<Type>LineBreak</Type>
+	</line8>
+
+	<TRAN_CP_ENTITY_ID>
+		<Type>Options</Type>
+		<Rqd>True</Rqd>
+		<Title>To A/c.</Title>
+		<Style>BodyText</Style>
+		<Options>
+			<Option>
+				<Content>Select</Content>
+				<Value>-1</Value>
+			</Option>
+			%TRAN_CP_ENTITY_ID_DATA%
+		</Options>
+	</TRAN_CP_ENTITY_ID>
+	<Line1>
+		<Type>LineBreak</Type>
+	</Line1>
+
+	<TXN_DATE>
+		<Type>Text</Type>
+		<Rqd>True</Rqd>
+		<Title>Next Installment Date</Title>
+		<Style>BodyText</Style>
+		<Value>%TXN_DATE%</Value>
+	</TXN_DATE>
+	<New_Header>
+		<Type>Display</Type>
+		<Content>(DD/MM/YYYY)</Content>
+		<Style>BodyText</Style>
+	</New_Header>
+	<Line10>
+		<Type>LineBreak</Type>
+	</Line10>
+
+	<TXN_CRN>
+		<Type>Options</Type>
+		<Rqd>True</Rqd>
+		<Title>Currency</Title>
+		<Options>
+			<Option>
+				<Content>Select</Content>
+				<Value>-1</Value>
+			</Option>
+			%CURRENCYLIST%
+		</Options>
+	</TXN_CRN>
+	<Line2>
+		<Type>LineBreak</Type>
+	</Line2>
+
+	<REC_FREQ>
+		<Type>Options</Type>
+		<Rqd>True</Rqd>
+		<Title>Frequency</Title>
+		<Style>BodyText</Style>
+		<Options>
+			<Option>
+				<Content>Select</Content>
+				<Value>-1</Value>
+			</Option>
+			%REC_FREQ%
+		</Options>
+	</REC_FREQ>
+	<Line3>
+		<Type>LineBreak</Type>
+	</Line3>
+
+	<REC_NDAYS>
+		<Type>Number</Type>
+		<Title>No. of Days</Title>
+		<Size>5</Size>
+		<Rqd>False</Rqd>
+		<Style>BodyText</Style>
+		<Value>%REC_NDAYS%</Value>
+	</REC_NDAYS>
+	<New_Header1>
+		<Type>Display</Type>
+		<Content>(Please enter if frequency is Every "N" Days)</Content>
+		<Style>BodyText</Style>
+	</New_Header1>
+	<Line4>
+		<Type>LineBreak</Type>
+	</Line4>
+
+	<REC_INSTLMNT>
+		<Type>Number</Type>
+		<Title>No. of Installments</Title>
+		<Size>5</Size>
+		<Rqd>True</Rqd>
+		<Style>BodyText</Style>
+		<Value>%NO_INST%</Value>
+	</REC_INSTLMNT>
+	<Line5>
+		<Type>LineBreak</Type>
+	</Line5>
+
+	<ENTRY_AMT>
+		<Type>Text</Type>
+		<Title>Amount</Title>
+		<Size>16</Size>
+		<Rqd>True</Rqd>
+		<Style>BodyText</Style>
+		<Value>%AMNT%</Value>
+	</ENTRY_AMT>
+	<Line6>
+		<Type>LineBreak</Type>
+	</Line6>
+
+	<Holiday_Criteria>
+		<Type>Options</Type>
+		<Rqd>False</Rqd>
+		<Title>On Holidays</Title>
+		<Style>BodyText</Style>
+		<Options>%HOLIDAY_CRITERIA%</Options>
+	</Holiday_Criteria>
+
+	<Line11>
+		<Type>LineBreak</Type>
+	</Line11>
+
+	<SubmitRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Ok</BtnValue>
+		<Style>SelectButton</Style>
+	</SubmitRq>
+	
+	<HiddenHead>
+		<Type>HiddenDisplay</Type>
+		<Content>Modify Recurring Txn</Content>
+	</HiddenHead>
+
+	<SessKey>%SESSKEY%</SessKey>
+</ModifySelfRecTxn>

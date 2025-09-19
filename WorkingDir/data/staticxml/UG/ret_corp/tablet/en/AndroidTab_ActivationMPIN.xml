@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>AndroidTab_ActivationMPIN</pageName>
+        <Header>AndroidTab_ActivationMPIN</Header>
+	<Record>	
+		<Question>What is AndroidTab_ActivationMPIN</Question>
+		<Answer>AndroidTab_ActivationMPIN</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

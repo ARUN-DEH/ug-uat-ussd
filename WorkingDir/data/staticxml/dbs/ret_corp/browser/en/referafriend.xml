@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Refer A Friend</pageName>
+        <Header>Refer A Friend</Header>
+	<Record>	
+		<Question>What is Refer A Friend</Question>
+		<Answer>Refer A Friend</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

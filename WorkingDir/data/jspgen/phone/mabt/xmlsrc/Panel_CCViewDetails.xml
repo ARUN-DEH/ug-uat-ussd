@@ -1,0 +1,195 @@
+
+
+<Viewcontainer id="Panel_CCViewDetails" styleclass="clsFMBViewcontainer" pagetype="New" bgcolor="#FFFFFF" bordercolor="#000000" left="0" top="0">
+   <Panel id="master_panel" showscrollbar="both" styleclass="clsFMBmasterpanelstyle" height="20%" width="50%">
+   <Panel id="header_panel" styleclass="clsFMBHeaderPanel" showscrollbar="both" width="460" height="71">
+       <IncludeJSP styleclass="sample" id="header_jsp">
+       Panel_header.jsp
+       </IncludeJSP>
+       </Panel>
+  <Panel id="Moduleheaderpanel" styleclass="clsFMBModuleHeaderPanel" showscrollbar="both" left="11" top="10" width="436" height="29">
+    <Panel id="module_panel" showscrollbar="both" styleclass="clsFMBModulecontentpnl" height="20%" width="50%">
+      <Label id="moduleheaderlabel" styleclass="clsFMBModuleLabel" textalignment="left" fontcolor="#000000" width="170" height="23">
+        Billing Details</Label>
+    </Panel>
+    
+    
+          <Panel id="search_panel" styleclass="clsFMBHelpPanel">
+<Button anchor="Panel_CCTxnHistRq" bgimagesrc="ic_search.png"
+	id="search" name="search" styleclass="clsFMBHelpbutton" type="button"></Button>
+</Panel>
+    
+    <Panel id="module_help_panel" showscrollbar="both" styleclass="clsFMBHelpPanel" height="20%" width="50%">
+     <HELP styleclass="clsFMBHelpPanel" id="help"></HELP>
+     </Panel>
+  
+  </Panel>
+  <Panel id="body_panel" styleclass="clsFMBBodyPanel" vscrollable="true" showscrollbar="both" width="452" height="738">
+    <Panel id="PageHeaderlbl_panel" showscrollbar="both" styleclass="clsFMBTwoLabelsPanel" width="273" height="90">
+                 <Label id="pageheader_label" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000">
+          Label</Label>
+      </Panel>
+    <Panel id="statementdate_panel" styleclass="clsFMBRowStyle" showscrollbar="both" left="11" top="48" width="437" height="45">
+      <Panel id="stmntlbl_panel" showscrollbar="both" styleclass="clsFMBElementStyle1" height="20%" width="50%">
+      <Label id="statementdate_label" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000" width="149" height="19">
+          Statement Date</Label>
+      </Panel>
+      <Panel id="stmntvalue_panel" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+       <Label id="statementdate_value" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000" left="2" top="21" width="228" height="19">
+         10,11,2013 11:25:33 AM</Label>
+     </Panel>
+    </Panel>
+    <Panel id="amountdue_panel" styleclass="clsFMBRowStyle" showscrollbar="both" left="10" top="102" width="439" height="44">
+      <Panel id="amountduelbl_panel" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+      <Label id="amountdue_label" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000" width="155" height="17">
+          Amount Due</Label>
+      </Panel>
+      <Panel id="amountduevalue_panel" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+       <Label id="Amountdue_val" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000" left="3" top="24" width="92" height="17">
+         530.0 USD</Label>
+     </Panel>
+    </Panel>
+    <Panel id="Duedate_panel" styleclass="clsFMBRowStyle" showscrollbar="both" left="11" top="152" width="438" height="48">
+      <Panel id="duedatelbl_panel" showscrollbar="both" styleclass="clsFMBElementStyle1" height="20%" width="50%">
+      <Label id="duedate_label" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000" width="107" height="20">
+          Due Date</Label>
+      </Panel>
+      <Panel id="duedatevalue_panel" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+       <Label id="duedate_val" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000" left="2" top="24">
+         10,11,2013 11:25:33 AM</Label>
+     </Panel>
+    </Panel>
+    <Panel id="availablecreditlimit_panel" styleclass="clsFMBRowStyle" showscrollbar="both" left="10" top="206" width="441" height="56">
+      <Panel id="availablecreditlimitlbl_panel" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+      <Label id="availablecreditlimit_label" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000" width="209" height="23">
+          Available Credit Limit</Label>
+      </Panel>
+      <Panel id="availablecrdeitlimitvalue_panel" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+       <Label id="availablecreditlimit_val" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000" left="1" top="28">
+         530.0 USD</Label>
+     </Panel>
+    </Panel>
+    <Panel id="availablecashlimit_panel" styleclass="clsFMBRowStyle" showscrollbar="both" left="10" top="265" width="437" height="58">
+      <Panel id="availablecashlimitlbl_panel" showscrollbar="both" styleclass="clsFMBElementStyle1" height="20%" width="50%">
+        <Label id="availablecashlimit_label" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000" width="184" height="19">
+          Available Cash Limit</Label>
+      </Panel>
+      <Panel id="availablecashlimitvalue_panel" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+       <Label id="availablecashlimit_value" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000" left="2" top="29" width="96" height="20">
+         400.0 USD</Label>
+     </Panel>
+    </Panel>
+    <Panel id="Rewardpoints_panel" styleclass="clsFMBRowStyle" showscrollbar="both" left="10" top="331" width="437" height="51">
+      <Panel id="rewardpointslbl_panel" showscrollbar="both" styleclass="clsFMBElementStyle1" height="20%" width="50%">
+      <Label id="rewardpoints_label" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000" width="127" height="19">
+          Reward Points</Label>
+      </Panel>
+      <Panel id="rewardpointsvalue_panel" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+       <Label id="rewardpoints_value" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000" left="12" top="30" width="36" height="19">
+         60</Label>
+     </Panel>
+    </Panel>
+    <Panel id="creditcardno_panel" styleclass="clsFMBRowStyle" showscrollbar="both" width="440" height="54" left="8" top="400">
+      <Panel id="creditcardnolbl_panel" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+      <Label id="cardnumber_label" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000" width="131">
+          Card Number</Label>
+      </Panel>
+      <Panel id="creditcardnovalue_panel" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+       <Label id="cardno_value" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000" left="2" top="27" width="124" height="18">
+         xxxxxxx123456</Label>
+     </Panel>
+    </Panel>
+    <Panel id="purchases_panel" styleclass="clsFMBRowStyle" showscrollbar="both" left="8" top="461" width="443" height="52">
+      <Panel id="purchaseslbl_panel" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+      <Label id="purchases_label" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000" width="117" height="18">
+          Purchases</Label>
+      </Panel>
+      <Panel id="purchasesvalue_panel" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+       <Label id="purchases_value" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000" left="2" top="26">
+         700.29 USD</Label>
+     </Panel>
+    </Panel>
+    <Panel id="previousbalances_panel" styleclass="clsFMBRowStyle" showscrollbar="both" left="8" top="523" width="444" height="44">
+      <Panel id="previousbalanceslbl_panel" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+      <Label id="previoubalance_label" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000" width="150" height="20">
+          Previous Balances</Label>
+      </Panel>
+      <Panel id="previousbalancesval_panel" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+       <Label id="previousbalance_val" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000" left="2" top="22">
+         5600.05 USD</Label>
+     </Panel>
+    </Panel>
+    <Panel id="cashadvance_panel" styleclass="clsFMBRowStyle" showscrollbar="both" left="10" top="580" width="439" height="48">
+      <Panel id="cashadvancelbl_panel" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+      <Label id="cashadvance_label" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000" width="135" height="20">
+          Cash Advance</Label>
+      </Panel>
+      <Panel id="cashadvancevalue_panel" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+       <Label id="cashadvance_value" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000" left="3" top="24" width="78" height="18">
+         0.0 USD</Label>
+     </Panel>
+    </Panel>
+    <Panel id="paymentcredit_panel" styleclass="clsFMBRowStyle" showscrollbar="both" left="10" top="628" width="438" height="46">
+      <Panel id="paymentcreditlbl_panel" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+      <Label id="paymentcredit_label" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+          Payment Credit</Label>
+      </Panel>
+      <Panel id="paymentcreditvalue_panel" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+        <Label id="paymentcredit_value" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000" width="77" height="19" left="4" top="21">
+          0.0 USD</Label>
+      </Panel>
+    </Panel>
+    <Panel id="latepaymentcharges_panel" styleclass="clsFMBRowStyle" showscrollbar="both" width="436" height="41" left="10" top="684">
+      <Panel id="latepaymentchargeslbl_panel" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+      <Label id="latepaymentcharges_label" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000" height="19" width="187">
+          Late Payment Charges</Label>
+      </Panel>
+      <Panel id="latepaymentchargesvalue_panel" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+       <Label id="latepaymentcharges_val" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000" left="6" top="20">
+         70.0 USD</Label>
+     </Panel>
+    </Panel>
+    <Panel id="servicecharges_panel" showscrollbar="both" styleclass="clsFMBRowStyle" height="20%" width="50%">
+      <Panel id="servicechargeslbl_panel" showscrollbar="both" styleclass="clsFMBElementStyle1" height="20%" width="50%">
+       <Label id="servicecharges_lbl" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+         Label</Label>
+     </Panel>
+      <Panel id="servicechargesval_panel" showscrollbar="both" styleclass="clsFMBElementStyle2" height="20%" width="50%">
+       <Label id="servicecharges_val" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000">
+         Label</Label>
+     </Panel>
+    </Panel>
+    <Panel id="billingdate_panel" showscrollbar="both" styleclass="clsFMBRowStyle" height="20%" width="50%">
+      <Panel id="billingdatelbl_panel" showscrollbar="both" styleclass="clsFMBElementStyle1" height="20%" width="50%">
+       <Label id="billingdate_lbl" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+         Label</Label>
+     </Panel>
+      <Panel id="billingdateval_panel" showscrollbar="both" styleclass="clsFMBElementStyle2" height="20%" width="50%">
+       <Label id="billingdate_val" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000">
+         Label</Label>
+     </Panel>
+    </Panel>
+    <Panel id="paymentduedate_panel" showscrollbar="both" styleclass="clsFMBRowStyle" height="20%" width="50%">
+    <Panel id="paymentduedatelbl_panel" showscrollbar="both" styleclass="clsFMBElementStyle1" height="20%" width="50%">
+     <Label id="paymentdue_lbl" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+       Label</Label>
+   </Panel>
+    <Panel id="paymentduedateval_panel" showscrollbar="both" styleclass="clsFMBElementStyle2" height="20%" width="50%">
+     <Label id="paymentdue_val" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000">
+       Label</Label>
+   </Panel>
+  </Panel>
+    <Panel id="rewardpointsclosingbal_panel" showscrollbar="both" styleclass="clsFMBRowStyle" height="20%" width="50%">
+      <Panel id="rewardpointscloselbl_panel" showscrollbar="both" styleclass="clsFMBElementStyle1" height="20%" width="50%">
+       <Label id="rewardclosebal_lbl" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+         Label</Label>
+     </Panel>
+      <Panel id="rewardpointscloseval_panel" showscrollbar="both" styleclass="clsFMBElementStyle2" height="20%" width="50%">
+       <Label id="rewardsclosebal_val" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000">
+         Label</Label>
+     </Panel>
+       
+    </Panel>
+  </Panel>
+</Panel>
+   </Viewcontainer>

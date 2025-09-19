@@ -1,0 +1,10 @@
+<Help>
+    	<pageName>DemandDraft</pageName>
+        <Header>Request Demand Draft</Header>
+	<Record>	
+		<Question>What is Request Demand Draft?_es</Question>
+		<Answer>A user has to provide an account No., payee&apos;s name, amount, location the draft should be payable at,issuing branch for requesting Demand Draft._es</Answer>		
+	</Record>
+	
+        <Footer>This is help page</Footer>
+</Help>

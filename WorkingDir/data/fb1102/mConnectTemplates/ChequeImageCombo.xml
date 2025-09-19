@@ -1,0 +1,23 @@
+<s6>
+	<Type>Combo</Type>
+	<ComboList>
+		<List>
+			<Header>
+				<Type>Display</Type>
+				<Content>Instrument ID:</Content>
+				<Style>BodytextCol1</Style>
+			</Header>
+		</List>
+		<List>
+			<H>
+				<Type>Display</Type>
+				<Content>%instrument_id%</Content>
+				<Style>BodytextCol2</Style>
+			</H>
+		</List>
+		<List>
+			%CHEQUE_IMAGE_ICON%
+		</List>
+		
+	</ComboList>
+</s6>

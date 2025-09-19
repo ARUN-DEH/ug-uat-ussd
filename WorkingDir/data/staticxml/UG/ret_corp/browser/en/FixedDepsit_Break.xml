@@ -1,0 +1,13 @@
+<Help>
+    	<pageName>FixedDepsit_Break</pageName>
+        <Header>Break Fixed Deposit</Header>
+	<Record>	
+		<Question>What is FD break</Question>
+		<Answer>You can break the Fixed Deposit before maturiy date</Answer>		
+	</Record>
+	<Record>	
+			<Question>What is Amount</Question>
+			<Answer>How much amount u want to break the FD</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

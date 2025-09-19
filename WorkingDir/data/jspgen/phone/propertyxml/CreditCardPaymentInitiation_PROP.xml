@@ -1,0 +1,609 @@
+<CREDITCARDPAYMENTINITIATION>
+<PROPFILERECORD>
+	<KEY>LABEL|#document.CreditCardPaymentInitiation.pnl_master.body_panel.PivotId.Seg2.Seg2_Details.Seg2_Panel.pnl_To1.pnllbl_to1.lbl_To1</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Payment.BillPayment.ToLabel</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.CreditCardPaymentInitiation.pnl_master.body_panel.PivotId.Seg2.Seg2_Details.Seg2_Panel.pnl_Amount1.pnllbl_amt1.lbl_amount1</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Payment.BillPayment.AmountLabel</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>HELP|#document.CreditCardPaymentInitiation.pnl_master.module_header.pnl_help.help</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>HELP</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.CreditCardPaymentInitiation.pnl_master.body_panel.PivotId.Seg2.SummaryId2.Seg2</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Transfer.RecurringTransferLabel</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INPUT|#document.CreditCardPaymentInitiation.pnl_master.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.pnl_corptxn_tyype.CORP_TXN_TYPE1</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>CCSNGPMT</VALUE>
+	<TYPE>Input</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.CreditCardPaymentInitiation.pnl_master.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.pbl_FromDetails.pnllbl_from.lbl_from</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Payment.BillPayment.FromLabel</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.CreditCardPaymentInitiation.pnl_master.body_panel.PivotId.Seg2.Seg2_Details.Seg2_Panel.pnl_currency1.pnllbl_currency1.lbl_currency1</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Payment.BillPayment.CurrencyLabel</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.CreditCardPaymentInitiation.pnl_master.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.pnl_To.pnllbl_to.lbl_To</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Payment.BillPayment.ToLabel</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.CreditCardPaymentInitiation.pnl_master.body_panel.PivotId.Seg2.Seg2_Details.Seg2_Panel.pnl_days.pnllbl_days.lbl_days</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Payment.NoofDaysLabel</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>SELECT|#document.CreditCardPaymentInitiation.pnl_master.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.pnl_To.pnl_seg1To.TRAN_CP_ENTITY_ID</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>ValueObject4$#index$#cardNo</VALUE>
+	<TYPE>Select</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+	<EDIT_VAL></EDIT_VAL>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>SELECT|#document.CreditCardPaymentInitiation.pnl_master.body_panel.PivotId.Seg2.Seg2_Details.Seg2_Panel.pbl_FromDetails1.pnl_seg2from.INITOR_ID1</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>ValueObject1$#index$#accountNumber@MASK|accountBalance</VALUE>
+	<TYPE>Select</TYPE>
+	<LIST></LIST>
+	<MASK>ACCOUNTID</MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+	<EDIT_VAL>accountNumber$#PRIMARY_ACCOUNTID</EDIT_VAL>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INPUT|#document.CreditCardPaymentInitiation.pnl_master.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.pnl_Amount.pnl_seg1amt.ENTRY_AMT</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>ValueObject5|totalAmountDue</VALUE>
+	<TYPE>Input</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>SELECT|#document.CreditCardPaymentInitiation.pnl_master.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.pbl_FromDetails.pnl_seg1from.INITOR_ID</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>ValueObject1$#index$#accountNumber@MASK|accountBalance</VALUE>
+	<TYPE>Select</TYPE>
+	<LIST></LIST>
+	<MASK>ACCOUNTID</MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+	<EDIT_VAL>accountNumber$#PRIMARY_ACCOUNTID</EDIT_VAL>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INPUT|#document.CreditCardPaymentInitiation.pnl_master.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.pnl_Remarks.pnl_seg1remarks.REMARKS</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Input</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>SELECT|#document.CreditCardPaymentInitiation.pnl_master.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.pnl_currency.pnl_seg1currency.TXN_CRN</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>CRN$#code$#description</VALUE>
+	<TYPE>Select</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+	<EDIT_VAL>code$#PRPM_DATA['HOME_CUR_CODE']</EDIT_VAL>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INPUT|#document.CreditCardPaymentInitiation.pnl_master.body_panel.PivotId.Seg2.Seg2_Details.Seg2_Panel.pnl_usertype.UserType</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>${USER_TYPE}</VALUE>
+	<TYPE>Input</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INPUT|#document.CreditCardPaymentInitiation.pnl_master.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.pnl_creditacc.CREDIT_ACCOUNT</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>${TRAN_CP_ENTITY_ID}</VALUE>
+	<TYPE>Input</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INPUT|#document.CreditCardPaymentInitiation.pnl_master.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.pnl_debitacc.DEBIT_ACCOUNT</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>${INITOR_ID}</VALUE>
+	<TYPE>Input</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.CreditCardPaymentInitiation.pnl_master.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.pnl_Amount.pnllbl_amt.lbl_amount</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Payment.BillPayment.AmountLabel</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.CreditCardPaymentInitiation.pnl_master.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.pnl_currency.pnllbl_currency.lbl_currency</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Payment.BillPayment.CurrencyLabel</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.CreditCardPaymentInitiation.pnl_master.body_panel.PivotId.Seg2.Seg2_Details.Seg2_Panel.pnl_Frequency.pnllbl_freq.lbl_frequency</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Payment.FrequencyLabel</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INPUT|#document.CreditCardPaymentInitiation.pnl_master.body_panel.PivotId.Seg2.Seg2_Details.Seg2_Panel.pnl_hidden3.TRAN_CP_ENTITY_ID1</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>{CREDIT_ACCOUNT}</VALUE>
+	<TYPE>Input</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INCLUDEJSP|#document.CreditCardPaymentInitiation.pnl_master.header_panel.INC_HEADER</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Panel_Header.jsp</VALUE>
+	<TYPE>IncludeJSP</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>SELECT|#document.CreditCardPaymentInitiation.pnl_master.body_panel.PivotId.Seg2.Seg2_Details.Seg2_Panel.pnl_currency1.pnl_seg2Currency.TXN_CRN1</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>CRN$#code$#description</VALUE>
+	<TYPE>Select</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+	<EDIT_VAL>code$#PRPM_DATA['HOME_CUR_CODE']</EDIT_VAL>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INPUT|#document.CreditCardPaymentInitiation.pnl_master.body_panel.PivotId.Seg2.Seg2_Details.Seg2_Panel.pnl_creditacc1.CREDIT_ACCOUNT1</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>${TRAN_CP_ENTITY_ID}</VALUE>
+	<TYPE>Input</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>BUTTON|#document.CreditCardPaymentInitiation.pnl_master.body_panel.PivotId.Seg2.Seg2_Details.Seg2_Panel.pnl_buttons1.BtnPanelRecContinue</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Payment.BillPayment.ContinueButton</VALUE>
+	<TYPE>Button</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>SELECT|#document.CreditCardPaymentInitiation.pnl_master.body_panel.PivotId.Seg2.Seg2_Details.Seg2_Panel.pnl_To1.pnl_seg2To.TRAN_CP_ENTITY_ID2</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>ValueObject4$#index$#cardNo</VALUE>
+	<TYPE>Select</TYPE>
+	<LIST></LIST>
+	<MASK>CREDITCARDNO</MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+	<EDIT_VAL></EDIT_VAL>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>BUTTON|#document.CreditCardPaymentInitiation.pnl_master.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.pnl_buttons.BtnPanelSngContinue</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Payment.BillPayment.ContinueButton</VALUE>
+	<TYPE>Button</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INPUT|#document.CreditCardPaymentInitiation.pnl_master.body_panel.PivotId.Seg2.Seg2_Details.Seg2_Panel.pnl_Amount1.pnl_seg2Amount.ENTRY_AMT1</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Input</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>SELECT|#document.CreditCardPaymentInitiation.pnl_master.body_panel.PivotId.Seg2.Seg2_Details.Seg2_Panel.pnl_Frequency.pnl_seg2freq.REC_FREQ</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>DDMF$#code$#description</VALUE>
+	<TYPE>Select</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+	<EDIT_VAL></EDIT_VAL>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INPUT|#document.CreditCardPaymentInitiation.pnl_master.body_panel.PivotId.Seg2.Seg2_Details.Seg2_Panel.pnl_days.pnl_seg2Days.FREQ_IN_DAYS</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Input</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>DATE|#document.CreditCardPaymentInitiation.pnl_master.body_panel.PivotId.Seg2.Seg2_Details.Seg2_Panel.pnl_Date1.pnl_seg2Date.TXN_DATE1</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>${fn:parseCurrentDateWithFormat(cm, MBPanel_DateFormat)}</VALUE>
+	<TYPE>Date</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.CreditCardPaymentInitiation.pnl_master.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.pnl_Remarks.pnllbl_remarks.lbl_remarks</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Payment.BillPayment.RemarkLabel</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.CreditCardPaymentInitiation.pnl_master.body_panel.PivotId.Seg2.Seg2_Details.Seg2_Panel.pnl_Remarks1.pnllbl_remarks1.lbl_remarks1</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Payment.BillPayment.RemarkLabel</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>DATE|#document.CreditCardPaymentInitiation.pnl_master.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.pnl_Date.pnl_seg1date.TXN_DATE</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>${fn:parseCurrentDateWithFormat(cm, MBPanel_DateFormat)}</VALUE>
+	<TYPE>Date</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INPUT|#document.CreditCardPaymentInitiation.pnl_master.body_panel.PivotId.Seg2.Seg2_Details.Seg2_Panel.pnl_installments.pnl_seg2installments.TOT_NO_INST</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Input</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.CreditCardPaymentInitiation.pnl_master.body_panel.PivotId.Seg2.Seg2_Details.Seg2_Panel.pnl_installments.pnllbl_installments.lbl_Installments</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Payment.InstallmentLabel</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INPUT|#document.CreditCardPaymentInitiation.pnl_master.body_panel.PivotId.Seg2.Seg2_Details.Seg2_Panel.pnl_Remarks1.pnl_seg2remarks.REMARKS1</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Input</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INPUT|#document.CreditCardPaymentInitiation.pnl_master.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.pnl_transcp_ID.TRAN_CP_ENTITY_IDSingle</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Input</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.CreditCardPaymentInitiation.pnl_master.module_header.pnl_modulelabel.module_label</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Transfer.CreditCardPaymentLabel</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>BUTTON|#document.CreditCardPaymentInitiation.pnl_master.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.pnl_buttons.BtnCancel</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Payment.BillPayment.CancelButton</VALUE>
+	<TYPE>Button</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>FAVORITE|#document.CreditCardPaymentInitiation.pnl_master.module_header.pnl_fav.favorite</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>FAVORITE</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.CreditCardPaymentInitiation.pnl_master.body_panel.PivotId.Seg2.Seg2_Details.Seg2_Panel.pnl_Date1.pnllbl_date1.lbl_date1</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Payment.BillPayment.DateLabel</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INPUT|#document.CreditCardPaymentInitiation.pnl_master.body_panel.PivotId.Seg2.Seg2_Details.Seg2_Panel.pnl_debitacc1.DEBIT_ACCOUNT1</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>${INITOR_ID}</VALUE>
+	<TYPE>Input</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.CreditCardPaymentInitiation.pnl_master.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.pnl_Date.pnllbl_date.lbl_date</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Payment.BillPayment.DateLabel</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.CreditCardPaymentInitiation.pnl_master.body_panel.PivotId.Seg2.Seg2_Details.Seg2_Panel.pbl_FromDetails1.pnllbnl_from1.lbl_from1</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Payment.BillPayment.FromLabel</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>BUTTON|#document.CreditCardPaymentInitiation.pnl_master.body_panel.PivotId.Seg2.Seg2_Details.Seg2_Panel.pnl_buttons1.BtnCancel1</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Payment.BillPayment.CancelButton</VALUE>
+	<TYPE>Button</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INPUT|#document.CreditCardPaymentInitiation.pnl_master.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.pnl_hidden.UserType1</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>${USER_TYPE}</VALUE>
+	<TYPE>Input</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INPUT|#document.CreditCardPaymentInitiation.pnl_master.body_panel.PivotId.Seg2.Seg2_Details.Seg2_Panel.pnl_txntype.CORP_TXN_TYPE</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>CCRECPMT</VALUE>
+	<TYPE>Input</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.CreditCardPaymentInitiation.pnl_master.body_panel.PivotId.Seg1.SummaryId1.Seg1</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Transfer.SingleTransferLabel</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+</CREDITCARDPAYMENTINITIATION>

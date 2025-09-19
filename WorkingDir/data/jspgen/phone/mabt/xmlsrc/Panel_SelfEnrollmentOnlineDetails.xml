@@ -1,0 +1,125 @@
+
+
+<Viewcontainer id="Panel_SelfEnrollmentOnlineDetails" pagetype="New" bgcolor="#FFFFFF" bordercolor="#000000" sepspacing="0" styleclass="clsFMBViewcontainer">
+   <Panel id="masterPanel" styleclass="clsFMBmasterpanelstyle" layout="vertical" showscrollbar="both" sepspacing="0">
+     <Panel id="headerPanel" styleclass="clsFMBHeaderPanel" showscrollbar="both" width="100%" height="15%" sepspacing="0">
+       <IncludeJSP styleclass="sample" id="header_jsp"></IncludeJSP>
+       </Panel>
+     <Panel id="titlePanel" styleclass="clsFMBModuleHeaderPanel" showscrollbar="both" sepspacing="0">
+       <Panel id="ModuleLabelPanel" styleclass="clsFMBModulecontentpnl_login" showscrollbar="both" height="20%" width="50%">
+        <Label id="module_label" styleclass="clsFMBModuleLabel" textalignment="left" fontcolor="#000000">
+          Self Enrollment</Label>
+      </Panel>
+       <Panel id="HelpPanel" styleclass="clsFMBHelpPanel" showscrollbar="both" height="20%" width="50%">
+         <HELP styleclass="clsFMBHelpPanel" id="help"></HELP>
+         </Panel>
+      <Panel id="fav_panel" showscrollbar="both" styleclass="clsFMBFavPanel">
+        <FAVORITE styleclass="clsFMBFavPanel" id="Favorite"></FAVORITE>
+        </Panel>
+       </Panel>
+     <Panel id="bodyPanel" styleclass="clsFMBBodyPanel" layout="vertical" showscrollbar="both" sepspacing="0" left="2" top="96">
+       <Panel id="salutationPanel" styleclass="clsFMBRowStyle" layout="vertical" showscrollbar="both" sepspacing="0">
+         <Panel id="salutationLabelPanel" styleclass="clsFMBElementStyle1" showscrollbar="both">
+          <Label id="salutationLabel" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+            Title</Label>
+        </Panel>
+         <Panel id="salutionInputPanel" styleclass="clsFMBElementStyle2" showscrollbar="both">
+          <Select id="Title" styleclass="clsFMBFromAcctDropDown" name="Title" viewmode="picker">
+           <Option id="select" value="Mr" list="cocd">
+             Mr</Option>
+         </Select>
+        </Panel>
+       </Panel>
+       <Panel id="firstNamePanel" styleclass="clsFMBRowStyle" layout="vertical" showscrollbar="both" sepspacing="0">
+         <Panel id="firstNameLabelPanel" styleclass="clsFMBElementStyle1" showscrollbar="both">
+        <Label id="firstNameLabel" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+            First Name</Label>
+        </Panel>
+         <Panel id="firstNameValuePanel" styleclass="clsFMBElementStyle2" showscrollbar="both">
+          <Input id="FirstName" name="FirstName"  type="text" styleclass="clsFMBTextbox" fontsize="16"></Input>
+        </Panel>
+       </Panel>
+       <Panel id="middleNamePanel" styleclass="clsFMBRowStyle" layout="vertical" showscrollbar="both" width="100%" sepspacing="0">
+         <Panel id="middleNameLabelPanel" styleclass="clsFMBElementStyle1" halign="right" showscrollbar="both">
+        <Label id="middleNameLabel" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+            Middle Name</Label>
+        </Panel>
+         <Panel id="middleNameValuePanel" styleclass="clsFMBElementStyle2" halign="right" showscrollbar="both">
+          <Input id="MiddleName" name="MiddleName"  type="text" styleclass="clsFMBTextbox" fontsize="16"></Input>
+        </Panel>
+       </Panel>
+       <Panel id="lastNamePanel" styleclass="clsFMBRowStyle" layout="vertical" showscrollbar="both" sepspacing="0">
+         <Panel id="lastNameLabelPanel" styleclass="clsFMBElementStyle1" halign="right" showscrollbar="both">
+          <Label id="lastNameLabel" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+            Last Name</Label>
+        </Panel>
+         <Panel id="lastNameValuePanel" styleclass="clsFMBElementStyle2" halign="right" showscrollbar="both">
+          <Input id="LastName" styleclass="clsFMBTextbox"  name="LastName" type="text" fontsize="16" border="1"></Input>
+        </Panel>
+       </Panel>
+       <Panel id="customerIdPanel" styleclass="clsFMBRowStyle" layout="vertical" showscrollbar="both" sepspacing="0">
+         <Panel id="customerIdLabelPanel" styleclass="clsFMBElementStyle1" halign="right" showscrollbar="both" height="25%">
+           <Label id="customerIdLabel" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+             Customer Id</Label>
+         </Panel>
+         <Panel id="customerIdValuePanel" styleclass="clsFMBElementStyle2" halign="right" showscrollbar="both">
+           <Input id="CustomerId" styleclass="clsFMBTextBox" name="CustomerId"  type="text" fontsize="16"></Input>
+         </Panel>
+       </Panel>
+       <Panel id="accountNoPanel" styleclass="clsFMBRowStyle" layout="vertical" showscrollbar="both" sepspacing="0">
+        <Panel id="accountNoLabelPanel" showscrollbar="both" styleclass="clsFMBElementStyle1" height="20%" width="50%">
+            <Label id="accountNoLabel" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+            Account No</Label>
+   </Panel>
+        <Panel id="accountNoValuePanel" showscrollbar="both" styleclass="clsFMBElementStyle2" height="20%" width="50%">
+         <Input id="AccountNumber" name="AccountNumber"  type="text" styleclass="clsFMBTextbox" fontsize="16"></Input>
+       </Panel>
+      </Panel>
+       <Panel id="genderPanel" styleclass="clsFMBRowStyle" layout="vertical" showscrollbar="both" sepspacing="0">
+         <Panel id="genderLabelPanel" styleclass="clsFMBElementStyle1" showscrollbar="both">
+          <Label id="genderLabel" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+            Gender</Label>
+        </Panel>
+         <Panel id="genderInputPanel" styleclass="clsFMBElementStyle2" showscrollbar="both">
+          <Select id="Gender" styleclass="clsFMBFromAcctDropDown" name="Gender" viewmode="picker">
+           <Option id="select1" value="Male" list="cocd">
+             Male</Option>
+         </Select>
+        </Panel>
+       </Panel>
+       <Panel id="dateOfBirthPanel" styleclass="clsFMBRowStyle" showscrollbar="both" width="317" left="4" top="268" height="37">
+         <Panel id="dateOfBirthLabelPanel" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" left="96" top="13" width="194">
+          <Label id="dateofBirthLabel" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000" left="23" top="16" width="100">
+            Date</Label>
+        </Panel>
+         <Panel id="dateOfBirthValuePanel" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" left="46" top="2" width="208">
+          <Date id="DOB" styleclass="clsFMBDatePicker" format="dd-mm-yyyy" width="158" left="138" top="10" height="35" border="1" name="DOB">Mar-13-2014</Date>
+        </Panel>
+       </Panel>
+       <Panel id="mobileNumerPanel" styleclass="clsFMBRowStyle" layout="vertical" showscrollbar="both" sepspacing="0">
+        <Panel id="mobileNumberLabelPanel" showscrollbar="both" styleclass="clsFMBElementStyle1" height="20%" width="50%">
+        <Label id="mobileNumberLabel" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+            Mobile Number</Label>
+        </Panel>
+        <Panel id="mobileNumberValuePanel" showscrollbar="both" styleclass="clsFMBElementStyle2" height="20%" width="50%">
+         <Input id="MobileNumber" name="MobileNumber"  type="number" styleclass="clsFMBAmountTextbox" fontsize="16"></Input>
+       </Panel>
+      </Panel>
+       <Panel id="emailPanel" styleclass="clsFMBRowStyle" layout="vertical" showscrollbar="both" sepspacing="0">
+         <Panel id="emailLabelPanel" styleclass="clsFMBElementStyle1" showscrollbar="both">
+        <Label id="emailLabel" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+            Email</Label>
+        </Panel>
+         <Panel id="emailValue" styleclass="clsFMBElementStyle2" showscrollbar="both">
+          <Input id="EmailId" styleclass="clsFMBTextbox" name="EmailId"  type="text" fontsize="16"></Input>
+        </Panel>
+       </Panel>
+       <Panel id="buttonPanel" styleclass="clsFMBButtonPanel" layout="horizontal" showscrollbar="both">
+         <Button id="CancelBtn" styleclass="clsFMBButtonCancel" name="CancelBtn" type="button" anchor="Panel_LoginRq_UserPwd">
+           Cancel</Button>
+         <Button id="__AUTHENTICATE__" styleclass="clsFMBContinueButton" type="submit" name="__AUTHENTICATE__">
+           Continue</Button>
+       </Panel>
+     </Panel>
+   </Panel>
+ </Viewcontainer>

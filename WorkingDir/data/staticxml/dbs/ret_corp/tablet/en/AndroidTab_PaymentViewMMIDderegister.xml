@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>AndroidTab_PaymentViewMMIDderegisterPage</pageName>
+        <Header>AndroidTab_PaymentViewMMIDderegister</Header>
+	<Record>	
+		<Question>What is AndroidTab_PaymentViewMMIDderegister</Question>
+		<Answer>AndroidTab_PaymentViewMMIDderegister</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>SetSecurityQuestions</pageName>
+        <Header>SetSecurityQuestions</Header>
+	<Record>	
+		<Question>What is SetSecurityQuestions</Question>
+		<Answer>SetSecurityQuestions</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

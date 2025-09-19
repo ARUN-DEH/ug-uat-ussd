@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Response>
+	<text>AGENTACCOUNTINFO</text>
+	<errCode />
+	<scenarioCode>01</scenarioCode>
+	<sessionDestroyFlag>True</sessionDestroyFlag>
+		<serviceResponse>
+			<AGENTACCOUNTINFO>
+			<info>
+				<walletName>agent</walletName>
+				<walletId>2456433</walletId>
+				<availableBalance>2500.00</availableBalance>
+				<date>2012-12-12 12:14:55.00</date>
+				<accountNo>1234567890123456</accountNo>
+				<parentAccountNo>5512347890123456</parentAccountNo>
+			</info>
+			</AGENTACCOUNTINFO>
+		</serviceResponse>
+</Response>

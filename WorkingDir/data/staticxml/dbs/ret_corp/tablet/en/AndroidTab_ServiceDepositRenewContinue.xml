@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>AndroidTab_ServiceDepositRenewContinuePage</pageName>
+        <Header>AndroidTab_ServiceDepositRenewContinue</Header>
+	<Record>	
+		<Question>What is AndroidTab_ServiceDepositRenewContinue</Question>
+		<Answer>AndroidTab_ServiceDepositRenewContinue</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

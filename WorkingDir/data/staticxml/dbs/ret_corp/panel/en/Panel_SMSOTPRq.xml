@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_SMSOTPRqPage</pageName>
+        <Header>Panel_SMSOTPRq</Header>
+	<Record>	
+		<Question>What is Panel_SMSOTPRq</Question>
+		<Answer>Panel_SMSOTPRq</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

@@ -1,0 +1,1631 @@
+body {
+	width: 100%;
+	height: 100%;
+	font-family: Arial;
+	font-size: 11px;
+	color: #557596;
+	background-color: white;
+	overflow-x: hidden;
+	font: Arial, Helvetica, sans-serif normal 10px;
+	margin: 0;
+	padding: 0;
+}
+
+.clsMConError{
+	color:red;
+	}
+hr{
+	width:100%!important;
+}
+
+.Search {
+	background-color: #6C8BAB;
+	padding: 0px 2px 2px 2px;
+	text-align: center;
+	font-weight: bold;
+	font-size: 10px;
+	color: white;
+	border: 1px;
+	border-p: 2px solid rgb(141, 169, 199);
+	border-right: 2px solid rgb(71, 110, 150);
+	-moz-border-radius: 3px; /* Firefox */
+	-webkit-border-radius: 3px; /* Safari and Chrome */
+	-o-border-radius: 3px; /* Opera */
+	border-radius: 3px;
+}
+
+.tableAmount {
+	color: rgb(130, 130, 130);
+	text-align: center;
+	padding: 3px 3px 3px 3px;
+	width: 35%;
+}
+
+.THmini {
+	width: 33%;
+	color: rgb(130, 130, 130);
+	padding: 6px 3px 6px 3px;
+	font-style: italic;
+}
+
+.tableCol1 {
+	color: #666666;
+	padding: 3px 3px 3px 3px;
+	font-family: Arial;
+	font-size: 12px;
+	padding: 0px 0px 0px 10px;
+	font-weight: bold;
+	width: 40%;
+	font-family: Arial;
+}
+
+.Header {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-weight: bold;
+	background-color: #D3EAF8;
+}
+
+.Footer {
+	font-family: Arial, Helvetica, sans-serif;
+	margin-left: 0px;
+	background-color: #D3EAF8;
+}
+
+.clsLine {
+	margin-left: 0px;
+	margin-right: 0px;
+	background-color: rgb(205, 205, 205);
+	height: 1px;
+	border: none;
+	width: 100%;
+}
+
+.DBLine {
+	margin-left: 0px;
+	margin-right: 0px;
+	background-color: rgb(205, 205, 205);
+	height: 1px;
+	border: none;
+	width: 100%;
+}
+
+.DecimalField {
+	font-size: 12px;
+	font-family: Arial, Helvetica, sans-serif;
+	color: #256AA9;
+	padding-left:3px; 
+}
+
+.Bodytext {
+	font-size: 12px;
+	font-family: Arial, Helvetica, sans-serif;
+	color: #256AA9;
+	padding-left:3px; 
+}
+
+.BodyText {
+	font-size: 12px;
+	font-family: Arial, Helvetica, sans-serif;
+	color: #256AA9;
+	padding-left:3px; 
+	width: 50%;
+}
+
+.SCBodytextCol1 {
+         /* font-size: 12px;*/
+          width: 50%!important;
+}
+
+.SCBodytextCol2{
+          word-break: break-word;
+          white-space:normal;
+          width: 50%!important;
+
+}
+.clsBodyText{
+	font-family: Arial, Helvetica, sans-serif;
+	color: #256AA9;
+	width: 50% !important;
+	}
+
+.clsPwdText{
+	font-family: Arial, Helvetica, sans-serif;
+	color: #256AA9;
+	/*commenting for rtl support float: left;*/
+	width: 40%;
+	}
+
+.BodyTextOTP {
+	font-size: 12px;
+	font-family: Arial, Helvetica, sans-serif;
+	color: #256AA9;
+	padding-left:30px; 
+}
+
+
+.Footerlinks {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+}
+
+.selectButton:hover {
+	background-color: rgb(87, 132, 176);
+	padding: 0px 3px 2px 5px;
+	text-align: center;
+	cursor: pointer;
+	margin-right: 5%;
+	font-weight: normal;
+	color: white;
+	border: 1px;
+	border-p: 2px solid rgb(87, 132, 176);
+	border-right: 2px solid rgb(87, 132, 176);
+	-moz-border-radius: 5px; /* Firefox */
+	-webkit-border-radius: 5px; /* Safari and Chrome */
+	-o-border-radius: 5px; /* Opera */
+	border-radius: 5px;
+	float: right;
+	margin-top:5px;
+}
+
+.selectButton {
+	background-color: rgb(87, 132, 176);
+	padding: 0px 3px 2px 5px;
+	text-align: center;
+	cursor: pointer;
+	margin-right: 5%;
+	font-weight: normal;
+	color: white;
+	border: 1px;
+	border-p: 2px solid rgb(141, 169, 199);
+	border-right: 2px solid rgb(71, 110, 150);
+	-moz-border-radius: 5px; /* Firefox */
+	-webkit-border-radius: 5px; /* Safari and Chrome */
+	-o-border-radius: 5px; /* Opera */
+	border-radius: 5px;
+	float: right;
+	margin-top:5px;
+}
+
+.Padding {
+	margin-left: 10%;
+}
+
+.MainMenuStyle {
+	/*background:url(../../web/images/en/tab_bar.png) no-repeat;*/
+	background-color: #6A92BB;
+	display: inline-block;
+	padding: 1% 0% 1% 1%;
+	height: 20px;
+	width: 100%;
+	color: white;
+	text-decoration: none;
+	font-family: verdana;
+	font-size: 11px;
+	font-weight: bold;
+	font-align: center;
+	border-bottom: medium solid;
+}
+
+.MainMenuStyle:hover {
+	/*background:url(../../images/en/selected_tab_bar.png) no-repeat;*/
+	background-color: #799DC2;
+	display: inline-block;
+	padding: 1% 0% 1% 1%;
+	height: 20px;
+	width: 100%;
+	color: white;
+	text-decoration: none;
+	font-family: verdana;
+	font-size: 11px;
+	font-weight: bold;
+	font-align: center;
+}
+
+.TabStyle {
+	color: #4E84C8 !important;
+	display: inline-block;
+	font-family: Arial;
+	font-size: 13px;
+	padding: 3px 0 3px 6px;
+	text-decoration: none;
+	width: 100%;
+	text-decoration: underline;
+}
+
+.steps {
+	display: inline-block;
+	padding: 3% 0% 3% 3%;
+	height: 20px;
+	color: #282828;
+	text-decoration: none;
+	font-family: verdana;
+	font-size: 11px;
+}
+
+.Tab {
+	background-color: #678fb6;
+	display: inline-block;
+	padding: 1% 0% 1% 0%;
+	width: 100%;
+	color: white;
+	text-decoration: none;
+	text-align: left;
+	font-weight: normal;
+	font-size: 11px;
+	border-color: white;
+	border-width: 1px;
+	border-bottom: medium solid;
+}
+
+.CrText {
+	font-weight: bold;
+	display: inline-block;
+	width: 100%;
+	color: green;
+	text-decoration: none;
+	font-family: verdana;
+	font-size: 11px;
+	margin-left: 10px;
+}
+
+.DrText {
+	font-weight: bold;
+	display: inline-block;
+	width: 100%;
+	color: red;
+	text-decoration: none;
+	font-family: verdana;
+	font-size: 11px;
+	margin-left: 10px;
+}
+
+.Name {
+	display: inline-block;
+	padding: 5px 0% 0% 0%;
+	height: 20px;
+	width: 30%;
+	color: #303030;
+	text-decoration: none;
+	font-family: Arial;
+	font-size: 12px;
+	text-align: left;
+	font-weight: bold;
+	border-left: 1px solid white;
+}
+
+.Name1 {
+	display: inline-block;
+	padding: 5px 0% 0% 0%;
+	width: 40%;
+	color: #303030;
+	text-decoration: none;
+	font-family: Arial;
+	font-size: 12px;
+	text-align: left;
+	border-left: 1px solid white;
+}
+
+.head {
+	padding: 0% 0% 0% 0%;
+	background-color: #D8D8D8;
+	width: 80%;
+	color: black;
+	text-decoration: none;
+	font-family: Arial;
+	font-size: 12px;
+	text-align: left;
+	font-weight: normal;
+	border: 0px solid white;
+}
+
+.CommonTableClass {
+	padding: 0% 0% 0% 0%;
+	width: 100%;
+}
+
+#page_style {
+	padding: 0px 0px 0px 0px;
+	background-color: #f8f8f8;
+	border-botm: thin solid rgb(200, 200, 200);
+	border-p: 2px double rgb(200, 200, 200);
+	width: 100%;
+}
+
+#CorpId {
+	margin-right: 20px;
+}
+
+.SelectedAccountTab {
+	background-color: #6A92BB;
+	color: white;
+	font-family: verdana;
+	width: auto;
+}
+
+.UnselectedAccountTab {
+	background-color: transparent;
+	color: black;
+	font-family: verdana;
+	width: auto;
+}
+
+.HyperButton {
+	/*background:url(../../web/images/en/select.png) no-repeat;*/
+	background-color: transparent;
+	cursor: pointer;
+	border: 0px;
+	text-decoration: underline;
+	color: #4e84c8;
+	white-space: normal;
+	width : 100%;
+text-align:left;
+}
+
+.HyperButton:HOVER {
+	color: #231f36;
+}
+
+.userNameStyle {
+	color: #6A92BB;
+	font-family: calibri;
+	font-size: 14px;
+	font-weight: bold;
+}
+
+.LastLoginStyle {
+	color: #6A92BB;
+	font-family: calibri;
+	font-size: 11px;
+}
+
+.displayAlt {
+	background-color: #DFE1E2;
+}
+
+#TotalAmt {
+	background-color: #6A92BB;
+	font-family: verdana;
+	width: 100%;
+	color: white;
+}
+.TotalAmt {
+	font-family: verdana;
+	color: white;
+}
+
+.btnBack {
+	background: url(../../web/images/en/back20x20.png);
+	width: 30px;
+	height: 20px;
+	background-repeat: no-repeat;
+	border: none;
+	float: left;
+}
+
+.btnHome {
+	background: url(../../web/images/en/home20x20.png);
+	width: 30px;
+	height: 20px;
+	background-repeat: no-repeat;
+	border: none;
+	float: right;
+}
+
+.btnDashboard {
+	background: url(../../web/images/en/dashboard20x20.png);
+	width: 30px;
+	height: 20px;
+	background-repeat: no-repeat;
+	border: none;
+	float: right;
+}
+
+.btnLogOut {
+	background: url(../../web/images/en/logout20x20.png);
+	background-position: right center;
+	width: 20px;
+	height: 20px;
+	background-repeat: no-repeat;
+	border: none;
+	float: right;
+}
+.Centrealignedbtn {
+	background-color: rgb(87, 132, 176);
+	padding: 0px 3px 2px 5px;
+	text-align: center;
+	cursor: pointer;
+	margin-right: 50%;
+	font-weight: normal;
+	color: white;
+	border: 1px;
+	border-p: 2px solid rgb(141, 169, 199);
+	border-right: 2px solid rgb(71, 110, 150);
+	-moz-border-radius: 5px; /* Firefox */
+	-webkit-border-radius: 5px; /* Safari and Chrome */
+	-o-border-radius: 5px; /* Opera */
+	border-radius: 5px;
+	float: right;
+	margin-top:5px;
+}
+
+.headerText {
+	font-size: 12px;
+	font-family: Arial, Helvetica, sans-serif;
+	color: rgb(87, 132, 176);
+	font-weight: bold;
+	margin-botm: 2px;
+	text-align: center;
+	vertical-align: -40%;
+}
+
+#ApplicationHeader {
+	background: url(../../web/images/en/header_background.png);
+	background-repeat: repeat-x;
+}
+
+.backButton:hover {
+	background-color: grey;
+	padding: 0px 3px 2px 5px;
+	text-align: center;
+	cursor: pointer;
+	margin-right: 5%;
+	font-weight: normal;
+	color: black;
+	border: 1px;
+	border-top: 2px solid rgb(87, 132, 176);
+	border-right: 2px solid rgb(87, 132, 176);
+	border-bottom: 2px solid rgb(87, 132, 176);
+	border-left: 2px solid rgb(87, 132, 176);
+	-moz-border-radius: 5px; /* Firefox */
+	-webkit-border-radius: 5px; /* Safari and Chrome */
+	-o-border-radius: 5px; /* Opera */
+	border-radius: 5px;
+}
+
+.backButton {
+	background-color: white;
+	padding: 0px 3px 2px 5px;
+	text-align: center;
+	cursor: pointer;
+	margin-right: 5%;
+	font-weight: normal;
+	color: black;
+	border: 1px;
+	border-top: 2px solid rgb(141, 169, 199);
+	border-right: 2px solid rgb(71, 110, 150);
+	border-bottom: 1px solid rgb(141, 169, 199);
+	border-right: 1px solid rgb(71, 110, 150);
+	border-left: 2px solid rgb(87, 132, 176);
+	-moz-border-radius: 5px; /* Firefox */
+	-webkit-border-radius: 5px; /* Safari and Chrome */
+	-o-border-radius: 5px; /* Opera */
+	border-radius: 5px;
+}
+
+#cat {
+	padding: 2px 2px 2px 2px;
+	background-color: rgb(248, 248, 248);
+	border: 1px solid grey;
+	-moz-border-radius: 3px; /* Firefox */
+	-webkit-border-radius: 3px; /* Safari and Chrome */
+	-o-border-radius: 3px; /* Opera */
+	border-radius: 3px;
+	width: 30%;
+}
+
+#successLinkBar {
+	background-color: #6A92BB;
+	font-family: verdana;
+	width: 100%;
+}
+#successLinkBar #message {
+	color: white;
+}
+
+.headerBarText {
+	text-align: center;
+	padding: 0px 0px 0px 0px;
+	background-color: #efefef;
+	height: 25px;
+	width: 100%;
+}
+
+select {
+	background-color: white;
+	border: 1px solid grey;
+	-moz-border-radius: 3px; /* Firefox */
+	-webkit-border-radius: 3px; /* Safari and Chrome */
+	-o-border-radius: 3px; /* Opera */
+	border-radius: 3px;
+	font-size: 12px;
+	width: auto;
+	margin-left: 3px;
+	height:20px;
+}
+
+#miniStmtBackGrd {
+	background-color: #F1F1F1;
+}
+
+.WFMB {
+	text-align: left;
+}
+
+.Language:HOVER {
+	background-color: #6A92BB;
+	display: inline-block;
+	height: 20px;
+	width: 32%;
+	color: white !important;
+	text-decoration: none;
+	font-family: verdana;
+	font-size: 11px;
+	font-weight: bold;
+	font-align: center;
+	text-align: center;
+	padding: .5% 0% 0% 0%;
+}
+
+.Language {
+	background-color: #efefef;
+	display: inline-block;
+	height: 20px;
+	width: 32%;
+	color: #6A92BB !important;
+	text-decoration: none;
+	font-family: verdana;
+	font-size: 11px;
+	font-weight: bold;
+	font-align: center;
+	text-align: center;
+	padding: .5% 0% 0% 0%;
+}
+.Language_Selected {
+	background-color: #6A92BB;
+	display: inline-block;
+	height: 20px;
+	width: 32%;
+	color: white;
+	text-decoration: none;
+	font-family: verdana;
+	font-size: 11px;
+	font-weight: bold;
+	font-align: center;
+	text-align: center;
+	padding: .5% 0% 0% 0%;
+}
+
+
+#Header1 {
+	width: 100%;
+}
+
+.backSuccessIcon {
+	float: left;
+}
+
+.AccountsDisplayTableStyle {
+	text-align: left;
+	word-wrap: break-word;
+}
+
+.RequestTabsMain {
+	background-color: #6A92BB;
+	color: white;
+	font-family: verdana;
+	width: auto;
+}
+
+.RequestTabs {
+	background-color: white;
+	color: black;
+	font-family: verdana;
+	width: auto;
+}
+
+.SelectButton:hover {
+	background-color: rgb(87, 132, 176);
+	padding: 0px 3px 2px 5px;
+	text-align: center;
+	cursor: pointer;
+	margin-right: 5%;
+	font-weight: normal;
+	color: white;
+	border: 1px;
+	border-p: 2px solid rgb(87, 132, 176);
+	border-right: 2px solid rgb(87, 132, 176);
+	-moz-border-radius: 5px; /* Firefox */
+	-webkit-border-radius: 5px; /* Safari and Chrome */
+	-o-border-radius: 5px; /* Opera */
+	border-radius: 5px;
+	float: right;
+	margin-top:5px;
+}
+
+.SelectButton {
+	background-color: rgb(87, 132, 176);
+	padding: 0px 3px 2px 5px;
+	text-align: center;
+	cursor: pointer;
+	margin-right: 5%;
+	font-weight: normal;
+	color: white;
+	border: 1px;
+	border-p: 2px solid rgb(141, 169, 199);
+	border-right: 2px solid rgb(71, 110, 150);
+	-moz-border-radius: 5px; /* Firefox */
+	-webkit-border-radius: 5px; /* Safari and Chrome */
+	-o-border-radius: 5px; /* Opera */
+	border-radius: 5px;
+	float: right;
+	margin-top:5px;
+}
+
+.MenuStyle {
+	/*background:url(../../web/images/en/tab_bar.png) no-repeat;*/
+	background-color: white;
+	display: inline-block;
+	padding: 1% 0% 1% 1%;
+	height: 20px;
+	width: 100%;
+	color: #6A92BB !important;
+	text-decoration: none;
+	font-family: verdana;
+	font-size: 11px;
+	font-weight: bold;
+	font-align: center;
+	border-bottom: medium solid;
+}
+
+.MenuStyle:hover {
+	/*background:url(../../images/en/selected_tab_bar.png) no-repeat;*/
+	background-color: #799DC2;
+	display: inline-block;
+	padding: 1% 0% 1% 1%;
+	height: 20px;
+	width: 100%;
+	color: white !important;
+	text-decoration: none;
+	font-family: verdana;
+	font-size: 11px;
+	font-weight: bold;
+	font-align: center;
+}
+
+#ApplicationHeader_div {
+	text-align: center;
+	background: url(../../web/images/en/header_background.png);
+	background-repeat: repeat-x;
+}
+#ApplicationHeader_td{
+	text-align: center;
+	background: url(../../web/images/en/header_background.png);
+	background-repeat: repeat-x;
+}
+
+leStyle {
+	border: red;
+	display: inline;
+	text-align: center;
+	margin-left: 8px;
+}
+
+input {
+	background-color: white;
+	font-family: verdana;
+	font-size: 12px;
+	color: black;
+	padding-left: 2px;
+	border: solid;
+	border-width: 1px;
+	border-color: #B8B8B8;
+	-moz-border-radius: 3px;
+	border-radius: 3px;
+}
+
+page_optionStyleMP {
+	padding: 3px 0px 0px 7px;
+	margin-left: 10px;
+	font-weight: bold;
+}
+
+.clsPaginationLine1{
+	color:gray;
+	text-align: center;
+	
+}
+.clsPaginationLine2{
+	color:gray;
+	text-align: center;
+}
+
+.clsPageNumStyle {
+		color: gray!important;	
+	font-size: 12px;
+	}
+	
+.CreditCardCol1	{
+	width: 10%;
+	color: #256AA9;
+}
+
+.CreditCardCol2{
+	width: 25%;	
+	color: #256AA9;	
+}	
+
+.CreditCardCol3{
+	width: 18%;
+	color: #256AA9;
+}
+
+.CreditCardCol4{
+	width: 17%;
+	color: #256AA9;
+}
+
+.CreditCardCol5{
+	width: 30%;
+	color: #256AA9;
+}
+
+
+.counterPartyColumn1 {
+	width: 7%;
+}
+
+.counterPartyColumn2 {
+	font-size: 12px;
+	font-family: Arial, Helvetica, sans-serif;
+	color: #256AA9;
+	width: 25%;
+}
+
+.Schedule_Head {
+	font-size: 12px;
+	font-family: Arial, Helvetica, sans-serif;
+	color: #256AA9;
+	padding-left:3px; 
+	font-weight: bold;
+}
+span {
+	font-family: sans-serif;
+	font-size: 12px;
+	text-indent: 0px;
+}
+
+.BodytextCol1 {
+	font-size: 12px;
+	font-weight: bold;
+	font-family: Arial, Helvetica, sans-serif;
+	color: #256AA9 !important;
+	padding-left: 3px;
+	/*commenting for rtl support float: left;*/
+	width: 40%;
+}
+/*Prathamesh*/
+.TextInputBox1 {
+	font-size: 12px;
+	font-weight: bold;
+	font-family: Arial, Helvetica, sans-serif;
+	color: #256AA9;
+	padding-left: 3px;
+	/*commenting for rtl support float: left;*/
+	width: 49.5px;
+}
+
+.BodytextCol3 {
+	font-size: 12px;
+	font-family: Arial, Helvetica, sans-serif;
+	color: #256AA9;
+	padding-left: 3px;
+	/*commenting for rtl support float: left;*/
+	width: 40%;
+}
+
+
+.BodytextCol8 {
+	font-size: 12px;
+	font-family: Arial, Helvetica, sans-serif;
+	color: #256AA9;
+	padding-left: 3px;
+	/*commenting for rtl support float: left;*/
+	width: 49.75%;
+}
+
+.BodytextArea {
+	font-size: 12px;
+	font-family: Arial, Helvetica, sans-serif;
+	color: #256AA9 !important;
+	padding-left: 3px;
+	ms-word-wrap: break-word;
+	white-space:pre-line; 
+	/*commenting for rtl support float: left;*/
+	
+}
+/*Prathamesh*/
+.BodytextCol2 {
+	font-size: 12px;
+	font-family: Arial, Helvetica, sans-serif;
+	color: #256AA9 !important;
+	padding-left: 3px;
+	ms-word-wrap: break-word;
+	word-wrap: break-word;
+}
+
+.Address2 {
+	margin-right: 22%;
+	float: right;
+}
+
+.Address4 {
+	margin-right: 22%;
+	float: right;
+}
+
+.Address3 {
+	margin-right: 22%;
+	float: right;
+}
+
+#MiniStmt {
+	width: auto !important;
+	
+}
+
+
+#AccountsHeader_column1{
+	width:25%;
+}
+
+#AccountsHeader_column2{
+	width:30%;
+}
+#AccountsHeader_column3{
+	width:18%;
+}
+#AccountsHeader_column4{
+	width:25%;
+}
+
+/* Vikram Start */
+.HideBreadcrumb
+{
+	display: none;
+	font-size: 12px;
+	font-family: Arial, Helvetica, sans-serif;
+	color: #8B8386;
+	font-weight: bold;
+	margin-botm: 0px;
+	text-align: center;
+	vertical-align: -40%;
+	padding: 0px 10px 0px 2px;
+
+}
+.breadcrumbBar {
+	text-align: left;
+	padding: 0px 0px 0px 0px;
+	background-color:#D9D9D9;
+	height: 25px;
+	width: 100%;
+	
+}
+.breadcrumbBarShow_OneTime{
+	text-align: left;
+	padding: 0px 0px 0px 0px;
+	background-color:#D9D9D9;
+	height: 25px;
+	width: 100%;
+	display: none;
+	}
+	
+.breadcrumbBarShow_Recurring{
+	text-align: left;
+	padding: 0px 0px 0px 0px;
+	background-color:#D9D9D9;
+	height: 25px;
+	width: 100%;
+	display: none;
+	}
+
+.breadcrumbActiveText {
+	font-size: 12px;
+	font-family: Arial, Helvetica, sans-serif;
+	color: #000000;
+	font-weight:bolder;
+	margin-botm: 0px;
+	text-align: center;
+	vertical-align: -40%;
+	padding: 0px 10px 0px 2px;
+}
+
+.breadcrumbText {
+	font-size: 12px;
+	font-family: Arial, Helvetica, sans-serif;
+	color: #8B8386;
+	font-weight: bold;
+	margin-botm: 0px;
+	text-align: center;
+	vertical-align: -40%;
+	padding: 0px 10px 0px 2px;
+}
+
+
+.breadcrumbTextLink {
+	color:#5784B0 !important;
+	font-size:12px;
+	font-family: Arial, Helvetica, sans-serif;
+	font-weight: bold;
+	margin-botm: 0px;
+	text-align: center;
+	vertical-align: -40%;
+	padding: 0px 10px 0px 2px;
+}
+/* Vikram End */
+.errorStyle{
+        color:red !important;
+        font-size: 12px;
+        font-family: Arial, Helvetica, sans-serif;
+        padding-left: 5px;      
+}
+
+.ProfileLink {
+      color: #6A92BB !important;
+      font-weight: bold;
+      
+}
+.MobRechargeAmt{
+	font-size: 12px;
+	font-family: Arial, Helvetica, sans-serif;
+	color: #256AA9;
+	padding-left: 3px;
+	/*commenting for rtl support float: left;*/
+	width: 47%
+}
+
+.MobRechargeCurr{
+	font-size: 12px;
+	font-family: Arial, Helvetica, sans-serif;
+	color: #256AA9;
+	padding-left: 3px;	
+}
+.cctxn{
+font-weight: bold;
+}
+
+.TableBodyText {
+	font-size: 12px;
+	font-family: Arial, Helvetica, sans-serif;
+	color: #256AA9;
+	padding-left:0px; 
+	width: 45%;
+}
+/*Kavyashree*/
+
+.BodytextCol4 {
+	font-size: 12px;
+	font-family: Arial, Helvetica, sans-serif;
+	color: #256AA9;
+	padding-left:430px; 
+}
+
+.BodytextCol5 {
+	font-size: 12px;
+	font-weight: bold;
+	font-family: Arial, Helvetica, sans-serif;
+	color: #256AA9;
+	padding-left:3px; 
+}
+
+.BodytextCol6 {
+	font-size: 12px;
+	font-family: Arial, Helvetica, sans-serif;
+	color: #256AA9;
+	padding-left:415px; 
+}
+
+.BodytextCol7 {
+	font-size: 12px;
+	font-family: Arial, Helvetica, sans-serif;
+	color: #256AA9;
+	padding-left:480px; 
+}
+
+/*Kavyashree*/
+/* Added for Mails start*/
+.btnMenu {
+	background: url(../../web/images/en/MailMenu.png);
+	width: 20px;
+	height: 20px;
+	background-repeat: no-repeat;
+	border: none;
+	float: right;
+}		
+
+.btnCompose {
+	background: url(../../web/images/en/ComposeMail.png);
+	background-position: right center;
+	width: 20px;
+	height: 20px;
+	background-repeat: no-repeat;
+	border: none;
+	float: right;
+}
+
+.btnDelete {
+	background: url(../../web/images/en/DeleteMail.png);
+	background-position: right center;
+	width: 20px;
+	height: 20px;
+	background-repeat: no-repeat;
+	border: none;
+	float: right;
+}
+
+.TextAreaStyle {
+	margin-left: 10%;
+	width: 70%;
+	margin-right: 35%;
+	border:10px;
+}
+
+#mailDetailDisplay {
+	padding: 5px 5px 5px 5px;
+	background-color: white;
+	font-family: verdana;
+	width: 80%;
+	vertical-align: middle;
+    height:auto;
+}
+#mailDetailDisplay #MAIL_BODY {
+	color: #256AA9;
+	width: 80%;
+}
+
+#j2memailDetailDisplay {
+	padding: 5px 5px 5px 5px;
+	background-color: white;
+	font-family: verdana;
+	border: 1px solid rgb(37, 106, 169);
+	width: 100%;
+	padding-left:10px; 
+	-moz-border-radius: 3px; /* Firefox */
+	-webkit-border-radius: 3px; /* Safari and Chrome */
+	-o-border-radius: 3px; /* Opera */
+	border-radius: 3px;
+}
+#j2memailDetailDisplay #MAIL_BODY {
+	color: #256AA9;
+}
+
+.MailBodytextCol1{
+	border: 1px solid rgb(37, 106, 169);
+	-moz-border-radius: 3px; /* Firefox */
+	-webkit-border-radius: 3px; /* Safari and Chrome */
+	-o-border-radius: 3px; /* Opera */
+	border-radius: 3px;
+	font-size: 12px;
+	font-family: Arial, Helvetica, sans-serif;
+	color: #256AA9 !important;
+	padding: 3px 3px 3px 3px;
+	/*commenting for rtl support float: left;*/
+	width: 80%;
+	word-wrap: break-word;
+	height:auto;
+}
+
+.counterPartyColumn2_bold {
+	font-size: 12px;
+	font-family: Arial, Helvetica, sans-serif;
+	color: #256AA9;
+	font-weight: bold;
+}
+
+.Subjecttext {
+	font-size: 12px;
+	font-family: Arial, Helvetica, sans-serif;
+	color: #256A20 !important;
+	padding-left: 3px;
+	overflow : auto;
+	width : 50%;
+}
+
+/*Added for Mails End*/
+.HeadtextCol1 {
+	font-size: 12px;
+	font-weight: bold;
+	font-family: Arial, Helvetica, sans-serif;
+	color: #256AA9;
+	padding-left: 3px;
+	/*commenting for rtl support float: left;*/
+	width: 50%;
+}
+
+.TableBodyText {
+	font-size: 12px;
+	font-family: Arial, Helvetica, sans-serif;
+	color: #256AA9;
+	padding-left:0px; 
+	width: 50%;
+}
+
+
+.TransCorpDispSelect {
+    background-color: #6A92BB;
+    border: 1.5px solid #6A92BB;
+    border-radius: 3px 3px 3px 3px;
+    color: white !important;
+    font-family: verdana;
+    padding: 2px;
+    text-decoration: none;
+    width: auto;
+}
+
+.TransCorpDispDeSelect {
+    background-color: transparent;
+    border: 1.5px solid #708090;
+    border-radius: 3px 3px 3px 3px;
+    color: black !important;
+    font-family: verdana;
+    padding: 2px;
+    text-decoration: none;
+    width: auto;
+}
+
+.PmtTxnHistColHeader1{
+	width: auto;
+	color: #256AA9;
+	font-weight: bold;
+	padding-bottom: 10px;
+	 
+}
+.PmtTxnHistCol1{
+	width: auto;
+	color: #256AA9;
+}
+
+.PmtTxnHistColHeader2{
+	width: auto;
+	color: #256AA9;
+	font-weight: bold;
+	padding-bottom: 10px;
+	 
+}
+
+.PmtTxnHistCol2{
+	width: auto;
+	color: #256AA9;
+	padding-left:10px; 
+}
+
+.PmtTxnHistColHeader3{
+	width: auto;
+	color: #256AA9;
+	font-weight: bold;
+	padding-bottom: 10px;
+	 
+}
+
+.PmtTxnHistCol3{
+	width: auto;
+	color: #256AA9;
+}
+
+.PmtTxnHistColHeader4{
+	width: auto;
+	color: #256AA9;
+	font-weight: bold;
+	padding-bottom: 10px;
+	 
+}
+
+.PmtTxnHistCol4{
+	width: auto;
+	color: #256AA9;
+}
+
+.PmtTxnHistColHeader5{
+	width: auto;
+	color: #256AA9;
+	font-weight: bold;
+	padding-bottom: 10px;
+	 
+}
+
+.PmtTxnHistCol5{
+	width: auto;
+	color: #256AA9;
+}
+
+.commonbutton{
+ background-color:#5784B0;
+ margin-left:.5%;
+ -moz-border-radius: 5px; /* Firefox */
+ -webkit-border-radius: 5px; /* Safari and Chrome */
+-o-border-radius: 5px; /* Opera */
+color:white;
+}
+
+.fetchcities{
+	margin-left:10%;
+
+	}
+.regionspace{ 
+margin-right:1.6%;
+}
+.cityspace{ 
+margin-right:2.3%;
+}
+
+.imc_accordion_image_hide
+{
+	display: none;
+}
+.imc_accordion_icon_left{
+float:left;		
+}
+.imc_accordion_icon_right{
+float:right;		
+}
+<!--
+.imc_accordion_menu_head_removed {
+  display: block;
+  background-color: grey;
+  font-weight: bold;
+  margin: 1px;
+  width:200px;
+  cursor: pointer;
+  padding: 5 5 5 7px;
+  list-style: circle;
+  -moz-border-radius: 10px;
+  -webkit-border-radius: 10px;
+  border-radius: 10px;
+ }
+-->
+
+<!--  By default it should have a white background with a grey border rounded in the left bottom and 
+right bottom  for the complete items within the Details section
+
+.imc_accordion_menu_body_Removed {
+ display:block; 
+  background-color:white;
+  padding-left:1px;
+  font-weight:bold;
+  text-decoration:none;
+ -moz-border-radius-bottomleft:10px;
+ -moz-border-radius-bottomright:10px;	
+ }
+
+-->
+.rounded{position: relative; -moz-border-radius: 30px; -webkit-border-radius: 30px; border-radius: 30px; }
+.tl, .tr, .bl, .br{background-color: transparent; background-image: url(images/rounded-sprite.png); background-repeat: no-repeat; position: absolute;}
+.tl, .tr{top: 0;}
+.bl, .br{bottom: 0;}
+.tl, .bl{left: 0;}
+.tr, .br{right: 0;}
+.tl{background-position: 0 0;}
+.tr{background-position: -10px 0;}
+.bl{background-position: 0 -10px;}
+.br{background-position: -10px -10px;}
+
+	.mCon_Bold
+	{
+	font-weight:bold;
+	}
+	.mCon_Italics
+	{
+	font-style:italic;
+	}
+	
+	.mCon_Underline
+	{
+	text-decoration:underline
+	}
+	
+	.clsPage
+	{
+	background : #FFF8C6;
+	}
+	
+	.mapColor
+	{
+		background-color:#D3EAF8;		
+	}	
+	
+    .ErrorTextBold {
+        font-size: 12px;
+        font-family: Arial, Helvetica, sans-serif;
+		font-weight: bold;
+        color: red;
+    }
+    
+    .ErrorText{
+            font-size: 12px;
+            font-family: Arial, Helvetica, sans-serif;
+            color: red;
+    }
+	.HeaderLink {                              
+        margin-left: 0px;
+		font-weight: bold;
+        background-color:#D3EAF8;
+	}
+	
+	.clsGreen {
+	color : green;
+	}
+	
+	.clsRed {
+	color : red;
+	}
+	
+	.clsBackground {
+        background-color:#D3EAF8;
+	}
+	.clsBackgroundRed{
+        background-color:red;
+		color:white;
+	}
+	.tableBackground{
+		background-color:black;
+		color:white;
+	}
+	
+	.clsYellowBg{
+		background-color:yellow;
+		color:blue;
+	}
+	.DetailsLinkStyle{
+	background-color:grey;
+		color:white;
+		}	
+.hypHelp {  
+      width: 20px;
+      height: 20px;
+      background-repeat: no-repeat;
+      border: none;
+      float: right;
+}
+
+.SubBodytextCol1{
+	font-size: 12px;
+	font-family: Arial, Helvetica, sans-serif;
+	color: #256AA9 !important;
+	padding-left: 25px;
+	/*commenting for rtl support float: left;*/
+	width: 40%;	
+}
+
+
+.SubBodytextCol2 { 
+	
+	font-size: 12px;
+	font-family: Arial, Helvetica, sans-serif;
+	color: #256AA9 !important;
+	padding-left: 50px;
+	width: 50%;
+}
+.btnhelp {
+	background: url(../../web/images/en/Help_20X20.png);
+	width: 30px;
+	height: 20px;
+	background-repeat: no-repeat;
+	border: none;
+	float: right;
+}
+.btnFavSelected{
+
+background: url(../../web/images/en/Browser_selected.png);
+
+width: 30px;
+
+height: 20px;
+
+background-repeat: no-repeat;
+
+border: none;
+
+float: right;
+
+}
+
+.btnFavDeSelected {
+
+background: url(../../web/images/en/Browser_unselected.png);
+
+width: 30px;
+
+height: 20px;
+
+background-repeat: no-repeat;
+
+border: none;
+
+float: right;
+
+}
+
+.answerDisplay {
+	font-size: 12px;
+	font-family: Arial, Helvetica, sans-serif;
+	color: rgb(87, 132, 176);
+	margin-botm: 2px;
+	text-align: center;
+	vertical-align: -40%;
+	padding-left: 27px;
+}
+
+.questionText {
+	font-size: 12px;
+	font-family: Arial, Helvetica, sans-serif;
+	color: rgb(87, 132, 176);
+	font-weight: bold;
+	margin-botm: 2px;
+	vertical-align: -40%;
+}
+.answerText {
+	font-size: 12px;
+	font-family: Arial, Helvetica, sans-serif;
+	color: rgb(87, 132, 176);
+	padding-left:27px; 
+}
+.buttonCombo{
+	padding-left: 80px;
+}
+.buttonComboOtp{
+	padding-left: 20px;
+}
+
+.modeText{
+	font-size: 12px;
+	font-family: Arial, Helvetica, sans-serif;
+	color: #256AA9;
+}
+
+.otpSelectButton{
+	background-color: rgb(87, 132, 176);
+	padding: 0px 3px 2px 5px;
+	text-align: center;
+	cursor: pointer;
+	font-weight: normal;
+	color: white;
+	border: 1px;
+	border-p: 2px solid rgb(141, 169, 199);
+	border-right: 2px solid rgb(71, 110, 150);
+	-moz-border-radius: 5px; /* Firefox */
+	-webkit-border-radius: 5px; /* Safari and Chrome */
+	-o-border-radius: 5px; /* Opera */
+	border-radius: 5px;
+	margin-top:5px;
+}
+.ComboCol1Header {
+	font-size: 12px;
+	font-weight: bold;
+	font-family: Arial, Helvetica, sans-serif;
+	color: #256AA9 !important;
+	padding-left: 3px;
+	/*commenting for rtl support float: left;*/
+	width: 33%;
+}
+
+.ComboCol1 {
+	font-size: 12px;
+	font-family: Arial, Helvetica, sans-serif;
+	color: #256AA9;
+	padding-left: 3px;
+	/*commenting for rtl support float: left;*/
+	width: 33%;
+	height: 18px;
+}
+.ComboCol2Header {
+	font-size: 12px;
+	font-weight: bold;
+	font-family: Arial, Helvetica, sans-serif;
+	color: #256AA9 !important;
+	padding-left: 3px;
+	padding-right: 3px;
+	/*commenting for rtl support float: left;*/
+	width: 10%;
+}
+
+.ComboCol2 {
+	font-size: 12px;
+	font-family: Arial, Helvetica, sans-serif;
+	color: #256AA9;
+	padding-left: 3px;
+	padding-right: 3px;
+	/*commenting for rtl support float: left;*/
+	width: 10%;
+	height: 18px;
+}
+
+.chequeIcon {
+	background: url(../../web/images/en/paid-icon.png);
+	width: 22px;
+	height: 11px;
+	margin-left: 3px;
+	margin-top: 2px;
+	background-repeat: no-repeat;
+	border: none;
+	float: left;
+}
+/* MBK_009.8 : Trandetails enhancement - Browser-J2ME-BB - Start */
+.CrTextBrowser {
+	font-size: 12px;
+	font-family: Arial, Helvetica, sans-serif;
+	color: green;
+	padding-left: 3px;
+	ms-word-wrap: break-word;
+	word-wrap: break-word;
+}
+
+.DrTextBrowser {
+	font-size: 12px;
+	font-family: Arial, Helvetica, sans-serif;
+	color: red;
+	padding-left: 3px;
+	ms-word-wrap: break-word;
+	word-wrap: break-word;
+}
+
+.HyperTable {
+	color: rgb(130, 130, 130);
+	text-align: center;
+    text-decoration: none;
+	padding: 3px 3px 3px 3px;
+	width: 35%;
+	font-family: Arial;
+	font-size: 12px;
+}
+/* MBK_009.8 : Trandetails enhancement - Browser-J2ME-BB - End */
+.next {
+	font-size: 12px;
+	font-family: Arial, Helvetica, sans-serif;
+	color: #256AA9;
+	padding-right:3px; 
+	float:right; 
+}
+
+.PrevNextCombo{
+	text-align: center;
+}
+
+.innerBlockStyle
+{
+	height:6px;
+	width:6px;
+	border: 1px solid black;
+	display:inline-block;
+	margin: 1; padding: 0;	
+}
+.indDivStyle {
+	display:none;
+}
+.displayBlockStyle
+{	
+	
+}
+.displayBlockStyle:after {
+    content:"\000A";
+    white-space: pre;
+}
+
+.BodytextCol2Cr {
+	font-size: 12px;
+	font-family: Arial, Helvetica, sans-serif;
+	color: green;
+	padding-left: 3px;
+	ms-word-wrap: break-word;
+	word-wrap: break-word;
+}
+
+.BodytextCol2Dr {
+	font-size: 12px;
+	font-family: Arial, Helvetica, sans-serif;
+	color: red;
+	padding-left: 3px;
+	ms-word-wrap: break-word;
+	word-wrap: break-word;
+}
+--------------------------------------------------------------------------------
+

@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>ModifyBillerFields</pageName>
+        <Header>Modify Biller</Header>
+	<Record>	
+		<Question>What does this page do</Question>
+		<Answer>Allows you to modify certain biller details</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

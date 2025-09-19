@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>PreviewEditRecCCTransferPage</pageName>
+        <Header>PreviewEditRecCCTransfer</Header>
+	<Record>	
+		<Question>What is PreviewEditRecCCTransfer</Question>
+		<Answer>PreviewEditRecCCTransfer</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

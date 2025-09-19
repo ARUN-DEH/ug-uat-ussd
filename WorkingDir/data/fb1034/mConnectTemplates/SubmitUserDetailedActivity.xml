@@ -1,0 +1,121 @@
+<ActInqyUrlRsltRq>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>%Image%</Type>
+					<ImgSrc>backg20x20.png</ImgSrc>
+					<AltText></AltText>
+					<Style>backSuccessIcon</Style>
+				</__BACK__>
+			</List>
+
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Self Auditing</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnLogOut%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</LogOut>
+
+			</List>
+
+			<List>
+				<__HOME__>
+					<Type>Button</Type>
+					<BtnValue>%HOME%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnHome%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__HOME__>
+
+			</List>
+
+		</ComboList>
+	</Combo1>
+
+	<TEST>
+		<AUDIT>
+
+			<DATE_LIST>
+				<Type>Combo</Type>
+				<ComboList>
+					<List>
+						<DATE_LIST_VALUE>
+							<Type>Display</Type>
+							<Content>Activity Date And Time:</Content>
+							<Style>BodytextCol1</Style>
+						</DATE_LIST_VALUE>
+						<DATE_LIST_VALUE>
+							<Type>Display</Type>
+							<Content>%ACTIVITY_DATE%</Content>
+							<Style>BodytextCol2</Style>
+						</DATE_LIST_VALUE>
+					</List>
+				</ComboList>
+			</DATE_LIST>
+
+			<DESC_LIST>
+				<Type>Combo</Type>
+				<ComboList>
+					<List>
+						<DESC_LIST_VALUE>
+							<Type>Display</Type>
+							<Content>Activity Description:</Content>
+							<Style>BodytextCol1</Style>
+						</DESC_LIST_VALUE>
+						<DESC_LIST_VALUE>
+							<Type>Display</Type>
+							<Content>%ACTIVITY_DESCRIPTION%</Content>
+							<Style>BodytextCol2</Style>
+						</DESC_LIST_VALUE>
+					</List>
+				</ComboList>
+			</DESC_LIST>
+
+			<DATA_LIST>
+				<Type>Combo</Type>
+				<ComboList>
+
+					<List>
+						<DATA_LIST_VALUE>
+							<Type>Display</Type>
+							<Content>Data recorded:</Content>
+							<Style>BodytextCol1</Style>
+						</DATA_LIST_VALUE>
+						<DATA_LIST_VALUE>
+							<Type>Display</Type>
+							<Content>%RECORDED_DATA%</Content>
+							<Style>BodytextCol2</Style>
+						</DATA_LIST_VALUE>
+					</List>
+				</ComboList>
+			</DATA_LIST>
+			<LineBreak1>
+				<Type>Line</Type>
+				<Style>DBLine</Style>
+			</LineBreak1>
+		</AUDIT>
+	</TEST>
+
+	<SessKey>%SESSKEY%</SessKey>
+
+</ActInqyUrlRsltRq>

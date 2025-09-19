@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>DashboForgot UserID and Password</pageName>
+        <Header>Forgot UserID and Password</Header>
+	<Record>	
+		<Question>What is Forgot UserID and Password</Question>
+		<Answer>Forgot UserID and Password</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

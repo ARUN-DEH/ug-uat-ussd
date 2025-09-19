@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Response>
+	<text>LASTNST</text>
+	<errCode />
+	<scenarioCode>01</scenarioCode>
+	<sessionDestroyFlag>True</sessionDestroyFlag>
+	<serviceResponse>
+		<PERIODICSTATEMENT>
+			<AccountStatement>
+				<txnDate>2012-09-21T00:00:00.000</txnDate>
+				<txnAmt>150.00</txnAmt>
+				<currencyCode>USD</currencyCode>
+				<txnDesc>Fund Transfer</txnDesc>
+				<txnType>C</txnType>
+				<balance>25000.00</balance>
+			</AccountStatement>
+			<AccountStatement>
+				<txnDate>2012-09-22T00:00:00.000</txnDate>
+				<txnAmt>554.00</txnAmt>
+				<currencyCode>USD</currencyCode>
+				<txnDesc>ATM Withdrawal</txnDesc>
+				<txnType>D</txnType>
+				<balance>2350.00</balance>
+			</AccountStatement>
+			<AccountStatement>
+				<txnDate>2012-09-22T00:00:00.000</txnDate>
+				<txnAmt>400.00</txnAmt>
+				<currencyCode>USD</currencyCode>
+				<txnDesc>Movie tickets</txnDesc>
+				<txnType>D</txnType>
+				<balance>2350.00</balance>
+			</AccountStatement>
+			<AccountStatement>
+				<txnDate>2012-09-22T00:00:00.000</txnDate>
+				<txnAmt>210</txnAmt>
+				<currencyCode>USD</currencyCode>
+				<txnDesc>Fuel expenses</txnDesc>
+				<txnType>D</txnType>
+				<balance>2350.00</balance>
+			</AccountStatement>
+		</PERIODICSTATEMENT>
+	</serviceResponse>
+</Response>

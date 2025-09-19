@@ -1,0 +1,241 @@
+<ViewCounterpartyList>
+<Header>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<WelcomeNote>
+					<Type>Display</Type>
+					<Content>%CURRENT_PROFILE_LABEL%</Content>
+					<Style>userNameStyle</Style>
+				</WelcomeNote>
+			</List>
+
+			<List>
+				<Space1>
+					<Type>Space</Type>
+					<Value>&amp;#32;</Value>
+				</Space1>
+			</List>
+
+			<List>
+				<CurrentProfileDisp>%USER_ALIAS_NAME%</CurrentProfileDisp>
+			</List>
+		</ComboList>
+	</Header>
+	
+ <LineBreak1>
+            <Type>Line</Type>
+            <Style>clsLine</Style>
+      </LineBreak1>
+      
+      <Combo1>
+            <Type>Combo</Type>
+            <Style>headerBarText</Style>
+
+		<ComboList>
+			<List>
+				<BackBtn>
+					<Type>Button</Type>
+					<Value>%BACK%</Value>
+					<BtnValue>%BACK%</BtnValue>
+					<Style>%btnBack%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<ValidationEnabled>False</ValidationEnabled>
+					<DisplayType>Submit</DisplayType>
+				</BackBtn>
+			</List>
+			
+
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Manage Beneficiary</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+		
+
+
+
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<Value>%LOGOUT%</Value>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<Style>%btnLogOut%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<ValidationEnabled>False</ValidationEnabled>
+					<DisplayType>Submit</DisplayType>
+				</LogOut>
+			</List>
+			<List>
+							
+						   <Help>
+			      <Type>Button</Type>
+			      <Value>%HELP%</Value>
+			      <BtnValue>%HELP%</BtnValue>
+			      <Style>%btnhelp%</Style>
+			      <ScaleFactor>.2</ScaleFactor>
+			      <ValidationEnabled>False</ValidationEnabled>
+			      <DisplayType>Submit</DisplayType>
+			    </Help>
+</List>
+			<List>
+				<__HOME__>
+					<Type>Button</Type>
+					<Value>%HOME%</Value>
+					<BtnValue>%HOME%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnHome%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__HOME__>
+			</List>
+%FAVORITES%
+		</ComboList>
+	</Combo1>
+	<line7>
+		<Type>LineBreak</Type>
+	</line7>
+
+<Combo2>
+		<Type>Combo</Type>
+		<ComboList>
+		
+	%HomeOtherBank%
+		%IMPS%	
+		<!--	<List>
+				<IMPS>
+					<Type>Button</Type>
+					<DisplayType>Submit</DisplayType>
+					<Style>RequestTabs</Style>
+					<Value>IMPS</Value>
+					<BtnValue>IMPS</BtnValue>
+					<ValidationEnabled>False</ValidationEnabled>
+				</IMPS>
+			</List>-->
+		</ComboList>
+	</Combo2>
+	<line>
+		<Type>LineBreak</Type>
+	</line>
+		<ERROR_DISPLAY>
+				<Type>Display</Type>
+				<Style>ErrorText</Style>
+				<Content>%ERROR_MSG%</Content>				
+	</ERROR_DISPLAY>
+	<COUNTERPARTY_DISPLAY>
+
+	<Header>
+		<Type>Display</Type>
+		<Content>Search Beneficiary</Content>
+		<Style>Bodytext</Style>
+	</Header>
+
+	<line7>
+		<Type>LineBreak</Type>
+	</line7>
+
+	<NickName>
+		<Type>Text</Type>
+		<Title>Beneficiary Nick Name</Title>
+		<Value/>
+		<Size>20</Size>
+		<Style>Bodytext</Style>
+	</NickName>
+	<line7>
+		<Type>LineBreak</Type>
+	</line7>
+	
+
+	<SearchBenf>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Search</BtnValue>
+		<Value>Search</Value>
+		<Style>selectButton</Style>
+		<ValidationEnabled>False</ValidationEnabled>
+	</SearchBenf>
+
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	
+	
+	<Header>
+		<Type>Display</Type>
+		<Content>List of Beneficiaries' Nick Names</Content>
+		<Style>Bodytext</Style>
+	</Header>
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<CounterpartyDisplayTable>
+		<Type>Table</Type> 
+		<Style>AccountsDisplayTableStyle</Style>
+		<BNF_TD_HEAD>
+			<Type>THeader</Type> 
+			<Column1>
+				<BNF_ID_ARRAY>
+					<Type>Display</Type> 
+					<Content>Beneficiary Nick name</Content> 
+				</BNF_ID_ARRAY>
+			</Column1>
+		</BNF_TD_HEAD>
+		<BENIFICIARYS_DATA>
+			<BENIFICIARYS>
+				<Column1>
+					<BNF_ID_ARRAY>
+						<Type>RadioButton</Type> 
+						<Rqd>True</Rqd>
+						<Options>
+							<Option>
+							    <Content>%BNFNickName%</Content> 
+								<Value>%BNFID%</Value> 
+								<Checked>%CHECKED%</Checked>
+							</Option>
+						</Options>
+					</BNF_ID_ARRAY>
+				</Column1>
+			</BENIFICIARYS>
+		</BENIFICIARYS_DATA>
+	</CounterpartyDisplayTable>
+	
+	<linebreak>
+	  <Type>LineBreak</Type>
+	 </linebreak>
+	 <Type>Combo</Type>
+	<ComboList>
+		<List>
+	 			<DeleteCP>
+	 				<Type>Button</Type> 
+	 				<DisplayType>Submit</DisplayType> 
+	 				<Value>Delete</Value>
+	 				<Style>selectButton</Style> 
+				</DeleteCP>
+		</List>
+
+		<List>
+			<Space>
+				<Type>Space</Type>
+				<Value>&amp;#160&amp;#160&amp;#160&amp;#160&amp;#160&amp;#160</Value>
+			</Space>
+		</List>
+	
+		<List>
+				<EditCP>
+					<Type>Button</Type> 
+					<DisplayType>Submit</DisplayType> 
+					<Value>Edit</Value>
+					<BtnValue>Edit</BtnValue> 
+					<Style>selectButton</Style> 
+				</EditCP>
+	</List>
+	</ComboList>	
+	</COUNTERPARTY_DISPLAY>
+	<SessKey>%SESSKEY%</SessKey>
+	<helpPage>
+	        <Type>HiddenDisplay</Type>
+	        <Content>ViewCounterparty</Content>
+     </helpPage>
+</ViewCounterpartyList>

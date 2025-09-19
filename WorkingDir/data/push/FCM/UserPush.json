@@ -1,0 +1,7 @@
+{
+	"registration_ids": ["deviceToken"],
+  
+    "data":{
+    "type":"1"
+    }  
+}

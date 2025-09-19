@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>ViewRecCCTransferDetailsPage</pageName>
+        <Header>ViewRecCCTransferDetails</Header>
+	<Record>	
+		<Question>What is ViewRecCCTransferDetails</Question>
+		<Answer>ViewRecCCTransferDetails</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

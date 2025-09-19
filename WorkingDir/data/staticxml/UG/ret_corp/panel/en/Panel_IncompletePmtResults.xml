@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_IncompletePmtResultsPage</pageName>
+        <Header>Panel_IncompletePmtResults</Header>
+	<Record>	
+		<Question>What is Panel_IncompletePmtResults</Question>
+		<Answer>Panel_IncompletePmtResults</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

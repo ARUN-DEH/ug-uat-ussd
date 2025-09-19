@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>AndroidTab_BillerRejectRemarksandTxnAuthDisplayPage</pageName>
+        <Header>AndroidTab_BillerRejectRemarksandTxnAuthDisplay</Header>
+	<Record>	
+		<Question>What is AndroidTab_BillerRejectRemarksandTxnAuthDisplay</Question>
+		<Answer>AndroidTab_BillerRejectRemarksandTxnAuthDisplay</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

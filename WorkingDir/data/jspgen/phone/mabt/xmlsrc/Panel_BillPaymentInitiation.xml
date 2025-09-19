@@ -1,0 +1,106 @@
+
+
+<Viewcontainer id="Panel_BillPaymentInitiation" pagetype="New" styleclass="clsFMBViewcontainer" bgcolor="#FFFFFF" bordercolor="#000000"  left="2" top="2">
+  <Panel id="pnl_master" styleclass="clsFMBmasterpanelstyle" showscrollbar="both" width="321" height="459">
+    <Panel id="header_panel" styleclass="clsFMBHeaderPanel" showscrollbar="none" widget-id="LoggedInHeaderWidget_prathamesh_r" width="100%">
+      <IncludeJSP styleclass="sample" id="INC_HEADER"></IncludeJSP>
+      </Panel>
+    <Panel id="module_header" styleclass="clsFMBModuleHeaderPanel" showscrollbar="both" width="309" height="33">
+      <Panel id="pnl_modullabel" styleclass="clsFMBModuleHeaderLabelPanel" showscrollbar="both" height="20%" width="50%">
+        <Label id="module_label" styleclass="clsFMBModuleLabel" textalignment="left" fontcolor="#000000">
+          Payment.BillPaymentlabel</Label>
+      </Panel>
+      <Panel id="pnl_help" styleclass="clsFMBHelpPanel" showscrollbar="both" height="20%" width="50%">
+       <HELP styleclass="clsFMBHelpPanel" id="help"></HELP>
+       </Panel>
+      </Panel>
+    <Panel id="body_panel" styleclass="clsFMBBodyPanel" layout="vertical" showscrollbar="both" sepspacing="0" height="402" width="321">
+      <Panel id="pnl_fromact" styleclass="clsFMBRowStyle" showscrollbar="both" widget-id="FMBACCOUNTNO_sumalatha_kotturu" width="303" height="321" left="17" top="12">
+        <Panel id="pnllbl_fromact" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+          <Label id="lbl_fromact" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+            Label</Label>
+        </Panel>
+        <Panel id="pnlINITOR_ACCOUNT" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+        <Select id="INITOR_ACCOUNT" styleclass="clsFMBFromAcctDropDown" name="INITOR_ACCOUNT" viewmode="picker" height="45" width="300">
+            <Option dvwidget="html.option" id="1" value="Item 1">
+              Item 1</Option>
+            <Option dvwidget="html.option" id="2" value="Item 2">
+              Item 2</Option>
+            <Option dvwidget="html.option" id="3" value="Item 3">
+              Item 3</Option>
+          </Select>
+        </Panel>
+        </Panel>
+      <Panel id="pnl_currency" styleclass="clsFMBRowStyle" showscrollbar="both" widget-id="FMBSELECTCURRENCYDROPDOWN_sumalatha_kotturu" height="20%" width="303">
+        <Panel id="pnllbl_currency" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+          <Label id="lbl_currency" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+            Label</Label>
+        </Panel>
+        <Panel id="pnlTXN_CRN" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+          <Select id="TXN_CRN" styleclass="clsFMBSelectCurrFreqDropDown" name="TXN_CRN" viewmode="picker" height="45" width="181" left="116" top="2">
+            <Option dvwidget="html.option" id="01" value="Item 1">
+              Item 1</Option>
+            <Option dvwidget="html.option" id="02" value="Item 2">
+              Item 2</Option>
+            <Option dvwidget="html.option" id="03" value="Item 3">
+              Item 3</Option>
+          </Select>
+        </Panel>
+      </Panel>
+      <Panel id="pnl_To" styleclass="clsFMBRowStyle" showscrollbar="both" height="49" left="4" top="174" width="314">
+        <Panel id="pnllbl_To" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+          <Label id="lbl_To" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000" left="15" top="20">
+            To</Label>
+        </Panel>
+        <Panel id="pnllbl_ToValue" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+          <Label id="lbl_ToValue" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000" left="167" top="20">
+            Payees</Label>
+        </Panel>
+      </Panel>
+      <Panel id="pnl_Amount" styleclass="clsFMBRowStyle" showscrollbar="both" width="314" height="47">
+        <Panel id="pnlDisplayAmount" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+          <Label id="lbl_AmountDue" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000" left="25" top="3">
+            Amount</Label>
+        </Panel>
+        <Panel id="pnllbl_amountDue" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+          <Label id="DisplayAmount" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000" left="180" top="13">
+            25 USD</Label>
+        </Panel>
+      </Panel>
+      <Panel id="pnl_Date" styleclass="clsFMBRowStyle" showscrollbar="both" height="53" width="304">
+        <Panel id="pnllbl_Date" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+          <Label id="lbl_Date" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000" left="25" top="16">
+            Due Date</Label>
+        </Panel>
+        <Panel id="pnlDisplayDate" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+          <Label id="DisplayDate" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000" height="43" left="180" top="20">
+            18-mar-2015</Label>
+        </Panel>
+      </Panel>
+      <Panel id="pnl_TxnDate" styleclass="clsFMBRowStyle" showscrollbar="both" height="53" width="304">
+        <Panel id="pnllbl_Txndate" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+          <Label id="lbl_Txndate" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000" left="25" top="16">
+            Txn. Date</Label>
+        </Panel>
+        <Panel id="pnlTXN_DATE" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+          <Date id="TXN_DATE" styleclass="clsFMBDatePicker" format="dd-mm-yyyy" height="45" width="126" left="172" top="2" border="1" name="TXN_DATE">Aug-23-2013</Date>
+        </Panel>
+      </Panel>
+      <Panel id="pnl_remarks" styleclass="clsFMBRowStyle" showscrollbar="both" widget-id="FMBACCOUNTNO_sumalatha_kotturu" width="303" height="321" left="17" top="12">
+        <Panel id="pnllbl_remarks" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+          <Label id="lbl_remarks" styleclass=" clsFMBLabel">
+            Remarks</Label>
+        </Panel>
+        <Panel id="pnlTextRemarks" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+          <Input id="TextRemarks" styleclass="clsFMBRemarksTextbox" name="TextRemarks" maxlength="25" type="text"></Input>
+        </Panel>
+      </Panel>
+      <Panel id="pnl_btns" styleclass="clsFMBFormTwoButton" showscrollbar="both" widget-id="FMBFORMTWOBUTTONS_sumalatha_kotturu" width="322" height="194">
+        <Button id="ButtonCancel" styleclass="clsFMBButtonCancel" name="ButtonCancel" height="45" width="300" anchor="Panel_PaymentMenu">
+          Cancel</Button>
+        <Button id="ButtonContinue" styleclass="clsFMBContinueButton" type="submit" name="ButtonContinue" height="45" width="300">
+          Continue</Button>
+      </Panel>
+    </Panel>
+  </Panel>
+</Viewcontainer>

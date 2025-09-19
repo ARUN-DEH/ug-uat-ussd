@@ -1,0 +1,168 @@
+<AccountsMenuRq>
+<Header>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<WelcomeNote>
+					<Type>Display</Type>
+					<Content>%CURRENT_PROFILE_LABEL%</Content>
+					<Style>userNameStyle</Style>
+				</WelcomeNote>
+			</List>
+
+			<List>
+				<Space1>
+					<Type>Space</Type>
+					<Value>&amp;#32;</Value>
+				</Space1>
+			</List>
+
+			<List>
+				<CurrentProfileDisp>%USER_ALIAS_NAME%</CurrentProfileDisp>
+			</List>
+		</ComboList>
+	</Header>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<Value>%BACK%</Value>
+					<BtnValue>%BACK%</BtnValue>
+					<Style>%btnBack%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__BACK__>
+			</List>
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Accounts Menu</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<Value>%LOGOUT%</Value>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnLogOut%</Style>
+					<ValidationEnabled>False</ValidationEnabled>
+					<DisplayType>Submit</DisplayType>
+				</LogOut>
+			</List>
+			<List>
+				
+			   <Help>
+      <Type>Button</Type>
+      <Value>%HELP%</Value>
+      <BtnValue>%HELP%</BtnValue>
+      <Style>%btnhelp%</Style>
+      <ScaleFactor>.2</ScaleFactor>
+      <ValidationEnabled>False</ValidationEnabled>
+      <DisplayType>Submit</DisplayType>
+    </Help>
+</List>
+			<List>
+				<__HOME__>
+					<Type>Button</Type>
+					<BtnValue>%HOME%</BtnValue>
+					<Value>%HOME%</Value>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnHome%</Style>
+					<ValidationEnabled>False</ValidationEnabled>
+					<DisplayType>Submit</DisplayType>
+				</__HOME__>
+			</List>
+		</ComboList>
+	</Combo1>
+	<L1>
+		<Type>LineBreak</Type>
+	</L1>
+	<MENU_ID id='ROACT,COACT,RDACT,CDACT,RLACT,CLACT'>
+		<AccountMenuList>
+			<Type>HyperlinkDisplay</Type>
+			<Content>Balance Inquiry</Content>
+			<Style>MainMenuStyle</Style>
+			<URL>BalanceInqRq&amp;BBIDN=MM&amp;menuId=BALINQ</URL>
+		</AccountMenuList>
+	</MENU_ID>
+
+	<MENU_ID id='ROACT,COACT'>
+		<AccountMenuList>
+			<Type>HyperlinkDisplay</Type>
+			<Content>Mini Statement</Content>
+			<Style>MainMenuStyle</Style>
+			<URL>MiniStatementRq&amp;BBIDN=MM&amp;menuId=MINIST</URL>
+		</AccountMenuList>
+	</MENU_ID>
+
+	<MENU_ID id='ROACT,COACT,RDACT,CDACT,RLACT,CLACT'>
+		<AccountMenuList>
+			<Type>HyperlinkDisplay</Type>
+			<Content>Transaction History</Content>
+			<Style>MainMenuStyle</Style>
+			<URL>TranHistoryRq&amp;BBIDN=MM&amp;menuId=TRNHIS</URL>
+		</AccountMenuList>
+	</MENU_ID>
+
+	<MENU_ID id='RSREQ,CSREQ'>
+		<AccountMenuList>
+			<Type>HyperlinkDisplay</Type>
+			<Content>Cheque Status Inquiry</Content>
+			<Style>MainMenuStyle</Style>
+			<URL>ChequeInqRq&amp;BBIDN=MM&amp;menuId=CHQINQ</URL>
+		</AccountMenuList>
+	</MENU_ID>
+	
+	<MENU_ID id='CMSDS'>
+		<AccountMenuList>
+			<Type>HyperlinkDisplay</Type>
+			<Content>View Cheque Image</Content>
+			<Style>MainMenuStyle</Style>
+			<URL>ChequeImageInquiry&amp;menuId=CHQINQ</URL>
+		</AccountMenuList>
+	</MENU_ID>
+	
+
+	<MENU_ID id='RCCARD,CCCARD'>
+		<AccountMenuList>
+			<Type>HyperlinkDisplay</Type>
+			<Content>View Credit Card Details</Content>
+			<Style>MainMenuStyle</Style>
+			<URL>CCSummaryUrlRq&amp;BBIDN=MM&amp;menuId=ACCARD</URL>
+		</AccountMenuList>
+	</MENU_ID>
+	<MENU_ID id='RCCARD,CCCARD'>
+		<AccountMenuList>
+			<Type>HyperlinkDisplay</Type>
+			<Content>Demat</Content>
+			<Style>MainMenuStyle</Style>
+			<URL>DematMenuRq&amp;menuId=DEMAT</URL>
+		</AccountMenuList>
+	</MENU_ID>
+	
+	<MENU_ID id='ROACT,COACT'>
+			<AccountMenuList>
+				<Type>HyperlinkDisplay</Type>
+				<Content>eStatements</Content>
+				<Style>MainMenuStyle</Style>
+				<URL>EStatementCriteria&amp;menuId=ESTMNT</URL>
+			</AccountMenuList>
+	</MENU_ID>
+	
+	<SessKey>%SESSKEY%</SessKey>
+
+    <helpPage>
+      <Type>HiddenDisplay</Type>
+      <Content>AccountsMenu</Content>
+     </helpPage>
+</AccountsMenuRq>

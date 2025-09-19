@@ -1,0 +1,64 @@
+
+
+<Viewcontainer id="Panel_CCSearchTxn" styleclass="clsFMBViewcontainer" pagetype="New" bgcolor="#FFFFFF" bordercolor="#000000" left="2" top="2">
+   <Panel id="master_panel" styleclass="clsFMBmasterpanelstyle" showscrollbar="both" width="291" height="217">
+   <Panel id="header_panel" styleclass="clsFMBHeaderPanel" showscrollbar="both" width="464" height="69" left="11" top="10">
+       <IncludeJSP styleclass="sample" id="include_jsp"></IncludeJSP>
+       </Panel>
+     <Panel id="Moduleheaderpanel" styleclass="clsFMBModuleHeaderPanel" showscrollbar="both" left="11" top="14" width="440" height="44">
+       <Panel id="module_panel" styleclass="clsFMBModulecontentpnl" showscrollbar="both" height="20%" width="50%">
+         <Label id="moduleheaderlabel" styleclass="clsFMBModuleLabel" textalignment="left" fontcolor="#000000" width="158" height="24">
+           Search Transaction</Label>
+       </Panel>
+       <Panel id="module_fav_panel" styleclass="clsFMBFavPanel" showscrollbar="both" height="20%" width="50%">
+         <FAVORITE styleclass="clsFMBFavPanel" id="favorite"></FAVORITE>
+         </Panel>
+       <Panel id="module_help_panel" styleclass="clsFMBHelpPanel" showscrollbar="both" height="20%" width="50%">
+         <HELP styleclass="clsFMBHelpPanel" id="help"></HELP>
+         </Panel>
+       
+     </Panel>
+     <Panel id="body_panel" styleclass="clsFMBBodyPanel" vscrollable="true" showscrollbar="both" width="461" height="667">
+       <Panel id="acctno_panel" styleclass="clsFMBRowStyle" showscrollbar="both" height="20%" width="50%">
+         <Panel id="acctnolbl_panel" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+           <Label id="acctno_lbl" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+             Label</Label>
+         </Panel>
+         <Panel id="acctnodrpdown_panel" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+           <Select id="CREDIT_ACCOUNT" name="CREDIT_ACCOUNT" styleclass="clsFMBFromAcctDropDown" viewmode="picker" height="45" width="300">
+             <Option dvwidget="html.option" id="option1" value="Item 1">
+               Item 1</Option>
+             <Option dvwidget="html.option" id="option2" value="Item 2">
+               Item 2</Option>
+             <Option dvwidget="html.option" id="option3" value="Item 3">
+               Item 3</Option>
+           </Select>
+         </Panel>
+       </Panel>
+     
+
+       <Panel id="date_panel" styleclass="clsFMBRowStyle" showscrollbar="both" height="20%" width="50%">
+         <Panel id="datelbl_panel" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+         <Label id="date_lbl" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+             Label</Label>
+         </Panel>
+         <Panel id="datepicker_panel" styleclass="clsFMBElementStyle3" showscrollbar="both" height="20%" width="50%">
+           <Panel id="datepickerleft_panel" styleclass="clsFMBHalfHorizontalPanel" showscrollbar="both" height="20%" width="50%">
+            <Date id="TXN_FROM_DATE" styleclass="clsFMBDatePicker" format="dd-mm-yyyy" height="45" width="300" border="1" name="TXN_FROM_DATE">Aug-23-2013</Date>
+          </Panel>
+           <Panel id="datepickerright_panel" styleclass="clsFMBHalfHorizontalPanel" showscrollbar="both" height="20%" width="50%">
+             <Date id="TXN_TO_DATE" styleclass="clsFMBDatePicker" format="dd-mm-yyyy" height="45" width="300" border="1" name="TXN_TO_DATE">Aug-23-2013</Date>
+           </Panel>
+         </Panel>
+       
+ 
+       </Panel>
+       <Panel id="button_panel" styleclass="clsFMBButtonPanel" showscrollbar="both" width="426" height="39" left="18" top="624">
+       <Button id="CancelButton" styleclass="clsFMBButtonCancel" type="button" name="CancelButton" left="2" top="10" width="174" height="20" anchor="Panel_AccountHome">
+           Cancel</Button>
+         <Button id="Android_SubmitCCRq" styleclass="clsFMBContinueButton" type="submit" name="Android_SubmitCCRq" width="175" height="15" left="217" top="13">
+           Go</Button>
+       </Panel>
+       </Panel>
+   </Panel>
+   </Viewcontainer>

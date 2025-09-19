@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Value Added Services</pageName>
+        <Header>Value Added Services</Header>
+	<Record>	
+		<Question>What is Value Added Services</Question>
+		<Answer>Value Added Services</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

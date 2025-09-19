@@ -1,0 +1,102 @@
+  
+  
+  <BillPmtsRetrieveRq>
+<BNF_NICKNAME_ARRAY>
+	<Type>Options</Type>
+		<Title>Billers list :</Title>
+		<Rqd>True</Rqd>
+	<Options>
+		<Option>
+			<Content>Select</Content>
+			<Value>-1</Value>
+			
+		</Option>
+		<BILLERSLIST>		
+		<Option>
+			<Content>%NAME%</Content>
+			<Value>%NicName%</Value>			
+		</Option>
+		</BILLERSLIST>
+	</Options>
+</BNF_NICKNAME_ARRAY>
+<LineBreak><Type>LineBreak</Type></LineBreak>
+
+<TRANSACTION_FROM_DATE>
+	<Type>Text</Type>
+	<Title>From Date:</Title>
+	<Value></Value>
+	<Size>25</Size>
+	<Rqd>False</Rqd>
+</TRANSACTION_FROM_DATE>
+<New_Header>
+            <Type>Display</Type>          
+            <Content>%ACT_USER_DATE_FORMAT%</Content> 
+      </New_Header>
+
+	
+<LineBreak><Type>LineBreak</Type></LineBreak>
+<TRANSACTION_TO_DATE>
+	<Type>Text</Type>
+	<Title>To Date:</Title>
+	<Value></Value>
+	<Size>25</Size>
+	<Rqd>False</Rqd>
+</TRANSACTION_TO_DATE>
+
+<New_Header>
+            <Type>Display</Type>          
+            <Content>%ACT_USER_DATE_FORMAT%</Content> 
+      </New_Header>
+
+<LineBreak><Type>LineBreak</Type></LineBreak>
+<TOTAL_FROM_AMOUNT>
+	<Type>Text</Type>
+	<Title>From Amount:</Title>
+	<Value></Value>
+	<Size>10</Size>
+	<Rqd>False</Rqd>
+</TOTAL_FROM_AMOUNT>
+<LineBreak><Type>LineBreak</Type></LineBreak>
+<TOTAL_TO_AMOUNT>
+	<Type>Text</Type>
+	<Title>To Amount:</Title>
+	<Value></Value>
+	<Size>10</Size>
+	<Rqd>False</Rqd>
+</TOTAL_TO_AMOUNT>
+<LineBreak><Type>LineBreak</Type></LineBreak>
+<Combo1>
+	<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<paidBillsRq>
+					<Type>Button</Type>
+					<DisplayType>Submit</DisplayType>
+					<BtnValue>Ok</BtnValue>
+					<Style>CancelButton</Style>
+				</paidBillsRq>
+			</List>
+		<List>
+			<Space>
+				<Type>Space</Type>
+				<Value>&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;</Value>
+			</Space>
+  		</List>
+			<List>
+				<BillPmtMadeBackRq>
+					<Type>Button</Type>
+					<DisplayType>Submit</DisplayType>
+					<BtnValue>Back</BtnValue>
+					<Style>CancelButton</Style>
+				</BillPmtMadeBackRq>
+			</List>
+	</ComboList>
+</Combo1>
+<SessKey>%SESSKEY%</SessKey>
+</BillPmtsRetrieveRq>
+	
+	
+		
+		
+		
+		

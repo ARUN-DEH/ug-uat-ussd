@@ -1,0 +1,38 @@
+<Viewcontainer id="BillerRejectRemarksandTxnAuthDisplay" styleclass="clsFMBViewcontainer" pagetype="New" bgcolor="#FFFFFF" bordercolor="#000000" left="0" top="0">
+   <Panel id="master_panel" styleclass="clsFMBmasterpanelstyle" showscrollbar="both" width="347" height="1" left="2" top="724">
+     <Panel id="header_panel" styleclass="clsFMBHeaderPanel" showscrollbar="both" width="460" height="71">
+       <IncludeJSP styleclass="sample" id="header_jsp">
+       Panel_header.jsp
+</IncludeJSP>
+       </Panel>
+     <Panel id="Moduleheaderpanel" styleclass="clsFMBModuleHeaderPanel" showscrollbar="both" width="451" height="65">
+       <Panel id="module_panel" styleclass="clsFMBModulecontentpnl" showscrollbar="both" height="20%" width="50%">
+        <Label id="moduleheaderlabel" styleclass="clsFMBModuleLabel" textalignment="left" fontcolor="#000000" left="2" top="2" width="141" height="26">
+          Biller</Label>
+      </Panel>
+       <Panel id="module_help_panel" styleclass="clsFMBHelpPanel" showscrollbar="both" height="20%" width="50%">
+         <HELP styleclass="clsFMBHelpPanel" id="help"></HELP>
+         </Panel>
+     </Panel>
+     <Panel id="body_panel" styleclass="clsFMBBodyPanel" vscrollable="true" showscrollbar="both" width="457" height="698">
+       <Panel id="remarks_panel" styleclass="clsFMBRowStyle" showscrollbar="both" height="20%" width="50%">
+         <Panel id="remarks_lbl_panel" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+           <Label id="remarks_lbl" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+             Remarks</Label>
+         </Panel>
+         <Panel id="remarks_val_panel" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+           <Input id="Remarks" styleclass="clsFMBRemarksTextbox" name="Remarks" placeholder="Transaction Remarks" type="text" fontsize="16"></Input>
+         </Panel>
+       </Panel>
+       <Panel id="authPanel" styleclass="clsFMBAuthPanel" layout="vertical" showscrollbar="both" sepspacing="0">
+         <AUTHORIZATION styleclass="clsFMBAuthPanel" id="auth"></AUTHORIZATION>
+         </Panel>
+       <Panel id="btn_panel" styleclass="clsFMBButtonPanel" showscrollbar="both" height="20%" width="50%">
+         <Button id="ButtonConfirm" styleclass="clsFMBButtonCancel" type="button" name="ButtonConfirm" anchor="Panel_DashboardPage">
+       Cancel</Button>
+         <Button id="BillerReject" styleclass="clsFMBContinueButton" type="submit" name="BillerReject">
+           Submit</Button>
+       </Panel>
+     </Panel>
+   </Panel>
+ </Viewcontainer>

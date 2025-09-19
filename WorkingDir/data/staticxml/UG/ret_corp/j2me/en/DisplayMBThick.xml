@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Download Client Options</pageName>
+        <Header>Download Client Options</Header>
+	<Record>	
+		<Question>What is Download Client Options</Question>
+		<Answer>Download Client Options</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

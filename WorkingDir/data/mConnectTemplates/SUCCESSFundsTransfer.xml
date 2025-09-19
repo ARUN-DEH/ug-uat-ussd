@@ -1,0 +1,2 @@
+<TransferRq>
+<FundsTransferDetailsTg><Type>Display</Type><Content>%REFERENCE_ID%</Content></FundsTransferDetailsTg><SessKey>%SESSKEY%</SessKey><HomeUrlRq><Type>Button</Type><DisplayType>Submit</DisplayType><BtnValue>Home</BtnValue><Style>CancelButton</Style></HomeUrlRq></TransferRq>

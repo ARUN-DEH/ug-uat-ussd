@@ -1,0 +1,13 @@
+<Android_Session_Error>
+      <abc>
+            <Type>Custom</Type>
+            <DataTypeName>EBErrorMessages</DataTypeName>
+            <Data>
+            <Messages>Session Expired. Please login again</Messages>    
+            <Style></Style>
+            <Button>Ok</Button>                  
+
+            <Style></Style>
+            </Data>
+      </abc>
+</Android_Session_Error>

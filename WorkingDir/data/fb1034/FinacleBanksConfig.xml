@@ -1,0 +1,43 @@
+
+	<!--
+		To add a new bank, please configure the following mandatory
+		properties. 
+		1.HostNameToBankId - Host name (without port number) to Bank Id
+			For eg: For a bank with MobileBankingURL "http://example.com:8080/<Some relative URL>",
+			HostNameToBankId mapping should contain 'example.com' as the param name
+			and a unique 'Bank Id' as the value. BankId is case sensitive
+		2.BankTimeZones - TimeZone Id of the bank's time zone should be mapped for each Bank Id.
+			Note: Currently countries having multiple timezones are not handled.
+		3.CCSTimeZones - A bank may have its common channel service(eBanking) server present in
+			a time zone which is different from it's own. In order to take care of the time synchronization
+			in such cases, there should be an entry in this property with name as 'Bank Id' and value as the time
+			zone id of the place where it's ebanking server is situated.
+		4.Bank properties
+			The name of	property file which contains the language settings should be mapped
+		against Bank Id.
+	-->
+
+<FinacleBanksConfig>
+
+	<Params id="HostNameToBankId">
+		<Param name="localhost" value="024" />
+		<Param name="MNGNET179418D.ad.infosys.com" value="024" />
+	</Params>
+
+	<Params id="BankTimeZones">
+		<Param name="024" value="IST" />
+	</Params>
+	
+	<Params id="CCSTimeZones">
+		<Param name="024" value="IST" />
+	</Params>
+	
+	<Params id="RedirectUrl">
+		<Param name="024_URL" value="http://www.google.com" />	
+	</Params>
+
+	<Params id="BankProperties">
+		<Param BankId="024" name="Language" value="Multilingual.properties" />
+	</Params>
+
+</FinacleBanksConfig>

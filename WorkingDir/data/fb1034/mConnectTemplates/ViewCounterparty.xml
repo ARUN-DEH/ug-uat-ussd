@@ -1,0 +1,123 @@
+<ViewCounterpartyList>
+ <LineBreak1>
+            <Type>Line</Type>
+            <Style>clsLine</Style>
+      </LineBreak1>
+      <Combo1>
+            <Type>Combo</Type>
+            <Style>headerBarText</Style>
+
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<BtnValue>%BACK%</BtnValue>
+					<Style>%btnBack%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<ValidationEnabled>False</ValidationEnabled>
+					<DisplayType>Submit</DisplayType>
+				</__BACK__>
+			</List>
+			
+
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Modify Counterparty</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+		
+
+
+
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<Style>%btnLogOut%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<ValidationEnabled>False</ValidationEnabled>
+					<DisplayType>Submit</DisplayType>
+				</LogOut>
+			</List>
+			<List>
+				<__HOME__>
+					<Type>Button</Type>
+					<BtnValue>%HOME%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnHome%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__HOME__>
+			</List>
+
+		</ComboList>
+	</Combo1>
+	<line7>
+		<Type>LineBreak</Type>
+	</line7>
+
+	<Header>
+		<Type>Display</Type>
+		<Content>List of Beneficiaries' Nick Names</Content>
+		<Style>Bodytext</Style>
+	</Header>
+	<CounterpartyDisplayTable border="0">
+		<Type>Table</Type> 
+		<BNF_TD_HEAD>
+			<Type>THeader</Type> 
+			<Column1>
+			<Style>counterPartyColumn1</Style>
+				<BNF_ID_ARRAY>
+					<Type>Display</Type> 
+					<Content></Content> 
+				</BNF_ID_ARRAY>
+			</Column1>
+			<Column2>
+			<Style>counterPartyColumn2</Style>
+				<BNFName>
+					<Type>Display</Type> 
+					<Content></Content> 
+				</BNFName>
+			</Column2>
+		</BNF_TD_HEAD>
+		<BENIFICIARYS_DATA>
+			<BENIFICIARYS>
+				<Column1>
+				<Style>counterPartyColumn1</Style>
+					<BNF_ID_ARRAY>
+						<Type>RadioButton</Type> 
+						<Rqd>True</Rqd>
+						<Options>
+							<Option>
+								<Value>%BNFID%</Value> 
+								<Checked>0</Checked>
+							</Option>
+						</Options>
+					</BNF_ID_ARRAY>
+				</Column1>
+				<Column2>
+					<Style>counterPartyColumn2</Style>
+					<BNFName>
+						<Type>Display</Type> 
+						<Content>%BNFName%</Content> 
+					</BNFName>
+				</Column2>
+			</BENIFICIARYS>
+		</BENIFICIARYS_DATA>
+	</CounterpartyDisplayTable>
+	<SessKey>%SESSKEY%</SessKey>
+	<linebreak>
+	  <Type>LineBreak</Type>
+	 </linebreak>
+
+				<EditCP>
+					<Type>Button</Type> 
+					<DisplayType>Submit</DisplayType> 
+					<BtnValue>Edit</BtnValue> 
+					<Style>selectButton</Style> 
+				</EditCP>
+			
+	
+</ViewCounterpartyList>

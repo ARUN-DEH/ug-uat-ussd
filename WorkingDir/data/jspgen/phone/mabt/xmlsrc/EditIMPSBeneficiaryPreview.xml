@@ -1,0 +1,58 @@
+
+
+<Viewcontainer id="EditIMPSBeneficiaryPreview" styleclass="clsFMBViewcontainer" pagetype="New" bgcolor="#FFFFFF" bordercolor="#000000" sepspacing="0">
+   <Panel id="masterPanel" styleclass="clsFMBmasterpanelstyle" layout="vertical" showscrollbar="both">
+     <Panel id="headerPanel" styleclass="clsFMBHeaderPanel" showscrollbar="both" sepspacing="0">
+       <IncludeJSP styleclass="sample" id="headerJSP"></IncludeJSP>
+       </Panel>
+     <Panel id="moduleHeader" styleclass="clsFMBModuleHeaderPanel" showscrollbar="both" sepspacing="0">
+       <Panel id="moduleLabelPanel" styleclass="clsFMBModulecontentpnl" showscrollbar="both" height="20%" width="50%">
+        <Label id="module_label" styleclass="clsFMBModuleLabel" textalignment="left" fontcolor="#000000">
+          Modify Beneficiary</Label>
+      </Panel>
+       <Panel id="helpPanel" styleclass="clsFMBHelpPanel" showscrollbar="both" height="20%" width="50%">
+         <HELP styleclass="clsFMBHelpPanel" id="help"></HELP>
+         </Panel>
+     </Panel>
+     <Panel id="bodyPanel" styleclass="clsFMBBodyPanel" layout="vertical" showscrollbar="both" sepspacing="0">
+     
+         <Label id="nickNameLabel" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+           Nick Name</Label>
+     
+ 
+        <Label id="MMID_MOBILENO" styleclass="clsFMBLabelSectionHeader" textalignment="left" fontcolor="#000000">
+          MMID &amp; Mobile No. of Beneficiary</Label>
+     
+   
+         <Label id="mmidLabel" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+           Bank Name</Label>
+      
+      
+         <Label id="mobileNoLabel" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+           Mobile No</Label>
+     
+       
+        <Label id="ACCNO_IFSC" styleclass="clsFMBLabelSectionHeader" textalignment="left" fontcolor="#000000">
+          Account No. &amp; IFSC of Beneficiary</Label>
+     
+      
+         <Label id="accNoLabel" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+           Account No</Label>
+      
+      
+         <Label id="ifscCode" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+           IFSC Code</Label>
+      
+    
+       <Panel id="authPanel" styleclass="clsFMBAuthPanel" showscrollbar="both" height="20%" width="50%">
+        <AUTHORIZATION styleclass="clsFMBAuthPanel" id="auth"></AUTHORIZATION>
+        </Panel>
+       <Panel id="buttonPanel" styleclass="clsFMBButtonPanel" layout="horizontal" showscrollbar="both" sepspacing="0">
+         <Button id="Cancel" styleclass="clsFMBButtonCancel" halign="center" name="Cancel" type="button" left="2" top="11" anchor="Panel_TransactionMenu">
+   Cancel</Button>
+         <Button id="BtnEditIMPSBenfConfirm" styleclass="clsFMBContinueButton" type="submit" name="BtnEditIMPSBenfConfirm" left="8" top="8">
+           Submit</Button>
+       </Panel>
+     </Panel>
+   </Panel>
+ </Viewcontainer>

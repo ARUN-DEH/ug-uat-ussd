@@ -1,0 +1,10 @@
+<Footer>
+	<Line1>
+		<Type>Line</Type>		
+	</Line1>
+	
+	<FooterDisplay>
+		<Type>Display</Type>
+		<Content>Infosys mConnect</Content>
+	</FooterDisplay>
+</Footer>

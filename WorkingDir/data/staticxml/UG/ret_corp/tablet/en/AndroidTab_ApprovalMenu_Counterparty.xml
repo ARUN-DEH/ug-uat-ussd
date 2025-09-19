@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>AndroidTab_ApprovalMenu_Counterparty</pageName>
+        <Header>AndroidTab_ApprovalMenu_Counterparty</Header>
+	<Record>	
+		<Question>What is AndroidTab_ApprovalMenu_Counterparty</Question>
+		<Answer>AndroidTab_ApprovalMenu_Counterparty</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

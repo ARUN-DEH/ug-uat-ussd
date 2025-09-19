@@ -1,0 +1,233 @@
+<%@include file="CommonInclude.jsp" %>
+<mba:set value="${requestScope['UI_CACHE_MANAGER'] }" var="cm" scope="request"></mba:set>
+
+<Mails_Inbox_Detail>
+
+	<%@ include file="CommonHeader.jsp" %>
+	
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Mails</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>Logout</BtnValue>
+					<Value>Logout</Value>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style></Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</LogOut>
+
+			</List>
+			
+			<mba:Help/> 
+
+			<List>
+				<__HOME__>
+					<Type>Button</Type>
+					<BtnValue>Home</BtnValue>
+					<Value>Home</Value>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style></Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__HOME__>
+			</List>
+			
+			
+			
+		</ComboList>
+	</Combo1>
+      
+      <Line>
+		<Type>LineBreak</Type>
+	</Line>
+	
+	<SampleDivStart>
+		<Type>DIVStart</Type>
+		<Value>miniStmtBackGrd</Value>
+	</SampleDivStart>
+	
+	<Combo4>
+		<Type>Combo</Type>
+		<ComboList>
+
+			<List>
+				<MiniStmt>
+					<Type>Display</Type>
+					<Content>Inbox</Content>
+					<Style>userNameStyle</Style>
+				</MiniStmt>
+			</List>
+			<List>
+				<MAIL_DELETE>
+						<Type>Button</Type>
+						<Value>Delete</Value>
+						<BtnValue>Delete</BtnValue>
+						<ScaleFactor>.2</ScaleFactor>
+						<Style>btnDelete</Style>
+						<DisplayType>Submit</DisplayType>
+						<ValidationEnabled>False</ValidationEnabled>
+				</MAIL_DELETE>
+			</List>	
+			</ComboList>
+	</Combo4>
+	<SampleDivEnd>
+		<Type>DIVEnd</Type>
+	</SampleDivEnd>
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+	<helpPage>
+	      <Type>HiddenDisplay</Type>
+	      <Content>Mails_Inbox_Detail</Content>
+	     </helpPage>
+	
+	<mba:set var="mailDetail" value="${cm.cache['MAIL_DETAIL']}"/>
+	<DispAcc>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<Header>
+					<Type>Display</Type>
+					<Content>From</Content>
+					<Style>BodytextCol1</Style>
+				</Header>
+			</List>
+			<List>
+				<FROM_ID>
+					<Type>Display</Type>
+					<Content>${mailDetail.fromIDDisplayView}</Content>
+					<Style>BodytextCol2</Style>
+				</FROM_ID>
+			</List>
+		</ComboList>
+	</DispAcc>
+	<DispAcc>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<Header>
+					<Type>Display</Type>
+					<Content>Subject</Content>
+					<Style>BodytextCol1</Style>
+				</Header>
+			</List>
+			<List>
+				<MAIL_SUBJECT>
+					<Type>Display</Type>
+					<Content>${mailDetail.mail.mailSubject}</Content>
+					<Style>BodytextCol2</Style>
+				</MAIL_SUBJECT>
+			</List>
+		</ComboList>
+	</DispAcc>
+	
+	<DispAcc>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<Header>
+					<Type>Display</Type>
+					<Content>Date</Content>
+					<Style>BodytextCol1</Style>
+				</Header>
+			</List>
+			<List>
+				<MAIL_DATE>
+					<Type>Display</Type>
+					<Content>${mailDetail.mail.mailDate}</Content>
+					<Style>BodytextCol2</Style>
+				</MAIL_DATE>
+			</List>
+		</ComboList>
+	</DispAcc>
+	
+	<DispAcc>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<Header>
+					<Type>Display</Type>
+					<Content>Message</Content>
+					<Style>BodytextCol1</Style>
+				</Header>
+			</List>
+		</ComboList>
+	</DispAcc>
+	
+	<SampleDivStart>
+            <Type>DIVStart</Type>
+            <Value>j2memailDetailDisplay</Value>
+    </SampleDivStart>
+      <MAIL_BODY>
+		<Type>Display</Type>
+		<Content>${mailDetail.mailBody}</Content>
+	  </MAIL_BODY>
+    <SampleDivEnd>
+          <Type>DIVEnd</Type>
+    </SampleDivEnd>
+		
+	<LineBreak1>
+		<Type>LineBreak</Type>
+	</LineBreak1>
+	<LineBreak1>
+		<Type>LineBreak</Type>
+	</LineBreak1>
+	
+	<Combo1>
+		<Type>Combo</Type>
+		<ComboList>
+				<List>
+					<BackToInbox>
+						<Type>Button</Type>
+						<DisplayType>Submit</DisplayType>
+						<Value>Go to Inbox</Value>
+						<BtnValue>Go to Inbox</BtnValue>
+						<Style>selectButton</Style>
+					</BackToInbox>
+				</List>
+				<List>
+					<ReplyMail>
+						<Type>Button</Type>
+						<DisplayType>Submit</DisplayType>
+						<Value>Reply</Value>
+						<BtnValue>Reply</BtnValue>
+						<Style>selectButton</Style>
+					</ReplyMail>
+				</List>
+		</ComboList>
+	</Combo1>
+	
+	<LineBreak1>
+		<Type>LineBreak</Type>
+	</LineBreak1>
+	<LineBreak1>
+		<Type>LineBreak</Type>
+	</LineBreak1>
+	
+	<MBOX_ID>
+		<Type>HiddenDisplay</Type>
+		<Content>${mailDetail.mail.mboxID}</Content>
+	</MBOX_ID>
+	
+	<SessKey><mba:out name="SESSION_KEY" object="cache"/></SessKey>
+	<mba:mbparam/>
+	
+
+</Mails_Inbox_Detail>

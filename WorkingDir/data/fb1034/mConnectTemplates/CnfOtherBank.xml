@@ -1,0 +1,130 @@
+ <CnfrmAddHmeBnfRq> 	
+      <LineBreak1>
+            <Type>Line</Type>
+            <Style>clsLine</Style>
+      </LineBreak1>
+      <Combo1>
+            <Type>Combo</Type>
+            <Style>headerBarText</Style>
+
+		<ComboList>
+			<List>
+				<__BACK__>
+				                <Type>%Image%</Type>
+				               <ImgSrc>backg20x20.png</ImgSrc>
+				                <AltText></AltText>
+				                <Style>backSuccessIcon</Style>
+				</__BACK__>
+			</List>
+
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Add Counterparty</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+
+
+
+			<List>
+				<LogOut>
+													<Type>Button</Type>
+													<BtnValue>%LOGOUT%</BtnValue>
+													<ScaleFactor>.2</ScaleFactor>
+													<Style>%btnLogOut%</Style>
+													<DisplayType>Submit</DisplayType>
+													<ValidationEnabled>False</ValidationEnabled>
+				</LogOut>
+			</List>
+			<List>
+				<__HOME__>
+													<Type>Button</Type>
+													<BtnValue>%HOME%</BtnValue>
+													<ScaleFactor>.2</ScaleFactor>
+													<Style>%btnHome%</Style>
+													<DisplayType>Submit</DisplayType>
+													<ValidationEnabled>False</ValidationEnabled>
+				</__HOME__>
+			</List>
+
+		</ComboList>
+	</Combo1>
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	 	<Result>
+					<Type>Display</Type>
+					<Content>%SUCCMSG%</Content> 
+					<Style>BodyText</Style>
+				</Result>		 
+			 	
+					 <Line>
+				    	<Type>LineBreak</Type>
+				   	</Line>				
+			
+	 
+	 
+	<SampleDivStart>
+            <Type>DIVStart</Type>
+            <Value>successLinkBar</Value>
+      </SampleDivStart>
+      <message>
+            <Type>Display</Type>
+            <Content>You may like to browse other related services</Content>
+      </message>
+      <SampleDivEnd>
+            <Type>DIVEnd</Type>
+      </SampleDivEnd>
+       <Line>
+				    	<Type>LineBreak</Type>
+				   	</Line>		
+      <TxnSupportMenuList>
+            <Type>HyperlinkDisplay</Type>
+            <Content>View Counterparty</Content>
+            <URL>ViewCounterpartyList</URL>
+            <Style>MenuStyle</Style>
+      </TxnSupportMenuList>
+      <LineBreak1>
+            <Type>Line</Type>
+            <Style>clsLine</Style>
+      </LineBreak1>
+      <TxnSupportMenuList>
+            <Type>HyperlinkDisplay</Type>
+            <Content>View Scheduled Transactions</Content>
+            <URL>SelectTxnType</URL>
+            <Style>MenuStyle</Style>
+      </TxnSupportMenuList>
+      <LineBreak1>
+            <Type>Line</Type>
+            <Style>clsLine</Style>
+      </LineBreak1>
+      <TxnSupportMenuList>
+            <Type>HyperlinkDisplay</Type>
+            <Content>View Recurring Transactions</Content>
+            <URL>ViewRecTxn</URL>
+            <Style>MenuStyle</Style>
+      </TxnSupportMenuList>
+      <LineBreak1>
+            <Type>Line</Type>
+            <Style>clsLine</Style>
+      </LineBreak1>
+      <TxnSupportMenuList>
+            <Type>HyperlinkDisplay</Type>
+            <Content>View Complete Transactions</Content>
+            <URL>ViewTxns</URL>
+            <Style>MenuStyle</Style>
+      </TxnSupportMenuList>
+      <LineBreak1>
+            <Type>Line</Type>
+            <Style>clsLine</Style>
+      </LineBreak1>
+      <TxnSupportMenuList>
+            <Type>HyperlinkDisplay</Type>
+            <Content>View Incomplete Transactions</Content>
+            <URL>ViewInCompTxns</URL>
+            <Style>MenuStyle</Style>
+      </TxnSupportMenuList>
+	
+	<SessKey>%SESSKEY%</SessKey>
+ </CnfrmAddHmeBnfRq> 	

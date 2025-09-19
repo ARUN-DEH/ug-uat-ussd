@@ -1,0 +1,315 @@
+<ThirdPartyUrlRq>
+<JavaScriptFile>breadcrumb.js</JavaScriptFile>
+<LoadScript>
+		<OnLoad>Close('x'),OpenThird('y','FREQ_TYPE')</OnLoad>
+	</LoadScript>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<BtnValue>%BACK%</BtnValue>
+					<Style>%btnBack%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<ValidationEnabled>False</ValidationEnabled>
+					<DisplayType>Submit</DisplayType>
+				</__BACK__>
+			</List>
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Schedule Third Party Transfer</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<Style>%btnLogOut%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<ValidationEnabled>False</ValidationEnabled>
+					<DisplayType>Submit</DisplayType>
+				</LogOut>
+			</List>
+			<List>%ButtonDisplay%</List>
+		</ComboList>
+	</Combo1>
+
+	<line7>
+		<Type>LineBreak</Type>
+	</line7>
+<SampleDivStart>
+		<Type>DIVStart</Type>
+		<Value>x</Value>
+		<Style>page_style</Style>
+	</SampleDivStart>
+	<Combo1>
+			<Type>Combo</Type>
+			<Style>breadcrumbBar</Style>
+			<ComboList>
+				<List>
+					<Step1>
+						<Type>HyperlinkDisplay</Type>
+						<Content>Step1</Content>
+						<URL>Step_1</URL>
+						<Style>breadcrumbTextLink</Style>
+					</Step1>
+				</List>
+				<List>
+					<Image1>
+						<Type>Image</Type>
+						<ImgSrc>default_iNav_INAVIcon.png</ImgSrc>
+						<AltText>>></AltText>
+						<Style>breadcrumbActiveText</Style>
+					</Image1>
+				</List>
+				<List>
+					<Step2>
+						<Type>Display</Type>
+						<Content>Step2</Content>
+						<Style>breadcrumbActiveText</Style>
+					</Step2>
+				</List>
+				<List>
+					<Image1>
+						<Type>Image</Type>
+						<ImgSrc>default_iNav_INAVIcon.png</ImgSrc>
+						<AltText>>></AltText>
+						<Style>breadcrumbActiveText</Style>
+					</Image1>
+				</List>
+				<List>
+					<Step3>
+						<Type>Display</Type>
+						<Content>Step3</Content>
+						<Style>breadcrumbText</Style>
+					</Step3>
+				</List>
+			</ComboList>
+		</Combo1>
+		<Line1>
+		<Type>LineBreak</Type>
+	</Line1>
+		
+	<SampleDivEnd>
+		<Type>DIVEnd</Type>
+	</SampleDivEnd>
+
+<SampleDivStart>
+		<Type>DIVStart</Type>
+		<Value>y</Value>
+		<Style>page_style</Style>
+	</SampleDivStart>	
+	<SampleDivEnd>
+		<Type>DIVEnd</Type>
+	</SampleDivEnd>	
+	
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+
+	<DispBenf>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<Header>
+					<Type>Display</Type>
+					<Content>To Beneficiary</Content>
+					<Style>BodytextCol1</Style>
+				</Header>
+			</List>
+			<List>
+				<CP>
+					<Type>Display</Type>
+					<Content>%BenfName%</Content>
+					<Style>BodytextCol2</Style>
+				</CP>
+			</List>
+		</ComboList>
+	</DispBenf>
+
+	<line7>
+		<Type>LineBreak</Type>
+	</line7>
+
+	<ACT_INITOR_ID>
+		<Type>%Combo%</Type>
+		<ComboList>
+			<List>
+				<Head>
+					<Type>%Display1%</Type>
+					<Content>From A/c No.</Content>
+					<Style>BodytextCol1</Style>
+				</Head>
+			</List>
+			<List>
+				<disp>
+					<Type>%Display1%</Type>
+					<Content>%FromAccountDisplay%</Content>
+					<Style>BodytextCol2</Style>
+				</disp>
+			</List>
+		</ComboList>
+	</ACT_INITOR_ID>
+
+	%LineBreak1%
+
+<Combo2>
+		<Type>Combo</Type>
+		<Style></Style>
+		<ComboList>
+			<List>
+			
+			<FREQ_TYPE>
+		<Type>RadioButton</Type>
+		<Rqd>False</Rqd>
+		<DisplayStyle>C</DisplayStyle>
+		<Title>Frequency Type</Title>
+		<Style>Bodytext</Style>
+		<OnClick> OpenThird('y','FREQ_TYPE') </OnClick>
+		<Options>
+		%PAYMENT_TYPE%
+		</Options>
+		<InputFieldStyle>
+						DropcomboClsWidth40
+					</InputFieldStyle>
+	</FREQ_TYPE>
+					</List>
+		</ComboList>
+	</Combo2>
+	<Combo1>
+		<Type>Combo</Type>
+		<Style></Style>
+		<ComboList>
+			<List>
+				
+			</List>
+
+		</ComboList>
+	</Combo1>
+	<Line20>
+		<Type>LineBreak</Type>
+	</Line20>
+
+	<INITOR_ID>
+		<Type>%Options%</Type>
+		<Rqd>True</Rqd>
+		<Title>From A/c No.</Title>
+		<Style>Bodytext</Style>
+		<Options>
+			<Option>
+				<Content>Select</Content>
+				<Value>-1</Value>
+			</Option>
+			%INITOR_ID_DATA%
+
+		</Options>
+	</INITOR_ID>
+
+	%LineBreak2%
+
+	
+	<TXN_CRN>
+		<Type>Options</Type>
+		<Rqd>True</Rqd>
+		<Title>Currency</Title>
+		<Style>Bodytext</Style>
+
+		<Options>
+			<Option>
+				<Content>Select</Content>
+				<Value>-1</Value>
+			</Option>
+			%CURRENCYLIST%
+
+		</Options>
+	</TXN_CRN>
+
+	<Line4>
+		<Type>LineBreak</Type>
+	</Line4>
+
+
+	<ENTRY_AMT>
+		<Type>Number</Type>
+		<Title>Amt.</Title>
+		<Value>%AMOUNT%</Value>
+		<Size>16</Size>
+		<Rqd>True</Rqd>
+		<Style>Bodytext</Style>
+	</ENTRY_AMT>
+
+	<Line3>
+		<Type>LineBreak</Type>
+	</Line3>
+
+	<TXN_DATE>
+		<Type>Text</Type>
+		<Title>Txn. Date</Title>
+		<Value>%CURR_DATE%</Value>
+		<Rqd>True</Rqd>
+		<Style>Bodytext</Style>
+
+	</TXN_DATE>
+	<Disp>
+		<Type>Display</Type>
+		<Content>%FORMAT%</Content>
+		<Style>Bodytext</Style>
+	</Disp>
+	<Line3>
+		<Type>LineBreak</Type>
+	</Line3>
+
+	<Holiday_Criteria>
+		<Type>Options</Type>
+		<Rqd>False</Rqd>
+		<Style>Bodytext</Style>
+		<Title>On Holidays</Title>
+		<Options>%HOLIDAY_CRITERIA%</Options>
+	</Holiday_Criteria>
+	<Line30>
+		<Type>LineBreak</Type>
+	</Line30>
+
+
+	<REMARKS>
+		<Type>Text</Type>
+		<Title>Remarks</Title>
+		<Value>%REMARKS%</Value>
+		<Size>255</Size>
+		<Rqd>False</Rqd>
+		<Style>Bodytext</Style>
+	</REMARKS>
+
+	<Line5>
+		<Type>LineBreak</Type>
+	</Line5>
+
+	<TransferRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Next</BtnValue>
+		<Style>selectButton</Style>
+	</TransferRq>
+
+	<Line20>
+		<Type>LineBreak</Type>
+	</Line20>
+
+	%HIDDEN_ACT%
+
+	<HiddenHead>
+		<Type>HiddenDisplay</Type>
+		<Content>Schedule Third Party Transfer</Content>
+	</HiddenHead>
+	<SessKey>%SESSKEY%</SessKey>
+</ThirdPartyUrlRq>
+
+

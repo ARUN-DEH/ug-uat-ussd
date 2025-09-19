@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>AndroidTab_ServiceCreditCardDeLinkDetailPage</pageName>
+        <Header>AndroidTab_ServiceCreditCardDeLinkDetail</Header>
+	<Record>	
+		<Question>What is AndroidTab_ServiceCreditCardDeLinkDetail</Question>
+		<Answer>AndroidTab_ServiceCreditCardDeLinkDetail</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

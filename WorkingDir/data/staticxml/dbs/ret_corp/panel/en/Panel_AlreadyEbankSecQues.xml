@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_AlreadyEbankSecQues</pageName>
+        <Header>Register for Security Questions</Header>
+	<Record>	
+		<Question>What is Register for Security Questions?</Question>
+		<Answer>This screen allows user to set security questions and answers </Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

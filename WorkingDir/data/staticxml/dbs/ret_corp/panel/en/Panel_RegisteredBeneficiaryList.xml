@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_RegisteredBeneficiaryListPage</pageName>
+        <Header>Panel_RegisteredBeneficiaryList</Header>
+	<Record>	
+		<Question>What is Panel_RegisteredBeneficiaryList</Question>
+		<Answer>Panel_RegisteredBeneficiaryList</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

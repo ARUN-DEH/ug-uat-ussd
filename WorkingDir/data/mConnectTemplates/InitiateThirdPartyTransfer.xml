@@ -1,0 +1,604 @@
+<ThirdPartyUrlRq>
+<JavaScriptFile>breadcrumb.js</JavaScriptFile>
+	<LoadScript></LoadScript>
+	<Header>
+			<Type>Combo</Type>
+			<ComboList>
+				<List>
+					<WelcomeNote>
+						<Type>Display</Type>
+						<Content>%CURRENT_PROFILE_LABEL%</Content>
+						<Style>userNameStyle</Style>
+					</WelcomeNote>
+				</List>
+	
+				<List>
+					<Space1>
+						<Type>Space</Type>
+						<Value>&amp;#32;</Value>
+					</Space1>
+				</List>
+	
+				<List>
+					<CurrentProfileDisp>%USER_ALIAS_NAME%</CurrentProfileDisp>
+				</List>
+			</ComboList>
+	</Header>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<Value>%BACK%</Value>
+					<BtnValue>%BACK%</BtnValue>
+					<Style>%btnBack%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<ValidationEnabled>False</ValidationEnabled>
+					<DisplayType>Submit</DisplayType>
+				</__BACK__>
+			</List>
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Schedule Third Party Transfer</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<Value>%LOGOUT%</Value>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<Style>%btnLogOut%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<ValidationEnabled>False</ValidationEnabled>
+					<DisplayType>Submit</DisplayType>
+				</LogOut>
+			</List>
+			<List>
+							
+			   <Help>
+      <Type>Button</Type>
+      <Value>%HELP%</Value>
+      <BtnValue>%HELP%</BtnValue>
+      <Style>%btnhelp%</Style>
+      <ScaleFactor>.2</ScaleFactor>
+      <ValidationEnabled>False</ValidationEnabled>
+      <DisplayType>Submit</DisplayType>
+    </Help>
+</List>
+			<List>%ButtonDisplay%</List>
+		</ComboList>
+	</Combo1>
+
+	<line7>
+		<Type>LineBreak</Type>
+	</line7>
+
+	%BREADCRUMB_DISPLAY%
+
+		<Line1>
+		<Type>LineBreak</Type>
+	</Line1>
+		
+	
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+
+	<!-- Ticket id : 685998 Fix : 1. Modified Style for the UI element seen 
+		below the header, for drop down along with Style added BlockStyle and InputFieldStyle. -->
+
+	<DispBenf>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+				<DispBenf_TYPE_DISPLAY>
+					<Type>Display</Type>
+					<Content>To Beneficiary</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+				</DispBenf_TYPE_DISPLAY>
+			</List>
+			<List>
+				<CP>
+					<Type>Display</Type>
+					<Content>%BenfName%</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+				</CP>
+			</List>
+		</ComboList>
+	</DispBenf>
+
+	<line7>
+		<Type>LineBreak</Type>
+	</line7>
+
+	%FromAccountDisplay%
+
+	<!--	<ACT_INITOR_ID>-->
+	<!--		<Type>%Combo%</Type>-->
+	<!--		<ComboList>-->
+	<!--			<List>-->
+	<!--				<Head>-->
+	<!--					<Type>%Display1%</Type>-->
+	<!--					<Content>From A/c No.</Content>-->
+	<!--					<Style>BodytextCol1</Style>-->
+	<!--				</Head>-->
+	<!--			</List>-->
+	<!--			<List>-->
+	<!--				<disp>-->
+	<!--					<Type>%Display1%</Type>-->
+	<!--					<Content>%FromAccountDisplay%</Content>-->
+	<!--					<Style>BodytextCol2</Style>-->
+	<!--				</disp>-->
+	<!--			</List>-->
+	<!--		</ComboList>-->
+	<!--	</ACT_INITOR_ID>-->
+	<!---->
+	<!--	%LineBreak1%-->
+
+	<line7>
+		<Type>LineBreak</Type>
+	</line7>
+
+	%FREQUENCY_TYPE%
+
+	<Line20>
+		<Type>LineBreak</Type>
+	</Line20>
+
+	<Combo4>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+				<Text>
+					<Type>Display</Type>
+					<Content>Network</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+				</Text>
+			</List>
+			<List>
+				<NETWORK_ID>
+					<Type>Options</Type>
+					<Rqd>False</Rqd>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+					<InputFieldStyle>dropdown_large</InputFieldStyle>
+					<Options>%NETWORKID%</Options>
+				</NETWORK_ID>
+			</List>
+		</ComboList>
+	</Combo4>
+
+	<Line3>
+		<Type>LineBreak</Type>
+	</Line3>
+
+	<Combo4>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+				<Text>
+					<Type>Display</Type>
+					<Content>Currency</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+				</Text>
+			</List>
+			<List>
+				<TXN_CRN>
+					<Type>Options</Type>
+					<Rqd>True</Rqd>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+					<InputFieldStyle>dropdown_large</InputFieldStyle>
+					<Options>
+						<Option>
+							<Content>Select</Content>
+							<Value>-1</Value>
+						</Option>
+						%CURRENCYLIST%
+					</Options>
+				</TXN_CRN>
+			</List>
+		</ComboList>
+	</Combo4>
+
+	<Line4>
+		<Type>LineBreak</Type>
+	</Line4>
+
+	<Combo4>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+				<Text>
+					<Type>Display</Type>
+					<Content>Amt.</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+				</Text>
+			</List>
+			<List>
+				<ENTRY_AMT>
+					<Type>Number</Type>
+					<Value>%AMOUNT%</Value>
+					<Size>16</Size>
+					<Rqd>True</Rqd>
+					<Style>DecimalField</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+					<InputFieldStyle>txt_large</InputFieldStyle>
+				</ENTRY_AMT>
+			</List>
+		</ComboList>
+	</Combo4>
+
+	<Line3>
+		<Type>LineBreak</Type>
+	</Line3>
+
+	<Combo4>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+				<Text>
+					<Type>Display</Type>
+					<Content>Txn. Date</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+				</Text>
+			</List>
+			<List>
+				<TXN_DATE>
+					<Type>Text</Type>
+					<Value>%CURR_DATE%</Value>
+					<Rqd>True</Rqd>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+					<InputFieldStyle>txt_large</InputFieldStyle>
+				</TXN_DATE>
+			</List>
+		</ComboList>
+	</Combo4>
+
+	<Disp>
+		<Type>Display</Type>
+		<Content>%FORMAT%</Content>
+		<Style>clsBodyText</Style>
+		<BlockStyle>SCBodytextCol1</BlockStyle>
+	</Disp>
+	<Line3>
+		<Type>LineBreak</Type>
+	</Line3>
+
+	<Combo4>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+				<Text>
+					<Type>Display</Type>
+					<Content>On Holidays</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+				</Text>
+			</List>
+			<List>
+				<HOL_CRIT>
+					<Type>Options</Type>
+					<Rqd>False</Rqd>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+					<InputFieldStyle>dropdown_large</InputFieldStyle>
+					<Options>%HOLIDAY_CRITERIA%</Options>
+				</HOL_CRIT>
+			</List>
+		</ComboList>
+	</Combo4>
+
+	<Line30>
+		<Type>LineBreak</Type>
+	</Line30>
+
+	<Combo4>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+				<Text>
+					<Type>Display</Type>
+					<Content>Remarks</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+				</Text>
+			</List>
+			<List>
+				<REMARKS>
+					<Type>Text</Type>
+					<Value>%REMARKS%</Value>
+					<Size>25</Size>
+					<Rqd>False</Rqd>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+					<InputFieldStyle>txt_large</InputFieldStyle>
+				</REMARKS>
+			</List>
+		</ComboList>
+	</Combo4>
+
+	<Line5>
+		<Type>LineBreak</Type>
+	</Line5>
+
+	<BenifDetails>
+		<Type>Display</Type>
+		<Content>Send payment confirmation via</Content>
+		<Style>clsBodyText</Style>
+		<BlockStyle>SCBodytextCol1</BlockStyle>
+	</BenifDetails>
+
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+	<BenfDetails>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+				<NOTIFICATION_CHANNEL>
+					<Type>Display</Type>
+					<Content>Channel</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+				</NOTIFICATION_CHANNEL>
+			</List>
+			<List>
+				<NOTIFICATION_ADDRESS>
+					<Type>Display</Type>
+					<Content>Address</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+				</NOTIFICATION_ADDRESS>
+			</List>
+		</ComboList>
+	</BenfDetails>
+
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+	<BenfDetails1>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+				<NOTIFICATION_CHANNEL1>
+					<Type>Options</Type>
+					<Options>
+						<Option>
+							<Content>Select</Content>
+							<Value>Select</Value>
+						</Option>
+						%NOTIFICATION_CHANNEL1%
+					</Options>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+					<InputFieldStyle>dropdown_large</InputFieldStyle>
+				</NOTIFICATION_CHANNEL1>
+			</List>
+
+			<List>
+				<NOTIFICATION_ADDRESS1>
+					<Type>Text</Type>
+					<Size>30</Size>
+					<Value>%NOTIFICATION_ADDRESS1%</Value>
+					<Rqd>False</Rqd>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+					<InputFieldStyle>txt_large</InputFieldStyle>
+
+				</NOTIFICATION_ADDRESS1>
+			</List>
+		</ComboList>
+	</BenfDetails1>
+
+
+	<BenfDetails2>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+				<NOTIFICATION_CHANNEL2>
+					<Type>Options</Type>
+					<Options>
+						<Option>
+							<Content>Select</Content>
+							<Value>Select</Value>
+						</Option>
+						%NOTIFICATION_CHANNEL2%
+					</Options>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+					<InputFieldStyle>dropdown_large</InputFieldStyle>
+				</NOTIFICATION_CHANNEL2>
+			</List>
+
+			<List>
+				<NOTIFICATION_ADDRESS2>
+					<Type>Text</Type>
+					<Size>30</Size>
+					<Value>%NOTIFICATION_ADDRESS2%</Value>
+					<Rqd>False</Rqd>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+					<InputFieldStyle>txt_large</InputFieldStyle>
+				</NOTIFICATION_ADDRESS2>
+			</List>
+		</ComboList>
+	</BenfDetails2>
+
+
+	<BenfDetails3>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<NOTIFICATION_CHANNEL3>
+					<Type>Options</Type>
+					<Options>
+						<Option>
+							<Content>Select</Content>
+							<Value>Select</Value>
+						</Option>
+						%NOTIFICATION_CHANNEL3%
+					</Options>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+					<InputFieldStyle>dropdown_large</InputFieldStyle>
+				</NOTIFICATION_CHANNEL3>
+			</List>
+
+			<List>
+				<NOTIFICATION_ADDRESS3>
+					<Type>Text</Type>
+					<Size>30</Size>
+					<Value>%NOTIFICATION_ADDRESS3%</Value>
+					<Rqd>False</Rqd>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+					<InputFieldStyle>txt_large</InputFieldStyle>
+				</NOTIFICATION_ADDRESS3>
+			</List>
+		</ComboList>
+	</BenfDetails3>
+
+	<BenfDetails4>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+				<NOTIFICATION_CHANNEL4>
+					<Type>Options</Type>
+					<Options>
+						<Option>
+							<Content>Select</Content>
+							<Value>Select</Value>
+						</Option>
+						%NOTIFICATION_CHANNEL4%
+					</Options>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+					<InputFieldStyle>dropdown_large</InputFieldStyle>
+				</NOTIFICATION_CHANNEL4>
+			</List>
+			<List>
+				<NOTIFICATION_ADDRESS4>
+					<Type>Text</Type>
+					<Size>30</Size>
+					<Value>%NOTIFICATION_ADDRESS4%</Value>
+					<Rqd>False</Rqd>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+					<InputFieldStyle>txt_large</InputFieldStyle>
+				</NOTIFICATION_ADDRESS4>
+			</List>
+		</ComboList>
+	</BenfDetails4>
+
+	<BenfDetails5>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+				<NOTIFICATION_CHANNEL5>
+					<Type>Options</Type>
+					<Options>
+						<Option>
+							<Content>Select</Content>
+							<Value>Select</Value>
+						</Option>
+						%NOTIFICATION_CHANNEL5%
+					</Options>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+					<InputFieldStyle>dropdown_large</InputFieldStyle>
+				</NOTIFICATION_CHANNEL5>
+			</List>
+			<List>
+				<NOTIFICATION_ADDRESS5>
+					<Type>Text</Type>
+					<Size>30</Size>
+					<Value>%NOTIFICATION_ADDRESS5%</Value>
+					<Rqd>False</Rqd>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+					<InputFieldStyle>txt_large</InputFieldStyle>
+				</NOTIFICATION_ADDRESS5>
+			</List>
+		</ComboList>
+	</BenfDetails5>
+
+	<BenfDetails6>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+				<NOTIFICATION_CHANNEL6>
+					<Type>Options</Type>
+					<Options>
+						<Option>
+							<Content>Select</Content>
+							<Value>Select</Value>
+						</Option>
+						%NOTIFICATION_CHANNEL6%
+					</Options>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+					<InputFieldStyle>dropdown_large</InputFieldStyle>
+				</NOTIFICATION_CHANNEL6>
+			</List>
+			<List>
+				<NOTIFICATION_ADDRESS6>
+					<Type>Text</Type>
+					<Size>30</Size>
+					<Value>%NOTIFICATION_ADDRESS6%</Value>
+					<Rqd>False</Rqd>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+					<InputFieldStyle>txt_large</InputFieldStyle>
+				</NOTIFICATION_ADDRESS6>
+			</List>
+		</ComboList>
+	</BenfDetails6>
+
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+	<TransferRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<Value>Next</Value>
+		<BtnValue>Next</BtnValue>
+		<Style>selectButton</Style>
+	</TransferRq>
+
+	<Line20>
+		<Type>LineBreak</Type>
+	</Line20>
+
+	%HIDDEN_ACT%
+
+	<HiddenHead>
+		<Type>HiddenDisplay</Type>
+		<Content>Schedule Third Party Transfer</Content>
+	</HiddenHead>
+	<SessKey>%SESSKEY%</SessKey>
+
+	<helpPage>
+		<Type>HiddenDisplay</Type>
+		<Content>InitiateThirdPartyTransfer</Content>
+	</helpPage>
+</ThirdPartyUrlRq>
+
+

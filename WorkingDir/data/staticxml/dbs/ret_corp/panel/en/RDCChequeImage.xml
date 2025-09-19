@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>RDCChequeImagePage</pageName>
+        <Header>RDCChequeImage</Header>
+	<Record>	
+		<Question>What is RDCChequeImage</Question>
+		<Answer>RDCChequeImage</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

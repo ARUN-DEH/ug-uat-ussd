@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_Lon_Balance_MinistatementPage</pageName>
+        <Header>Panel_Lon_Balance_Ministatement</Header>
+	<Record>	
+		<Question>What is Panel_Lon_Balance_Ministatement</Question>
+		<Answer>Panel_Lon_Balance_Ministatement</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

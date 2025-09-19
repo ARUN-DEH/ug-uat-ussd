@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>AndroidTab_OtherChannelSmsUssdPwd</pageName>
+        <Header>AndroidTab_OtherChannelSmsUssdPwd</Header>
+	<Record>	
+		<Question>What is AndroidTab_OtherChannelSmsUssdPwd</Question>
+		<Answer>AndroidTab_OtherChannelSmsUssdPwd</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

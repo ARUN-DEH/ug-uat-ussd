@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><Viewcontainer id="IMPSMerchantPaymentPreviewConfirmation" left="0" pagetype="New" styleclass="clsFMBViewcontainer" top="0">
+  <Panel id="master_panel" sepspacing="0" showscrollbar="both" styleclass="clsFMBmasterpanelstyle">
+    <Panel id="header_panel" showscrollbar="both" styleclass="clsFMBHeaderPanel">
+     <IncludeJSP id="header_jsp" styleclass="sample"/>
+     </Panel>
+	      <Panel id="moduleHeader" styleclass="clsFMBModuleHeaderPanel" showscrollbar="both" sepspacing="0">
+       <Panel id="moduleLabelPanel" styleclass="clsFMBModulecontentpnl" showscrollbar="both" height="20%" width="50%">
+        <Label id="module_label" styleclass="clsFMBModuleLabel" textalignment="left" fontcolor="#000000">
+          IMPS Merchant Payment</Label>
+      </Panel>
+       <Panel id="helpPanel" styleclass="clsFMBHelpPanel" showscrollbar="both" height="20%" width="50%">
+        <HELP styleclass="clsFMBHelpPanel" id="help"></HELP>
+         </Panel>
+       <Panel id="favPanel" styleclass="clsFMBFavPanel" showscrollbar="both" height="20%" width="50%"><FAVORITE styleclass="clsFMBFavPanel" id="favorite"></FAVORITE></Panel>
+     </Panel>    
+    <Panel id="body_panel" showscrollbar="both" styleclass="clsFMBBodyPanel">
+      <Panel id="acc_panel" showscrollbar="both" styleclass="clsFMBRowStyle" widget-id="FMBDATE_sumalatha_kotturu">
+        <Panel height="20%" id="acc_display" showscrollbar="both" styleclass="clsFMBElementStyle1" width="50%">
+       <Label id="acc_label" styleclass="clsFMBLabel">
+           From</Label>
+       </Panel>
+        <Panel height="20%" id="acc_value" showscrollbar="both" styleclass="clsFMBElementStyle2" width="50%">
+         <Label id="account" name="account" styleclass="clsFMBLabelMedium">
+           ABC</Label>
+       </Panel>
+      </Panel>
+      <Panel id="mmid_panel" showscrollbar="both" styleclass="clsFMBRowStyle" widget-id="FMBAMOUNT_sumalatha_kotturu" width="270">
+        <Panel height="20%" id="mmid_display" showscrollbar="both" styleclass="clsFMBElementStyle1" width="50%">
+       <Label fontcolor="#000000" id="mmid_label" styleclass="clsFMBLabel" textalignment="left">
+           MMID</Label>
+       </Panel>
+        <Panel height="20%" id="mmid_value" showscrollbar="both" styleclass="clsFMBElementStyle2" width="50%">
+         <Label fontcolor="#000000" id="MMID" name="MMID" styleclass="clsFMBLabelMedium" textalignment="left">
+           MMID</Label>
+       </Panel>
+      </Panel>
+      <Panel id="mobile_panel" showscrollbar="both" styleclass="clsFMBRowStyle" widget-id="FMBDATE_sumalatha_kotturu">
+        <Panel height="20%" id="mobile_display" showscrollbar="both" styleclass="clsFMBElementStyle1" width="50%">
+       <Label id="mobile_label" styleclass="clsFMBLabel">
+           Mobile No.</Label>
+       </Panel>
+        <Panel height="20%" id="mobile_value" showscrollbar="both" styleclass="clsFMBElementStyle2" width="50%">
+         <Label id="MobileNumber" name="MobileNumber" styleclass="clsFMBLabelMedium">
+           MobileNumber</Label>
+       </Panel>
+      </Panel>
+      <Panel id="amount_panel" showscrollbar="both" styleclass="clsFMBRowStyle" widget-id="FMBDATE_sumalatha_kotturu">
+        <Panel height="20%" id="amount_display" showscrollbar="both" styleclass="clsFMBElementStyle1" width="50%">
+     <Label id="amount_label" styleclass="clsFMBLabel">
+           Amount</Label>
+       </Panel>
+        <Panel height="20%" id="amount_value" showscrollbar="both" styleclass="clsFMBElementStyle2" width="50%">
+         <Label id="ENTRY_AMT" name="ENTRY_AMT" styleclass="clsFMBLabelMedium">
+           ABC</Label>
+       </Panel>
+      </Panel>
+      <Panel id="reference_panel" showscrollbar="both" styleclass="clsFMBRowStyle" widget-id="FMBDATE_sumalatha_kotturu">
+        <Panel height="20%" id="reference_display" showscrollbar="both" styleclass="clsFMBElementStyle1" width="50%">
+         <Label id="reference_label" styleclass="clsFMBLabel">
+           Reference</Label>
+       </Panel>
+        <Panel height="20%" id="reference_value" showscrollbar="both" styleclass="clsFMBElementStyle2" width="50%">
+         <Label id="REFERENCE" name="REFERENCE" styleclass="clsFMBLabelMedium">
+           ABC</Label>
+       </Panel>
+      </Panel>
+	 
+       <Panel id="authPanel" styleclass="clsFMBAuthPanel" showscrollbar="both" height="20%" left="109" top="140" width="218">
+        <AUTHORIZATION styleclass="clsFMBAuthPanel" id="auth"></AUTHORIZATION>
+        </Panel>
+      <Panel id="button_panel" showscrollbar="both" styleclass="clsFMBFormTwoButton" widget-id="FMBFormTwoButton_sivanagaraju_k">
+        <Button anchor="Panel_PaymentMenu" id="Cancel" name="Cancel" styleclass="clsFMBButtonCancel" type="button">
+    Cancel</Button>
+        <Button height="45" id="SubmitIMPSMerchantPayment" name="SubmitIMPSMerchantPayment" styleclass="clsFMBContinueButton" type="submit" width="300">
+          Submit</Button>
+      </Panel>
+    </Panel>
+  </Panel>
+</Viewcontainer>

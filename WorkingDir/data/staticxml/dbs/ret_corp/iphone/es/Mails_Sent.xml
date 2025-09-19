@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Mails_Sent</pageName>
+        <Header>Sent</Header>
+	<Record>	
+		<Question>_es</Question>
+		<Answer>_es</Answer>		
+	</Record>
+        <Footer>this is help page for list of Sent</Footer>
+</Help>

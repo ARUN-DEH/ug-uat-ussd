@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Incoming Payment Approvals</pageName>
+        <Header>Incoming Payment Approvals</Header>
+	<Record>	
+		<Question>What is Incoming Payment Approvals</Question>
+		<Answer>Incoming Payment Approvals</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

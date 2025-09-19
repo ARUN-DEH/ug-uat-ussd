@@ -1,0 +1,25 @@
+<AUTH_FIELD>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<Text>
+					<Type>Display</Type>
+					<Content>%MODE%</Content>
+					<Style>clsPwdText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+				</Text>
+			</List>
+			<List>
+				<Mode>
+					<Type>Password</Type>
+					<Rqd>True</Rqd>
+					<Size>21</Size>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+					<Value></Value>
+					<InputFieldStyle>txt_large</InputFieldStyle>
+				</Mode>
+			</List>
+			%SMSOTPMODE%
+		</ComboList>
+	</AUTH_FIELD>

@@ -1,0 +1,107 @@
+<Thick_PwdExpire>
+	<Header>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<WelcomeNote>
+					<Type>Display</Type>
+					<Content>%CURRENT_PROFILE_LABEL%</Content>
+					<Style>userNameStyle</Style>
+				</WelcomeNote>
+			</List>
+
+			<List>
+				<Space1>
+					<Type>Space</Type>
+					<Value>&amp;#32;</Value>
+				</Space1>
+			</List>
+
+			<List>
+				<CurrentProfileDisp>%USER_ALIAS_NAME%</CurrentProfileDisp>
+			</List>
+		</ComboList>
+	</Header>
+	
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Force Password Change</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+
+	<List>
+			     <Help>
+      <Type>Button</Type>
+      <Value>%HELP%</Value>
+      <BtnValue>%HELP%</BtnValue>
+      <Style>%btnhelp%</Style>
+      <ScaleFactor>.2</ScaleFactor>
+      <ValidationEnabled>False</ValidationEnabled>
+      <DisplayType>Submit</DisplayType>
+    </Help>
+
+		</List>	
+		</ComboList>
+	</Combo1>
+
+	<l5>
+		<Type>LineBreak</Type>
+	</l5>
+
+	<PwdExpDisplay>
+		<Type>Display</Type>
+		<Content>__PWDEXPIRED__ Please change your password(s).</Content>
+		<Style>PwdExpDisplay</Style>
+	</PwdExpDisplay>
+
+	<Line20>
+		<Type>LineBreak</Type>
+	</Line20>
+
+
+	<Type>Combo</Type>
+	<ComboList>
+		<List>
+			<SetPwdRq>
+				<Type>Button</Type>
+				<DisplayType>Submit</DisplayType>
+				<Value>Set Password</Value>
+				<Style>selectButton</Style>
+			</SetPwdRq>
+		</List>
+		<List>
+			<Space>
+				<Type>Space</Type>
+				<Value>&amp;#160&amp;#160&amp;#160&amp;#160&amp;#160&amp;#160
+				</Value>
+			</Space>
+		</List>
+
+		<List>
+			<CancelRq>
+				<Type>Button</Type>
+				<DisplayType>Submit</DisplayType>
+				<Value>Cancel</Value>
+				<Style>selectButton</Style>
+			</CancelRq>
+		</List>
+	</ComboList>
+<helpPage>
+      <Type>HiddenDisplay</Type>
+      <Content>Ã¢ÂÂ?Root tag of the pageÃ¢ÂÂ?</Content>
+     </helpPage>
+
+
+	<SessKey>%SESSKEY%</SessKey>
+
+</Thick_PwdExpire>

@@ -1,0 +1,98 @@
+<ThickPwdExpireResetSuccess>
+	<Header>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<WelcomeNote>
+					<Type>Display</Type>
+					<Content>%CURRENT_PROFILE_LABEL%</Content>
+					<Style>userNameStyle</Style>
+				</WelcomeNote>
+			</List>
+
+			<List>
+				<Space1>
+					<Type>Space</Type>
+					<Value>&amp;#32;</Value>
+				</Space1>
+			</List>
+
+			<List>
+				<CurrentProfileDisp>%USER_ALIAS_NAME%</CurrentProfileDisp>
+			</List>
+		</ComboList>
+	</Header>
+	
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<!-- <List>
+				<__BACK__>
+					<Type>%Image%</Type>
+					<ImgSrc>backg20x20.png</ImgSrc>
+					<AltText></AltText>
+					<Style>backSuccessIcon</Style>
+				</__BACK__>
+			</List> -->
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Force Password Change</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>			
+		</ComboList>
+	</Combo1>
+
+	<line7>
+		<Type>LineBreak</Type>
+	</line7>
+
+	<Success>
+		<Type>Display</Type>
+		<Content>%SUCCESS_MSG%</Content>
+		<Style>Bodytext</Style>
+	</Success>
+	
+	<line7>
+		<Type>LineBreak</Type>
+	</line7>
+	
+	<Type>Combo</Type>
+	<ComboList>
+		<List>
+			<ContinueRq>
+				<Type>Button</Type>
+				<DisplayType>Submit</DisplayType>
+				<Value>Login</Value>
+				<Style>SelectButton</Style>
+			</ContinueRq>
+
+		</List>
+
+		<List>
+			<Space>
+				<Type>Space</Type>
+				<Value>&amp;#160&amp;#160&amp;#160&amp;#160&amp;#160&amp;#160</Value>
+			</Space>
+		</List>
+
+		<List>
+			<CancelRq>
+				<Type>Button</Type>
+				<DisplayType>Submit</DisplayType>
+				<Value>Cancel</Value>
+				<Style>SelectButton</Style>
+			</CancelRq>
+		</List>
+	</ComboList>
+	
+	<SessKey>%SESSKEY%</SessKey>
+
+</ThickPwdExpireResetSuccess>
+

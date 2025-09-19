@@ -1,0 +1,68 @@
+
+
+<Viewcontainer id="Panel_Demat_BillEnquiryDetails" pagetype="New" styleclass="clsFMBViewcontainer" bgcolor="#FFFFFF" bordercolor="#000000" left="0" top="0">
+   <Panel id="master_panel" styleclass="clsFMBmasterpanelstyle" showscrollbar="both" height="20%" width="50%">
+     <Panel id="header_panel" styleclass="clsFMBHeaderPanel" showscrollbar="both" width="461" height="101">
+       <IncludeJSP styleclass="sample" id="include_jsp"></IncludeJSP>
+       </Panel>
+     <Panel id="Moduleheaderpanel" styleclass="clsFMBModuleHeaderPanel" showscrollbar="both" width="320" height="161">
+       <Panel id="module_panel" showscrollbar="both" styleclass="clsFMBModulecontentpnl" height="20%" width="50%">
+         <Label id="moduleheaderlabel" styleclass="clsFMBModuleLabel" textalignment="left" fontcolor="#000000">
+           Label</Label>
+       </Panel>
+       <Panel id="module_help_panel" showscrollbar="both" styleclass="clsFMBHelpPanel" height="20%" width="50%">
+        <HELP styleclass="clsFMBHelpPanel" id="help"></HELP>
+        </Panel>
+      
+     </Panel>
+     <Panel id="boday_panel" styleclass="clsFMBBodyPanel" hscrollable="true" vscrollable="true" showscrollbar="both" width="455" height="674">
+     <Panel id="PageHeaderlbl_panel" showscrollbar="both" styleclass="clsFMBTwoLabelsPanel" width="273" height="90">
+                 <Label id="pageheader_label" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000">
+          Label</Label>
+      </Panel>
+       <Panel id="result_panel" styleclass="clsFMBList_AccountsBills" showscrollbar="both" width="414" height="462" list="billenquiryList">
+         <Panel id="billenquirydtlsrowone_panel" styleclass="clsFMBRowStyle_AccountsBills" showscrollbar="both" width="454" height="259">
+           <Panel id="billenquirydtlsrowonelbl_panel" styleclass="clsFMBElementStyle1_AccountsBills" showscrollbar="both" width="347" height="123">
+             <Label id="billno_lbl" styleclass="clsFMBLabelLeft_demat" textalignment="left" fontcolor="#000000">
+               Label</Label>
+                <Label id="billno_value" styleclass="clsFMBLabelRight_bluesmall" textalignment="left" fontcolor="#000000">
+               Label</Label>
+            
+           </Panel>
+           <Panel id="billenquirydtlsrowonevalue_panel" styleclass="clsFMBElementStyle1_AccountsBills" showscrollbar="both" height="20%" width="50%">
+             <Label id="billdate_lbl" styleclass="clsFMBLabelLeft_demat" textalignment="left" fontcolor="#000000">
+               Label</Label>
+             <Label id="BillDate_value" styleclass="clsFMBLabelRight_bluesmall" textalignment="left" fontcolor="#000000">
+               Label</Label>
+           </Panel>
+        
+       
+           <Panel id="billenquirydtlsrowtwolbl_panel" styleclass="clsFMBElementStyle1_AccountsBills" showscrollbar="both" height="20%" width="50%">
+             <Label id="frodate_lbl" styleclass="clsFMBLabelLeft_demat" textalignment="left" fontcolor="#000000">
+               Label</Label>
+                  <Label id="frmdate_value" styleclass="clsFMBLabelRight_bluesmall" textalignment="left" fontcolor="#000000">
+               Label</Label>
+          
+           </Panel>
+           <Panel id="billenquirydtlsrowtwovalue_panel" styleclass="clsFMBElementStyle1_AccountsBills" showscrollbar="both" height="20%" width="50%">
+             <Label id="todate_lbl" styleclass="clsFMBLabelLeft_demat" textalignment="left" fontcolor="#000000">
+               Label</Label>
+             <Label id="Todate_value" styleclass="clsFMBLabelRight_bluesmall" textalignment="left" fontcolor="#000000">
+               Label</Label>
+           </Panel>
+        
+         <Panel id="billenquirydtlsrowthree_panel" styleclass="clsFMBElementStyle1_AccountsBills" showscrollbar="both" height="20%" width="50%">
+           <Label id="amount_lbl" styleclass="clsFMBLabelLeft_demat" textalignment="left" fontcolor="#000000">
+             Label</Label>
+           <Label id="amount_value" styleclass="clsFMBLabelRight_bluesmall" textalignment="left" fontcolor="#000000">
+           Label</Label>
+           </Panel>
+       </Panel>
+      </Panel> 
+       <Panel id="button_panel" styleclass="clsFMBSingleButtonPanel" showscrollbar="both" left="52" top="582" width="370" height="66">
+        <Button id="ButtonOK" styleclass="clsFMBSingleButton" type="button" name="ButtonOK" left="61" top="9" width="254" height="45" anchor="Panel_AccountHome">
+          Ok</Button>
+      </Panel>
+     </Panel>
+   </Panel>
+ </Viewcontainer>

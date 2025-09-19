@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Approvals</pageName>
+        <Header>Approvals</Header>
+	<Record>	
+		<Question>What is Approvals_es</Question>
+		<Answer>Approvals_es</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

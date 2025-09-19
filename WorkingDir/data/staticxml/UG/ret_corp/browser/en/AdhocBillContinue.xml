@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Adhoc Bill Pay</pageName>
+        <Header>Adhoc Bill Pay</Header>
+	<Record>	
+		<Question>What is Adhoc Bill Pay</Question>
+		<Answer>Adhoc Bill Pay</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE application PUBLIC "-//Sun Microsystems, Inc.//DTD J2EE Application 1.2//EN" "http://java.sun.com/j2ee/dtds/application_1_2.dtd">
+   <application id="Application_ID">
+      <display-name>MBAWeb</display-name>
+      <module id="EjbModule_1">
+         <ejb>DeployedReferaFriend.jar</ejb>
+      </module>
+      <module id="EjbModule_2">
+         <ejb>DeployedSecurityCredentials.jar</ejb>
+      </module>
+      <module id="EjbModule_3">
+         <ejb>DeployedRichLogin.jar</ejb>
+      </module>
+      <module id="EjbModule_4">
+          <ejb>DeployedContactUs.jar</ejb>
+      </module>
+      <!--<module id="EjbModule_5">
+          <ejb>Deployed_mbservices_imps.jar</ejb>
+      </module>-->
+      <module id="EjbModule_6">
+                <ejb>Deployedatm.jar</ejb>
+      </module>
+      <module id="WebModule_1">
+         <web>
+            <web-uri>MBAWeb.war</web-uri>
+            <context-root>/MBAWeb</context-root>
+         </web>
+      </module>
+   </application>

@@ -1,0 +1,94 @@
+
+
+<Viewcontainer id="Panel_ChangeMPIN" styleclass="clsFMBViewcontainer" pagetype="New" bgcolor="#FFFFFF" bordercolor="#000000"  left="0" top="0">
+  <Panel id="pnl_master" styleclass="clsFMBmasterpanelstyle" showscrollbar="both" height="20%" width="50%">
+  <Panel id="header_panel" styleclass="clsFMBHeaderPanel" showscrollbar="none" widget-id="LoggedInHeaderWidget_prathamesh_r" width="100%">
+      <IncludeJSP styleclass="sample" id="INC_HEADER"></IncludeJSP>
+      </Panel>
+    <Panel id="module_header" styleclass="clsFMBModuleHeaderPanel" showscrollbar="both" height="20%" width="50%">
+      <Panel id="pnl_modulelable" styleclass="clsFMBModulecontentpnl" showscrollbar="both" height="20%" width="50%">
+        <Label id="module_label" styleclass="clsFMBModuleLabel" textalignment="left" fontcolor="#000000">
+          Change MPIN</Label>
+      </Panel>
+      
+         <Panel id="pnl_fav" styleclass="clsFMBFavPanel" showscrollbar="both" height="20%" width="50%">
+       <FAVORITE styleclass="clsFMBFavPanel" id="favorite"></FAVORITE>
+       </Panel>
+       
+      <Panel id="pnl_Help" styleclass="clsFMBHelpPanel" showscrollbar="both" height="20%" width="50%">
+        <HELP styleclass="clsFMBHelpPanel" isforMpin="true" id="Help"></HELP>
+        </Panel>
+   
+    </Panel>
+    <Panel id="body_panel" styleclass="clsFMBBodyPanel" layout="vertical" showscrollbar="both" width="304" height="404">
+      <Panel id="pnl_oldmpin" styleclass="clsFMBRowStyle" showscrollbar="both" height="20%" width="50%">
+        <Panel id="pnl_oldmpinn" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+          <Label id="lbl_oldpin" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+            Enter old MPIN</Label>
+        </Panel>
+        <Panel id="pnl_oldmpinnvalue" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+          <Input id="ChangeMpin_OldMPIN" styleclass="clsFMBPasswordTextbox" name="ChangeMpin_OldMPIN" type="password" height="45" width="300" fontsize="16" border="1"></Input>
+        </Panel>
+      </Panel>
+      <Panel id="pnl_newmpin" styleclass="clsFMBRowStyle" showscrollbar="both" height="20%" width="50%">
+        <Panel id="pnl_newmpinn" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+          <Label id="lbl_newpin" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+            Enter new MPIN</Label>
+        </Panel>
+        <Panel id="pnl_newmpinnvalue" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+      <Input id="ChangeMpin_NewMPIN" styleclass="clsFMBPasswordTextbox" name="ChangeMpin_NewMPIN" type="password" height="45" width="300" fontsize="16" border="1"></Input>
+        </Panel>
+        </Panel>
+        
+        <Panel id="password_indicator" styleclass="clsFMBPasswrdStrngthStyle" showscrollbar="both" hidden="1">
+        <PwdCustomIndicatorLoginPwd value="1" styleclass="abc" name="PwdCustomIndicator_loginPwd" id="PwdCustomIndicator_loginPwd"></PwdCustomIndicatorLoginPwd>
+        <PWD_STRENGTH_INDICATOR id="PWD_STRENGTH_INDICATOR" styleclass="abc"
+                                        PWD_FIELDS="${PWD_FIELDS}"
+                />
+
+        <PWD_STRENGTH_RULES_CUSTOM styleclass="abc" id="PWD_STRENGTH_RULES_CUSTOM"
+                                  WEAK_PWD_RULE="${WEAK_PWD_RULE}"
+                                  FAIR_PWD_RULE="${FAIR_PWD_RULE}"
+                                  STRONG_PWD_RULE="${STRONG_PWD_RULE}"
+                                  VSTRONG_PWD_RULE="${VSTRONG_PWD_RULE}"
+                                  MIN_LENGTH_OF_PASSWORD="${MIN_LENGTH_OF_PASSWORD}"
+                                />
+        
+        </Panel>
+        
+      
+      <Panel id="pnl_confirmnewmpin" styleclass="clsFMBRowStyle" showscrollbar="both" height="20%" width="50%">
+        <Panel id="pnl_confirmnewmpinn" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+          <Label id="lbl_confirmNewPin" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+            Confirm new MPIN</Label>
+        </Panel>
+        <Panel id="pnl_confirmnewmpinnvalue" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+          <Input id="ChangeMpin_ConfirmMPIN" styleclass="clsFMBPasswordTextbox" name="ChangeMpin_ConfirmMPIN" type="password" height="45" width="300" fontsize="16" border="1"></Input>
+        </Panel>
+      </Panel>
+      
+    
+      
+      <Panel id="pnl_buttons" styleclass="clsFMBFormTwoButton" showscrollbar="both" height="20%" width="50%">
+        <Button id="Button" styleclass="clsFMBButtonCancel" type="button" name="Button" height="45" width="300" anchor="Panel_MorePage">
+          Cancel</Button>
+        <Button id="Change_MPIN" styleclass="clsFMBContinueButton" type="submit" name="Change_MPIN" height="45" width="300">
+          Submit</Button>
+      </Panel>
+      <Panel id="license_mpin_panel" styleclass="abc">
+
+<MPINRULES_CUSTOM MAX_LENGTH_OF_MPIN="${MAX_LENGTH_OF_MPIN}"
+	MIN_LENGTH_OF_MPIN="${MIN_LENGTH_OF_MPIN}"
+	MPINALPHAMAND="${MPINALPHAMAND}" MPINDIGITMAND="${MPINDIGITMAND}"
+	MPINFOURCHARMAND="${MPINFOURCHARMAND}"
+	MPIN_ALPHA_CHARACTERS_EXCLUDE="${MPIN_ALPHA_CHARACTERS_EXCLUDE}"
+	MPIN_CHARACTERS_CASE_TYPE="${MPIN_CHARACTERS_CASE_TYPE}"
+	MPIN_NUM_CHARACTERS_EXCLUDE="${MPIN_NUM_CHARACTERS_EXCLUDE}"
+	MPIN_SPECIAL_CHARSET="${MPIN_SPECIAL_CHARSET}"
+	MPIN_SPECIAL_CHAR_MANDATORY="${MPIN_SPECIAL_CHAR_MANDATORY}"
+	RET_MAX_MPIN_IN_HISTORY="${RET_MAX_MPIN_IN_HISTORY}" id="mpin"
+	styleclass="abc"></MPINRULES_CUSTOM>
+</Panel>
+    </Panel>
+  </Panel>
+  </Viewcontainer>

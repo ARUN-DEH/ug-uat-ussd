@@ -1,0 +1,11 @@
+<LogOutRs>
+<Header>
+<Type>Display</Type>
+<Content> You have been successfully signed off.</Content>
+</Header>
+<Header>
+<Type>Display</Type>
+<Content> Thank You for Using Finacle Mobile Banking!   </Content>
+</Header>
+<SessKey>%SESSKEY%</SessKey>
+</LogOutRs>

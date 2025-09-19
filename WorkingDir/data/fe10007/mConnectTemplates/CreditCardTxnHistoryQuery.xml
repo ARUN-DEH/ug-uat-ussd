@@ -1,0 +1,126 @@
+
+<CCTXNCriteria>
+
+	<Line2>
+
+		<Type>LineBreak</Type>
+
+	</Line2>
+
+	<TxnFromDate>
+
+		<Type>Text</Type>
+
+		<Title>Transaction Date From:</Title>
+
+		<Value>%SYSDATE%</Value>
+
+		<Size>25</Size>
+
+		<Rqd>True</Rqd>
+
+
+
+		<New_Header>
+			<Type>Display</Type>
+			<Content>%ACT_USER_DATE_FORMAT%</Content>
+			<Style>BodyText</Style>
+		</New_Header>
+
+	</TxnFromDate>
+
+	<Line2>
+
+		<Type>LineBreak</Type>
+
+	</Line2>
+
+	<TxnToDate>
+
+		<Type>Text</Type>
+
+		<Title>Transaction Date To:</Title>
+
+		<Value>%SYSDATE%</Value>
+
+		<Size>25</Size>
+
+		<Rqd>True</Rqd>
+
+
+
+		<New_Header>
+			<Type>Display</Type>
+			<Content>%ACT_USER_DATE_FORMAT%</Content>
+			<Style>BodyText</Style>
+		</New_Header>
+
+	</TxnToDate>
+
+	<Line>
+
+		<Type>LineBreak</Type>
+
+	</Line>
+
+	<Combo1>
+
+		<Type>Combo</Type>
+
+		<ComboList>
+
+			<List>
+
+				<SubmitOfflineRq>
+
+					<Type>Button</Type>
+
+					<DisplayType>Submit</DisplayType>
+
+					<BtnValue>Search</BtnValue>
+
+					<Style>CancelButton</Style>
+
+				</SubmitOfflineRq>
+
+			</List>
+
+			<List>
+
+				<Space>
+
+					<Type>Space</Type>
+
+					<Value>
+						&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;
+					</Value>
+
+				</Space>
+
+			</List>
+
+			<List>
+
+				<SubmitCancelRq>
+
+					<Type>Button</Type>
+
+					<DisplayType>Submit</DisplayType>
+
+					<BtnValue>Back</BtnValue>
+
+					<ValidationEnabled>False</ValidationEnabled>
+
+					<Style>CancelButton</Style>
+
+				</SubmitCancelRq>
+
+				<SessKey>%SESSKEY%</SessKey>
+
+			</List>
+
+		</ComboList>
+
+	</Combo1>
+
+</CCTXNCriteria>

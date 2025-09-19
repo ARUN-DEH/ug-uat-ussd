@@ -1,0 +1,291 @@
+<SamplePage2>
+		
+	<Data>
+	  <ComboData>	
+		<Type>Combo</Type> 
+        <ComboList>
+          <List>
+          	<Image>
+          		<Type>Image</Type> 
+  				<ImgSrc>Logo/1.gif</ImgSrc> 
+  				<AltText>Image not found</AltText>
+          	</Image>
+          </List>
+         <List>
+          	<Link>
+   		        <Type>HyperlinkDisplay</Type>
+                <Content>Pizza Hut</Content> 
+                <URL>TestMap</URL> 
+                <Style>Bodytext</Style>
+            </Link>
+          </List>
+        </ComboList>
+        </ComboData>	
+      	<Phone>
+   		        <Type>PhoneNumber</Type>
+                <Content>(02) 9267 9065</Content> 
+                <TelURL>0292679065</TelURL> 
+                <Style>Bodytext</Style>
+        </Phone>
+        
+        <Street>
+			<Type>Display</Type>
+        	<Content>630-634 GEORGE ST</Content>
+       	    <Style>Bodytext</Style>
+	    </Street>
+	    
+	    <City>
+			<Type>Display</Type>
+        	<Content>Sydney</Content>
+       	    <Style>Bodytext</Style>
+	    </City>
+	    
+	    <Directions>
+	    	<Type>HyperlinkDisplay</Type>
+            <Content>Directions</Content> 
+            <URL>TestMap</URL> 
+            <Style>Bodytext</Style>
+	    </Directions>
+	    
+	    <Line>
+	    	<Type>Line</Type>
+	    	 <Style>clsLine</Style>
+	    </Line>
+      
+	</Data>
+    
+   <!-- Data 2 -->
+	
+	<Data>
+	   <ComboData>	
+		<Type>Combo</Type> 
+        <ComboList>
+          <List>
+          	<Image>
+          		<Type>Image</Type> 
+  				<ImgSrc>Logo/2.gif</ImgSrc> 
+  				<AltText>Image not found</AltText>
+          	</Image>
+          </List>
+          <List>
+          	<Link>
+   		        <Type>HyperlinkDisplay</Type>
+                <Content>Eastbank Cafe Pizzeria &amp; Bar</Content> 
+                <URL>TestMap</URL> 
+                <Style>Bodytext</Style>
+            </Link>
+          </List>
+        </ComboList>
+         </ComboData> 
+      	<Phone>
+   		        <Type>PhoneNumber</Type>
+                <Content>(02) 9241 6722</Content> 
+                <TelURL>0292416722</TelURL> 
+                <Style>Bodytext</Style>
+        </Phone>
+        
+        <Street>
+			<Type>Display</Type>
+        	<Content>Level 1, 61-69 Macquarie St</Content>
+       	    <Style>Bodytext</Style>
+	    </Street>
+	    
+	    <City>
+			<Type>Display</Type>
+        	<Content>Sydney</Content>
+       	    <Style>Bodytext</Style>
+	    </City>
+	    
+	    <Directions>
+	    	<Type>HyperlinkDisplay</Type>
+            <Content>Directions</Content> 
+            <URL>TestMap</URL> 
+            <Style>Bodytext</Style>
+	    </Directions>
+	    
+	     <Line>
+	    	<Type>Line</Type>
+	    	 <Style>clsLine</Style>
+	    </Line>
+	  
+           
+	</Data>
+
+	<!-- Data 3 -->
+	
+	<Data>
+	   <ComboData>	
+		<Type>Combo</Type> 
+        <ComboList>
+          <List>
+          	<Image>
+          		<Type>Image</Type> 
+  				<ImgSrc>Logo/3.gif</ImgSrc> 
+  				<AltText>Image not found</AltText>
+          	</Image>
+          </List>
+          <List>
+          	<Link>
+   		        <Type>HyperlinkDisplay</Type>
+                <Content>La Mela Pizzeria Pty Ltd</Content> 
+                <URL>TestMap</URL> 
+                <Style>Bodytext</Style>
+            </Link>
+          </List>
+        </ComboList>
+          </ComboData> 
+      	<Phone>
+   		        <Type>PhoneNumber</Type>
+                <Content>(02) 9251 9323</Content> 
+                <TelURL>0292519323</TelURL> 
+                <Style>Bodytext</Style>
+        </Phone>
+        
+        <Street>
+			<Type>Display</Type>
+        	<Content>Unit 1901, 100 George St</Content>
+       	    <Style>Bodytext</Style>
+	    </Street>
+	    
+	    <City>
+			<Type>Display</Type>
+        	<Content>Sydney</Content>
+       	    <Style>Bodytext</Style>
+	    </City>
+	    
+	    <Directions>
+	    	<Type>HyperlinkDisplay</Type>
+            <Content>Directions</Content> 
+            <URL>TestMap</URL> 
+            <Style>Bodytext</Style>
+	    </Directions>
+	    
+	    
+	     <Line>
+	    	<Type>Line</Type>
+	    	 <Style>clsLine</Style>
+	    </Line>
+       
+	</Data>
+
+	<!-- Data 4 -->
+	
+	<Data>
+	   <ComboData>	
+		<Type>Combo</Type> 
+        <ComboList>
+          <List>
+          	<Image>
+          		<Type>Image</Type> 
+  				<ImgSrc>Logo/4.gif</ImgSrc> 
+  				<AltText>Image not found</AltText>
+          	</Image>
+          </List>
+          <List>
+          	<Link>
+   		        <Type>HyperlinkDisplay</Type>
+                <Content>Pizza Pasta</Content> 
+                <URL>TestMap</URL> 
+                <Style>Bodytext</Style>
+            </Link>
+          </List>
+        </ComboList>
+       </ComboData> 
+      	<Phone>
+   		        <Type>PhoneNumber</Type>
+                <Content>(02) 9241 1872</Content> 
+                <TelURL>0292411872</TelURL> 
+                <Style>Bodytext</Style>
+        </Phone>
+        
+        <Street>
+			<Type>Display</Type>
+        	<Content>1 Martin Pl</Content>
+       	    <Style>Bodytext</Style>
+	    </Street>
+	    
+	    <City>
+			<Type>Display</Type>
+        	<Content>Sydney</Content>
+       	    <Style>Bodytext</Style>
+	    </City>
+	    
+	    <Directions>
+	    	<Type>HyperlinkDisplay</Type>
+            <Content>Directions</Content> 
+            <URL>TestMap</URL> 
+            <Style>Bodytext</Style>
+	    </Directions>
+	    
+           
+         <Line>
+	    	<Type>Line</Type>
+	    	 <Style>clsLine</Style>
+	    </Line>   
+     
+	</Data>
+
+	<!-- Data 5 -->
+	
+	<Data>
+	   <ComboData>	
+		<Type>Combo</Type> 
+        <ComboList>
+          <List>
+          	<Image>
+          		<Type>Image</Type> 
+  				<ImgSrc>Logo/5.gif</ImgSrc> 
+  				<AltText>Image not found</AltText>
+          	</Image>
+          </List>
+          <List>
+          	<Link>
+   		        <Type>HyperlinkDisplay</Type>
+                <Content>GPO Wood Fired Pizza</Content> 
+                <URL>TestMap</URL> 
+                <Style>Bodytext</Style>
+            </Link>
+          </List>
+        </ComboList>
+        </ComboData> 
+        
+      	<Phone>
+   		        <Type>PhoneNumber</Type>
+                <Content>(02) 9229 7700</Content> 
+                <TelURL>0292297700</TelURL> 
+                <Style>Bodytext</Style>
+        </Phone>
+        
+        <Street>
+			<Type>Display</Type>
+        	<Content>1 Macquarie Pl</Content>
+       	    <Style>Bodytext</Style>
+	    </Street>
+	    
+	    <City>
+			<Type>Display</Type>
+        	<Content>Sydney</Content>
+       	    <Style>Bodytext</Style>
+	    </City>
+	    
+	    <Directions>
+	    	<Type>HyperlinkDisplay</Type>
+            <Content>Directions</Content> 
+            <URL>TestMap</URL> 
+            <Style>Bodytext</Style>
+	    </Directions>
+	    
+	    
+	     <Line>
+	    	<Type>Line</Type>
+	    	 <Style>clsLine</Style>
+	    </Line>
+           
+	</Data>	
+	
+<BackLink>
+	<Type>HyperlinkDisplay</Type>
+	<URL>SampleHome</URL>
+	<Content>Back</Content>
+</BackLink>
+</SamplePage2>

@@ -1,0 +1,224 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<AdhocUrlRq>
+<Header>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<WelcomeNote>
+					<Type>Display</Type>
+					<Content>%CURRENT_PROFILE_LABEL%</Content>
+					<Style>userNameStyle</Style>
+				</WelcomeNote>
+			</List>
+
+			<List>
+				<Space1>
+					<Type>Space</Type>
+					<Value>&amp;#32;</Value>
+				</Space1>
+			</List>
+
+			<List>
+				<CurrentProfileDisp>%USER_ALIAS_NAME%</CurrentProfileDisp>
+			</List>
+		</ComboList>
+	</Header>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<Value>%BACK%</Value>
+					<BtnValue>%BACK%</BtnValue>
+					<Style>%btnBack%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__BACK__>
+			</List>
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Adhoc Beneficiary Payment</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<Value>%LOGOUT%</Value>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnLogOut%</Style>
+					<ValidationEnabled>False</ValidationEnabled>
+				</LogOut>
+			</List>
+			<List>
+				
+			   <Help>
+      <Type>Button</Type>
+      <Value>%HELP%</Value>
+      <BtnValue>%HELP%</BtnValue>
+      <Style>%btnhelp%</Style>
+      <ScaleFactor>.2</ScaleFactor>
+      <ValidationEnabled>False</ValidationEnabled>
+      <DisplayType>Submit</DisplayType>
+    </Help>
+</List>
+				<List>%FAVORITES%</List>
+
+			
+			<List>%ButtonDisplay% </List>
+		</ComboList>
+	</Combo1>
+
+	<line7>
+		<Type>LineBreak</Type>
+	</line7>
+	
+	%BREADCRUMB_DISPLAY%
+	
+	<line8>
+		<Type>LineBreak</Type>
+	</line8>
+
+	%FromAccountDisplay%
+
+	<line7>
+		<Type>LineBreak</Type>
+	</line7>
+
+	<Combo4>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+				<Text>
+					<Type>Display</Type>
+					<Content>Beneficiary Name</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+				</Text>
+			</List>
+			<List>
+	<Beneficiary>
+		<Type>Text</Type>
+		<Size>25</Size>
+		<Rqd>True</Rqd>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+					<InputFieldStyle>txt_large</InputFieldStyle>
+				</Beneficiary>
+			</List>
+		</ComboList>
+	</Combo4>
+
+	<line8>
+		<Type>LineBreak</Type>
+	</line8>
+
+	<Combo4>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+				<Text>
+					<Type>Display</Type>
+					<Content>Benf Acc Number</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+				</Text>
+			</List>
+			<List>
+				<CREDIT_ACCOUNT>
+					<Type>Text</Type>
+					<Size>25</Size>
+					<Rqd>True</Rqd>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+					<InputFieldStyle>txt_large</InputFieldStyle>
+				</CREDIT_ACCOUNT>
+			</List>
+		</ComboList>
+	</Combo4>
+	<Line44>
+		<Type>LineBreak</Type>
+	</Line44>
+	<Combo4>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+				<Text>
+					<Type>Display</Type>
+					<Content>Network</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+				</Text>
+			</List>
+			<List>
+				<NETWORK_ID>
+					<Type>Options</Type>
+					<Rqd>True</Rqd>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+					<InputFieldStyle>dropdown_large</InputFieldStyle>
+					<Options>
+						<Option>
+							<Content>Select</Content>
+							<Value>-1</Value>
+						</Option>
+						%NETWORKID%
+					</Options>
+				</NETWORK_ID>
+			</List>
+		</ComboList>
+	</Combo4>
+
+	<Line14>
+		<Type>LineBreak</Type>
+	</Line14>
+
+	<Combo1>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<TransferRq>
+					<Type>Button</Type>
+					<DisplayType>Submit</DisplayType>
+					<Value>Next</Value>
+					<BtnValue>Next</BtnValue>
+					<Style>selectButton</Style>
+				</TransferRq>
+			</List>
+			<List>
+				<Space>
+					<Type>Space</Type>
+					<Value>
+						&amp;amp;#160;&amp;amp;#160;&amp;amp;#160;&amp;amp;#160;&amp;amp;#160;&amp;amp;#160;
+					</Value>
+				</Space>
+			</List>
+		</ComboList>
+	</Combo1>
+	<Line20>
+		<Type>LineBreak</Type>
+	</Line20>
+
+	<UserType>
+		<Type>HiddenDisplay</Type>
+		<Content>%USER_TYPE%</Content>
+	</UserType>
+
+
+	<SessKey>%SESSKEY%</SessKey>
+
+    <helpPage>
+      <Type>HiddenDisplay</Type>
+      <Content>AdhocPayment</Content>
+     </helpPage>
+</AdhocUrlRq>
+
+

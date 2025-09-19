@@ -1,0 +1,149 @@
+<%@ include file="CommonInclude.jsp" %>
+
+	<Viewcontainer id="AndroidTab_EditSingleCCPreview" layout="vertical" bgimagesrc="fb_login_bg.png" sepspacing="0" pagetype="update">
+
+	 <!-- Right Panel bottom -->
+
+				<Panel id="AcTransfer_PNL_Workflow" layout="vertical"  vscrollable="true" styleclass="RightMainPaneL_Style">
+
+					<Panel id="help" styleclass="Transfers_Panel_Components_Help">
+
+						<Image imagesrc="fb_icon_question.png" umeenabled="false"
+
+							styleclass="Transfers_Button_Help" />
+
+					</Panel>
+					
+		<Panel id="from" styleclass="Transfers_Panel_Components">
+
+			<Label id ="AcTransfer_LBL_from" styleclass="ACop_LBL_accDetleft"><mba:message key="TransferSingle.FromLabel"/></Label>		
+
+			<Label id ="AcTransfer_LBL_fromvalue" styleclass="ACop_LBL_accDetRightTransfer">
+
+				<mba:out value="${ValueObject1[DEBIT_ACCOUNT].accountNumber}" entity="ACCOUNTID"/>
+
+			</Label>
+
+		</Panel>
+
+		<Panel id="to" styleclass="Transfers_Panel_Components">
+
+			<Label id ="AcTransfer_LBL_to" styleclass="ACop_LBL_accDetleft"><mba:message key="TransferSingle.ToLabel"/></Label>			
+
+			<Label id ="AcTransfer_LBL_tovalue" styleclass="ACop_LBL_accDetRightTransfer">
+
+			<mba:out value="${ValueObject4[CREDIT_ACCOUNT].cardNo}" entity="CREDITCARDNO"/>
+
+			</Label>
+
+		</Panel>
+
+		<Panel id="amount" styleclass="Transfers_Panel_Components">
+
+			<Label id ="AcTransfer_LBL_amt" styleclass="ACop_LBL_accDetleft">
+
+				<mba:message key="TransferSingle.AmtLabel"/>
+
+			</Label>
+
+			<Label id ="AcTransfer_LBL_amtvalue" styleclass="ACop_LBL_accDetRightTransfer">
+
+				<mba:out name="AMOUNT" object="cache" />
+
+			</Label>
+
+		</Panel>
+
+		<Panel id="date" styleclass="Transfers_Panel_Components">
+
+			<Label id ="AcTransfer_LBL_txndat" styleclass="ACop_LBL_accDetleft">
+
+				<mba:message key="TransferSingle.DateLabel"/>
+
+			</Label>
+
+			<Label id ="AcTransfer_LBL_txndvalue" styleclass="ACop_LBL_accDetRightTransfer">
+
+				<mba:out name="TXN_DATE_DISPLAY" object="cache" />
+
+			</Label>
+
+		</Panel>
+
+		<Panel id="remarks" styleclass="Transfers_Panel_Components">
+
+			<Label id ="AcTransfer_LBL_remarks" styleclass="ACop_LBL_accDetleft">
+
+				<mba:message key="TransferSingle.RemarksLabel"/>
+
+			</Label>
+
+			<Label id ="AcTransfer_LBL_remarksvalue" styleclass="ACop_LBL_accDetRightTransfer">
+
+			<mba:out name="REMARKS" object="cache" />
+
+			</Label>
+
+		</Panel>
+
+		<Panel id="line" styleclass="Transfers_Panel_Components">
+
+			<Image id="imgline" imagesrc="fb_billpay_page_seperator.png" umeenabled="false"
+
+				styleclass="ButtonPaneLBTNSepMid_Style" />
+
+		</Panel>
+
+		<mba:authorization/>
+
+		<Panel id="buttons" styleclass="Transfers_Panel_Components" sepspacing="24" layout="horizontal" >
+
+			<Button id="modifySingle" name="modifySingle" type="button" value="Login" bgimagesrc="secondary_action_grey.png"
+
+				styleclass="Button_rightGrey_TransferMain">
+
+				<mba:message key="TransferSingle.Button.Modify"/>
+
+				<Events>
+
+					<Event type="click" action="onbackkeypressed"/>
+
+				</Events>
+
+			</Button>
+
+			<Button id="submitSingleEditCCRq" name="submitSingleEditCCRq" type="submit" value="Login"  bgimagesrc="primary_action_blue.png"
+
+				  styleclass="Button_rightGrey_TransferMainRight">
+
+				<mba:message key="TransferSingle.Button.Submit"/>
+
+			</Button>	
+			
+			
+
+		</Panel>
+		
+			<Input type="text" id="DEBIT_ACCOUNT" name="DEBIT_ACCOUNT" value="<mba:out name="DEBIT_ACCOUNT" object="cache"/>" hidden="1" />
+
+			<Input type="text" id="TXN_DATE" name="TXN_DATE" value="<mba:out name="TXN_DATE" object="cache"/>" hidden="1" />
+
+			<Input type="text" id="TXN_CRN" name="TXN_CRN" value="<mba:out name="TXN_CRN" object="cache"/>" hidden="1" />
+
+			<Input type="text" id="REMARKS" name="REMARKS" value="<mba:out name="REMARKS" object="cache"/>" hidden="1" />
+
+			<Input type="text" id="ENTRY_AMT" name="ENTRY_AMT" value="<mba:out name="ENTRY_AMT" object="cache"/>" hidden="1" />
+
+	
+				
+	<SessKey><mba:out name="SESSION_KEY" object="cache" /></SessKey>
+
+	<mba:mbparam/>
+
+	
+
+	</Panel>
+
+
+
+</Viewcontainer>		

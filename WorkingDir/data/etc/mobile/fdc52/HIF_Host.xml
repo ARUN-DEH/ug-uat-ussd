@@ -1,0 +1,45 @@
+<HIFConfig >
+	<implementationConfigList>
+		<implementationConfig>
+			<hostConfigList>	
+			   	<hostConfig hostName="AgentBankingDBS">
+					<channelConfigList>
+		            	<channelConfig channelName="XML/HTTP_NV">
+							<protocolHandlerClassName>com.infosys.aba.framework.protocolhandler.impl.XmlHttpNVProtocolHandler</protocolHandlerClassName>
+							<propertyConfig>
+								<properties>
+									<property name="portNumber" value="8281" />
+									<property name="hostName" value="10.76.202.55:8281" />
+									<property name="MessageFormat" value="NV"/>									
+									<property name="URL" value="http://10.76.202.55:8281/FDC/CEP"/>									
+									
+								</properties>
+							</propertyConfig>
+						</channelConfig>
+						
+						<channelConfig channelName="STUB">
+							<protocolHandlerClassName>com.infosys.aba.framework.protocolhandler.impl.StubProtocolHandler</protocolHandlerClassName>
+							<propertyConfig>
+								<properties>
+									<property name="portNumber" value="10" />
+									<property name="hostName" value="localhost" />
+									<property name="MessageFormat" value="XML"/>														
+								</properties>
+							</propertyConfig>
+						</channelConfig>	
+						
+						<channelConfig channelName="STATIC">
+							<protocolHandlerClassName>com.infosys.aba.framework.protocolhandler.impl.NoHostProtocolHandler</protocolHandlerClassName>
+							<propertyConfig>
+								<properties>
+									<property name="bootStrap" value="" />																	
+								</properties>
+							</propertyConfig>
+						</channelConfig>
+						
+					</channelConfigList>
+				</hostConfig>
+			</hostConfigList>
+		</implementationConfig>
+	</implementationConfigList>
+</HIFConfig>

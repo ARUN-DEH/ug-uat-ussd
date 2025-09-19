@@ -1,0 +1,10 @@
+<LogOutRs>
+<Header>
+<Type>Display</Type>
+<Content>
+ You have been successfully De-Registered for Thin Client.  </Content>
+</Header>
+
+<SessKey>%SESSKEY%</SessKey>
+</LogOutRs>
+

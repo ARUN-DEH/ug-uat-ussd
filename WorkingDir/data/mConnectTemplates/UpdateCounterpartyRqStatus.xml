@@ -1,0 +1,27 @@
+<EditCounterpartyRq>
+	<BNF_APPROVAL_DYNAMIC>
+		<Type>Combo</Type>
+		<ComboList>
+			<Style>Combo</Style>
+		<List>     
+			<BNF_NICK_NAME>
+				<Type>Display</Type>
+				<Content>Update Success!!.RM Approval Pending for Beneficiary ID:</Content>                
+				<Style>Bodytext</Style>
+			</BNF_NICK_NAME>   
+			<BNF_NICK_NAME>
+				<Type>Display</Type>
+				<Content>%BNF_ID%</Content>                
+				<Style>Bodytext</Style>
+			</BNF_NICK_NAME>
+		</List>
+	    </ComboList>
+	</BNF_APPROVAL_DYNAMIC>
+	<SessKey>%SESSKEY%</SessKey>
+	<Main>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Home</BtnValue>
+		<ValidationEnabled>False</ValidationEnabled>
+	</Main>
+</EditCounterpartyRq>

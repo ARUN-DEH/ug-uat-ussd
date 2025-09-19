@@ -1,0 +1,9 @@
+<Help>
+	<pageName>SelectRegistrationMode</pageName>
+	<Header>Select Registration Mode</Header>
+	<Record>
+		<Question>What is Select Registration Mode?</Question>
+		<Answer>The screen where you can choose the mode for self-enrollment process!</Answer>
+	</Record>
+	<Footer>This is help page</Footer>
+</Help>

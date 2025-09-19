@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?><XService xmlns="http://www.infosys.org/xservice" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.infosys.org/xservice SRSCRResponse.xsd"><response><header><ERRORS><ERROR><ERROR_CODE>100680</ERROR_CODE><ERROR_DESC>Your Request  has been successfully submitted</ERROR_DESC><ERROR_TYPE>BC</ERROR_TYPE></ERROR><ERROR><ERROR_CODE>33021</ERROR_CODE><ERROR_DESC>Your Reference Id is : SCR2737.</ERROR_DESC><ERROR_TYPE>BC</ERROR_TYPE></ERROR><ERROR><ERROR_CODE>37504</ERROR_CODE><ERROR_DESC>RM approval is pending for this request.</ERROR_DESC><ERROR_TYPE>BC</ERROR_TYPE></ERROR></ERRORS></header><body><ServiceRequestSFG.CONFIRMATION>Stop Cheque
+------------
+
+Account:		SBB4 
+
+Reason for Stopping:	CHAM
+
+Single Cheque Number:	447
+
+Begin Cheque:	0 
+
+End Cheque:		0</ServiceRequestSFG.CONFIRMATION><ServiceRequestSFG.APPROVAL>Y</ServiceRequestSFG.APPROVAL><ServiceRequestSFG.REQUESTTYPE>O</ServiceRequestSFG.REQUESTTYPE><ServiceRequestSFG.TRACKERTYPE>B</ServiceRequestSFG.TRACKERTYPE><ServiceRequestSFG.REQUESTMODE>B</ServiceRequestSFG.REQUESTMODE><ServiceRequestSFG.AUTHORIZATION>Y</ServiceRequestSFG.AUTHORIZATION><ServiceRequestSFG.RMAPPROVAL>Y</ServiceRequestSFG.RMAPPROVAL><ServiceRequestSFG.REQUESTSTATUS>WFR</ServiceRequestSFG.REQUESTSTATUS><ServiceRequestSFG.USER_TYPE>1</ServiceRequestSFG.USER_TYPE><ServiceRequestSFG.REQUESTSERIALNO>SCR2737</ServiceRequestSFG.REQUESTSERIALNO></body><footer><CODEDESCRIPTION><CODE Name="REQUESTSTATUS" Value="WFR" description="Waiting For Bank Approval"/><CODE Name="REQUESTTYPE" Value="O" description="Online"/><CODE Name="TRACKERTYPE" Value="B" description="BOTH"/><CODE Name="REQUESTMODE" Value="B" description="Description not Available"/><CODE Name="AUTHORIZATION" Value="Y" description="Yes"/><CODE Name="RMAPPROVAL" Value="Y" description="Yes"/></CODEDESCRIPTION></footer></response></XService>

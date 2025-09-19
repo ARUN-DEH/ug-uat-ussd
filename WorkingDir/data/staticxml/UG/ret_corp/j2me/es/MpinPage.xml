@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Create MPIN</pageName>
+        <Header>Create MPIN</Header>
+	<Record>	
+		<Question>What is Create MPIN_es</Question>
+		<Answer>Create MPIN_es</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

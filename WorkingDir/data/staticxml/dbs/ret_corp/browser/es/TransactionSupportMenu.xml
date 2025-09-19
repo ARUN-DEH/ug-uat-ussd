@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Transaction Support Menu</pageName>
+        <Header>Transaction Support Menu</Header>
+	<Record>	
+		<Question>What is Transaction Support Menu_es</Question>
+		<Answer>Transaction Support Menu_es</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

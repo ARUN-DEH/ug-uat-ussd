@@ -1,0 +1,56 @@
+
+
+<Viewcontainer id="Panel_ContactUsHome" styleclass="clsFMBViewcontainer" pagetype="New" bgcolor="#FFFFFF" bordercolor="#000000" sepspacing="0" left="0" top="0">
+  <Panel id="master_panel" styleclass="clsFMBmasterpanelstyle" showscrollbar="both" sepspacing="0">
+    <Panel id="header_panel" styleclass="clsFMBHeaderPanel" showscrollbar="both">
+     <IncludeJSP style="sample" id="header_jsp"></IncludeJSP>
+     </Panel>
+    <Panel id="module_header_panel" styleclass="clsFMBModuleHeaderPanel" showscrollbar="both">
+   <Panel id="module_panel" styleclass="clsFMBModulecontentpnl" showscrollbar="both" height="20%" width="50%">
+       <Label id="module_label" styleclass="clsFMBModuleLabel" textalignment="left" fontcolor="#000000">
+         ModuleLabel</Label>
+     </Panel>
+  <Panel id="help_panel" styleclass="clsFMBHelpPanel" >
+       <HELP styleclass="clsFMBHelpPanel" id="help"></HELP>
+      </Panel>  
+   </Panel>
+    <Panel id="body_panel" styleclass="clsFMBBodyPanel" showscrollbar="both">
+      <Panel id="searchregion_panel" styleclass="clsFMBRowStyle" layout="vertical" showscrollbar="both" widget-id="PUsername_prathamesh_r">
+        <Panel id="searchregion_display" styleclass="clsFMBElementStyle1" showscrollbar="both">
+          <Label id="searchregion_label" styleclass="clsFMBLabel">
+            Search by Region</Label>
+        </Panel>
+        <Panel id="searchregion_value" styleclass="clsFMBContactUsDropDownPanel" showscrollbar="both">
+     <Select id="DRPDWN_REGION" styleclass="clsFMBContactUsDropDown" viewmode="picker" name="DRPDWN_REGION">
+           <Option dvwidget="html.option" id="op1" value="Item 1">
+             Item 1</Option>
+         </Select>
+          <Button id="ByRegion" styleclass="clsFMBContactUsGoButton" type="submit" height="45" width="300" name="ByRegion">
+           Go</Button>
+       </Panel>
+      </Panel>
+       
+      <Panel id="searchstate_panel" styleclass="clsFMBRowStyle" layout="vertical" showscrollbar="both" widget-id="PUsername_prathamesh_r">
+      <Panel id="searchstate_display" styleclass="clsFMBElementStyle1" showscrollbar="both">
+         <Label id="searchstate_label" styleclass="clsFMBLabel">
+Search by State</Label>
+         </Panel>
+        <Panel id="searchstate_value" styleclass="clsFMBContactUsDropDownPanel" showscrollbar="both">
+       <Select id="DRPDWN_STATE" styleclass="clsFMBContactUsDropDown" viewmode="picker" name="DRPDWN_STATE">
+          <Option dvwidget="html.option" id="op2" value="Item 1">
+            Item 1</Option>
+        </Select>
+        <Button id="ByState" styleclass="clsFMBContactUsGoButton" type="submit" height="45" width="300" name="ByState">
+           Go</Button>
+       </Panel>
+      </Panel>
+      <Panel id="hidden_inputs" styleclass="clsFMBHiddenPanel" showscrollbar="both">
+        <Input id="serviceType" styleclass="abc" name="serviceType" value="Dynamic" type="text" hidden="1" height="45" width="300" fontsize="16" border="1"></Input>
+      </Panel>
+      
+      <Panel id="hidden_inputs" styleclass="clsFMBHiddenPanel" showscrollbar="both">
+      <Label id="hiddenfields" styleclass="clsFMBModuleLabel" textalignment="left" fontcolor="#000000"></Label>
+       </Panel>
+    </Panel>
+  </Panel>
+</Viewcontainer>

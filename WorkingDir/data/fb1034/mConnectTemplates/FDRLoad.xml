@@ -1,0 +1,255 @@
+<LoadRs>
+
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<BtnValue>%BACK%</BtnValue>
+					<Style>%btnBack%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__BACK__>
+			</List>
+		
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>FD A/C renewal</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnLogOut%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</LogOut>
+
+			</List>
+
+			<List>
+				<__HOME__>
+					<Type>Button</Type>
+					<BtnValue>%HOME%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnHome%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__HOME__>
+			</List>
+
+		</ComboList>
+	</Combo1>
+
+<line8>
+		<Type>LineBreak</Type>
+	</line8>
+<Page>
+		<Combo1>
+			<Type>Combo</Type>
+			<Style>breadcrumbBar</Style>
+			<ComboList>
+				<List>
+					<Step1>
+						<Type>Display</Type>
+						<Content>Step1</Content>
+						<Style>breadcrumbActiveText</Style>
+					</Step1>
+				</List>
+				<List>
+					<Image1>
+						<Type>Image</Type>
+						<ImgSrc>default_iNav_INAVIcon.png</ImgSrc>
+						<AltText>>></AltText>
+						<Style>breadcrumbActiveText</Style>
+					</Image1>
+				</List>
+				<List>
+					<Step2>
+						<Type>Display</Type>
+						<Content>Step2</Content>
+						<Style>breadcrumbText</Style>
+					</Step2>
+				</List>
+
+				<List>
+					<Image1>
+						<Type>Image</Type>
+						<ImgSrc>default_iNav_INAVIcon.png</ImgSrc>
+						<AltText>>></AltText>
+						<Style>breadcrumbActiveText</Style>
+					</Image1>
+				</List>
+
+				<List>
+					<Step3>
+						<Type>Display</Type>
+						<Content>Step3</Content>
+						<Style>breadcrumbText</Style>
+					</Step3>
+				</List>
+			</ComboList>
+		</Combo1>
+
+	</Page>
+	<Line>
+		<Type>LineBreak</Type>
+	</Line>
+
+	<depositAccount>
+		<Type>Options</Type>
+		<Title>Deposit A/c.</Title>
+		<Style>BodyText</Style>
+		<Rqd>True</Rqd>
+		<Options>
+			<Option>
+				<Content>Select</Content>
+				<Value>-1</Value>
+			</Option>
+			<Option>
+				<Content>My Savings Accounts 2323</Content>
+				<Value>1</Value>
+			</Option>
+
+			<Option>
+				<Content>My Deposit Accounts 1212</Content>
+				<Value>2</Value>
+			</Option>
+
+			<Option>
+				<Content>My Operative Accounts 12123</Content>
+				<Value>3</Value>
+			</Option>
+		</Options>
+	</depositAccount>
+
+	<Line1>
+		<Type>LineBreak</Type>
+	</Line1>
+
+	<renewalInstructions>
+		<Type>Options</Type>
+		<Title>Renewal Instructions</Title>
+		<Style>BodyText</Style>
+		<Rqd>True</Rqd>
+		<Options>
+			<Option>
+				<Content>Select</Content>
+				<Value>-1</Value>
+			</Option>
+			%LRI%
+		</Options>
+	</renewalInstructions>
+
+	<Line2>
+		<Type>LineBreak</Type>
+	</Line2>
+
+
+	<intInstructType>
+		<Type>RadioButton</Type>
+		<Title>Interest Calculation instructions</Title>
+		<DisplayStyle>OBO</DisplayStyle>
+		<Style>BodyText</Style>
+		<Rqd>True</Rqd>
+		<Options>
+			<Option>
+				<Content>Calculate Inflow</Content>
+				<Value>1</Value>
+			</Option>
+			<Option>
+				<Content>Calculate Outflow</Content>
+				<Value>2</Value>
+			</Option>
+		</Options>
+	</intInstructType>
+
+	<Line3>
+		<Type>LineBreak</Type>
+	</Line3>
+
+	<intCalPeriodInflow>
+		<Type>Options</Type>
+		<Title>For option Calculate Inflow, select the value from dropdown
+		</Title>
+		<Style>BodyText</Style>
+		<Options>
+			<Option>
+				<Content>Select</Content>
+				<Value>-1</Value>
+			</Option>
+			%CIN%
+		</Options>
+
+		<New_Header>
+			<Type>Display</Type>
+			<Content>and Reinvest Interest</Content>
+			<Style>BodyText</Style>
+		</New_Header>
+	</intCalPeriodInflow>
+
+	<Line4>
+		<Type>LineBreak</Type>
+	</Line4>
+
+	<intCalPeriodOutflow>
+		<Type>Options</Type>
+		<Title>For option Calculate Outflow, select the value from dropdown
+		</Title>
+		<Style>BodyText</Style>
+		<Options>
+			<Option>
+				<Content>Select</Content>
+				<Value>-1</Value>
+			</Option>
+			%COU%
+		</Options>
+		<New_Header>
+			<Type>Display</Type>
+			<Content>and Redeem Interest</Content>
+			<Style>BodyText</Style>
+		</New_Header>
+	</intCalPeriodOutflow>
+
+	<Line4>
+		<Type>LineBreak</Type>
+	</Line4>
+
+	<REQUESTID>
+		<Type>HiddenDisplay</Type>
+		<Content>FDR</Content>
+	</REQUESTID>
+
+	<Line7>
+		<Type>LineBreak</Type>
+	</Line7>
+
+
+	<SubmitOnlineRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Continue</BtnValue>
+		<Style>SelectButton</Style>
+	</SubmitOnlineRq>
+
+	<SessKey>%SESSKEY%</SessKey>
+
+	<HiddenHead>
+		<Type>HiddenDisplay</Type>
+		<Content>FD A/C renewal</Content>
+	</HiddenHead>
+
+</LoadRs>

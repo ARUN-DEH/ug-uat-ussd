@@ -1,0 +1,386 @@
+<PANEL_DEP_BALANCE_MINISTATEMENT>
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Dep_Balance_Ministatement.master_panel.body_panel.containerPanel.middlePanel.Nick_name_panel.nicknamevalue_panel.Nick_name_value</KEY>
+	<SCOPE>Cache</SCOPE>
+	<VALUE>ACCOUNT_NICKNAME</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Dep_Balance_Ministatement.master_panel.body_panel.containerPanel.middlePanel.amounttype_panel.amounttypevalue_panel.amounttype_val</KEY>
+	<SCOPE>Cache</SCOPE>
+	<VALUE>AMOUNT_TYPE</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Dep_Balance_Ministatement.master_panel.body_panel.containerPanel.middlePanel.Account_no_panel.accountnolbl_panel.accountno_lbl</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>depositbalanceministmnt.label.Accountno</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>BUTTON|#document.Panel_Dep_Balance_Ministatement.master_panel.body_panel.button_panel.Search_Transactions</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>DepAcDet.Button.TransactionHistory</VALUE>
+	<TYPE>Button</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Dep_Balance_Ministatement.master_panel.body_panel.containerPanel.middlePanel.amounttype_panel.amounttypelbl_panel.amounttype_label</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>OpAcDet.AmtTypeLbl</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>FAVORITE|#document.Panel_Dep_Balance_Ministatement.master_panel.Moduleheaderpanel.module_fav_panel.favorite</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>FAVORITE</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Dep_Balance_Ministatement.master_panel.body_panel.containerPanel.middlePanel.depositamnt_panel.depositamntlbl_panel.depositamnt_label</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>depositbalanceministmnt.label.DepositAmount</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Dep_Balance_Ministatement.master_panel.body_panel.containerPanel.middlePanel.maturityamnt_panel.maturitylbl_panel.maturityamnt_label</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>depositbalanceministmnt.label.maturityAmount</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Dep_Balance_Ministatement.master_panel.body_panel.containerPanel.middlePanel.autorenew_panel.autorenew_lbl_panel.autorenew_lbl</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>accountdetails.label.autorenew</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Dep_Balance_Ministatement.master_panel.body_panel.containerPanel.middlePanel.tenure_panel.tenurevalue_panel.tenure_value</KEY>
+	<SCOPE>Cache</SCOPE>
+	<VALUE>DEP_PERIOD_MONTHS</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION>Y</CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INCLUDEJSP|#document.Panel_Dep_Balance_Ministatement.master_panel.header_panel.include_jsp</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Panel_Header.jsp</VALUE>
+	<TYPE>IncludeJSP</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Dep_Balance_Ministatement.master_panel.body_panel.containerPanel.middlePanel.ledAmt_panel.ledAmt_val_panel.ledAmt_val</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION>Y</CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Dep_Balance_Ministatement.master_panel.body_panel.containerPanel.middlePanel.Status_panel.statusvalue_panel.Status_value</KEY>
+	<SCOPE>Cache</SCOPE>
+	<VALUE>ACCOUNT_STATUS</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Dep_Balance_Ministatement.master_panel.body_panel.containerPanel.middlePanel.autorenew_panel.autorenew_val_panel.autorenew_val</KEY>
+	<SCOPE>Cache</SCOPE>
+	<VALUE>AUTO_RENEW</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Dep_Balance_Ministatement.master_panel.body_panel.containerPanel.middlePanel.Status_panel.statuslbl_panel.Status_label</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>depositbalanceministmnt.label.status</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Dep_Balance_Ministatement.master_panel.body_panel.containerPanel.middlePanel.Account_no_panel.accountnovalue_panel.Account_value</KEY>
+	<SCOPE>Cache</SCOPE>
+	<VALUE>ACCOUNT_ID</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK>ACCOUNT_ID</MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Dep_Balance_Ministatement.master_panel.body_panel.containerPanel.middlePanel.depositamnt_panel.depositamntvalue_panel.depositamnt_value</KEY>
+	<SCOPE>Cache</SCOPE>
+	<VALUE>DEPOSIT_AMOUNT</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Dep_Balance_Ministatement.master_panel.body_panel.containerPanel.middlePanel.interest_panel.interest_lbl_panel.interest_lbl</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>accountdetails.label.interestrate</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Dep_Balance_Ministatement.master_panel.body_panel.containerPanel.middlePanel.interest_panel.interest_val_panel.interest_val</KEY>
+	<SCOPE>Cache</SCOPE>
+	<VALUE>INTEREST_RATE</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Dep_Balance_Ministatement.master_panel.body_panel.containerPanel.middlePanel.type_panel.typelbl_panel.typelbl</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>depositbalanceministmnt.label.type</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Dep_Balance_Ministatement.master_panel.body_panel.containerPanel.middlePanel.ledAmt_panel.ledAmt_lbl_panel.ledAmt_lbl</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>accountdetails.label.ledbal</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Dep_Balance_Ministatement.master_panel.body_panel.containerPanel.middlePanel.maturitydate_panel.maturitydatelbl_panel.maturitydate_label</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>depositbalanceministmnt.label.maturitydate</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Dep_Balance_Ministatement.master_panel.Moduleheaderpanel.module_panel.moduleheaderlabel</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>depbalance.label.moduleheader</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>HELP|#document.Panel_Dep_Balance_Ministatement.master_panel.Moduleheaderpanel.module_help_panel.help</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>HELP</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Dep_Balance_Ministatement.master_panel.body_panel.containerPanel.middlePanel.tenure_panel.tenurelbl_panel.tenure_label</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>depositbalanceministmnt.label.tenure</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Dep_Balance_Ministatement.master_panel.body_panel.containerPanel.leftNav</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION>Y</CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Dep_Balance_Ministatement.master_panel.body_panel.containerPanel.middlePanel.Nick_name_panel.nicknamelbl_panel.Nicknamelbl</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>depositbalanceministmnt.label.Nickname</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Dep_Balance_Ministatement.master_panel.body_panel.containerPanel.middlePanel.maturitydate_panel.maturitydateval_panel.maturitydate_value</KEY>
+	<SCOPE>Cache</SCOPE>
+	<VALUE>MATURITY_DATE</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Dep_Balance_Ministatement.master_panel.body_panel.containerPanel.middlePanel.maturityamnt_panel.maturityvalue_panel.maturityamnt_value</KEY>
+	<SCOPE>Cache</SCOPE>
+	<VALUE>MATURITY_AMOUNT</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Dep_Balance_Ministatement.master_panel.body_panel.containerPanel.middlePanel.type_panel.typevalue_panel.termdeposit_value</KEY>
+	<SCOPE>Cache</SCOPE>
+	<VALUE>ACCOUNT_TYPE_DESCRIPTION</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_Dep_Balance_Ministatement.master_panel.body_panel.containerPanel.rightNav</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION>Y</CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>BUTTON|#document.Panel_Dep_Balance_Ministatement.master_panel.body_panel.button_panel.Display_MiniStatement</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>DepAcDet.Button.MiniStatement</VALUE>
+	<TYPE>Button</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+</PANEL_DEP_BALANCE_MINISTATEMENT>

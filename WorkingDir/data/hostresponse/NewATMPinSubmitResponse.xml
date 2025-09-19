@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XService>
+	<response>
+		<header>
+			<ERRORS>
+				<ERROR>
+					<ERROR_CODE>0000</ERROR_CODE>
+					<ERROR_DESC>New ATM Pin request submitted successfully.Reference ID
+						is NAP1234</ERROR_DESC>
+					<ERROR_TYPE>SU</ERROR_TYPE>
+				</ERROR>
+			</ERRORS>
+		</header>
+	</response>
+</XService>

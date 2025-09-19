@@ -1,0 +1,43 @@
+<XService>
+
+	<response>
+<header>
+		<ERRORS>
+		<ERROR>
+			<ERROR_CODE>0000</ERROR_CODE>
+			<ERROR_DESC>SUCCESS</ERROR_DESC>
+			<ERROR_TYPE>SU</ERROR_TYPE>
+		</ERROR>
+		
+		</ERRORS>
+		 <PAGINATION>
+			<CURRENT_PAGE_SIZE>2</CURRENT_PAGE_SIZE>
+			<NUM_REC_RETURNED>10</NUM_REC_RETURNED>
+			<HAS_MORE_RECORDS>false</HAS_MORE_RECORDS>
+		</PAGINATION>
+	</header>
+	
+	<body>
+	<COMPLTDTXN>
+	<COMPLTDTXN_REC>
+		<RetrieveCompletedTransactionSFG.REFERENCE_ID_ARRAY>1234454</RetrieveCompletedTransactionSFG.REFERENCE_ID_ARRAY>
+		<RetrieveCompletedTransactionSFG.REFERENCE_ID_ARRAY>5666565</RetrieveCompletedTransactionSFG.REFERENCE_ID_ARRAY>
+		<RetrieveCompletedTransactionSFG.REFERENCE_ID_ARRAY>9008956</RetrieveCompletedTransactionSFG.REFERENCE_ID_ARRAY>
+		<RetrieveCompletedTransactionSFG.TXN_TYPE>GOUSB1</RetrieveCompletedTransactionSFG.TXN_TYPE>
+		<RetrieveCompletedTransactionSFG.TXN_CRN>GOUSB1</RetrieveCompletedTransactionSFG.TXN_CRN>
+		<RetrieveCompletedTransactionSFG.TXN_DATE>GOUSB1</RetrieveCompletedTransactionSFG.TXN_DATE>
+		<RetrieveCompletedTransactionSFG.TXN_STATUS>GOUSB1</RetrieveCompletedTransactionSFG.TXN_STATUS>
+		<RetrieveCompletedTransactionSFG.FREQ_TYPE>GOUSB1</RetrieveCompletedTransactionSFG.FREQ_TYPE>
+		<RetrieveCompletedTransactionSFG.USER_ENTRY_REMARKS>GOUSB1</RetrieveCompletedTransactionSFG.USER_ENTRY_REMARKS>
+		<RetrieveCompletedTransactionSFG.BNF_NICKNAME>GOUSB1</RetrieveCompletedTransactionSFG.BNF_NICKNAME>
+		<RetrieveCompletedTransactionSFG.HLD_FLG>GOUSB1</RetrieveCompletedTransactionSFG.HLD_FLG>
+		<RetrieveCompletedTransactionSFG.TOTAL_CHARGE_AMT>GOUSB1</RetrieveCompletedTransactionSFG.TOTAL_CHARGE_AMT>
+		<RetrieveCompletedTransactionSFG.TOTAL_AMT>GOUSB1</RetrieveCompletedTransactionSFG.TOTAL_AMT>
+		</COMPLTDTXN_REC>
+		
+		</COMPLTDTXN>
+		
+		</body>
+			</response>
+	
+	</XService>

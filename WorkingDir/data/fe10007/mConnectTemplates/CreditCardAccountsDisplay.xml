@@ -1,0 +1,136 @@
+<CCSummaryRq>
+	<SelectCreditCard>
+		<Type>Display</Type>
+		<Content>Select a Credit Card:</Content>
+		<CreditCardsDisplayTable border="1">
+			<Type>Table</Type>
+			<CreditCardsHeader>
+				<Type>THeader</Type>
+				<Column1>
+					<cc1>
+						<Type>Display</Type>
+						<Content>Select</Content>
+					</cc1>
+				</Column1>
+				<Column2>
+					<cc2>
+						<Type>Display</Type>
+						<Content>Credit Card Number</Content>
+					</cc2>
+				</Column2>
+				<Column3>
+					<cc3>
+						<Type>Display</Type>
+						<Content>Account Status</Content>
+					</cc3>
+				</Column3>
+				<Column4>
+					<cc4>
+						<Type>Display</Type>
+						<Content>Account Type</Content>
+					</cc4>
+				</Column4>
+		
+			</CreditCardsHeader>
+			<CCACCOUNTLIST><CreditCards>
+				<Column1>
+					<cc1>
+						<Type>RadioButton</Type>
+						<Options>
+							<Option>
+								<Value>%CREDITCARDNUMBER%</Value>
+								<Checked>1</Checked>
+							</Option>
+						</Options>
+					</cc1>
+				</Column1>
+				<Column2>
+					<cc2>
+						<Type>Display</Type>
+						<Content>%CREDITCARDNUMBER%</Content>
+					</cc2>
+				</Column2>
+				<Column3>
+					<cc3>
+						<Type>Display</Type>
+						<Content>%ACCOUNTSTATUS%</Content>
+					</cc3>
+				</Column3>
+				<Column4>
+					<cc4>
+						<Type>Display</Type>
+						<Content>%ACCOUNTTYPE%</Content>
+					</cc4>
+				</Column4>
+			
+			</CreditCards></CCACCOUNTLIST>
+		</CreditCardsDisplayTable>
+	</SelectCreditCard>
+	<SessKey>%SESSKEY%</SessKey>
+	<Line2>
+		<Type>LineBreak</Type>
+	</Line2>
+	<CCTxnHistoryRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>View Transaction History</BtnValue>
+		<Style>SelectButton_Big</Style>
+	</CCTxnHistoryRq>
+	<L1>
+<Type>LineBreak</Type>
+</L1>
+	<CCTDetailsRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Credit Card Details</BtnValue>
+		<Style>SelectButton_Big</Style>
+	</CCTDetailsRq>
+	<L4>
+<Type>LineBreak</Type>
+</L4>
+	<MoreActions>
+		<Type>Options</Type>
+		<Title>More Actions</Title>
+		<Options>
+			<Option>
+				<Content>Select</Content>
+				<Value>-1</Value>
+			</Option>
+			<Option>
+				<Content>New ATM Pin Request</Content>
+				<Value>NAP</Value>
+			</Option>
+		</Options>
+	</MoreActions>
+	<L4>
+<Type>LineBreak</Type>
+</L4>
+	<Combo1>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<OKRq>
+					<Type>Button</Type>
+					<DisplayType>Submit</DisplayType>
+					<BtnValue>Ok</BtnValue>
+					<Style>CancelButton</Style>
+				</OKRq>
+			</List>
+			<List>
+				<Space>
+					<Type>Space</Type>
+					<Value>&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;</Value>
+				</Space>
+			</List>
+			<List>
+				<CancelRq>
+					<Type>Button</Type>
+					<DisplayType>Submit</DisplayType>
+					<BtnValue>Back</BtnValue>
+					<Style>CancelButton</Style>
+					<ValidationEnabled>False</ValidationEnabled>
+				</CancelRq>
+			</List>
+		</ComboList>
+	</Combo1>
+</CCSummaryRq>

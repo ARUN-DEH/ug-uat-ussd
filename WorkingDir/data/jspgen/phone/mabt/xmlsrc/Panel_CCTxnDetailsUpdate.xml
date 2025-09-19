@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><Viewcontainer id="Panel_CCTxnDetails" pagetype="New" styleclass="clsFMBViewcontainer">
+   <Panel height="401" id="pnl_master " left="1" showscrollbar="both" styleclass="clsFMBmasterpanelstyle" top="10" width="313">
+     <Panel height="49" id="header_panel" left="2" showscrollbar="none" styleclass="clsFMBHeaderPanel" top="135" widget-id="LoggedInHeaderWidget_prathamesh_r" width="300">
+       <IncludeJSP id="INC_HEADER" styleclass="sample"/>
+       </Panel>
+     <Panel height="47" id="module_header" left="2" showscrollbar="both" styleclass="clsFMBModuleHeaderPanel" top="6" widget-id="FMBModuleHeader_sumalatha_kotturu" width="300">
+       <Panel height="20%" id="pnl_modullabel" left="61" showscrollbar="both" styleclass="clsFMBModulecontentpnl" top="18" width="194">
+         <Label fontcolor="#000000" height="44" id="module_label" left="2" styleclass="clsFMBModuleLabel" top="13" width="293">
+           View Transfer Details</Label>
+       </Panel>
+       
+         <Panel id="search_panel" styleclass="clsFMBHelpPanel">
+<Button anchor="Panel_CCTxnHistRq" bgimagesrc="ic_search.png"
+	id="search" name="search" styleclass="clsFMBHelpbutton" type="button"></Button>
+</Panel>
+       
+       <Panel height="20%" id="module_help_panel" left="109" showscrollbar="both" styleclass="clsFMBHelpPanel" top="35" width="146">
+         <HELP id="help" styleclass="clsFMBHelpPanel"/>
+         </Panel>
+     </Panel>
+     <Panel height="385" id="body_panel" left="7" sepspacing="0" showscrollbar="both" styleclass="clsFMBBodyPanel" top="5" vscrollable="true" width="288">
+         
+         
+         
+          <Panel id="acctDetailsPanel" styleclass="clsFMBRowStyle" showscrollbar="both" height="20%" width="50%">
+         <Panel id="navContainerPanel" styleclass="clsFMBHorizontalPanel_Mnstmt" showscrollbar="both" height="20%" width="50%">
+           <Label id="leftNav" styleclass="sample" textalignment="left" fontcolor="#000000">
+             Label</Label>
+           <Panel id="middelPanel" styleclass="clsFMBPanel_Middle_mnstmt" showscrollbar="both" height="20%" width="50%">
+             <Panel id="actslbl_panel" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+             <Label id="aactnno_lbl" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+                Credit card No:</Label>
+              
+             </Panel>
+             <Panel id="acctsvalue_panel" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+               <Label id="acctno_value" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000">
+                 xxxx1234</Label>
+              
+             </Panel>
+           </Panel>
+           <Label id="rightNav" styleclass="sample" textalignment="left" fontcolor="#000000">
+             Label</Label>
+         </Panel>
+       </Panel>
+         
+         
+      <Panel height="20%" id="ministmnttbl" left="135" showscrollbar="both" styleclass="clsFMBoverallTablepanel" top="217" width="162">
+    <Panel height="20%" id="header" left="167" showscrollbar="both" styleclass="clsFMBTable" top="165" width="141">
+        <Panel height="20%" id="headerdatelblpnl" left="116" showscrollbar="both" styleclass="clsFMBTableHeader25pc" top="165" width="192">
+           <Label fontcolor="#000000" id="datelbl" left="42" styleclass="clsFMBTableHeaderLabel" textalignment="left" top="15">
+             abc</Label>
+         </Panel>
+          <Panel height="20%" id="headerdesclblpnl" left="111" showscrollbar="both" styleclass="clsFMBTableHeader25pc" top="186" width="192">
+         <Label fontcolor="#000000" id="desclbl" left="42" styleclass="clsFMBTableHeaderLabel" textalignment="left" top="15">
+             abc</Label>
+         </Panel>
+          <Panel height="20%" id="headercrdrlblpnl" left="128" showscrollbar="both" styleclass="clsFMBTableHeader25pc" top="72" width="192">
+         <Label fontcolor="#000000" id="crdrlbl" left="42" styleclass="clsFMBTableHeaderLabel" textalignment="left" top="15">
+             abc</Label>
+         </Panel>
+          <Panel height="20%" id="headeramntlblpnl" left="64" showscrollbar="both" styleclass="clsFMBTableHeader25pc" top="154" width="192">
+           <Label fontcolor="#000000" id="amntlbl" left="42" styleclass="clsFMBTableHeaderLabel" textalignment="left" top="15">
+             abc</Label>
+         </Panel>
+        </Panel>
+      <Panel height="20%" id="tRow" left="131" list="ValueObject6" showscrollbar="both" styleclass="clsFMBTable" top="72" width="162">
+        <Panel height="20%" id="datadatelblpnl" left="111" showscrollbar="both" styleclass="clsFMBTabledata25pc" top="186" width="192">
+         <Label fontcolor="#000000" id="dateval" left="42" styleclass="clsFMBTabledataLabel" textalignment="left" top="15">
+           abc</Label>
+       </Panel>
+        <Panel height="20%" id="datadesclblpnl" left="128" showscrollbar="both" styleclass="clsFMBTabledata25pc" top="72" width="192">
+       <Label fontcolor="#000000" id="descval" left="42" styleclass="clsFMBTabledataLabel" textalignment="left" top="15">
+           abc</Label>
+       </Panel>
+        <Panel height="20%" id="datacrdrlblpnl" left="116" showscrollbar="both" styleclass="clsFMBTabledata25pc" top="165" width="192">
+         <Label fontcolor="#000000" id="crdrcval" left="42" styleclass="clsFMBTabledataLabel" textalignment="left" top="15">
+           abc</Label>
+       </Panel>
+        <Panel height="20%" id="dataamntlblpnl" left="97" showscrollbar="both" styleclass="clsFMBTabledata25pc" top="217" width="192">
+         <Label fontcolor="#000000" id="amntval" left="42" styleclass="clsFMBTabledataLabel" textalignment="left" top="15">
+           abc</Label>
+       </Panel>
+        <Events>
+       <Event type="click" action="anchor" pageid="Panel_CCTxnDetail_List&amp;position=${position.index}"/>
+        </Events>
+      </Panel>
+    </Panel>
+      </Panel>
+   </Panel>
+ </Viewcontainer>

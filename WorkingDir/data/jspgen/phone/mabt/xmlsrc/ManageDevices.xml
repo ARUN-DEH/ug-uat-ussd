@@ -1,0 +1,59 @@
+
+
+<Viewcontainer id="ManageDevices" styleclass="clsFMBViewcontainer" pagetype="New" left="0" top="0">
+  <Panel id="master_panel" styleclass="clsFMBmasterpanelstyle" showscrollbar="none">
+ <Panel id="header_panel" styleclass="clsFMBHeaderPanel" showscrollbar="both">
+    <IncludeJSP styleclass="sample" id="headerjsp"></IncludeJSP>
+    </Panel>
+    <Panel id="module_panel" styleclass="clsFMBModuleHeaderPanel" showscrollbar="both">
+	<Panel id="module_panel" styleclass="clsFMBModulecontentpnl" >
+      <Label id="module_label" styleclass="clsFMBModuleLabel" textalignment="left" fontcolor="#000000">
+        ModuleLabel</Label>
+		 </Panel>
+		 <Panel id="favPanel" styleclass="clsFMBFavPanel">
+		<FAVORITE styleclass="clsFMBFavPanel" id="favorite"></FAVORITE>
+	   </Panel>
+  <Panel id="help_panel" styleclass="clsFMBHelpPanel" >
+       <HELP styleclass="clsFMBHelpPanel" id="help"></HELP>
+      </Panel>  
+
+    </Panel>
+    <Panel id="body_panel" styleclass="clsFMBBodyPanel" showscrollbar="both">
+        
+    
+<Pivot id="PivotId" type="pivotsegment" selectedpivot="1" summaryheight="10%"  detailsheight="90%" styleclass="abc">
+        <Pivotview id="Seg1" styleclass="abc">
+          <Summary id="SummaryId1" itemwidth="150px" styleclass="abc">
+            <Label id="Seg1" name="Seg1" styleclass="clsFMBPivotSummaryLabel">Edit</Label>
+          </Summary>
+          <Details id="Seg1_Details" styleclass="abc">	
+	
+
+
+
+
+    <Button id="edit1" styleclass="clsFMBMenuButton" type="button" name="edit1" height="45" width="300"></Button>
+
+
+	
+	</Details>
+        </Pivotview>
+        <Pivotview id="Seg2" styleclass="abc">
+          <Summary id="SummaryId2" itemwidth="250px" styleclass="abc">
+            <Label id="Seg2" name="Seg2" styleclass="clsFMBPivotSummaryLabel">Deactivate</Label>
+          </Summary>
+          <Details id="Seg2_Details" styleclass="abc">
+	
+
+
+<Button id="deactivate1" styleclass="clsFMBMenuButton" type="button" name="deactivate1" height="45" width="300"></Button>
+
+
+	</Details>
+        </Pivotview>
+      </Pivot>    
+        
+    
+   </Panel>
+  </Panel>
+</Viewcontainer>

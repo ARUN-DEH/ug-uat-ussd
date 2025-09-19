@@ -1,0 +1,28 @@
+
+
+<Viewcontainer id="Panel_AlertPage" styleclass="clsFMBErrorContainer" presentmodally="true" pagetype="New" bgcolor="#FFFFFF" bordercolor="#000000"  left="0" top="0">
+   <Panel id="pnl_master" styleclass="clsFMBmasterpanelstyle" showscrollbar="both" width="305" height="458">
+     <Panel id="body_panel" styleclass="clsFMBErrorMessagebodyPanel" layout="vertical" showscrollbar="both" width="304" height="466">
+       <Panel id="pnl_modulelabel" styleclass="clsFMBErrorPanel" showscrollbar="both" height="20%" width="50%">
+     <Label id="module_label" styleclass="clsFMBErrorMessage" textalignment="left" fontcolor="#000000">
+           Label</Label>
+       </Panel>
+       <Panel id="pnl_AlertLabels" showscrollbar="both" styleclass="clsFMBMainAlertPanel" height="20%" width="50%">
+         <Panel id="pnl_yes" styleclass="clsFMBYesNoAlertPanel" showscrollbar="both" height="20%" width="50%">
+          <Label id="lbl_yes" styleclass="clsFMBAlertLabel" textalignment="left" fontcolor="#000000">
+            Yes</Label>
+          <Events>
+            <Event type="click" pageid="Panel_EditSinglePayment" action="anchor"></Event>
+          </Events>
+        </Panel>
+         <Panel id="pnl_No" styleclass="clsFMBYesNoAlertPanel" showscrollbar="both" height="20%" width="50%">
+          <Label id="lbl_No" styleclass="clsFMBAlertLabel" textalignment="left" fontcolor="#000000">
+            No</Label>
+          <Events>
+            <Event type="click" action="onbackkeypressed"></Event>
+          </Events>
+        </Panel>
+       </Panel>
+     </Panel>
+   </Panel>
+ </Viewcontainer>

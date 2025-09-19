@@ -1,0 +1,32 @@
+<AB_UserManagement_Reset_BreadCrumb_Step2>
+<USERMANAGEMENT_RESET_BREADCRUMB_STEP2>
+	<SampleDivStart>
+		<Type>DIVStart</Type>
+		<Style>breadCrumb</Style>
+	</SampleDivStart>
+	<SampleDivStart>
+		<Type>DIVStart</Type>
+	</SampleDivStart>
+	<Combo1>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+			<Step1>
+				<Type>Image</Type>
+				<ImgSrc>usermgmtresetpin2.png</ImgSrc>
+				</Step1>
+			</List>
+		</ComboList>
+	</Combo1>	
+	<Line1>
+	<Type>DIVEnd</Type>
+	<Value>Line1</Value>
+	</Line1>
+	
+	<Line1>
+	<Type>DIVEnd</Type>
+	<Value>Line1</Value>
+	</Line1>
+
+</USERMANAGEMENT_RESET_BREADCRUMB_STEP2>
+</AB_UserManagement_Reset_BreadCrumb_Step2>

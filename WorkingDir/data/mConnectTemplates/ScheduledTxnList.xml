@@ -1,0 +1,226 @@
+<ScheduledListRq>
+<Header>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<WelcomeNote>
+					<Type>Display</Type>
+					<Content>%CURRENT_PROFILE_LABEL%</Content>
+					<Style>userNameStyle</Style>
+				</WelcomeNote>
+			</List>
+
+			<List>
+				<Space1>
+					<Type>Space</Type>
+					<Value>&amp;#32;</Value>
+				</Space1>
+			</List>
+
+			<List>
+				<CurrentProfileDisp>
+					%USER_ALIAS_NAME%
+				</CurrentProfileDisp>
+			</List>
+		</ComboList>
+	</Header>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<BtnValue>%BACK%</BtnValue>
+					<Value>%BACK%</Value>
+					<Style>%btnBack%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ScaleFactor>.2</ScaleFactor>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__BACK__>
+			</List>
+
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>View Scheduled Txns</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<Value>%LOGOUT%</Value>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnLogOut%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</LogOut>
+			</List>
+<List>
+				
+			   <Help>
+      <Type>Button</Type>
+      <Value>%HELP%</Value>
+      <BtnValue>%HELP%</BtnValue>
+      <Style>%btnhelp%</Style>
+      <ScaleFactor>.2</ScaleFactor>
+      <ValidationEnabled>False</ValidationEnabled>
+      <DisplayType>Submit</DisplayType>
+    </Help>
+</List>
+			<List>
+				<__HOME__>
+					<Type>Button</Type>
+					<BtnValue>%HOME%</BtnValue>
+					<Value>%HOME%</Value>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnHome%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__HOME__>
+			</List>
+
+		</ComboList>
+	</Combo1>
+
+	<l4>
+		<Type>LineBreak</Type>
+	</l4>
+	<!-- recon : 1024SUP ; Ticket 685998 : Styling Issue Fixes -->
+
+	<Header>
+		<Type>Display</Type>
+		<Content>
+			Transactions for the period %from_date% to %to_date%
+		</Content>
+		<Style>DDBodyText</Style>
+	</Header>
+
+	<Line74>
+		<Type>LineBreak</Type>
+	</Line74>
+
+	<SchTxnListTable>
+		<Type>Table</Type>
+
+		<BNF_TD_HEAD>
+			<Type>THeader</Type>
+			<Column1>
+				<SELECTED_TXN>
+					<Type>Display</Type>
+					<Content>Select</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+				</SELECTED_TXN>
+			</Column1>
+
+			<Column2>
+				<BNFName>
+					<Type>Display</Type>
+					<Content>TransactionDetails</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+				</BNFName>
+			</Column2>
+		</BNF_TD_HEAD>
+
+		<SCHEDULED_LIST>
+			<SCH_DATA>
+				<Column1>
+
+					<SELECTED_TXN>
+						<Type>RadioButton</Type>
+						<Style>clsBodyText</Style>
+						<BlockStyle>SCBodytextCol1</BlockStyle>
+						<Rqd>True</Rqd>
+						<Options>
+							<Option>
+								<Value>%transaction_val%</Value>
+								<Checked>%CHK%</Checked>
+
+							</Option>
+						</Options>
+					</SELECTED_TXN>
+				</Column1>
+
+				<Column2>
+
+					<BNFName>
+						<Type>Display</Type>
+						<Style>clsBodyText</Style>
+						<BlockStyle>SCBodytextCol2</BlockStyle>
+						<Content>%transaction%|%Status%</Content>
+					</BNFName>
+				</Column2>
+
+			</SCH_DATA>
+		</SCHEDULED_LIST>
+	</SchTxnListTable>
+
+	<l5>
+		<Type>LineBreak</Type>
+	</l5>
+
+	<ViewRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>View</BtnValue>
+		<Value>View</Value>
+		<Style>selectButton</Style>
+	</ViewRq>
+
+	<Line74>
+		<Type>LineBreak</Type>
+	</Line74>
+
+	<ModifyRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Modify</BtnValue>
+		<Value>Modify</Value>
+		<Style>selectButton</Style>
+	</ModifyRq>
+
+	<Line74>
+		<Type>LineBreak</Type>
+	</Line74>
+	<StopRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Stop</BtnValue>
+		<Value>Stop</Value>
+		<Style>selectButton</Style>
+	</StopRq>
+
+	<Line74>
+		<Type>LineBreak</Type>
+	</Line74>
+	
+
+	<Hidden>
+		<Type>HiddenDisplay</Type>
+		<Content>%TXN_TYPE%</Content>
+	</Hidden>
+
+	<SessKey>%SESSKEY%</SessKey>
+	<UserType>
+		<Type>HiddenDisplay</Type>
+		<Content>%USER_TYPE%</Content>
+	</UserType>
+	<FrequencyType>
+			<Type>HiddenDisplay</Type>
+			<Content>O</Content>
+	</FrequencyType>
+
+    <helpPage>
+      <Type>HiddenDisplay</Type>
+      <Content>ScheduledTxnList</Content>
+     </helpPage>
+</ScheduledListRq>

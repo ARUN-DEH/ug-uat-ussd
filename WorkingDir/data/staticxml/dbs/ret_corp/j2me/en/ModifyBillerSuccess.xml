@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>ModifyBillerSuccess</pageName>
+        <Header>Modify Biller</Header>
+	<Record>	
+		<Question>What is to do</Question>
+		<Answer>Clcik ok to go to the payments tab</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

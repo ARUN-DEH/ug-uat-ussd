@@ -1,0 +1,6675 @@
+<?xml version="1.0" ?>
+<MenuTree xmlns="http://www.infosys.org/xservice"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="http://www.infosys.org/xservice USSD.xsd">
+
+	<!--
+		Common screens tag contains the list of map values for common screens
+		like Main menu. This can be extended to add Help or any other common
+		pages in future.
+	-->
+	
+	<CommonActions>
+		<Action>
+			<Map>99</Map>
+			<NextScreenId>90</NextScreenId>
+		</Action>
+		<Action>
+			<Map>66</Map>
+			<NextScreenId>+1</NextScreenId>
+		</Action>
+		<Action>
+			<Map>44</Map>
+			<NextScreenId>-1</NextScreenId>
+		</Action>		
+	</CommonActions>
+	
+	<!--  Log in  -->
+	
+	<Screen>
+		<Id>1</Id>
+		<Receivable>
+			<ReceivableName>password</ReceivableName>
+			<Type>value</Type>
+			<ValidatePattern>[0-9]*</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>0</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<TextTemplates>
+			<Success>Please Enter the 6 digits USSD Pin</Success>
+			<Error>.</Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>10000</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<!-- added below for USSD login PIN -->
+	<Screen>
+		<Id>10000</Id>
+		<Receivable>
+			<ReceivableName>PIN</ReceivableName>
+			<Type>value</Type>
+			<ValidatePattern>[0-9]{6}</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>0</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<TextTemplates>
+			<Success>Welcome to INM Bank Uganda Mobile Banking. Please Enter your 6 digits USSD Signon Pin.</Success>
+			<Error>.</Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>2</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	
+<!-- Main Menu -->
+
+<Screen>
+		<Id>2</Id>
+		<Receivable>
+			<ReceivableName></ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[0-9]*</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>1</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<UserOptions>1,2,3,4,5,6,7,8,9</UserOptions>
+		<Services>
+			<Service>
+				<ServiceName>USSDLOGIN</ServiceName>
+				<Parameters>password</Parameters>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.AuthenticateResponseHandler</ResponseHandlerName>
+				</ResponseHandler>
+					<Actions>
+						<Action>
+							<Map>0111</Map>
+							<NextScreenId>77</NextScreenId>
+						</Action>
+					</Actions>
+			</Service>
+		</Services> 
+		<TextTemplates>
+			<!--<Success>1.Balance Enquiry%5Cn2.Other Enquiries%5Cn3.Pay Bill%5Cn4.Buy Airtime%5Cn5.Pin &amp;amp; Language%5Cn6.Funds Transfer%5Cn7.Request%5Cn8.RRA Payment%5Cn9.Mobile Money%5Cn10.Logout</Success>-->
+			<Success>1. Balance Enquiry%5Cn2. Mini Statement%5Cn3. Funds Transfer%5Cn4. Mobile Money %5Cn5. Bill Payments %5Cn6. Government Payments - URA/NSSF%5Cn7. Settings%5Cn8. Requests%5Cn9.Logout</Success>
+			<Error> </Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>1</Map>
+				<NextScreenId>3</NextScreenId>
+			</Action>
+			<Action>
+				<Map>2</Map>
+				<NextScreenId>7</NextScreenId>
+			</Action>
+			<Action>
+				<Map>5</Map>
+				<NextScreenId>193</NextScreenId>
+			</Action>
+			<Action>
+				<Map>7</Map>
+				<NextScreenId>196</NextScreenId>
+			</Action>
+			<Action>
+				<Map>3</Map>
+				<NextScreenId>106</NextScreenId>
+			</Action>
+			<Action>
+				<Map>8</Map>
+				<NextScreenId>108</NextScreenId>
+			</Action>
+			<Action>
+				<Map>6</Map>
+				<NextScreenId>501</NextScreenId>
+			</Action>
+			<Action>
+				<Map>4</Map>
+				<NextScreenId>534</NextScreenId>
+			</Action>
+			<Action>
+				<Map>9</Map>
+				<NextScreenId>38</NextScreenId>
+			</Action>				
+		</Actions>
+	</Screen>
+	<!-- MENU CHANGES START -->
+	<Screen>
+	<Id>181</Id>
+		<Receivable>
+			<ReceivableName>oldPasswordPIN</ReceivableName>
+			<Type>value</Type>
+			<ValidatePattern>[0-9]{6}</ValidatePattern> 
+		</Receivable>
+		<PrevScreenId>2</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<TextTemplates>
+			<Success>Enter your existing 6 digits USSD Pin%5Cn%5Cn99.Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>182</NextScreenId>
+			</Action>
+			<Action>
+				<Map>99</Map>
+				<NextScreenId>90</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+	<Id>182</Id>
+		<Receivable>
+			<ReceivableName>newFirstPasswordPIN</ReceivableName>
+			<Type>value</Type>
+			<ValidatePattern>[0-9]{6}</ValidatePattern> 
+		</Receivable>
+		<PrevScreenId>181</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<TextTemplates>
+			<Success>Enter your New 6 digits USSD Pin.</Success>
+			<Error>%5Cn%5Cn99.Main Menu </Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>183</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+	<Id>183</Id>
+		<Receivable>
+			<ReceivableName>newSecondPasswordPIN</ReceivableName>
+			<Type>value</Type>
+			<ValidatePattern>[0-9]{6}</ValidatePattern> 
+		</Receivable>
+		<PrevScreenId>182</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<TextTemplates>
+			<Success>For validation purposes, re-enter the New 6 digits USSD Pin that you just entered.</Success>
+			<Error>%5Cn%5Cn99.Main Menu </Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>185</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	
+	<Screen>
+	<Id>185</Id>
+		<Receivable>
+			<ReceivableName></ReceivableName>
+			<Type></Type>
+			<ValidatePattern>[1-2]</ValidatePattern>
+			
+		</Receivable>
+		<PrevScreenId>183</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<UserOptions>1,2,3</UserOptions>
+		<TextTemplates>
+			<Success>Are you sure to change the USSD Pin?%5Cn%5Cn1.Confirm%5Cn99.Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>1</Map>
+				<NextScreenId>184</NextScreenId>
+			</Action>
+			<Action>
+				<Map>99</Map>
+				<NextScreenId>90</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	
+	<Screen>
+	<Id>184</Id>
+		<Receivable>
+			<ReceivableName></ReceivableName>
+			<Type></Type>
+			<ValidatePattern></ValidatePattern>
+		</Receivable>
+		<PrevScreenId>183</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>FORCECHGPWD</ServiceName>
+				<Parameters>oldPasswordPIN,newFirstPasswordPIN,newSecondPasswordPIN</Parameters>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>Your USSD Pin has been changed.%5Cn99.Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>2</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>105</Id>
+		<PrevScreenId>2</PrevScreenId>
+		<Receivable>
+			<ReceivableName></ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1-2,99]</ValidatePattern>
+		</Receivable>
+		<RecordsPerPage>0</RecordsPerPage>
+		<UserOptions>1,2,3</UserOptions>
+		<TextTemplates>
+			<Success>1.Balance Enquiry%5Cn2.Mini Statement%5Cn99.Main Menu</Success>
+			<Error> </Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>1</Map>
+				<NextScreenId>3</NextScreenId>
+			</Action>
+			<Action>
+				<Map>2</Map>
+				<NextScreenId>7</NextScreenId>
+			</Action>
+			<Action>
+				<Map>99</Map>
+				<NextScreenId>90</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	
+	<Screen>
+		<Id>106</Id>
+		<PrevScreenId>2</PrevScreenId>
+		<Receivable>
+			<ReceivableName></ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1-3,99]</ValidatePattern>
+		</Receivable>
+		<RecordsPerPage>0</RecordsPerPage>
+		<UserOptions>1,2,3</UserOptions>
+		<TextTemplates>
+			<Success>1.Within Transfer%5Cn2.OWN Transfer%5Cn%5Cn99.Main Menu</Success>
+			<Error> </Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>1</Map>
+				<NextScreenId>1060</NextScreenId>
+			</Action>
+			<Action>
+				<Map>2</Map>
+				<NextScreenId>192</NextScreenId>
+			</Action>
+			<Action>
+				<Map>99</Map>
+				<NextScreenId>90</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>107</Id>
+		<PrevScreenId>2</PrevScreenId>
+		<Receivable>
+			<ReceivableName></ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1-3,99]</ValidatePattern>
+		</Receivable>
+		<RecordsPerPage>0</RecordsPerPage>
+		<UserOptions>1,2,3</UserOptions>
+		<TextTemplates>
+			<Success>1.View Cheque Status%5Cn2.View Biller%5Cn3.View Beneficiary%5Cn99.Main Menu</Success>
+			<Error> </Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>1</Map>
+				<NextScreenId>58</NextScreenId>
+			</Action>
+			<Action>
+				<Map>2</Map>
+				<NextScreenId>109</NextScreenId>
+			</Action>
+			<Action>
+				<Map>3</Map>
+				<NextScreenId>125</NextScreenId>
+			</Action>
+			<Action>
+				<Map>99</Map>
+				<NextScreenId>90</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	
+	<Screen>
+		<Id>125</Id>
+		<PrevScreenId>107</PrevScreenId>
+		<Receivable>
+			<ReceivableName></ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1-3,99]</ValidatePattern>
+		</Receivable>
+		<RecordsPerPage>0</RecordsPerPage>
+		<UserOptions>1,2,3</UserOptions>
+		<TextTemplates>
+			<Success>1.Home/Other Banks%5Cn2.IMPS%5Cn99.Main Menu</Success>
+			<Error> </Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>1</Map>
+				<NextScreenId>110</NextScreenId>
+			</Action>
+			<Action>
+				<Map>2</Map>
+				<NextScreenId>126</NextScreenId>
+			</Action>
+			<Action>
+				<Map>99</Map>
+				<NextScreenId>90</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	
+	<Screen>
+		<Id>108</Id>
+		<PrevScreenId>2</PrevScreenId>
+		<Receivable>
+			<ReceivableName>bookRqType</ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1-3,99]</ValidatePattern>
+		</Receivable>
+		<RecordsPerPage>0</RecordsPerPage>
+		<UserOptions>1,2,3</UserOptions>
+		<TextTemplates>
+			<Success>1.Cheque Book Request%5Cn2.Stop Cheque%5Cn3.Block Card%5Cn4.Request e-statement%5Cn%5Cn99.Main Menu</Success>
+			<Error> </Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>1</Map>
+				<NextScreenId>57</NextScreenId>
+			</Action>
+			<Action>
+				<Map>2</Map>
+				<!-- <NextScreenId>202</NextScreenId> -->
+				<NextScreenId>59</NextScreenId>
+			</Action>
+			<Action>
+				<Map>3</Map>
+				<!-- <NextScreenId>206</NextScreenId> -->
+				<NextScreenId>128</NextScreenId>
+			</Action>
+			<Action>
+				<Map>4</Map>
+				<NextScreenId>711</NextScreenId>
+			</Action>
+			<Action>
+				<Map>99</Map>
+				<NextScreenId>90</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>	
+	
+	<Screen>
+		<Id>109</Id>
+		<Receivable>
+			<ReceivableName>subscriptionId</ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1-9]</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>107</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>USSD_RBLREGBNF</ServiceName> <!-- Fix for ticket 666096 -->
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+					<UserOptionKey>SubscriptionId</UserOptionKey>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>Please Choose a Registered Biller:%5Cn ||$counter$.$BillerName$||.%5Cn99.Main Menu </Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>112</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	
+	<Screen>
+		<Id>112</Id>
+		<PrevScreenId>109</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>REGBLRDTL</ServiceName>
+				<Parameters>subscriptionId</Parameters>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>||$REG_BILLER_DETAIL$||%5Cn99.Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>
+		</TextTemplates>
+		<!-- <EndOfUsecase>True</EndOfUsecase> -->
+	</Screen>
+	
+	<Screen>
+		<Id>110</Id>
+		<Receivable>
+			<ReceivableName>benfId</ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1-9]</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>125</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>USSD_BAYXFRBNF</ServiceName> <!-- Fix for ticket 666096 -->
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+					<UserOptionKey>BeneficiaryId</UserOptionKey>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>Please Choose a Beneficiary:%5Cn ||$counter$.$BeneficiaryName$||%5Cn99.Main Menu </Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>113</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	
+	<Screen>
+		<Id>113</Id>
+		<PrevScreenId>110</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>REGBNFDTL</ServiceName>
+				<Parameters>benfId</Parameters>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+					
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success> ||$REG_BENEFICIARY_DETAIL$||%5Cn99.Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>
+		</TextTemplates>
+		<!-- <EndOfUsecase>True</EndOfUsecase> -->
+	</Screen>
+	<!--<Screen>
+		<Id>126</Id>
+		<PrevScreenId>125</PrevScreenId>
+		<Receivable>
+			<ReceivableName>benNickName</ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[0-9]</ValidatePattern> 
+		</Receivable>
+		<RecordsPerPage>0</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>FETCH_BEN_NICKNAME</ServiceName>				
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+					<UserOptionKey>BenName,MMID,MOB_NO,IFSC,ACT</UserOptionKey>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>Please Select beneficiary from NickName:%5Cn ||$counter$.$BenName$||%5Cn99.Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu.</Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>127</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	
+	<Screen>
+		<Id>127</Id>
+		<PrevScreenId>126</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>FETCH_BEN_DETAILS</ServiceName>
+				<Parameters>benNickName</Parameters>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success> ||$GET_BEN_DETAIL$||%5Cn99.Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu.</Error>
+		</TextTemplates>
+	</Screen>
+		 MENU CHANGES END -->
+	<Screen>
+		<Id>80</Id>
+		<Receivable>
+			<ReceivableName></ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1-9]</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>79</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<UserOptions>1,2,3,4,5,6,7,8,9</UserOptions>
+		<Services>
+			<Service>
+				<ServiceName>USSDLOGIN</ServiceName>
+				<Parameters>ownFirstPassword</Parameters>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.AuthenticateResponseHandler</ResponseHandlerName>
+				</ResponseHandler>
+					<Actions>
+						<Action>
+							<Map>0111</Map>
+							<NextScreenId>77</NextScreenId>
+						</Action>
+					</Actions>
+			</Service>
+		</Services> 
+		<TextTemplates>
+			<!--<Success>1.Balance Enquiry%5Cn2.Other Enquiries%5Cn3.Pay Bill%5Cn4.Buy Airtime%5Cn5.Pin &amp;amp; Language%5Cn6.Funds Transfer%5Cn7.Request%5Cn8.RRA Payment%5Cn9.Mobile Money%5Cn10.Logout</Success>-->
+			<Success>1. Balance Enquiry%5Cn2. Mini Statement%5Cn3. Funds Transfer%5Cn4. Mobile Money %5Cn5. Bill Payments %5Cn6. Government Payments - URA/NSSF%5Cn7. Settings%5Cn8. Requests%5Cn9.Logout</Success>
+			<Error> </Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>1</Map>
+				<NextScreenId>3</NextScreenId>
+			</Action>
+			<Action>
+				<Map>2</Map>
+				<NextScreenId>7</NextScreenId>
+			</Action>
+			<Action>
+				<Map>5</Map>
+				<NextScreenId>193</NextScreenId>
+			</Action>
+			<Action>
+				<Map>7</Map>
+				<NextScreenId>196</NextScreenId>
+			</Action>
+			<Action>
+				<Map>3</Map>
+				<NextScreenId>106</NextScreenId>
+			</Action>
+			<Action>
+				<Map>8</Map>
+				<NextScreenId>108</NextScreenId>
+			</Action>
+			<Action>
+				<Map>6</Map>
+				<NextScreenId>501</NextScreenId>
+			</Action>
+			<Action>
+				<Map>4</Map>
+				<NextScreenId>534</NextScreenId>
+			</Action>
+			<Action>
+				<Map>9</Map>
+				<NextScreenId>38</NextScreenId>
+			</Action>				
+		</Actions>
+	</Screen>
+	<Screen>
+	<Id>76</Id>
+		<Receivable>
+			<ReceivableName>ownSecondPassword</ReceivableName>
+			<Type>value</Type>
+			<ValidatePattern>[0-9]*</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>1</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<TextTemplates>
+			<Success>The USSD Pins entered do not match.Please start over and enter a 6 digits USSD Pin of your choice.</Success>
+			<Error>.</Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>79</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	
+	<Screen>
+	<Id>77</Id>
+		<Receivable>
+			<ReceivableName>ownFirstPassword</ReceivableName>
+			<Type>value</Type>
+			<ValidatePattern>[0-9]*</ValidatePattern> 
+		</Receivable>
+		<PrevScreenId>2</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<TextTemplates>
+			<Success> You will now need to create your own USSD Pin that you will use going forward. Enter a 6 digits USSD Pin of your choice.</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>78</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	
+	
+	<Screen>
+	<Id>78</Id>
+		<Receivable>
+			<ReceivableName>ownSecondPassword</ReceivableName>
+			<Type>value</Type>
+			<ValidatePattern>[0-9]*</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>77</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+	
+		<TextTemplates>
+			<Success> For validation purposes, re-enter the 6 digits USSD Pin that you just created.</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>79</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	
+	<Screen>
+	<Id>79</Id>
+		<Receivable>
+			<ReceivableName></ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1-9]</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>77</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>FORCECHGPWD</ServiceName>
+				<Parameters>password,ownFirstPassword,ownSecondPassword</Parameters>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+				</ResponseHandler>
+				 <Actions>
+                                 <Action>
+                                       <Map>0444</Map>
+                                       <NextScreenId>81</NextScreenId>
+                                 </Action>
+                                 <Action>
+                                       <Map>106171</Map>
+                                       <NextScreenId>76</NextScreenId>
+                                 </Action>
+                                 <Action>
+                                       <Map>100475</Map>
+                                       <NextScreenId>104</NextScreenId>
+                                 </Action>
+                                 <Action>
+                                       <Map>106371</Map>
+                                       <NextScreenId>103</NextScreenId>
+                                 </Action>
+                        </Actions>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<!--<Success>1.Balance Enquiry%5Cn2.Other Enquiries%5Cn3.Pay Bill%5Cn4.Buy Airtime%5Cn5.Pin &amp;amp; Language%5Cn6.Funds Transfer%5Cn7.Request%5Cn8.RRA Payment%5Cn9.Mobile Money%5Cn10.Logout</Success>-->
+			<Success>1. Balance Enquiry%5Cn2. Mini Statement%5Cn3. Funds Transfer%5Cn4. Mobile Money %5Cn5. Bill Payments %5Cn6. Government Payments - URA/NSSF%5Cn7. Settings%5Cn8. Requests%5Cn9.Logout</Success>
+			<Error> </Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>1</Map>
+				<NextScreenId>3</NextScreenId>
+			</Action>
+			<Action>
+				<Map>2</Map>
+				<NextScreenId>7</NextScreenId>
+			</Action>
+			<Action>
+				<Map>5</Map>
+				<NextScreenId>193</NextScreenId>
+			</Action>
+			<Action>
+				<Map>7</Map>
+				<NextScreenId>196</NextScreenId>
+			</Action>
+			<Action>
+				<Map>3</Map>
+				<NextScreenId>106</NextScreenId>
+			</Action>
+			<Action>
+				<Map>8</Map>
+				<NextScreenId>108</NextScreenId>
+			</Action>
+			<Action>
+				<Map>6</Map>
+				<NextScreenId>501</NextScreenId>
+			</Action>
+			<Action>
+				<Map>4</Map>
+				<NextScreenId>534</NextScreenId>
+			</Action>
+			<Action>
+				<Map>9</Map>
+				<NextScreenId>38</NextScreenId>
+			</Action>				
+		</Actions>
+	</Screen>	
+	
+	<Screen>
+	<Id>81</Id>
+		<Receivable>
+			<ReceivableName></ReceivableName>
+			<Type></Type>
+			<ValidatePattern>[0-9]*</ValidatePattern> 
+		</Receivable>
+		<PrevScreenId>79</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<TextTemplates>
+			<Success>USSD Pin is set successfully.%5Cn99.Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu </Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>2</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	
+	<Screen>
+	<Id>103</Id>
+		<Receivable>
+			<ReceivableName></ReceivableName>
+			<Type>value</Type>
+			<ValidatePattern>[0-9]*</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>76</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<TextTemplates>
+			<Success> Your USSD Pin cannot be the same as the one-time Mobile Banking PIN that was sent to you. Please try again.</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>103</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	
+	<Screen>
+	<Id>104</Id>
+		<Receivable>
+			<ReceivableName></ReceivableName>
+			<Type>value</Type>
+			<ValidatePattern>[0-9]*</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>76</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<TextTemplates>
+			<Success> Your USSD Pin cannot be the same as previous USSD Pin's which you created. Please try again.</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>104</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>90</Id>
+		<Receivable>
+			<ReceivableName></ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1-9]</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>1</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<UserOptions>1,2,3,4,5,6,7,8,9</UserOptions>
+		<TextTemplates>
+			<!--<Success>1.Balance Enquiry%5Cn2.Other Enquiries%5Cn3.Pay Bill%5Cn4.Buy Airtime%5Cn5.Pin &amp;amp; Language%5Cn6.Funds Transfer%5Cn7.Request%5Cn8.RRA Payment%5Cn9.Mobile Money%5Cn10.Logout</Success>-->
+			<Success>1. Balance Enquiry%5Cn2. Mini Statement%5Cn3. Funds Transfer%5Cn4. Mobile Money %5Cn5. Bill Payments %5Cn6. Government Payments - URA/NSSF%5Cn7. Settings%5Cn8. Requests%5Cn9.Logout</Success>
+			<Error> </Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>1</Map>
+				<NextScreenId>3</NextScreenId>
+			</Action>
+			<Action>
+				<Map>2</Map>
+				<NextScreenId>7</NextScreenId>
+			</Action>
+			<Action>
+				<Map>5</Map>
+				<NextScreenId>193</NextScreenId>
+			</Action>
+			<Action>
+				<Map>7</Map>
+				<NextScreenId>196</NextScreenId>
+			</Action>
+			<Action>
+				<Map>3</Map>
+				<NextScreenId>106</NextScreenId>
+			</Action>
+			<Action>
+				<Map>8</Map>
+				<NextScreenId>108</NextScreenId>
+			</Action>
+			<Action>
+				<Map>6</Map>
+				<NextScreenId>501</NextScreenId>
+			</Action>
+			<Action>
+				<Map>4</Map>
+				<NextScreenId>534</NextScreenId>
+			</Action>
+			<Action>
+				<Map>9</Map>
+				<NextScreenId>38</NextScreenId>
+			</Action>				
+		</Actions>
+	</Screen>
+	
+<!-- Balance Enquiry -->
+
+	<Screen>
+		<Id>3</Id>
+		<Receivable>
+			<ReceivableName>accType</ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1-3]</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>2</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<UserOptions>OPR,DEP,LON</UserOptions>
+		<TextTemplates>
+			<Success>Please Choose an Account Type%5Cn1.Operative%5Cn2.Deposit%5Cn3.Loan%5Cn99.Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>1</Map>
+				<NextScreenId>4</NextScreenId>
+			</Action>
+			<Action>
+				<Map>2</Map>
+				<NextScreenId>114</NextScreenId>
+			</Action>
+			<Action>
+				<Map>3</Map>
+				<NextScreenId>117</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	
+	<Screen>
+		<Id>4</Id>
+		<Receivable>
+			<ReceivableName>accId</ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1-9]</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>3</PrevScreenId>
+		<RecordsPerPage>6</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>BAYACCT</ServiceName>
+				<Parameters>accType</Parameters>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+					<MaskableFields entity_type="ACCOUNTID">AccountId</MaskableFields>
+					<UserOptionKey>AccountId</UserOptionKey>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>Please Choose an Account:%5Cn ||$counter$.$AccountId$|| 99.Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>5</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	
+		<Screen>
+		<Id>5</Id>
+		<Receivable>
+			<ReceivableName></ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1,99]</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>4</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>DUMMYSERVICE</ServiceName>
+				<Parameters></Parameters>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.ConfirmationScreenResponseHandler</ResponseHandlerName>
+					<MaskableFields entity_type="ACCOUNTID">accId</MaskableFields>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>The Account you have selected is: %accId%.%5CnPress%5Cn1.Proceed%5Cn2.Back%5Cn99.MainMenu </Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>1</Map>
+				<NextScreenId>6</NextScreenId>
+			</Action>
+			<Action>
+				<Map>2</Map>
+				<NextScreenId>4</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	
+	<Screen>
+		<Id>6</Id>
+		<PrevScreenId>5</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>USSDOPR_BAYBAL</ServiceName>
+				<Parameters>accId</Parameters>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+					<MaskableFields entity_type="ACCOUNTID">AccountId</MaskableFields>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>||$OPRMSG$|| 99.Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>
+		</TextTemplates>
+		<!-- <EndOfUsecase>True</EndOfUsecase> -->
+	</Screen>
+	
+	<!--  mini Statement -->
+	
+	<!--<Screen>
+		<Id>7</Id>
+		<Receivable>
+			<ReceivableName>accId</ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1-9]</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>2</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>BAYACCT%20OPR</ServiceName>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+					<MaskableFields>AccountId</MaskableFields>
+					<UserOptionKey>AccountId</UserOptionKey>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>Please Choose an Account: ||$counter$.$AccountId$|| 99.Main Menu </Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>8</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>-->
+	
+		<Screen>
+		<Id>8</Id>
+		<Receivable>
+			<ReceivableName></ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1,99]</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>7</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>DUMMYSERVICE</ServiceName>
+				<Parameters></Parameters>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.ConfirmationScreenResponseHandler</ResponseHandlerName>
+					<MaskableFields entity_type="ACCOUNTID">accId</MaskableFields>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>The Account you have selected is: %accId%.%5CnPress%5Cn1.Proceed%5Cn2.Back%5Cn99.MainMenu </Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>1</Map>
+				<NextScreenId>9</NextScreenId>
+			</Action>
+			<Action>
+				<Map>2</Map>
+				<NextScreenId>69</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	
+	<Screen>
+		<Id>9</Id>
+		<PrevScreenId>8</PrevScreenId>
+		<RecordsPerPage>5</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>USSD_MINITRAN</ServiceName> <!-- Fix for ticket 666096 -->
+				<Parameters>accId</Parameters>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>Your Latest Transactions are:%5Cn ||$Type$ $Amount$ $Date$,|| 99.Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>	
+		</TextTemplates>
+		<!-- <EndOfUsecase>True</EndOfUsecase> -->
+	</Screen>
+	<!-- Self Funds Transfer -->
+	
+	<Screen>
+		<Id>10</Id>
+		<Receivable>
+			<ReceivableName>fromAccId</ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1-9]</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>2</PrevScreenId> 
+		<RecordsPerPage>6</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>FRMACT</ServiceName>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+					<MaskableFields entity_type="ACCOUNTID">AccountId</MaskableFields>
+					<UserOptionKey>AccountId</UserOptionKey>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>Please choose a from account%5Cn ||$counter$.$AccountId$|| 99.Main Menu </Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>11</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	
+	<Screen>
+		<Id>11</Id>
+		<Receivable>
+			<ReceivableName>toAccId</ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1-9]</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>10</PrevScreenId>
+		<RecordsPerPage>6</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>FRMACT</ServiceName>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+					<MaskableFields entity_type="ACCOUNTID">AccountId</MaskableFields>
+					<UserOptionKey>AccountId</UserOptionKey>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>Please choose a to account:%5Cn ||$counter$.$AccountId$|| 99.Main Menu </Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>12</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	
+	<Screen>
+		<Id>12</Id>
+		<Receivable>
+			<ReceivableName>amount</ReceivableName>
+			<Type>value</Type>
+			<ValidatePattern>(?!^0*$)(?!^0*\.0*$)^\d{1,15}(\.\d{1,2})?$</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>11</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<TextTemplates>
+			<Success>Please Enter the Amount</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>13</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	
+	<Screen>
+		<Id>13</Id>
+		<Receivable>
+			<ReceivableName></ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1,99]</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>12</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>DUMMYSERVICE</ServiceName>
+				<Parameters></Parameters>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.ConfirmationScreenResponseHandler</ResponseHandlerName>
+					<MaskableFields entity_type="ACCOUNTID">fromAccId,toAccId</MaskableFields>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>You have selected from account: %fromAccId%%5CnTO account: %toAccId%,%5CnAmount: %amount%.%5CnPress 1.Proceed%5Cn2.Back%5Cn99.Main Menu </Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>1</Map>
+				<NextScreenId>15</NextScreenId>
+			</Action>
+			<Action>
+				<Map>2</Map>
+				<NextScreenId>10</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	
+	<!-- Enabled the below to add USSD Txn Pwd -->
+	<Screen>
+		<Id>14</Id>
+		<Receivable>
+			<ReceivableName>txnPassword</ReceivableName>
+			<Type>value</Type>
+			<ValidatePattern>[0-9]{6}</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>13</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<TextTemplates>
+			<Success>Please Enter your transaction PIN to authorize</Success>
+			<Error>Press 99.For Main Menu</Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>15</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+
+	
+	<Screen>
+		<Id>15</Id>
+		<PrevScreenId>14</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>USSD_BAYFT</ServiceName> <!-- Fix for ticket 666096 -->
+				<Parameters>toAccId,amount,fromAccId,txnPassword</Parameters><!-- Added txnPassword also to avail its value-->
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>|| $Reference Id$|| 99.Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>	
+		</TextTemplates>
+		<!-- <EndOfUsecase>True</EndOfUsecase> -->
+	</Screen>
+	
+	<!-- Pay Beneficiary  -->
+	<Screen>
+		<Id>16</Id>
+		<Receivable>
+			<ReceivableName>fromAccId</ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1-9]</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>2</PrevScreenId> 
+		<RecordsPerPage>6</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>FRMACTBENF</ServiceName>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+					<MaskableFields entity_type="ACCOUNTID">AccountId</MaskableFields>
+					<UserOptionKey>AccountId</UserOptionKey>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>Please choose a from account%5Cn ||$counter$.$AccountId$|| 99.Main Menu </Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>17</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	
+	<Screen>
+		<Id>17</Id>
+		<Receivable>
+			<ReceivableName>benfName</ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1-9]</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>16</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>USSD_BAYXFRBNF</ServiceName> <!--  fix for ticket 666096 -->
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+					<UserOptionKey>BeneficiaryName</UserOptionKey>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>Please Choose a Beneficiary:%5Cn ||$counter$.$BeneficiaryName$|| 99.Main Menu </Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>18</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	
+	<Screen>
+		<Id>18</Id>
+		<Receivable>
+			<ReceivableName>amount</ReceivableName>
+			<Type>value</Type>
+			<ValidatePattern>(?!^0*$)(?!^0*\.0*$)^\d{1,15}(\.\d{1,2})?$</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>17</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<TextTemplates>
+			<Success>Please Enter the Amount</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>19</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	
+	<Screen>
+		<Id>19</Id>
+		<Receivable>
+			<ReceivableName></ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1,99]</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>18</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>DUMMYSERVICE</ServiceName>
+				<Parameters></Parameters>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.ConfirmationScreenResponseHandler</ResponseHandlerName>
+					<MaskableFields entity_type="ACCOUNTID">fromAccId</MaskableFields>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>You have selected from account%5Cn %fromAccId%%5CnBeneficiary: %benfName%%5CnAmount: %amount%.%5CnPress 1.Proceed%5Cn2.Back%5Cn99.MainMenu </Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>1</Map>
+				<NextScreenId>20</NextScreenId>
+			</Action>
+			<Action>
+				<Map>2</Map>
+				<NextScreenId>16</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	
+<!-- 	
+Uncomment for enabling Transaction pwd i.e., USSD Pin
+<Screen>
+		<Id>20</Id>
+		<Receivable>
+				<Map>pass</Map>
+				<NextScreenId>22</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>  -->
+	
+	<Screen>
+		<Id>20</Id>
+		<PrevScreenId>21</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>USSD_CBAYTFT</ServiceName> <!-- Fix for ticket 666096 -->
+				<Parameters>benfName,amount,fromAccId</Parameters><!-- Add txnPassword also -->
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>|| $Reference Id$|| 99.Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>	
+		</TextTemplates>
+		<!-- <EndOfUsecase>True</EndOfUsecase> -->
+	</Screen>
+	
+	<!-- Pay Biller  -->
+	<Screen>
+		<Id>23</Id>
+		<Receivable>
+			<ReceivableName>fromAccId</ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1-9]</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>2</PrevScreenId> 
+		<RecordsPerPage>6</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>FRMACT</ServiceName>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+					<MaskableFields entity_type="ACCOUNTID">AccountId</MaskableFields>
+					<UserOptionKey>AccountId</UserOptionKey>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>Please choose a from account%5Cn ||$counter$.$AccountId$|| 99.Main Menu </Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>24</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	
+	<Screen>
+		<Id>24</Id>
+		<Receivable>
+			<ReceivableName>biller</ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1-9]</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>23</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>USSD_RBLREGBNF</ServiceName> <!-- Fix for ticket 666096 -->
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+					<UserOptionKey>BillerName</UserOptionKey>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>Please Choose a Registered Biller:%5Cn ||$counter$.$BillerName$|| 99.Main Menu </Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>25</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	
+	<Screen>
+		<Id>25</Id>
+		<Receivable>
+			<ReceivableName>amount</ReceivableName>
+			<Type>value</Type>
+			<ValidatePattern>(?!^0*$)(?!^0*\.0*$)^\d{1,15}(\.\d{1,2})?$</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>24</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<TextTemplates>
+			<Success>Please Enter the Amount</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>26</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	
+	<Screen>
+		<Id>26</Id>
+		<Receivable>
+			<ReceivableName></ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1,99]</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>25</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>DUMMYSERVICE</ServiceName>
+				<Parameters></Parameters>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.ConfirmationScreenResponseHandler</ResponseHandlerName>
+					<MaskableFields entity_type="ACCOUNTID">fromAccId</MaskableFields>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>You have selected from account: %fromAccId%, Biller: %biller%, Amount: %amount%.%5CnPress 1.Proceed%5Cn2.Back%5Cn99.Main Menu </Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>1</Map>
+				<NextScreenId>27</NextScreenId>
+			</Action>
+			<Action>
+				<Map>2</Map>
+				<NextScreenId>23</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	
+	<!--
+	Uncomment for enabling Transaction pwd i.e., USSD Pin
+	 <Screen>
+		<Id>27</Id>
+		<Receivable>
+				<Map>pass</Map>
+				<NextScreenId>28</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen> -->
+	
+	<Screen>
+		<Id>27</Id>
+		<PrevScreenId>27</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>USSD_RBLBILLPAY</ServiceName> <!-- Fix for ticket 666096 -->
+				<Parameters>biller,amount,fromAccId</Parameters><!-- Add txnPassword also -->
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>|| $Reference Id$|| 99.Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>	
+		</TextTemplates>
+		<!-- <EndOfUsecase>True</EndOfUsecase> -->
+	</Screen>
+	
+	<!-- Mobile Recharge -->
+	
+	<Screen>
+		<Id>29</Id>
+		<Receivable>
+			<ReceivableName>fromAccId</ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1-9]</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>2</PrevScreenId> 
+		<RecordsPerPage>6</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>FRMACT</ServiceName>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+					<MaskableFields entity_type="ACCOUNTID">AccountId</MaskableFields>
+					<UserOptionKey>AccountId</UserOptionKey>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>Please cchoose a from account:%5Cn ||$counter$.$AccountId$|| 99.Main Menu </Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>30</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	
+	<Screen>
+		<Id>30</Id>
+		<Receivable>
+			<ReceivableName>amount</ReceivableName>
+			<Type>value</Type>
+			<ValidatePattern>(?!^0*$)(?!^0*\.0*$)^\d{1,15}(\.\d{1,2})?$</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>29</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<TextTemplates>
+			<Success>Please Enter the Amount</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>31</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	
+	<Screen>
+		<Id>31</Id>
+		<Receivable>
+			<ReceivableName>serviceProvider</ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1-9]</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>30</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>SERPROV</ServiceName>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+					<UserOptionKey>ServiceProvider,circle,ProviderID,Type,PAYEEID,PAYEETYPE,MinAmt,MaxAmt</UserOptionKey>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>Please Choose a Service Provider: ||$counter$.$ServiceProvider$|| 99.Main Menu </Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>32</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	
+	<Screen>
+		<Id>32</Id>
+		<Receivable>
+			<ReceivableName>circle</ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1-9]</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>31</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>CIRCLE</ServiceName>
+				<Parameters>serviceProvider</Parameters>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+					<UserOptionKey>circle,CircleCode</UserOptionKey>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>Please Choose a Circle: ||$counter$.$Circle$|| 99.Main Menu </Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>33</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	
+	<Screen>
+		<Id>33</Id>
+		<Receivable>
+			<ReceivableName>rechargeMode</ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1,99]</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>32</PrevScreenId>
+		<UserOptions>RCH,TOP</UserOptions>
+		<RecordsPerPage>0</RecordsPerPage>
+		<TextTemplates>
+			<Success>Please Choose a Recharge Mode%5Cn1.Recharge%5Cn2.Top-Up%5Cn99.Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>34</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	
+	<Screen>
+		<Id>34</Id>
+		<Receivable>
+			<ReceivableName>mobileNo</ReceivableName>
+			<Type>value</Type>
+			<ValidatePattern>[1-9][0-9]{9}</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>33</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<TextTemplates>
+			<Success>Please Enter the Mobile Number (Including country code. Ex: 256xxxxxxxxx)</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>35</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	
+	<Screen>
+		<Id>35</Id>
+		<Receivable>
+			<ReceivableName></ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1,99]</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>34</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>DUMMYSERVICE</ServiceName>
+				<Parameters></Parameters>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.ConfirmationScreenResponseHandler</ResponseHandlerName>
+					<MaskableFields entity_type="ACCOUNTID">fromAccId</MaskableFields>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>You have selected from account: %fromAccId%, TO Number: %mobileNo%, Amount: %amount%.%5CnPress 1.Proceed%5Cn2.Back%5Cn99.MainMenu </Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>1</Map>
+				<NextScreenId>36</NextScreenId>
+			</Action>
+			<Action>
+				<Map>2</Map>
+				<NextScreenId>29</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	
+	<!-- 
+	Uncomment for enabling Transaction pwd i.e., USSD Pin
+	<Screen>
+		<Id>36</Id>
+		<Receivable>
+				<Map>pass</Map>
+				<NextScreenId>37</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>  -->
+	
+	<Screen>
+		<Id>36</Id>
+		<PrevScreenId>36</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>MOBREC</ServiceName>
+				<Parameters>fromAccId,mobileNo,amount,serviceProvider,circle,rechargeMode</Parameters><!-- Add txnPassword also -->
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>|| $Reference Id$|| 99.Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>	
+		</TextTemplates>
+		<!-- <EndOfUsecase>True</EndOfUsecase> -->
+	</Screen>
+	
+	<!-- Log Off -->
+	<Screen>
+		<Id>38</Id>
+		<PrevScreenId>2</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage> 
+		<Services>
+			<Service>
+				<ServiceName>USSDLOGOFF</ServiceName>
+				<Parameters></Parameters>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.LogOffResponseHandler</ResponseHandlerName>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>You have Successfully logged off.</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>	
+		</TextTemplates>
+		<EndOfUsecase>True</EndOfUsecase>
+		
+	</Screen>
+	<!-- IMPS -->
+	<Screen>
+		<Id>39</Id>
+		<PrevScreenId>2</PrevScreenId>
+		<Receivable>
+			<ReceivableName></ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1-3,99]</ValidatePattern>
+		</Receivable>
+		<RecordsPerPage>0</RecordsPerPage>
+		<UserOptions>1,2,3</UserOptions>
+		<TextTemplates>
+			<Success>1.Register MMID%5Cn2.View MMID%5Cn3.De-register MMID%5Cn4. Transfer using MMID(P2P)%5Cn5. Transfer using IFSC (P2A)%5Cn6. Transfer using Beneficiary%5Cn7. Transfer to Merchant (P2M)%5Cn99.Main Menu</Success>
+			<Error> </Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>1</Map>
+				<NextScreenId>40</NextScreenId>
+			</Action>
+			<Action>
+				<Map>2</Map>
+				<NextScreenId>42</NextScreenId>
+			</Action>
+			<Action>
+				<Map>3</Map>
+				<NextScreenId>44</NextScreenId>
+			</Action>
+			<Action>
+				<Map>4</Map>
+				<NextScreenId>46</NextScreenId>
+			</Action>
+			<Action>
+				<Map>5</Map>
+				<NextScreenId>51</NextScreenId>
+			</Action>
+			<Action>
+				<Map>6</Map>
+				<NextScreenId>120</NextScreenId>
+			</Action>
+			<Action>
+				<Map>7</Map>
+				<NextScreenId>131</NextScreenId>
+			</Action>
+
+			<Action>
+				<Map>99</Map>
+				<NextScreenId>90</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>40</Id>
+		<PrevScreenId>39</PrevScreenId>
+		<Receivable>
+			<ReceivableName>accId</ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1-9]</ValidatePattern>
+		</Receivable>
+		<RecordsPerPage>6</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>REGIMPS_INIT</ServiceName>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+					<MaskableFields entity_type="ACCOUNTID">AccountId</MaskableFields>
+					<UserOptionKey>AccountId</UserOptionKey>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>Please Choose an Account:%5Cn ||$counter$.$AccountId$|| 99.Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu.</Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>41</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>41</Id>
+		<PrevScreenId>40</PrevScreenId>
+		<Receivable>
+			<Type>index</Type>
+			<ValidatePattern>[1]</ValidatePattern>
+		</Receivable>
+		<RecordsPerPage>0</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>REGIMPS_SUBMIT</ServiceName>
+				<Parameters>accId</Parameters>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>||$IMPS_SUC_MSG$||%5Cn88.IMPS Menu%5Cn99. Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>88</Map>
+				<NextScreenId>39</NextScreenId>
+			</Action>
+			<Action>
+				<Map>99</Map>
+				<NextScreenId>90</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>42</Id>
+		<PrevScreenId>39</PrevScreenId>
+		<Receivable>
+			<ReceivableName>accId</ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1-9]</ValidatePattern>
+		</Receivable>
+		<RecordsPerPage>6</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>VIEWIMPS_INIT</ServiceName>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+					<MaskableFields entity_type="ACCOUNTID">AccountId</MaskableFields>
+					<UserOptionKey>AccountId</UserOptionKey>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>Please Choose an Account:%5Cn ||$counter$.$AccountId$|| 99.Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu.</Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>43</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>43</Id>
+		<PrevScreenId>42</PrevScreenId>
+		<Receivable>
+			<Type>index</Type>
+			<ValidatePattern>[1]</ValidatePattern>
+		</Receivable>
+		<RecordsPerPage>0</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>VIEWIMPS_SUBMIT</ServiceName>
+				<Parameters>accId</Parameters>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>||$IMPS_SUC_MSG$||%5Cn88.IMPS Menu%5Cn99. Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>88</Map>
+				<NextScreenId>39</NextScreenId>
+			</Action>
+			<Action>
+				<Map>99</Map>
+				<NextScreenId>90</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>44</Id>
+		<PrevScreenId>39</PrevScreenId>
+		<Receivable>
+			<ReceivableName>accId</ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1-9]</ValidatePattern>
+		</Receivable>
+		<RecordsPerPage>6</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>DEREG_IMPS_INIT</ServiceName>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+					<MaskableFields entity_type="ACCOUNTID">AccountId</MaskableFields>
+					<UserOptionKey>AccountId</UserOptionKey>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>Please Choose an Account:%5Cn ||$counter$.$AccountId$|| 99.Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu.</Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>45</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>45</Id>
+		<PrevScreenId>44</PrevScreenId>
+		<Receivable>
+			<Type>index</Type>
+			<ValidatePattern>[1]</ValidatePattern>
+		</Receivable>
+		<RecordsPerPage>0</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>DEREG_IMPS_SUBMIT</ServiceName>
+				<Parameters>accId</Parameters>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>||$IMPS_SUC_DEREG_MSG$||%5Cn88.IMPS Menu%5Cn99. Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>88</Map>
+				<NextScreenId>39</NextScreenId>
+			</Action>
+			<Action>
+				<Map>99</Map>
+				<NextScreenId>90</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>46</Id>
+		<PrevScreenId>39</PrevScreenId>
+		<Receivable>
+			<ReceivableName>fromAccId</ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1-9]</ValidatePattern>
+		</Receivable>
+		<RecordsPerPage>6</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>FT_MMID_FROM_ACCT_USSD</ServiceName>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+					<MaskableFields entity_type="ACCOUNTID">AccountId</MaskableFields>
+					<UserOptionKey>AccountId</UserOptionKey>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>Please Choose an Account:%5Cn ||$counter$.$AccountId$|| 99.Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu.</Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>47</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>47</Id>
+		<Receivable>
+			<ReceivableName>amount</ReceivableName>
+			<Type>value</Type>
+			<ValidatePattern>(?!^0*$)(?!^0*\.0*$)^\d{1,15}(\.\d{1,2})?$</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>46</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<TextTemplates>
+			<Success>Please Enter the Amount</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>48</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>48</Id>
+		<Receivable>
+			<ReceivableName>mmid</ReceivableName>
+			<Type>value</Type>
+			<ValidatePattern>[1-9][0-9]{6}</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>47</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<TextTemplates>
+			<Success>Please Enter the beneficiary MMID</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>49</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>49</Id>
+		<Receivable>
+			<ReceivableName>mobileNo</ReceivableName>
+			<Type>value</Type>
+			<ValidatePattern>[1-9][0-9]{9}</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>48</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<TextTemplates>
+			<Success>Please Enter the beneficiary Mobile Number</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>138</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	
+	<Screen>
+		<Id>138</Id>
+		<Receivable>
+			<ReceivableName></ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1,99]</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>49</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>DUMMYSERVICE</ServiceName>
+				<Parameters></Parameters>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.ConfirmationScreenResponseHandler</ResponseHandlerName>
+					<MaskableFields entity_type="ACCOUNTID">fromAccId</MaskableFields>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>You have selected%5CnFrom account: %fromAccId%%5CnAmount: %amount%%5CnBeneficiary Mobile Number: %mobileNo%%5Cn Beneficiary MMID: %mmid%.%5CnPress 1.Confirm 2.Back%5Cn99.MainMenu </Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>1</Map>
+				<NextScreenId>50</NextScreenId>
+			</Action>
+			<Action>
+				<Map>2</Map>
+				<NextScreenId>46</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	
+	<Screen>
+		<Id>50</Id>
+		<Receivable>
+			<Type>index</Type>
+			<ValidatePattern>[1]</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>138</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>IMPS_FT_MMID_SUBMIT_USSD</ServiceName>
+				<Parameters>fromAccId,amount,mmid,mobileNo</Parameters><!-- Add txnPassword also -->
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>|| $IMPS_FT_MMID_SUBMIT_USSD_MSG$||.%5Cn88.IMPS Menu%5Cn99.Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>88</Map>
+				<NextScreenId>39</NextScreenId>
+			</Action>
+			<Action>
+				<Map>99</Map>
+				<NextScreenId>90</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>51</Id>
+		<PrevScreenId>39</PrevScreenId>
+		<Receivable>
+			<ReceivableName>accId</ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1-9]</ValidatePattern>
+		</Receivable>
+		<RecordsPerPage>6</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>FT_IFSC_FROM_ACCT_USSD</ServiceName>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+					<MaskableFields entity_type="ACCOUNTID">AccountId</MaskableFields>
+					<UserOptionKey>AccountId</UserOptionKey>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>Please Choose an Account:%5Cn ||$counter$.$AccountId$|| 99.Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu.</Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>52</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>52</Id>
+		<Receivable>
+			<ReceivableName>amount</ReceivableName>
+			<Type>value</Type>
+			<ValidatePattern>(?!^0*$)(?!^0*\.0*$)^\d{1,15}(\.\d{1,2})?$</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>51</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<TextTemplates>
+			<Success>Please Enter the Amount</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>53</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>53</Id>
+		<Receivable>
+			<ReceivableName>ifsccode</ReceivableName>
+			<Type>value</Type>
+			<ValidatePattern>[a-zA-Z0-9]{11}</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>52</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<TextTemplates>
+			<Success>Please Enter the beneficiary IFSC Code</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>54</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>54</Id>
+		<Receivable>
+			<ReceivableName>bnfact</ReceivableName>
+			<Type>value</Type>
+			<ValidatePattern>[a-zA-Z0-9_-]*</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>53</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<TextTemplates>
+			<Success>Please Enter the beneficiary account Number</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>139</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	
+	<Screen>
+		<Id>139</Id>
+		<Receivable>
+			<ReceivableName></ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1,99]</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>54</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>DUMMYSERVICE</ServiceName>
+				<Parameters></Parameters>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.ConfirmationScreenResponseHandler</ResponseHandlerName>
+					<MaskableFields entity_type="ACCOUNTID">accId,bnfact</MaskableFields>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>You have selected%5CnFrom account: %accId%%5CnAmount: %amount%%5CnBeneficiary IFSC code: %ifsccode%%5Cn Beneficiary Account Number: %bnfact%.%5CnPress 1.Confirm 2.Back%5Cn99.MainMenu </Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>1</Map>
+				<NextScreenId>55</NextScreenId>
+			</Action>
+			<Action>
+				<Map>2</Map>
+				<NextScreenId>51</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	
+	<Screen>
+		<Id>55</Id>
+		<Receivable>
+			<Type>index</Type>
+			<ValidatePattern>[1]</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>139</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>IMPS_FT_IFSC_SUBMIT_USSD</ServiceName>
+				<Parameters>accId,amount,ifsccode,bnfact</Parameters><!-- Add txnPassword also -->
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>|| $IMPS_FT_IFSC_SUBMIT_USSD$||%5Cn88.IMPS Menu%5Cn99.Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>88</Map>
+				<NextScreenId>39</NextScreenId>
+			</Action>
+			<Action>
+				<Map>99</Map>
+				<NextScreenId>90</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	
+	<Screen>
+		<Id>120</Id>
+		<PrevScreenId>39</PrevScreenId>
+		<Receivable>
+			<ReceivableName>fromAccId</ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1-9]</ValidatePattern>
+		</Receivable>
+		<RecordsPerPage>6</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>FT_MMID_FROM_ACCT_USSD</ServiceName>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+					<MaskableFields entity_type="ACCOUNTID">AccountId</MaskableFields>
+					<UserOptionKey>AccountId</UserOptionKey>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>Please Choose an Account:%5Cn ||$counter$.$AccountId$|| 99.Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu.</Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>121</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	
+	
+	<Screen>
+		<Id>121</Id>
+		<PrevScreenId>120</PrevScreenId>
+		<Receivable>
+			<ReceivableName>benNickName</ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[0-9]</ValidatePattern> <!-- given as numeric . so [1-9]? -->
+		</Receivable>
+		<RecordsPerPage>0</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>FETCH_BEN_NICKNAME</ServiceName>				
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+					<UserOptionKey>BenName,MMID,MOB_NO,IFSC,ACT</UserOptionKey>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>Please Select beneficiary from NickName: ||$counter$.$BenName$|| 99.Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu.</Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>122</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	
+	<Screen>
+		<Id>122</Id>
+		<Receivable>
+			<ReceivableName>amount</ReceivableName>
+			<Type>value</Type>
+			<ValidatePattern>(?!^0*$)(?!^0*\.0*$)^\d{1,15}(\.\d{1,2})?$</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>121</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<TextTemplates>
+			<Success>Please Enter the Amount</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>123</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	
+	<Screen>
+		<Id>123</Id>
+		<Receivable>
+			<ReceivableName>remarks</ReceivableName>
+			<Type>value</Type>
+			<ValidatePattern>[a-zA-Z0-9*/!#():;,.?]*</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>122</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<TextTemplates>
+			<Success>Please Enter the Remarks</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>140</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	
+	<Screen>
+		<Id>140</Id>
+		<Receivable>
+			<ReceivableName></ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1,99]</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>123</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>DUMMYSERVICE</ServiceName>
+				<Parameters></Parameters>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.ConfirmationScreenResponseHandler</ResponseHandlerName>
+					<MaskableFields entity_type="ACCOUNTID">fromAccId</MaskableFields>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>You have selected From account: %fromAccId%, Amount: %amount%, Beneficiary Nick Name: %benNickName%, Remarks: %remarks%.%5CnPress 1.Confirm%5Cn2.Back%5Cn99.MainMenu </Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>1</Map>
+				<NextScreenId>124</NextScreenId>
+			</Action>
+			<Action>
+				<Map>2</Map>
+				<NextScreenId>120</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	
+	<Screen>
+		<Id>124</Id>
+		<Receivable>
+			<Type>index</Type>
+			<ValidatePattern>[1]</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>140</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>FT_FETCH_BENF_SUBMIT_USSD</ServiceName>
+				<Parameters>fromAccId,benNickName,amount,remarks</Parameters>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>||$FT_FETCH_BENF_SUBMIT_USSD_MSG$||. 88.IMPS Menu 99.Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>88</Map>
+				<NextScreenId>39</NextScreenId>
+			</Action>
+			<Action>
+				<Map>99</Map>
+				<NextScreenId>90</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<!-- 1024 Drop3 Start of Cheques Main -->
+		<Screen>
+			<Id>56</Id>
+			<PrevScreenId>2</PrevScreenId>
+			<Receivable>
+				<ReceivableName></ReceivableName>
+				<Type>index</Type>
+				<ValidatePattern>[1-3,99]</ValidatePattern>
+			</Receivable>
+			<RecordsPerPage>0</RecordsPerPage>
+			<UserOptions>1,2,3</UserOptions>
+			<TextTemplates>
+				<Success>1. New Cheque Book%5Cn2.Cheque Status%5Cn3.Stop Cheque%5Cn99.Main Menu</Success>
+				<Error> </Error>
+			</TextTemplates>
+			<Actions>
+				<Action>
+					<Map>1</Map>
+					<NextScreenId>57</NextScreenId>
+				</Action>
+				<Action>
+					<Map>2</Map>
+					<NextScreenId>58</NextScreenId>
+				</Action>
+				<Action>
+					<Map>3</Map>
+					<NextScreenId>59</NextScreenId>
+				</Action>
+				<Action>
+					<Map>99</Map>
+					<NextScreenId>90</NextScreenId>
+				</Action>
+			</Actions>
+		</Screen>
+		<!-- New Chequebook request starts -->
+		<Screen>
+			<Id>57</Id>
+			<PrevScreenId>108</PrevScreenId>
+			<Receivable>
+				<ReceivableName>accId</ReceivableName>
+				<Type>index</Type>
+				<ValidatePattern>[1-9]</ValidatePattern>
+			</Receivable>
+			<RecordsPerPage>6</RecordsPerPage>
+			<Services>
+				<Service>
+					<ServiceName>BAYACCT%20OPR</ServiceName>
+					<ResponseHandler>
+						<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+						<UserOptionKey>AccountId</UserOptionKey>
+					</ResponseHandler>
+				</Service>
+			</Services>
+			<TextTemplates>
+				<Success>Please Choose an Account:%5Cn ||$counter$.$AccountId$|| %5Cn 99.Main Menu</Success>
+				<Error>%5Cn%5Cn99.Main Menu.</Error>
+			</TextTemplates>
+			<Actions>
+				<Action>
+					<Map>pass</Map>
+					<NextScreenId>60</NextScreenId>
+				</Action>
+			</Actions>
+		</Screen>
+		<Screen>
+			<Id>350</Id>
+			<PrevScreenId>108</PrevScreenId>
+			<Receivable>
+				<ReceivableName>accId</ReceivableName>
+				<Type>index</Type>
+				<ValidatePattern>[1-9]</ValidatePattern>
+			</Receivable>
+			<RecordsPerPage>6</RecordsPerPage>
+			<Services>
+				<Service>
+					<ServiceName>BAYACCT%20OPR</ServiceName>
+					<ResponseHandler>
+						<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+						<UserOptionKey>AccountId</UserOptionKey>
+					</ResponseHandler>
+				</Service>
+			</Services>
+			<TextTemplates>
+				<Success>Please Choose an Account:%5Cn ||$counter$.$AccountId$|| %5Cn99.Main Menu</Success>
+				<Error>%5Cn%5Cn99.Main Menu.</Error>
+			</TextTemplates>
+			<Actions>
+				<Action>
+					<Map>pass</Map>
+					<NextScreenId>351</NextScreenId>
+				</Action>
+			</Actions>
+		</Screen>
+		<!-- Chequebook NoOfLeaves List: -->
+		<Screen>
+			<Id>351</Id>
+			<PrevScreenId>350</PrevScreenId>
+			<Receivable>
+				<ReceivableName>noOfLeaves</ReceivableName>
+				<Type>index</Type>
+				<ValidatePattern>[1-9]</ValidatePattern>
+			</Receivable>
+			<RecordsPerPage>0</RecordsPerPage>		
+			<Services>
+				<Service>
+					<ServiceName>COCD%20POR</ServiceName>
+					<ResponseHandler>
+						<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+						<UserOptionKey>CM_Code</UserOptionKey>
+					</ResponseHandler>
+				</Service>
+			</Services> 
+			<TextTemplates>
+				<Success>Please Choose Number of Leaves:%5Cn ||$counter$.$CD_Desc$|| 5.Back %5Cn99.Main Menu</Success>
+				<Error>%5Cn%5Cn99.Main Menu.</Error>
+			</TextTemplates>
+			    <Actions>
+				<Action>
+					<Map>1</Map>
+					<NextScreenId>62</NextScreenId>
+				</Action>
+				<Action>
+					<Map>2</Map>
+					<NextScreenId>62</NextScreenId>
+				</Action>
+				<Action>
+					<Map>3</Map>
+					<NextScreenId>62</NextScreenId>
+				</Action>
+				<Action>
+					<Map>4</Map>
+					<NextScreenId>62</NextScreenId>
+				</Action>
+				<Action>
+					<Map>5</Map>
+					<NextScreenId>57</NextScreenId>
+				</Action>		
+			</Actions>
+		</Screen>
+		<Screen>
+			<Id>60</Id>
+			<PrevScreenId>57</PrevScreenId>
+			<Receivable>
+				<ReceivableName>noOfLeaves</ReceivableName>
+				<Type>index</Type>
+				<ValidatePattern>[1-9]</ValidatePattern>
+			</Receivable>
+			<RecordsPerPage>0</RecordsPerPage>		
+			<Services>
+				<Service>
+					<ServiceName>COCD%20NOC</ServiceName>
+					<ResponseHandler>
+						<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+						<UserOptionKey>CM_Code</UserOptionKey>
+					</ResponseHandler>
+				</Service>
+			</Services> 
+			<TextTemplates>
+				<Success>Please Choose Number of Leaves:%5Cn ||$counter$.$CD_Desc$|| 5.Back %5Cn 99.Main Menu</Success>
+				<Error>%5Cn%5Cn99.Main Menu.</Error>
+			</TextTemplates>
+			    <Actions>
+				<Action>
+					<Map>1</Map>
+					<NextScreenId>61</NextScreenId>
+				</Action>
+				<Action>
+					<Map>2</Map>
+					<NextScreenId>61</NextScreenId>
+				</Action>
+				<Action>
+					<Map>3</Map>
+					<NextScreenId>61</NextScreenId>
+				</Action>
+				<Action>
+					<Map>4</Map>
+					<NextScreenId>61</NextScreenId>
+				</Action>
+				<Action>
+					<Map>5</Map>
+					<NextScreenId>57</NextScreenId>
+				</Action> 
+		
+			</Actions>
+		</Screen>
+		<!-- Chequebook request Preview: --> <!--fix for ticket 621767 -->
+		<Screen>
+			<Id>61</Id>
+			<Receivable>
+				<ReceivableName>branchList</ReceivableName>
+				<Type>index</Type>
+				<ValidatePattern>[1-9]</ValidatePattern>
+			</Receivable>
+			<PrevScreenId>60</PrevScreenId>
+			<RecordsPerPage>0</RecordsPerPage>
+			<Services>
+				<Service>
+					<ServiceName>COCD%20CBRA</ServiceName>
+					<Parameters></Parameters>
+					<ResponseHandler>
+						<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+						<UserOptionKey>CM_Code</UserOptionKey>
+					</ResponseHandler>
+				</Service>
+			</Services>
+			<TextTemplates>
+				<Success>Please Choose Branch from list:%5Cn ||$counter$.$CD_Desc$|| %5Cn 99.Main Menu</Success>
+				<Error>%5Cn%5Cn99.Main Menu</Error>
+			</TextTemplates>
+			<Actions>
+				<Action>
+					<Map>1</Map>
+					<NextScreenId>62</NextScreenId>
+				</Action>
+				<Action>
+					<Map>2</Map>
+					<NextScreenId>60</NextScreenId>
+				</Action>
+			</Actions>
+		</Screen> 
+		<!-- Cheque book request submit -->
+		<Screen>
+			<Id>62</Id>
+			<PrevScreenId>60</PrevScreenId>
+			<Receivable>
+				<ReceivableName></ReceivableName>
+				<Type></Type>
+				<ValidatePattern>[99]</ValidatePattern>			
+			</Receivable>
+			<RecordsPerPage>0</RecordsPerPage>
+			<Services>
+				<Service>
+					<ServiceName>CHQBKREQ_USSD</ServiceName>
+		          <Parameters>accId,noOfLeaves,branchList</Parameters>
+					<ResponseHandler>
+						<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+						<MaskableFields entity_type="ACCOUNTID">AccountId</MaskableFields>
+					</ResponseHandler>
+				</Service>
+			</Services>
+			<TextTemplates>
+				<Success>||$Successmsg$||.99.Main Menu</Success>
+				<Error>%5Cn%5Cn99.Main Menu</Error>
+			</TextTemplates>
+			<Actions>
+				<Action>
+					<Map>99</Map>
+					<NextScreenId>90</NextScreenId>
+				</Action>
+			</Actions>
+			<!-- <EndOfUsecase>True</EndOfUsecase> -->
+		</Screen>
+		<!-- New Chequebook request ends -->
+		<!-- Chequebook Status Inquiry request starts 
+		<Screen>
+			<Id>58</Id>
+			<PrevScreenId>56</PrevScreenId>
+			<Receivable>
+				<ReceivableName>accId</ReceivableName>
+				<Type>index</Type>
+				<ValidatePattern>[1-9]</ValidatePattern>
+			</Receivable>
+			<RecordsPerPage>6</RecordsPerPage>
+			<Services>
+				<Service>
+					<ServiceName>BAYACCT%20OPR</ServiceName>
+					<ResponseHandler>
+						<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+						<MaskableFields entity_type="ACCOUNTID">AccountId</MaskableFields>
+						<UserOptionKey>AccountId</UserOptionKey>
+					</ResponseHandler>
+				</Service>
+			</Services>
+			<TextTemplates>
+				<Success>Please Choose an Account:%5Cn ||$counter$.$AccountId$|| %5Cn 99.Main Menu</Success>
+				<Error>%5Cn%5Cn99.Main Menu.</Error>
+			</TextTemplates>
+			<Actions>
+				<Action>
+					<Map>pass</Map>
+					<NextScreenId>63</NextScreenId>
+				</Action>
+			</Actions>
+		</Screen>-->
+		<!-- Cheque no input receiving -->
+		<Screen>
+			<Id>63</Id>
+			<Receivable>
+				<ReceivableName>Chequenumber</ReceivableName>
+				<Type>value</Type>
+				<!-- <ValidatePattern>[a-zA-Z0-9]*</ValidatePattern> --> 
+				<ValidatePattern>[0-9]*</ValidatePattern>  <!--#648594 cheque no validation fix:Jyoshna-->
+			</Receivable>
+			<PrevScreenId>56</PrevScreenId>
+			<RecordsPerPage>0</RecordsPerPage>
+			<TextTemplates>
+				<Success>Please Enter the Cheque Number</Success>
+				<Error>%5Cn%5Cn99.Main Menu</Error>	
+			</TextTemplates>
+			<Actions>
+				<Action>
+					<Map>pass</Map>
+					<NextScreenId>64</NextScreenId>
+				</Action>
+			</Actions>
+		</Screen>
+		<!-- Cheque status Inquiry request Preview: -->
+		<Screen>
+			<Id>64</Id>
+			<Receivable>
+				<ReceivableName></ReceivableName>
+				<Type>index</Type>
+				<ValidatePattern>[1,99]</ValidatePattern>
+			</Receivable>
+			<PrevScreenId>56</PrevScreenId>
+			<RecordsPerPage>0</RecordsPerPage>
+			<Services>
+				<Service>
+					<ServiceName>DUMMYSERVICE</ServiceName>
+					<Parameters></Parameters>
+					<ResponseHandler>
+						<ResponseHandlerName>com.inm.mba.framework.ussd.ConfirmationScreenResponseHandler</ResponseHandlerName>
+						<MaskableFields entity_type="ACCOUNTID">accId</MaskableFields>
+					</ResponseHandler>
+				</Service>
+			</Services>
+			<TextTemplates>
+				<Success>The Cheque no entered is: %Chequenumber% Press 1.Proceed 2.Back 99.MainMenu </Success>
+				<Error>%5Cn%5Cn99.Main Menu</Error>
+			</TextTemplates>
+			<Actions>
+				<Action>
+					<Map>1</Map>
+					<NextScreenId>65</NextScreenId>
+				</Action>
+				<Action>
+					<Map>2</Map>
+					<NextScreenId>63</NextScreenId>
+				</Action>
+			</Actions>
+		</Screen>
+		<!-- Cheque status inquiry request submit -->
+		<Screen>
+			<Id>65</Id>
+			<PrevScreenId>56</PrevScreenId>
+			<RecordsPerPage>0</RecordsPerPage>
+			<Services>
+				<Service>
+					<ServiceName>CHQINQ_USSD</ServiceName>
+					<Parameters>accId,Chequenumber</Parameters>				
+					<ResponseHandler>
+						<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+						<MaskableFields entity_type="ACCOUNTID">accId</MaskableFields>
+					</ResponseHandler>
+				</Service>
+			</Services>
+			<TextTemplates>
+				<Success>||$chqinqmsg$||.99.Main Menu</Success>
+				<Error>%5Cn%5Cn99.Main Menu</Error>
+			</TextTemplates>
+			<!-- <EndOfUsecase>True</EndOfUsecase> -->
+		</Screen>
+		<!-- Cheque status request Ends -->
+		<!-- Stop cheque request starts -->
+		<Screen>
+			<Id>59</Id>
+			<PrevScreenId>56</PrevScreenId>
+			<Receivable>
+				<ReceivableName>accId</ReceivableName>
+				<Type>index</Type>
+				<ValidatePattern>[1-9]</ValidatePattern>
+			</Receivable>
+			<RecordsPerPage>6</RecordsPerPage>
+			<Services>
+				<Service>
+					<ServiceName>BAYACCT%20OPR</ServiceName>
+					<ResponseHandler>
+						<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+						<MaskableFields entity_type="ACCOUNTID">AccountId</MaskableFields>
+						<UserOptionKey>AccountId</UserOptionKey>
+					</ResponseHandler>
+				</Service>
+			</Services>
+			<TextTemplates>
+				<Success>Please Choose an Account:%5Cn ||$counter$.$AccountId$|| %5Cn99.Main Menu</Success>
+				<Error>%5Cn%5Cn99.Main Menu.</Error>
+			</TextTemplates>
+			<Actions>
+				<Action>
+					<Map>pass</Map>
+					<NextScreenId>82</NextScreenId>
+				</Action>
+			</Actions>
+		</Screen>
+		<!-- User input for stop single/multiple cheques -Kavyashree -->
+		<Screen>
+			<Id>82</Id>
+			<PrevScreenId>59</PrevScreenId>
+			<Receivable>
+				<ReceivableName></ReceivableName>
+				<Type>index</Type>
+				<ValidatePattern>[1-2,99]</ValidatePattern>
+			</Receivable>
+			<RecordsPerPage>0</RecordsPerPage>
+			<UserOptions>1,2</UserOptions>
+			<TextTemplates>
+				<Success>1. Stop Single Cheque 2.Stop Multiple Cheques 99.Main Menu</Success>
+				<Error> </Error>
+			</TextTemplates>
+			<Actions>
+				<Action>
+					<Map>1</Map>
+					<NextScreenId>66</NextScreenId>
+				</Action>
+				<Action>
+					<Map>2</Map>
+					<NextScreenId>83</NextScreenId>
+				</Action>
+			</Actions>
+		</Screen>
+		<!-- Cheque no input receiving -->
+		<Screen>
+			<Id>66</Id>
+			<Receivable>
+				<ReceivableName>Chequenumber</ReceivableName>
+				<Type>value</Type>
+				<!-- <ValidatePattern>[a-zA-Z0-9]*</ValidatePattern> --> 
+				<ValidatePattern>[0-9]*</ValidatePattern>  <!--#648594 cheque no validation fix:Jyoshna-->
+			</Receivable>
+			<PrevScreenId>56</PrevScreenId>
+			<RecordsPerPage>0</RecordsPerPage>
+			<TextTemplates>
+				<Success>Please Enter the Cheque Number</Success>
+				<Error>%5Cn%5Cn99.Main Menu</Error>	
+			</TextTemplates>
+			<Actions>
+				<Action>
+					<Map>pass</Map>
+					<NextScreenId>58</NextScreenId>
+				</Action>
+			</Actions>
+		</Screen>
+		<!-- for stopping multiple cheques -->
+		<Screen>
+			<Id>83</Id>
+			<Receivable>
+				<ReceivableName>ChequeNoFrom</ReceivableName>
+				<Type>value</Type>
+				<!-- <ValidatePattern>[a-zA-Z0-9]*</ValidatePattern> --> 
+				<ValidatePattern>[0-9]*</ValidatePattern>  <!--#648594 cheque no validation fix:Jyoshna-->
+			</Receivable>
+			<PrevScreenId>56</PrevScreenId>
+			<RecordsPerPage>0</RecordsPerPage>
+			<TextTemplates>
+				<Success>Please Enter Starting cheque number</Success>
+				<Error>%5Cn%5Cn99.Main Menu</Error>	
+			</TextTemplates>
+			<Actions>
+				<Action>
+					<Map>pass</Map>
+					<NextScreenId>84</NextScreenId>
+				</Action>
+			</Actions>
+		</Screen>
+		<Screen>
+			<Id>84</Id>
+			<Receivable>
+				<ReceivableName>ChequeNoTo</ReceivableName>
+				<Type>value</Type>
+				<!-- <ValidatePattern>[a-zA-Z0-9]*</ValidatePattern> --> 
+				<ValidatePattern>[0-9]*</ValidatePattern>  <!--#648594 cheque no validation fix:Jyoshna-->
+			</Receivable>
+			<PrevScreenId>56</PrevScreenId>
+			<RecordsPerPage>0</RecordsPerPage>
+			<TextTemplates>
+				<Success>Please Enter Ending cheque number</Success>
+				<Error>%5Cn%5Cn99.Main Menu</Error>	
+			</TextTemplates>
+			<Actions>
+				<Action>
+					<Map>pass</Map>
+					<NextScreenId>581</NextScreenId>
+				</Action>
+			</Actions>
+		</Screen>
+		<Screen>
+			<Id>58</Id>
+			<Receivable>
+				<ReceivableName>stopReason</ReceivableName>
+				<Type>index</Type>
+				<ValidatePattern>[0-9]*</ValidatePattern>
+			</Receivable>
+			<PrevScreenId>66</PrevScreenId>
+			<RecordsPerPage>0</RecordsPerPage>
+			<Services>
+				<Service>
+					<ServiceName>COCD%20CSR</ServiceName>
+					<Parameters></Parameters>
+					<ResponseHandler>
+						<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+						<UserOptionKey>CM_Code</UserOptionKey>
+					</ResponseHandler>
+				</Service>
+			</Services>
+			<TextTemplates>
+				<Success>Please Choose Reason from list:%5Cn ||$counter$.$CD_Desc$|| %5Cn 99.Main Menu</Success>
+				<Error>%5Cn%5Cn99.Main Menu</Error>
+			</TextTemplates>
+			<Actions>
+				<Action>
+					<Map>pass</Map>
+					<NextScreenId>67</NextScreenId>
+				</Action>
+			</Actions>
+		</Screen> 
+		<Screen>
+			<Id>581</Id>
+			<Receivable>
+				<ReceivableName>stopReason</ReceivableName>
+				<Type>index</Type>
+				<ValidatePattern>[0-9]*</ValidatePattern>
+			</Receivable>
+			<PrevScreenId>84</PrevScreenId>
+			<RecordsPerPage>0</RecordsPerPage>
+			<Services>
+				<Service>
+					<ServiceName>COCD%20CSR</ServiceName>
+					<Parameters></Parameters>
+					<ResponseHandler>
+						<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+						<UserOptionKey>CM_Code</UserOptionKey>
+					</ResponseHandler>
+				</Service>
+			</Services>
+			<TextTemplates>
+				<Success>Please Choose Reason from list:%5Cn ||$counter$.$CD_Desc$|| %5Cn 99.Main Menu</Success>
+				<Error>%5Cn%5Cn99.Main Menu</Error>
+			</TextTemplates>
+			<Actions>
+				<Action>
+					<Map>pass</Map>
+					<NextScreenId>85</NextScreenId>
+				</Action>
+			</Actions>
+		</Screen> 
+		<!-- Stop Cheque request Preview: -->
+		<Screen>
+			<Id>67</Id>
+			<Receivable>
+				<ReceivableName></ReceivableName>
+				<Type>index</Type>
+				<ValidatePattern>[1,99]</ValidatePattern>
+			</Receivable>
+			<PrevScreenId>56</PrevScreenId>
+			<RecordsPerPage>0</RecordsPerPage>
+			<Services>
+				<Service>
+					<ServiceName>DUMMYSERVICE</ServiceName>
+					<Parameters></Parameters>
+					<ResponseHandler>
+						<ResponseHandlerName>com.inm.mba.framework.ussd.ConfirmationScreenResponseHandler</ResponseHandlerName>
+						<MaskableFields entity_type="ACCOUNTID">accId</MaskableFields>
+					</ResponseHandler>
+				</Service>
+			</Services>
+			<TextTemplates>
+				<!--<Success>The Cheque no entered is: %Chequenumber% Press 1.Proceed 2.Back 99.MainMenu </Success>-->
+				<Success>The Cheque no entered is: %Chequenumber% Press 1.Confirm 2.Back 99.MainMenu </Success> <!-- #648591 Stop Single Cheque Preview confirmation:Jyoshna -->
+				<Error>%5Cn%5Cn99.Main Menu</Error>
+			</TextTemplates>
+			<Actions>
+				<Action>
+					<Map>1</Map>
+					<NextScreenId>68</NextScreenId>
+				</Action>
+				<Action>
+					<Map>2</Map>
+					<!-- <NextScreenId>56</NextScreenId> -->
+					<NextScreenId>66</NextScreenId> <!-- #648591 Stop Single Cheque Preview confirmation:Jyoshna -->
+				</Action>
+			</Actions>
+		</Screen>
+		<!-- Multiple Stop Cheque request Preview -Kavyashree -->
+		<Screen>
+			<Id>85</Id>
+			<Receivable>
+				<ReceivableName></ReceivableName>
+				<Type>index</Type>
+				<ValidatePattern>[1,99]</ValidatePattern>
+			</Receivable>
+			<PrevScreenId>56</PrevScreenId>
+			<RecordsPerPage>0</RecordsPerPage>
+			<Services>
+				<Service>
+					<ServiceName>DUMMYSERVICE</ServiceName>
+					<Parameters></Parameters>
+					<ResponseHandler>
+						<ResponseHandlerName>com.inm.mba.framework.ussd.ConfirmationScreenResponseHandler</ResponseHandlerName>
+						<MaskableFields entity_type="ACCOUNTID">accId</MaskableFields>
+					</ResponseHandler>
+				</Service>
+			</Services>
+			<TextTemplates>
+				<!--<Success>The Cheque nos. entered from: %ChequeNoFrom% to %ChequeNoTo% Press 1.Proceed 2.Back 99.MainMenu </Success>-->
+				<Success>The Cheque nos. entered from: %ChequeNoFrom% to %ChequeNoTo% Press 1.Confirm 2.Back 99.MainMenu </Success> <!-- #648591 Stop Multiple Cheque Preview confirmation:Jyoshna -->
+				<Error>%5Cn%5Cn99.Main Menu</Error>
+			</TextTemplates>
+			<Actions>
+				<Action>
+					<Map>1</Map>
+					<NextScreenId>86</NextScreenId>
+				</Action>
+				<Action>
+					<Map>2</Map>
+					<!--<NextScreenId>56</NextScreenId> -->
+					<NextScreenId>84</NextScreenId> <!-- #648591 Stop Multiple Cheque Preview confirmation:Jyoshna -->
+				</Action>
+			</Actions>
+		</Screen>
+		<!-- Stop Cheque request submit -->
+		<Screen>
+			<Id>68</Id>
+			<PrevScreenId>56</PrevScreenId>
+			<RecordsPerPage>0</RecordsPerPage>
+			<Services>
+				<Service>
+					<ServiceName>CHQSTOP_USSD</ServiceName>
+					<Parameters>accId,Chequenumber,stopReason</Parameters>	
+					<ResponseHandler>
+						<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+						<MaskableFields entity_type="ACCOUNTID">accId</MaskableFields>
+					</ResponseHandler>
+				</Service>
+			</Services>
+			<TextTemplates>
+				<Success>||$chqstopmsg$||.99.Main Menu</Success>
+				<Error>%5Cn%5Cn99.Main Menu</Error>
+			</TextTemplates>
+			<!-- <EndOfUsecase>True</EndOfUsecase> -->
+	</Screen>
+	<!-- multiple cheques -->
+	<Screen>
+			<Id>86</Id>
+			<PrevScreenId>56</PrevScreenId>
+			<RecordsPerPage>0</RecordsPerPage>
+			<Services>
+				<Service>
+					<ServiceName>MCHQSTOP_USSD</ServiceName>
+					<Parameters>accId,ChequeNoFrom,ChequeNoTo,stopReason</Parameters>	
+					<ResponseHandler>
+						<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+						<MaskableFields entity_type="ACCOUNTID">accId</MaskableFields>
+					</ResponseHandler>
+				</Service>
+			</Services>
+			<TextTemplates>
+				<Success>||$chqstopmsg$||.99.Main Menu</Success>
+				<Error>%5Cn%5Cn99.Main Menu</Error>
+			</TextTemplates>
+			<!-- <EndOfUsecase>True</EndOfUsecase> -->
+	</Screen>
+	<!--  mini Statement -->	
+	<Screen>
+			<Id>7</Id>
+			<Receivable>
+				<ReceivableName>accType</ReceivableName>
+				<Type>index</Type>
+				<ValidatePattern>[1-3]</ValidatePattern>
+			</Receivable>
+			<PrevScreenId>2</PrevScreenId>
+			<RecordsPerPage>0</RecordsPerPage>
+			<UserOptions>OPR,DEP,LON</UserOptions>
+			<TextTemplates>
+				<Success>Please Choose an Account Type%5Cn1.Operative%5Cn2.Deposit%5Cn3.Loan%5Cn%5Cn99.Main Menu</Success>
+				<Error>%5Cn%5Cn99.Main Menu</Error>
+			</TextTemplates>
+			<Actions>
+				<Action>
+					<Map>1</Map>
+					<NextScreenId>69</NextScreenId>
+				</Action>
+				<Action>
+					<Map>2</Map>
+					<NextScreenId>70</NextScreenId>
+				</Action>
+				<Action>
+					<Map>3</Map>
+					<NextScreenId>73</NextScreenId>
+				</Action>
+			</Actions>
+	</Screen>
+	<Screen>
+			<Id>69</Id>
+			<Receivable>
+				<ReceivableName>accId</ReceivableName>
+				<Type>index</Type>
+				<ValidatePattern>[1-9]</ValidatePattern>
+			</Receivable>
+			<PrevScreenId>7</PrevScreenId>
+			<RecordsPerPage>6</RecordsPerPage>
+			<Services>
+				<Service>
+					<ServiceName>BAYACCT%20OPR</ServiceName>
+					<ResponseHandler>
+						<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+						<MaskableFields entity_type="ACCOUNTID">AccountId</MaskableFields>
+						<UserOptionKey>AccountId</UserOptionKey>
+					</ResponseHandler>
+				</Service>
+			</Services>
+			<TextTemplates>
+				<Success>Please Choose an Account:%5Cn ||$counter$.$AccountId$|| %5Cn 99.Main Menu </Success>
+				<Error>%5Cn%5Cn99.Main Menu</Error>	
+			</TextTemplates>
+			<Actions>
+				<Action>
+					<Map>pass</Map>
+					<NextScreenId>8</NextScreenId>
+				</Action>
+			</Actions>
+	</Screen>
+	<Screen>
+			<Id>70</Id>
+			<Receivable>
+				<ReceivableName>accId</ReceivableName>
+				<Type>index</Type>
+				<ValidatePattern>[1-9]</ValidatePattern>
+			</Receivable>
+			<PrevScreenId>7</PrevScreenId>
+			<RecordsPerPage>6</RecordsPerPage>
+			<Services>
+				<Service>
+					<ServiceName>BAYACCT%20DEP</ServiceName>
+					<ResponseHandler>
+						<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+						<MaskableFields entity_type="ACCOUNTID">AccountId</MaskableFields>
+						<UserOptionKey>AccountId,ACCT_TYPE</UserOptionKey>
+					</ResponseHandler>
+				</Service>
+			</Services>
+			<TextTemplates>
+				<Success>Please Choose a Deposit Account:%5Cn ||$counter$.$AccountId$|| %5Cn99.Main Menu </Success>
+				<Error>%5Cn%5Cn99.Main Menu</Error>	
+			</TextTemplates>
+			<Actions>
+				<Action>
+					<Map>pass</Map>
+					<NextScreenId>71</NextScreenId>
+				</Action>
+			</Actions>
+	</Screen>
+	<Screen>
+			<Id>71</Id>
+			<Receivable>
+				<ReceivableName></ReceivableName>
+				<Type>index</Type>
+				<ValidatePattern>[1,99]</ValidatePattern>
+			</Receivable>
+			<PrevScreenId>70</PrevScreenId>
+			<RecordsPerPage>0</RecordsPerPage>
+			<Services>
+				<Service>
+					<ServiceName>DUMMYSERVICE</ServiceName>
+					<Parameters></Parameters>
+					<ResponseHandler>
+						<ResponseHandlerName>com.inm.mba.framework.ussd.ConfirmationScreenResponseHandler</ResponseHandlerName>
+						<MaskableFields entity_type="ACCOUNTID">accId</MaskableFields>
+					</ResponseHandler>
+				</Service>
+			</Services>
+			<TextTemplates>
+				<Success>The Deposit Account you have selected is: %accId%. Press 1.Proceed 2.Back 99.MainMenu </Success>
+				<Error>%5Cn%5Cn99.Main Menu</Error>
+			</TextTemplates>
+			<Actions>
+				<Action>
+					<Map>1</Map>
+					<NextScreenId>72</NextScreenId>
+				</Action>
+				<Action>
+					<Map>2</Map>
+					<NextScreenId>70</NextScreenId>
+				</Action>
+			</Actions>
+	</Screen>
+	<Screen>
+			<Id>72</Id>
+			<PrevScreenId>71</PrevScreenId>
+			<RecordsPerPage>5</RecordsPerPage>
+			<Services>
+				<Service>
+					<ServiceName>USSD_DEPMINITRAN</ServiceName> <!-- Fix for ticket 666096 -->
+					<Parameters>accId</Parameters>
+					<ResponseHandler>
+						<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+					</ResponseHandler>
+				</Service>
+			</Services>
+			<TextTemplates>
+				<Success>Your Latest Deposit Account Transactions are:%5Cn ||$Type$ $Amount$ $Date$,|| %5Cn 99.Main Menu</Success>
+				<Error>%5Cn%5Cn99.Main Menu</Error>	
+			</TextTemplates>
+			<!-- <EndOfUsecase>True</EndOfUsecase> -->
+	</Screen>
+	<Screen>
+			<Id>73</Id>
+			<Receivable>
+				<ReceivableName>accId</ReceivableName>
+				<Type>index</Type>
+				<ValidatePattern>[1-9]</ValidatePattern>
+			</Receivable>
+			<PrevScreenId>7</PrevScreenId>
+			<RecordsPerPage>6</RecordsPerPage>
+			<Services>
+				<Service>
+					<ServiceName>BAYACCT%20LON</ServiceName>
+					<ResponseHandler>
+						<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+						<MaskableFields entity_type="ACCOUNTID">AccountId</MaskableFields>
+						<UserOptionKey>AccountId,ACCT_TYPE</UserOptionKey>
+					</ResponseHandler>
+				</Service>
+			</Services>
+			<TextTemplates>
+				<Success>Please Choose a Loan Account:%5Cn ||$counter$.$AccountId$|| %5Cn 99.Main Menu </Success>
+				<Error>%5Cn%5Cn99.Main Menu</Error>	
+			</TextTemplates>
+			<Actions>
+				<Action>
+					<Map>pass</Map>
+					<NextScreenId>74</NextScreenId>
+				</Action>
+			</Actions>
+	</Screen>
+	<Screen>
+			<Id>74</Id>
+			<Receivable>
+				<ReceivableName></ReceivableName>
+				<Type>index</Type>
+				<ValidatePattern>[1,99]</ValidatePattern>
+			</Receivable>
+			<PrevScreenId>73</PrevScreenId>
+			<RecordsPerPage>0</RecordsPerPage>
+			<Services>
+				<Service>
+					<ServiceName>DUMMYSERVICE</ServiceName>
+					<Parameters></Parameters>
+					<ResponseHandler>
+						<ResponseHandlerName>com.inm.mba.framework.ussd.ConfirmationScreenResponseHandler</ResponseHandlerName>
+						<MaskableFields entity_type="ACCOUNTID">accId</MaskableFields>
+					</ResponseHandler>
+				</Service>
+			</Services>
+			<TextTemplates>
+				<Success>The Loan Account you have selected is: %accId%. Press 1.Proceed 2.Back 99.MainMenu </Success>
+				<Error>%5Cn%5Cn99.Main Menu</Error>
+			</TextTemplates>
+			<Actions>
+				<Action>
+					<Map>1</Map>
+					<NextScreenId>75</NextScreenId>
+				</Action>
+				<Action>
+					<Map>2</Map>
+					<NextScreenId>73</NextScreenId>
+				</Action>
+			</Actions>
+	</Screen>
+	<Screen>
+			<Id>75</Id>
+			<PrevScreenId>74</PrevScreenId>
+			<RecordsPerPage>5</RecordsPerPage>
+			<Services>
+				<Service>
+					<ServiceName>USSD_LOANMINITRAN</ServiceName> <!--  Fix for ticket 666096 -->
+					<Parameters>accId</Parameters>
+					<ResponseHandler>
+						<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+					</ResponseHandler>
+				</Service>
+			</Services>
+			<TextTemplates>
+				<Success>Your Loan Accounts Latest Transactions are : ||$Type$ $Amount$ $Date$,|| 99.Main Menu</Success>
+				<Error>%5Cn%5Cn99.Main Menu</Error>	
+			</TextTemplates>
+			<!-- <EndOfUsecase>True</EndOfUsecase> -->
+	</Screen>
+	<!-- 1024 Drop3 End of Cheques Main -->
+	<!-- 1025 Balance Enquiry Enhancement start -->
+	
+	<Screen>
+		<Id>114</Id>
+		<Receivable>
+			<ReceivableName>accId</ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1-9]</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>3</PrevScreenId>
+		<RecordsPerPage>6</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>BAYACCT</ServiceName>
+				<Parameters>accType</Parameters>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+					<MaskableFields entity_type="ACCOUNTID">AccountId</MaskableFields>
+					<UserOptionKey>AccountId</UserOptionKey>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>Please Choose an Account:%5Cn ||$counter$.$AccountId$|| %5Cn 99.Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>115</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	
+	<Screen>
+		<Id>115</Id>
+		<Receivable>
+			<ReceivableName></ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1,99]</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>114</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>DUMMYSERVICE</ServiceName>
+				<Parameters></Parameters>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.ConfirmationScreenResponseHandler</ResponseHandlerName>
+					<MaskableFields entity_type="ACCOUNTID">accId</MaskableFields>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>The Account you have selected is: %accId%. Press 1.Proceed 2.Back 99.MainMenu </Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>1</Map>
+				<NextScreenId>116</NextScreenId>
+			</Action>
+			<Action>
+				<Map>2</Map>
+				<NextScreenId>114</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	
+	<Screen>
+		<Id>116</Id>
+		<PrevScreenId>115</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>USSDDEP_BAYBAL</ServiceName>
+				<Parameters>accId</Parameters>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+					<MaskableFields entity_type="ACCOUNTID">AccountId</MaskableFields>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>||$DEPMSG$|| 99.Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>
+		</TextTemplates>
+		<!-- <EndOfUsecase>True</EndOfUsecase> -->
+	</Screen>
+	
+	<Screen>
+		<Id>117</Id>
+		<Receivable>
+			<ReceivableName>accId</ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1-9]</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>3</PrevScreenId>
+		<RecordsPerPage>6</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>BAYACCT</ServiceName>
+				<Parameters>accType</Parameters>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+					<MaskableFields entity_type="ACCOUNTID">AccountId</MaskableFields>
+					<UserOptionKey>AccountId</UserOptionKey>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>Please Choose an Account:%5Cn ||$counter$.$AccountId$|| %5Cn 99.Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>118</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	
+	<Screen>
+		<Id>118</Id>
+		<Receivable>
+			<ReceivableName></ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1,99]</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>117</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>DUMMYSERVICE</ServiceName>
+				<Parameters></Parameters>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.ConfirmationScreenResponseHandler</ResponseHandlerName>
+					<MaskableFields entity_type="ACCOUNTID">accId</MaskableFields>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>The Account you have selected is: %accId%. Press 1.Proceed 2.Back 99.MainMenu </Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>1</Map>
+				<NextScreenId>119</NextScreenId>
+			</Action>
+			<Action>
+				<Map>2</Map>
+				<NextScreenId>195</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	
+	<Screen>
+		<Id>119</Id>
+		<PrevScreenId>118</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>USSDLON_BAYBAL</ServiceName>
+				<Parameters>accId</Parameters>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+					<MaskableFields entity_type="ACCOUNTID">AccountId</MaskableFields>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>||$LONMSG$|| 99.Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>
+		</TextTemplates>
+		<!-- <EndOfUsecase>True</EndOfUsecase> -->
+	</Screen>
+	<!-- 1025 Balance Enquiry Enhancement end -->
+	
+	<!-- Block Card start -->
+	<Screen>
+		<Id>126</Id>
+		<Receivable>
+			<ReceivableName>cardType</ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1-9]</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>108</PrevScreenId>
+		<RecordsPerPage>6</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>COCD%20CCC</ServiceName>			
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+					<UserOptionKey>CM_Code</UserOptionKey>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>Please Choose a Card type:%5Cn ||$counter$.$CD_Desc$|| %5Cn99.Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>127</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+			
+	<Screen>
+		<Id>127</Id>
+		<Receivable>
+			<ReceivableName>accId</ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1-9]</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>126</PrevScreenId>
+		<RecordsPerPage>6</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>USSD_ACTFIL</ServiceName>	
+				<Parameters>cardType</Parameters>	
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+					<MaskableFields entity_type="CREDITCARDNO">AccountId</MaskableFields>
+					<UserOptionKey>AccountId</UserOptionKey>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>Please Choose a Credit Card:%5Cn ||$counter$.$AccountId$|| %5Cn99.Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>128</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>128</Id>
+		<PrevScreenId>127</PrevScreenId>
+		<Receivable>
+			<ReceivableName>reasonCard</ReceivableName>
+			<Type>value</Type>
+			<ValidatePattern>[a-zA-Z0-9_-]*</ValidatePattern>
+		</Receivable>
+		<RecordsPerPage>0</RecordsPerPage>	 
+		<TextTemplates>
+			<Success>Please enter reason to block the card.</Success>
+			<Error>%5Cn%5Cn99.Main Menu.</Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>129</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	
+	<Screen>
+		<Id>129</Id>
+		<Receivable>
+			<ReceivableName></ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1,99]</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>128</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>DUMMYSERVICE</ServiceName>
+				<Parameters></Parameters>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.ConfirmationScreenResponseHandler</ResponseHandlerName>
+					<MaskableFields entity_type="CREDITCARDNO">accId</MaskableFields>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>The Credit Card you have selected is: %accId%. Press 1.Confirm 2.Back 99.MainMenu </Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>1</Map>
+				<NextScreenId>130</NextScreenId>
+			</Action>
+			<Action>
+				<Map>2</Map>
+				<NextScreenId>128</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	
+	<Screen>
+		<Id>130</Id>
+		<PrevScreenId>129</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>USSD_BLOCKCARD</ServiceName>
+				<Parameters>accId,cardType,reasonCard</Parameters>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>					
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>||$BLKCARDMSG$|| 99.Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>
+		</TextTemplates>
+		<!-- <EndOfUsecase>True</EndOfUsecase> -->
+	</Screen>
+		
+	<!-- Register E-Statement -->
+	<Screen>
+		<Id>711</Id>
+		<PrevScreenId>108</PrevScreenId>
+		<Receivable>
+			<ReceivableName>accId</ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1-9]</ValidatePattern>
+		</Receivable>
+		<RecordsPerPage>6</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>BAYACCT%20OPR</ServiceName>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+					<MaskableFields entity_type="ACCOUNTID">AccountId</MaskableFields>
+					<UserOptionKey>AccountId</UserOptionKey>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>Please choose  an account:||$counter$.$AccountId$|| %5Cn99.Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu.</Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>712</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>712</Id>
+		<Receivable>
+				<ReceivableName>branchCode</ReceivableName>
+				<Type>index</Type>
+				<ValidatePattern>[0-9]*</ValidatePattern>
+			</Receivable>
+			<PrevScreenId>711</PrevScreenId>
+			<RecordsPerPage>6</RecordsPerPage>
+			<Services>
+				<Service>
+					<ServiceName>COCD%20SIC</ServiceName>
+					<Parameters></Parameters>
+					<ResponseHandler>
+						<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+						<UserOptionKey>CM_Code</UserOptionKey>
+					</ResponseHandler>
+				</Service>
+			</Services>
+			<TextTemplates>
+				<Success>Please Choose Branch from list:%5Cn ||$counter$.$CD_Desc$|| %5Cn 99.Main Menu</Success>
+				<Error>%5Cn%5Cn99.Main Menu</Error>
+			</TextTemplates>
+			<Actions>
+				<Action>
+					<Map>pass</Map>
+					<NextScreenId>713</NextScreenId>
+				</Action>
+			</Actions>
+		</Screen> 
+		<Screen>
+		<Id>713</Id>
+		<Receivable>
+			<ReceivableName></ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1,99]</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>712</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>DUMMYSERVICE</ServiceName>
+				<Parameters></Parameters>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.ConfirmationScreenResponseHandler</ResponseHandlerName>
+					<MaskableFields entity_type="ACCOUNTID">accId</MaskableFields>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>The Account number %accId% is being registered for e-Statement.%5CnPress%5Cn1.Proceed%5Cn99.MainMenu </Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>1</Map>
+				<NextScreenId>714</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>714</Id>
+		<PrevScreenId>713</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>REGESTATEMENT</ServiceName>
+				<Parameters>accId,branchCode</Parameters>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>||$REG_ESTATEMENT$||%5Cn99.Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>
+		</TextTemplates>
+		<!-- <EndOfUsecase>True</EndOfUsecase> -->
+	</Screen>
+	
+	
+	<!-- Sand Report Lost Card start -->
+	<!-- IMPS P2M -->
+	<Screen>
+		<Id>131</Id>
+		<PrevScreenId>39</PrevScreenId>
+		<Receivable>
+			<ReceivableName>fromAccId</ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1-9]</ValidatePattern>
+		</Receivable>
+		<RecordsPerPage>6</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>FT_MMID_FROM_ACCT_USSD</ServiceName>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+					<MaskableFields entity_type="ACCOUNTID">AccountId</MaskableFields>
+					<UserOptionKey>AccountId</UserOptionKey>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>Please Choose an Account:%5Cn ||$counter$.$AccountId$|| %5Cn99.Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu.</Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>132</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	
+	<Screen>
+		<Id>132</Id>
+		<Receivable>
+			<ReceivableName>merMobileNo</ReceivableName>
+			<Type>value</Type>
+			<ValidatePattern>[1-9][0-9]{9}</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>131</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<TextTemplates>
+			<Success>Please Enter the Merchant Mobile Number</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>133</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>133</Id>
+		<Receivable>
+			<ReceivableName>mmid</ReceivableName>
+			<Type>value</Type>
+			<ValidatePattern>[1-9][0-9]{6}</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>132</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<TextTemplates>
+			<Success>Please Enter the Merchant MMID</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>134</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	
+	<Screen>
+		<Id>134</Id>
+		<Receivable>
+			<ReceivableName>amount</ReceivableName>
+			<Type>value</Type>
+			<ValidatePattern>(?!^0*$)(?!^0*\.0*$)^\d{1,15}(\.\d{1,2})?$</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>133</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<TextTemplates>
+			<Success>Please Enter the Amount</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>135</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>135</Id>
+		<Receivable>
+			<ReceivableName>payRef</ReceivableName>
+			<Type>value</Type>
+			<ValidatePattern>[a-zA-Z0-9]*</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>134</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<TextTemplates>
+			<Success>Please Enter the Payment Reference</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>136</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	
+	<Screen>
+		<Id>136</Id>
+		<Receivable>
+			<ReceivableName></ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1,99]</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>135</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>DUMMYSERVICE</ServiceName>
+				<Parameters></Parameters>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.ConfirmationScreenResponseHandler</ResponseHandlerName>
+					<MaskableFields entity_type="ACCOUNTID">fromAccId</MaskableFields>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>You have selected From account: %fromAccId%, Merchant Mobile Number: %merMobileNo%, Merchant MMID: %mmid%, Amount: %amount%, Payment Reference: %payRef%.%5CnPress 1.Confirm%5Cn2.Back%5Cn99.MainMenu </Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>1</Map>
+				<NextScreenId>137</NextScreenId>
+			</Action>
+			<Action>
+				<Map>2</Map>
+				<NextScreenId>131</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	
+	<Screen>
+		<Id>137</Id>
+		<Receivable>
+			<Type>index</Type>
+			<ValidatePattern>[1]</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>136</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>IMPS_FT_MERCHANT</ServiceName>
+				<Parameters>fromAccId,merMobileNo,mmid,amount,payRef</Parameters>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>||$IMPS_FT_MERCHANT_MSG$||. 88.IMPS Menu 99.Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>88</Map>
+				<NextScreenId>39</NextScreenId>
+			</Action>
+			<Action>
+				<Map>99</Map>
+				<NextScreenId>90</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	
+	<!-- Deregister -->
+		<Screen>
+		<Id>186</Id>
+		<Receivable>
+			<ReceivableName></ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1,99]</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>108</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage> 
+		<UserOptions>1,2,3</UserOptions>
+		<Services>
+			<Service>
+				<ServiceName>DUMMYSERVICE</ServiceName>
+				<Parameters></Parameters>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.ConfirmationScreenResponseHandler</ResponseHandlerName>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>Are you sure you want to deregister from USSD channel? Press 1. Confirm 2.Back 99.Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>1</Map>
+				<NextScreenId>187</NextScreenId>
+			</Action>
+			<Action>
+				<Map>2</Map>
+				<NextScreenId>108</NextScreenId>
+			</Action>
+			<Action>
+				<Map>99</Map>
+				<NextScreenId>90</NextScreenId>
+			</Action>
+		</Actions>		
+	</Screen>	
+	<Screen>
+		<Id>187</Id>
+		<Receivable>
+			<Type>index</Type>
+			<ValidatePattern>[1]</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>186</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage> 
+		<Services>
+			<Service>
+				<ServiceName>USSD_DEREG</ServiceName>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>You have been de-registered from USSD Channel. Please login to Mobile App to register again.</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>	
+		</TextTemplates>
+		<!-- <EndOfUsecase>True</EndOfUsecase> -->		
+	</Screen>
+	<Screen>
+		<Id>190</Id>
+		<PrevScreenId>2</PrevScreenId>
+		<Receivable>
+			<ReceivableName></ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1-9,99]</ValidatePattern>
+		</Receivable>
+		<RecordsPerPage>0</RecordsPerPage>
+		<UserOptions>1,2,3</UserOptions>
+		<TextTemplates>
+			<Success>1.Mini Statement%5Cn2.Forex Rates%5Cn3.Loan Details%5Cn%5Cn99.Main Menu</Success>
+			<Error> </Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>1</Map>
+				<NextScreenId>7</NextScreenId>
+			</Action>
+			<Action>
+				<Map>2</Map>
+				<NextScreenId>1008</NextScreenId>
+			</Action>
+			<Action>
+				<Map>3</Map>
+				<NextScreenId>195</NextScreenId>
+			</Action>
+			<Action>
+				<Map>99</Map>
+				<NextScreenId>90</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	
+	<!-- Utility Bill Payment Starts -->
+	<Screen>
+		<Id>193</Id>
+		<PrevScreenId>2</PrevScreenId>
+		<Receivable>
+			<ReceivableName>uCatId</ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[0-9]*</ValidatePattern>
+		</Receivable>
+		<RecordsPerPage>10</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>USSD_UTILITYCAT_LIST</ServiceName>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+					<UserOptionKey>uCatId</UserOptionKey>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>||$counter$.$uCat$|| %5Cn99.Main Menu</Success>
+			<Error> </Error>
+		</TextTemplates>
+		<Actions>
+			<!-- <Action>
+				<Map>pass</Map>
+				<NextScreenId>250</NextScreenId>
+			</Action>-->
+			 <Action>
+				<Map>13</Map>
+				<NextScreenId>1042</NextScreenId>
+			</Action>
+			<Action>
+				<Map>2</Map>
+				<NextScreenId>1030</NextScreenId>
+			</Action>
+			<Action>
+				<Map>3</Map>
+				<NextScreenId>198</NextScreenId>
+			</Action>
+			<Action>
+				<Map>4</Map>
+				<NextScreenId>1050</NextScreenId>
+			</Action>
+			<Action>
+				<Map>5</Map>
+				<NextScreenId>1050</NextScreenId>
+			</Action>
+			<Action>
+				<Map>6</Map>
+				<NextScreenId>1050</NextScreenId>
+			</Action>
+			<Action>
+				<Map>7</Map>
+				<NextScreenId>1050</NextScreenId>
+			</Action>
+			<Action>
+				<Map>8</Map>
+				<NextScreenId>198</NextScreenId>
+			</Action>
+			<Action>
+				<Map>9</Map>
+				<NextScreenId>198</NextScreenId>
+			</Action>
+			<Action>
+				<Map>10</Map>
+				<NextScreenId>1042</NextScreenId>
+			</Action>
+			<Action>
+				<Map>11</Map>
+				<NextScreenId>1042</NextScreenId>
+			</Action>
+			<Action>
+				<Map>12</Map>
+				<NextScreenId>1042</NextScreenId>
+			</Action>
+			<Action>
+				<Map>1</Map>
+				<NextScreenId>1030</NextScreenId>
+			</Action>
+			<Action>
+				<Map>14</Map>
+				<NextScreenId>198</NextScreenId>
+			</Action>
+			<Action>
+				<Map>15</Map>
+				<NextScreenId>198</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>1030</Id>
+		<PrevScreenId>193</PrevScreenId>
+		<Receivable>
+			<ReceivableName>consumerCode</ReceivableName>
+			<Type>value</Type>
+			<ValidatePattern>[0-9]*</ValidatePattern>
+		</Receivable>
+		<RecordsPerPage>0</RecordsPerPage>	 
+		<TextTemplates>
+			<Success>Please enter the topup mobile number. %5Cn99.Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu.</Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>194</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>1050</Id>
+		<PrevScreenId>193</PrevScreenId>
+		<Receivable>
+			<ReceivableName>consumerCode</ReceivableName>
+			<Type>value</Type>
+			<ValidatePattern>[0-9]*</ValidatePattern>
+		</Receivable>
+		<RecordsPerPage>0</RecordsPerPage>	 
+		<TextTemplates>
+			<Success>Please enter mobile number.</Success>
+			<Error>%5Cn%5Cn99.Main Menu.</Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>1043</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>	
+	<Screen>
+		<Id>1042</Id>
+		<PrevScreenId>193</PrevScreenId>
+		<Receivable>
+			<ReceivableName>consumerCode</ReceivableName>
+			<Type>value</Type>
+			<ValidatePattern>[0-9]*</ValidatePattern>
+		</Receivable>
+		<RecordsPerPage>0</RecordsPerPage>	 
+		<TextTemplates>
+			<Success>Please enter Card/TV number.</Success>
+			<Error>%5Cn%5Cn99.Main Menu.</Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>1043</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>1043</Id>
+		<PrevScreenId>1042</PrevScreenId>
+		<Receivable>
+			<ReceivableName>fromAccIdBillPmt</ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1-9]</ValidatePattern>
+		</Receivable>
+		<RecordsPerPage>6</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>BAYACCT%20OPR</ServiceName>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+					<MaskableFields entity_type="ACCOUNTID">AccountId</MaskableFields>
+					<UserOptionKey>AccountId</UserOptionKey>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>Please choose a from account:||$counter$.$AccountId$|| %5Cn99.Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu.</Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>1044</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>1044</Id>
+		<Receivable>
+			<ReceivableName>subKeyId</ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[0-9]*</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>1043</PrevScreenId>
+		<RecordsPerPage>10</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>USSD_UTILITYCAT_SUB_KEY</ServiceName>
+				<Parameters>consumerCode,uCatId</Parameters>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+					<UserOptionKey>subKeyPrice</UserOptionKey>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>Choose a package from List:||$counter$.$subKeyName$|| %5Cn99.MainMenu </Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>1045</NextScreenId>
+			</Action>
+			<Action>
+				<Map>99</Map>
+				<NextScreenId>90</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>1045</Id>
+		<Receivable>
+			<ReceivableName></ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1,99]</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>1062</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>DUMMYSERVICE</ServiceName>
+				<Parameters></Parameters>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.ConfirmationScreenResponseHandler</ResponseHandlerName>
+					<MaskableFields entity_type="ACCOUNTID">fromAccIdMobMoney</MaskableFields>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>You have selected from account: %fromAccIdBillPmt%, Mobile Number: %consumerCode% for amount %subKeyPrice%. %5CnPress 1.Proceed%5Cn99.MainMenu </Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>1</Map>
+				<NextScreenId>1046</NextScreenId>
+			</Action>
+			<Action>
+				<Map>99</Map>
+				<NextScreenId>90</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>1046</Id>
+		<Receivable>
+			<Type>index</Type>
+			<ValidatePattern>[1]</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>1044</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>BILL_PMT_SUBMIT_UG</ServiceName>
+				<Parameters>fromAccIdBillPmt,consumerCode,uCatId,subKeyId</Parameters>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>||$BILL_PMT_SUBMIT_UG$|| 99.Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>99</Map>
+				<NextScreenId>90</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>250</Id>
+		<PrevScreenId>193</PrevScreenId>
+		<Receivable>
+			<ReceivableName>uCat</ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1-9]</ValidatePattern>
+		</Receivable>
+		<RecordsPerPage>0</RecordsPerPage>		
+		<Services>
+			<Service>
+				<ServiceName>USSD_UTILITYCAT_SUB_KEY</ServiceName>
+				<Parameters>uCat</Parameters>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+					
+				</ResponseHandler>
+			</Service>
+		</Services> 
+		<TextTemplates>
+			<Success>Please enter ||$SUBSCRIPTION_KEY$||: %5Cn%5Cn99.Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu.</Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>194</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>198</Id>
+		<Receivable>
+			<ReceivableName>consumerCode</ReceivableName>
+			<Type>value</Type>
+			<ValidatePattern>[0-9]*</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>193</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<TextTemplates>
+			<Success>Enter the meter number.</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>1043</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>194</Id>
+		<PrevScreenId>198</PrevScreenId>
+		<Receivable>
+			<ReceivableName>fromAccIdBillPmt</ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1-9]</ValidatePattern>
+		</Receivable>
+		<RecordsPerPage>6</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>BAYACCT%20OPR</ServiceName>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+					<MaskableFields entity_type="ACCOUNTID">AccountId</MaskableFields>
+					<UserOptionKey>AccountId</UserOptionKey>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>Please Choose a from Account%5Cn||$counter$.$AccountId$|| 99.Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu.</Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>197</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>	
+	<Screen>
+		<Id>197</Id>
+		<Receivable>
+			<ReceivableName>uAmtValue</ReceivableName>
+			<Type>value</Type>
+			<ValidatePattern>(?!^0*$)(?!^0*\.0*$)^\d{1,15}(\.\d{1,2})?$</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>194</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<TextTemplates>
+			<Success>Please enter the amount you wish to pay</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>199</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>199</Id>
+		<Receivable>
+			<ReceivableName></ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1,99]</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>18</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>DUMMYSERVICE</ServiceName>
+				<Parameters></Parameters>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.ConfirmationScreenResponseHandler</ResponseHandlerName>
+					<MaskableFields entity_type="ACCOUNTID">fromAccIdBillPmt</MaskableFields>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>You have selected from account: %fromAccIdBillPmt%, Paybill Category: %uCatId%, Amount: %uAmtValue%. %5CnPress 1.Proceed%5Cn99.Main Menu </Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>1</Map>
+				<NextScreenId>200</NextScreenId>
+			</Action>
+			<Action>
+				<Map>99</Map>
+				<NextScreenId>90</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>200</Id>
+		<Receivable>
+			<Type>index</Type>
+			<ValidatePattern>[1]</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>199</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>BILL_PMT_SUBMIT_UG</ServiceName>
+				<Parameters>fromAccIdBillPmt,consumerCode,uCatId,uAmtValue</Parameters>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>||$BILL_PMT_SUBMIT_UG$|| 99.Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>99</Map>
+				<NextScreenId>90</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<!-- Utility Bill Payment ends -->
+	<Screen>
+			<Id>195</Id>
+			<Receivable>
+				<ReceivableName>accId</ReceivableName>
+				<Type>index</Type>
+				<ValidatePattern>[1-9]</ValidatePattern>
+			</Receivable>
+			<PrevScreenId>7</PrevScreenId>
+			<RecordsPerPage>6</RecordsPerPage>
+			<Services>
+				<Service>
+					<ServiceName>BAYACCT%20LON</ServiceName>
+					<ResponseHandler>
+						<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+						<MaskableFields entity_type="ACCOUNTID">AccountId</MaskableFields>
+						<UserOptionKey>AccountId,ACCT_TYPE</UserOptionKey>
+					</ResponseHandler>
+				</Service>
+			</Services>
+			<TextTemplates>
+				<Success>Please Choose a Loan Account:%5Cn ||$counter$.$AccountId$|| 99.Main Menu </Success>
+				<Error>%5Cn%5Cn99.Main Menu</Error>	
+			</TextTemplates>
+			<Actions>
+				<Action>
+					<Map>pass</Map>
+					<NextScreenId>118</NextScreenId>
+				</Action>
+			</Actions>
+	</Screen>
+	<Screen>
+		<Id>196</Id>
+		<PrevScreenId>2</PrevScreenId>
+		<Receivable>
+			<ReceivableName></ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1-9,99]</ValidatePattern>
+		</Receivable>
+		<RecordsPerPage>0</RecordsPerPage>
+		<UserOptions>1,2,3</UserOptions>
+		<TextTemplates>
+			<Success>1.Change PIN%5Cn2.Language%5Cn%5Cn99.Main Menu</Success>
+			<Error> </Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>1</Map>
+				<NextScreenId>181</NextScreenId>
+			</Action>
+			<Action>
+				<Map>2</Map>
+				<NextScreenId>239</NextScreenId>
+			</Action>
+			<Action>
+				<Map>99</Map>
+				<NextScreenId>90</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>202</Id>
+		<PrevScreenId>108</PrevScreenId>
+		<Receivable>
+			<ReceivableName>accId</ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1-9]</ValidatePattern>
+		</Receivable>
+		<RecordsPerPage>6</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>BAYACCT%20OPR</ServiceName>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+					<MaskableFields entity_type="ACCOUNTID">AccountId</MaskableFields>
+					<UserOptionKey>AccountId</UserOptionKey>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>Please Choose an Account:%5Cn ||$counter$.$AccountId$|| %5Cn 99.Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu.</Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>203</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>203</Id>
+		<PrevScreenId>202</PrevScreenId>
+		<Receivable>
+			<ReceivableName>noOfLeaves</ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1-9]</ValidatePattern>
+		</Receivable>
+		<RecordsPerPage>0</RecordsPerPage>		
+		<Services>
+			<Service>
+				<ServiceName>COCD%20POR</ServiceName>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+					<UserOptionKey>CM_Code</UserOptionKey>
+				</ResponseHandler>
+			</Service>
+		</Services> 
+		<TextTemplates>
+			<Success>Please Choose Number of Leaves:%5Cn ||$counter$.$CD_Desc$|| %5Cn 5.Back 99.Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu.</Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>62</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<!-- <Screen>
+		<Id>203</Id>
+		<Receivable>
+			<ReceivableName>noOfLeaves</ReceivableName>
+			<Type>value</Type>
+			<ValidatePattern>(?!^0*$)(?!^0*\.0*$)^\d{1,15}(\.\d{1,2})?$</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>202</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<TextTemplates>
+			<Success>Enter the number of Receipt book that you wish to receive</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>204</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen> -->
+	<Screen>
+		<Id>204</Id>
+		<PrevScreenId>203</PrevScreenId>
+		<Receivable>
+			<ReceivableName>rptBlColPtName</ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1-9]</ValidatePattern>
+		</Receivable>
+		<RecordsPerPage>0</RecordsPerPage>		
+		<Services>
+			<Service>
+				<ServiceName>RPT_BK_COLPT_LIST_RW</ServiceName>
+				<Parameters>accId,noOfLeaves</Parameters>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+					<UserOptionKey>receiptColPtName</UserOptionKey>
+				</ResponseHandler>
+			</Service>
+		</Services> 
+		<TextTemplates>
+			<Success>Select collection point:%5Cn ||$counter$.$receiptColPtName$|| 5.Back 99.Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu.</Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>205</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>205</Id>
+		<Receivable>
+			<Type>index</Type>
+			<ValidatePattern>[1]</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>204</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>RPT_BK_SUBMIT_RW</ServiceName>
+				<Parameters>accId,noOfLeaves,rptBlColPtName</Parameters>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>||$RPT_BK_SUBMIT_RW_MSG$|| 99.Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>99</Map>
+				<NextScreenId>90</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>206</Id>
+		<PrevScreenId>108</PrevScreenId>
+		<Receivable>
+			<ReceivableName>fromAccIdPmtOrdr</ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1-9]</ValidatePattern>
+		</Receivable>
+		<RecordsPerPage>6</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>BAYACCT%20OPR</ServiceName>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+					<MaskableFields entity_type="ACCOUNTID">AccountId</MaskableFields>
+					<UserOptionKey>AccountId</UserOptionKey>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>Please Choose an Account:%5Cn ||$counter$.$AccountId$|| %5Cn 99.Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu.</Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>207</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>207</Id>
+		<PrevScreenId>206</PrevScreenId>
+		<Receivable>
+			<ReceivableName>pmtOrdNoLvs</ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1-3,99]</ValidatePattern>
+		</Receivable>
+		<RecordsPerPage>0</RecordsPerPage>
+		<UserOptions>1,2,3</UserOptions>
+		<TextTemplates>
+			<Success>Please Choose Number of Leaves :%5Cn 1.25 2.50 3.100 %5Cn99.Main Menu</Success>
+			<Error> </Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>208</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>208</Id>
+		<Receivable>
+			<Type>index</Type>
+			<ValidatePattern>[1]</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>207</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>PMT_ORDR_SUBMIT_RW</ServiceName>
+				<Parameters>fromAccIdPmtOrdr,pmtOrdNoLvs</Parameters>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>||$PMT_ORDR_SUBMIT_RW_MSG$|| 99.Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>99</Map>
+				<NextScreenId>90</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<!-- OWN Transfer -->
+	<Screen>
+		<Id>192</Id>
+		<PrevScreenId>106</PrevScreenId>
+		<Receivable>
+			<ReceivableName>fromAccIdOwnTnf</ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1-9]</ValidatePattern>
+		</Receivable>
+		<RecordsPerPage>6</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>BAYACCT%20OPR</ServiceName>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+					<MaskableFields entity_type="ACCOUNTID">AccountId</MaskableFields>
+					<UserOptionKey>AccountId</UserOptionKey>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>Please choose a From Account%5Cn||$counter$.$AccountId$|| 99.Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu.</Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>209</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>209</Id>
+		<PrevScreenId>192</PrevScreenId>
+		<Receivable>
+			<ReceivableName>toAccOwnTnf</ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1-9]</ValidatePattern>
+		</Receivable>
+		<RecordsPerPage>0</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>BAYACCT%20OPR</ServiceName>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+					<MaskableFields entity_type="ACCOUNTID">AccountId</MaskableFields>
+					<UserOptionKey>AccountId</UserOptionKey>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>Please Choose a To Account:%5Cn ||$counter$.$AccountId$|| %5Cn 5.Back 99.Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu.</Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>210</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>210</Id>
+		<Receivable>
+			<ReceivableName>ownTnfAmount</ReceivableName>
+			<Type>value</Type>
+			<ValidatePattern>(?!^0*$)(?!^0*\.0*$)^\d{1,15}(\.\d{1,2})?$</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>209</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<TextTemplates>
+			<Success>Please enter the amount you wish to transfer</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>211</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>211</Id>
+		<Receivable>
+			<ReceivableName></ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1,99]</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>210</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>DUMMYSERVICE</ServiceName>
+				<Parameters></Parameters>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.ConfirmationScreenResponseHandler</ResponseHandlerName>
+					<MaskableFields entity_type="ACCOUNTID">fromAccIdMobMoney</MaskableFields>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>You have selected from account: %fromAccIdOwnTnf%, to account: %toAccOwnTnf%, Amount: %ownTnfAmount%.%5CnPress 1.Proceed%5Cn99.MainMenu </Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>1</Map>
+				<NextScreenId>212</NextScreenId>
+			</Action>
+			<Action>
+				<Map>99</Map>
+				<NextScreenId>90</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>212</Id>
+		<Receivable>
+			<Type>index</Type>
+			<ValidatePattern>[1]</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>211</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>OWN_TRANSFER_SUBMIT_UG</ServiceName>
+				<Parameters>fromAccIdOwnTnf,toAccOwnTnf,ownTnfAmount</Parameters>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>||$OWN_TRANSFER_SUBMIT_UG_MSG$|| 99.Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>99</Map>
+				<NextScreenId>90</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>	
+	
+	<!-- Local Transfer Ends -->
+	<Screen>
+		<Id>534</Id>
+		<Receivable>
+			<Type>index</Type>
+			<ValidatePattern>[1-2]</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>2</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<UserOptions>1,2</UserOptions>
+		<TextTemplates>
+			<Success>Please Choose :%5Cn1.Mobile Money- Send Money%5Cn2.Mobile Money - Receive Money%5Cn%5Cn99.Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>1</Map>
+				<NextScreenId>214</NextScreenId>
+			</Action>
+			<Action>
+				<Map>2</Map>
+				<NextScreenId>535</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>213</Id>
+		<PrevScreenId>534</PrevScreenId>
+		<Receivable>
+			<ReceivableName>mobMoneyCat</ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[0-9]*</ValidatePattern>
+		</Receivable>
+		<RecordsPerPage>0</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>MOBMONEYCATLIST_UG</ServiceName>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+					<UserOptionKey>mobMoneyCat</UserOptionKey>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>||$counter$.$mobMoneyCat$|| 99.Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu.</Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>214</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>214</Id>
+		<PrevScreenId>534</PrevScreenId>
+		<Receivable>
+			<ReceivableName>fromAccIdMobMoney</ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1-9]</ValidatePattern>
+		</Receivable>
+		<RecordsPerPage>6</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>BAYACCT%20OPR</ServiceName>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+					<MaskableFields entity_type="ACCOUNTID">AccountId</MaskableFields>
+					<UserOptionKey>AccountId</UserOptionKey>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>Please Choose an Account:%5Cn ||$counter$.$AccountId$|| 99.Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu.</Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>215</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>	
+	<Screen>
+		<Id>215</Id>
+		<Receivable>
+			<ReceivableName>mobMoneyMobNo</ReceivableName>
+			<Type>value</Type>
+			<ValidatePattern>[0-9]*</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>214</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<TextTemplates>
+			<Success>Please enter the Mobile number(Including country code. Ex: 256xxxxxxxxx) where you want to send money to</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>216</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>216</Id>
+		<Receivable>
+			<ReceivableName>mobMoneyAmt</ReceivableName>
+			<Type>value</Type>
+			<ValidatePattern>[0-9]*</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>215</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<TextTemplates>
+			<Success>Please enter the amount you wish to transfer</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>218</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>217</Id>
+		<Receivable>
+			<ReceivableName>mobMoneyBenf</ReceivableName>
+			<Type>value</Type>
+			<ValidatePattern>[0-9]*</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>215</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<TextTemplates>
+			<Success>Please enter the beneficiary you wish to transfer</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>218</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>218</Id>
+		<Receivable>
+			<ReceivableName></ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1,99]</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>216</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>DUMMYSERVICE</ServiceName>
+				<Parameters></Parameters>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.ConfirmationScreenResponseHandler</ResponseHandlerName>
+					<MaskableFields entity_type="ACCOUNTID">fromAccIdMobMoney</MaskableFields>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>You have selected from account: %fromAccIdMobMoney%, Mobile Number: %mobMoneyMobNo%, Amount: %mobMoneyAmt%.%5CnPress 1.Proceed%5Cn99.MainMenu </Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>1</Map>
+				<NextScreenId>219</NextScreenId>
+			</Action>
+			<Action>
+				<Map>99</Map>
+				<NextScreenId>90</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>219</Id>
+		<Receivable>
+			<Type>index</Type>
+			<ValidatePattern>[1]</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>218</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>MOBILE_MONEY_SUBMIT_UG</ServiceName>
+				<Parameters>fromAccIdMobMoney,mobMoneyMobNo,mobMoneyAmt</Parameters>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>||$MOBILE_MONEY_SUBMIT_UG_MSG$|| 99.Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>99</Map>
+				<NextScreenId>90</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>221</Id>
+		<PrevScreenId>2</PrevScreenId>
+		<Receivable>
+			<!-- <ReceivableName>topUpCat</ReceivableName> -->
+			<Type>index</Type>
+			<ValidatePattern>[1-2,99]</ValidatePattern>
+		</Receivable>
+		<RecordsPerPage>0</RecordsPerPage>
+		<UserOptions>1,2</UserOptions>
+		<TextTemplates>
+			<Success>Please select the Mobile Topup Type%5Cn1.Top up my number%5Cn 2.Top up another number%5Cn%5Cn 99.Main Menu</Success>
+			<Error> </Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>1</Map>
+				<NextScreenId>222</NextScreenId>
+			</Action>
+			<Action>
+				<Map>2</Map>
+				<NextScreenId>223</NextScreenId>
+			</Action>
+			<Action>
+				<Map>99</Map>
+				<NextScreenId>90</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>222</Id>
+		<PrevScreenId>221</PrevScreenId>
+		<Receivable>
+			<ReceivableName>topUpMobNo</ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1-9]</ValidatePattern>
+		</Receivable>
+		<RecordsPerPage>0</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>FETCH_SELF_MOBNO_RW</ServiceName>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+					<UserOptionKey>SelfMobNo</UserOptionKey>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>The mobile number to buy Airtime for is: ||$SelfMobNo$|| Press 1.Proceed 2.Back 99.MainMenu</Success>
+			<Error>%5Cn%5Cn99.Main Menu.</Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>1</Map>
+				<NextScreenId>224</NextScreenId>
+			</Action>
+			<Action>
+				<Map>2</Map>
+				<NextScreenId>221</NextScreenId>
+			</Action>
+			<Action>
+				<Map>99</Map>
+				<NextScreenId>90</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>223</Id>
+		<Receivable>
+			<ReceivableName>topUpMobNo</ReceivableName>
+			<Type>value</Type>
+			<ValidatePattern>[0-9]*</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>221</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<TextTemplates>
+			<Success>Please enter the mobile number(Including country code. Ex: 256xxxxxxxxx) to Topup.</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>224</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>224</Id>
+		<PrevScreenId>222</PrevScreenId>
+		<Receivable>
+			<ReceivableName>topUpUtilCat</ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1-9]</ValidatePattern>
+		</Receivable>
+		<RecordsPerPage>0</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>MTOPUP_UTIL_LIST_RW</ServiceName>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+					<UserOptionKey>topUpUtilCatName</UserOptionKey>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>Please select the Utility%5Cn ||$counter$.$topUpUtilCatName$|| 99.Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu.</Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>225</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>225</Id>
+		<PrevScreenId>224</PrevScreenId>
+		<Receivable>
+			<ReceivableName>mtuFromAccId</ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1-9]</ValidatePattern>
+		</Receivable>
+		<RecordsPerPage>6</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>BAYACCT%20OPR</ServiceName>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+					<MaskableFields entity_type="ACCOUNTID">AccountId</MaskableFields>
+					<UserOptionKey>AccountId</UserOptionKey>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>Please choose a from account%5Cn||$counter$.$AccountId$|| 99.Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu.</Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>226</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>226</Id>
+		<Receivable>
+			<ReceivableName>mtuAmt</ReceivableName>
+			<Type>value</Type>
+			<ValidatePattern>(?!^0*$)(?!^0*\.0*$)^\d{1,15}(\.\d{1,2})?$</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>225</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<TextTemplates>
+			<Success>Please enter the amount you wish to transfer</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>227</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>227</Id>
+		<Receivable>
+			<ReceivableName></ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1,99]</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>226</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>DUMMYSERVICE</ServiceName>
+				<Parameters></Parameters>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.ConfirmationScreenResponseHandler</ResponseHandlerName>
+					<MaskableFields entity_type="ACCOUNTID">mtuFromAccId</MaskableFields>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>Mobile Number is : %topUpMobNo%, From account: %mtuFromAccId%, Utility Category: %topUpUtilCat%, Amount: %mtuAmt%.%5Cn%5CnPress 1.Proceed%5Cn99.MainMenu </Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>1</Map>
+				<NextScreenId>1053</NextScreenId>
+			</Action>
+			<Action>
+				<Map>99</Map>
+				<NextScreenId>90</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>1053</Id>
+		<Receivable>
+			<ReceivableName>txnPassword</ReceivableName>
+			<Type>value</Type>
+			<ValidatePattern>[0-9]{6}</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>227</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<TextTemplates>
+			<Success>Please Enter your transaction PIN to authorize</Success>
+			<Error>Press 99.For Main Menu</Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>228</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>228</Id>
+		<Receivable>
+			<Type>index</Type>
+			<ValidatePattern>[1]</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>1053</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>MTU_SUBMIT_RW</ServiceName>
+				<Parameters>mtuFromAccId,topUpUtilCat,topUpMobNo,mtuAmt,txnPassword</Parameters>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>||$MTU_SUBMIT_RW_MSG$|| 99.Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>99</Map>
+				<NextScreenId>90</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	
+	
+	<!-- Mobile Money - Receive -->
+	<Screen>
+		<Id>535</Id>
+		<Receivable>
+			<ReceivableName>receiveMobMoneyCat</ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1-2]</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>534</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<UserOptions>AIRTEL,MTN</UserOptions>
+		<TextTemplates>
+			<Success>Please Choose an Mobile money network:%5Cn1.Airtel Money%5Cn2.MTN%5Cn3.Loan%5Cn99.Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>1</Map>
+				<NextScreenId>536</NextScreenId>
+			</Action>
+			<Action>
+				<Map>2</Map>
+				<NextScreenId>536</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>536</Id>
+		<Receivable>
+			<ReceivableName>receiveMoneyMobNo</ReceivableName>
+			<Type>value</Type>
+			<ValidatePattern>[0-9]*</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>535</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<TextTemplates>
+			<Success>Reply with from Mobile Number.</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>537</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>537</Id>
+		<Receivable>
+			<ReceivableName>receiveMoneyAmt</ReceivableName>
+			<Type>value</Type>
+			<ValidatePattern>(?!^0*$)(?!^0*\.0*$)^\d{1,15}(\.\d{1,2})?$</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>536</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<TextTemplates>
+			<Success>Reply with Amount (UGX)</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>539</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>538</Id>
+		<Receivable>
+			<ReceivableName>receiveMobMoneyRefNum</ReceivableName>
+			<Type>value</Type>
+			<ValidatePattern>[0-9]{6}</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>537</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<TextTemplates>
+			<Success>Reply with beneficiary account</Success>
+			<Error>Press 99.For Main Menu</Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>539</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>539</Id>
+		<Receivable>
+			<ReceivableName>receiveMoneyAccId</ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1-9]</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>537</PrevScreenId>
+		<RecordsPerPage>6</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>BAYACCT%20OPR</ServiceName>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+					<MaskableFields entity_type="ACCOUNTID">AccountId</MaskableFields>
+					<UserOptionKey>AccountId</UserOptionKey>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>Please choose a to account:%5Cn ||$counter$.$AccountId$|| 99.Main Menu </Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>540</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>540</Id>
+		<Receivable>
+			<ReceivableName></ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1,99]</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>539</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>DUMMYSERVICE</ServiceName>
+				<Parameters></Parameters>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.ConfirmationScreenResponseHandler</ResponseHandlerName>
+					<MaskableFields entity_type="ACCOUNTID">mtuFromAccId</MaskableFields>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>The Mobile Number is :  %receiveMoneyMobNo%.You have selected account: %receiveMoneyAccId%, Amount: %receiveMoneyAmt%.%5Cn%5CnPress 1.Proceed%5Cn99.MainMenu </Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>
+			
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>1</Map>
+				<NextScreenId>541</NextScreenId>
+			</Action>
+			<Action>
+				<Map>99</Map>
+				<NextScreenId>90</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>541</Id>
+		<Receivable>
+			<Type>index</Type>
+			<ValidatePattern>[1]</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>540</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>MOB_MONEY_RECEIVE_UG</ServiceName>
+				<Parameters>receiveMoneyAccId,receiveMoneyMobNo,receiveMoneyAmt,receiveMobMoneyCat</Parameters>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>||$MOB_MONEY_RECEIVE_UG_MSG$|| 99.Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>99</Map>
+				<NextScreenId>90</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	
+	<!-- Mobile Money - Receive End-->
+	<!-- Government Payment -->
+	<!-- URA Payment -->
+	<Screen>
+		<Id>501</Id>
+		<Receivable>
+			<Type>index</Type>
+			<ValidatePattern>[1-3]</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>2</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<UserOptions>1,2,3</UserOptions>
+		<TextTemplates>
+			<Success>Please select payment type:%5Cn1. URA%5Cn2. NSSF%5Cn%5Cn99.Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>1</Map>
+				<NextScreenId>502</NextScreenId>
+			</Action>
+			<Action>
+				<Map>2</Map>
+				<NextScreenId>509</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>502</Id>
+		<Receivable>
+			<ReceivableName>uraRefNum</ReceivableName>
+			<Type>value</Type>
+			<ValidatePattern>[0-9]*</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>501</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<TextTemplates>
+			<Success>Enter payment reference number</Success>
+			<Error>Press 99.For Main Menu</Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>503</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>503</Id>
+		<Receivable>
+		<ReceivableName>uraDetails</ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[0-9]*</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>502</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>USSDURADETAILS</ServiceName>
+				<Parameters>uraRefNum</Parameters>
+				<ResponseHandler>
+				<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+					<UserOptionKey>billAmount,billExpiryDate</UserOptionKey>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>Bill Details:||$billAmount$, $billStatusCode$, $billExpiryDate$|| 1.Continue%5Cn99.Main Menu</Success>			<Error>%5Cn%5Cn99.Main Menu</Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>1</Map>
+				<NextScreenId>504</NextScreenId>
+			</Action>
+			<Action>
+				<Map>99</Map>
+				<NextScreenId>90</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>504</Id>
+		<PrevScreenId>503</PrevScreenId>
+		<Receivable>
+			<ReceivableName>uraFromAccId</ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1-9]</ValidatePattern>
+		</Receivable>
+		<RecordsPerPage>6</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>BAYACCT%20OPR</ServiceName>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+					<MaskableFields entity_type="ACCOUNTID">AccountId</MaskableFields>
+					<UserOptionKey>AccountId</UserOptionKey>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>Please choose a source account%5Cn||$counter$.$AccountId$|| 99.Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu.</Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>506</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>505</Id>
+		<Receivable>
+			<ReceivableName>uraBenf</ReceivableName>
+			<Type>value</Type>
+			<ValidatePattern>[0-9]*</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>504</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<TextTemplates>
+			<Success>Please enter the Beneficiary Account.</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>506</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>506</Id>
+		<Receivable>
+			<ReceivableName></ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1,99]</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>504</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>DUMMYSERVICE</ServiceName>
+				<Parameters></Parameters>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.ConfirmationScreenResponseHandler</ResponseHandlerName>
+					<MaskableFields entity_type="ACCOUNTID">rraFromAccId</MaskableFields>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>Reference Number: %uraRefNum%, From Account: %uraFromAccId% %5Cn1.Proceed%5Cn2.Back%5Cn99.Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>1</Map>
+				<NextScreenId>507</NextScreenId>
+			</Action>
+			<Action>
+				<Map>99</Map>
+				<NextScreenId>90</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>507</Id>
+		<Receivable>
+			<Type>index</Type>
+			<ValidatePattern>[1]</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>506</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>USSD_URA_SUBMIT</ServiceName>
+				<Parameters>uraFromAccId,uraRefNum,uraDetails</Parameters>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>||$USSD_URA_SUBMIT_MSG$|| 99.Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>99</Map>
+				<NextScreenId>90</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<!-- URA Payment End-->
+	
+	<!-- NSSF Payment -->
+	
+	<Screen>
+		<Id>509</Id>
+		<Receivable>
+			<ReceivableName>nssfRefNum</ReceivableName>
+			<Type>value</Type>
+			<ValidatePattern>[a-zA-Z0-9_-]*</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>502</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<TextTemplates>
+			<Success>Enter payment reference number</Success>
+			<Error>Press 99.For Main Menu</Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>510</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>510</Id>
+		<Receivable>
+		<ReceivableName>nssfDetails</ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[0-9]*</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>509</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>USSD_NSSF_DETAILS</ServiceName>
+				<Parameters>nssfRefNum</Parameters>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+					<UserOptionKey>billAmount,billExpiryDate</UserOptionKey>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>Bill Details:||$billAmount$, $billStatusCode$, $billExpiryDate$||  1.Continue%5Cn99.Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>1</Map>
+				<NextScreenId>511</NextScreenId>
+			</Action>
+			<Action>
+				<Map>99</Map>
+				<NextScreenId>90</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>511</Id>
+		<PrevScreenId>510</PrevScreenId>
+		<Receivable>
+			<ReceivableName>nssfFromAccId</ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1-9]</ValidatePattern>
+		</Receivable>
+		<RecordsPerPage>6</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>BAYACCT%20OPR</ServiceName>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+					<MaskableFields entity_type="ACCOUNTID">AccountId</MaskableFields>
+					<UserOptionKey>AccountId</UserOptionKey>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>Please choose a source account%5Cn||$counter$.$AccountId$|| 99.Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu.</Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>512</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>512</Id>
+		<Receivable>
+			<ReceivableName>nssfBenf</ReceivableName>
+			<Type>value</Type>
+			<ValidatePattern>[a-zA-Z0-9_-]*</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>511</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<TextTemplates>
+			<Success>Please enter the Beneficiary Account.</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>513</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>513</Id>
+		<Receivable>
+			<ReceivableName></ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1,99]</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>512</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>DUMMYSERVICE</ServiceName>
+				<Parameters></Parameters>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.ConfirmationScreenResponseHandler</ResponseHandlerName>
+					<MaskableFields entity_type="ACCOUNTID">nssfFromAccId</MaskableFields>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>Reference Number: %nssfRefNum%, From Account: %nssfFromAccId%, Benf Account: %nssfBenf% %5Cn1.Proceed%5Cn2.Back%5Cn99.Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>1</Map>
+				<NextScreenId>515</NextScreenId>
+			</Action>
+			<Action>
+				<Map>99</Map>
+				<NextScreenId>90</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>514</Id>
+		<Receivable>
+			<ReceivableName>txnPassword</ReceivableName>
+			<Type>value</Type>
+			<ValidatePattern>[0-9]{6}</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>513</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<TextTemplates>
+			<Success>Please Enter your transaction PIN to authorize</Success>
+			<Error>Press 99.For Main Menu</Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>515</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>515</Id>
+		<Receivable>
+			<Type>index</Type>
+			<ValidatePattern>[1]</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>513</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>USSD_NSSF_SUBMIT</ServiceName>
+				<Parameters>nssfFromAccId,nssfRefNum,nssfBenf,nssfDetails</Parameters>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>||$USSD_NSSF_SUBMIT_MSG$|| 99.Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>99</Map>
+				<NextScreenId>90</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	
+	<!-- NSSF Payment End -->
+	
+	<!-- Government Payment End -->
+	<Screen>
+		<Id>201</Id>
+		<Receivable>
+			<ReceivableName>rraRefNo</ReceivableName>
+			<Type>value</Type>
+			<ValidatePattern>[0-9]*</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>2</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<TextTemplates>
+			<Success>Please input the e-slip/Payment Reference Number received from RRA Payment System</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>229</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>229</Id>
+		<Receivable>
+			<Type>index</Type>
+			<ValidatePattern>[1,99]</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>201</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>RRA_DETAILS</ServiceName>
+				<Parameters>rraRefNo</Parameters>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.InMUSSDStringResponseHandler</ResponseHandlerName>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>||Tax Payer Name:$RRA_TAX_PAYER_NAME$, Tax Payer Tin:$RRA_TAX_PAYER_PIN$, Payment Advice Date: $RRA_PMT_ADV_DT$, Total Tax Amount:$RRA_TOTAL_TAX_AMOUNT$|| 1.Continue%5Cn99.Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>1</Map>
+				<NextScreenId>230</NextScreenId>
+			</Action>
+			<Action>
+				<Map>99</Map>
+				<NextScreenId>90</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>230</Id>
+		<PrevScreenId>229</PrevScreenId>
+		<Receivable>
+			<ReceivableName>rraFromAccId</ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1-9]</ValidatePattern>
+		</Receivable>
+		<RecordsPerPage>6</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>BAYACCT%20OPR</ServiceName>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+					<MaskableFields entity_type="ACCOUNTID">AccountId</MaskableFields>
+					<UserOptionKey>AccountId</UserOptionKey>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>Please choose a from account%5Cn||$counter$.$AccountId$|| 99.Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu.</Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>231</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>231</Id>
+		<Receivable>
+			<ReceivableName>rraAmt</ReceivableName>
+			<Type>value</Type>
+			<ValidatePattern>(?!^0*$)(?!^0*\.0*$)^\d{1,15}(\.\d{1,2})?$</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>230</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<TextTemplates>
+			<Success>Please enter the Total Tax Amount</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>232</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>232</Id>
+		<Receivable>
+			<ReceivableName></ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1,99]</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>231</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>DUMMYSERVICE</ServiceName>
+				<Parameters></Parameters>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.ConfirmationScreenResponseHandler</ResponseHandlerName>
+					<MaskableFields entity_type="ACCOUNTID">rraFromAccId</MaskableFields>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>e-slip Number: %rraRefNo%, From Account: %rraFromAccId%, Total Tax Amount: %rraAmt% %5Cn1.Proceed%5Cn2.Back%5Cn99.Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>1</Map>
+				<NextScreenId>1054</NextScreenId>
+			</Action>
+			<Action>
+				<Map>99</Map>
+				<NextScreenId>90</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>1054</Id>
+		<Receivable>
+			<ReceivableName>txnPassword</ReceivableName>
+			<Type>value</Type>
+			<ValidatePattern>[0-9]{6}</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>231</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<TextTemplates>
+			<Success>Please Enter your transaction PIN to authorize</Success>
+			<Error>Press 99.For Main Menu</Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>233</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>233</Id>
+		<Receivable>
+			<Type>index</Type>
+			<ValidatePattern>[1]</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>1054</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>RRA_SUBMIT</ServiceName>
+				<Parameters>rraFromAccId,rraRefNo,rraAmt,txnPassword</Parameters>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>||$RRA_SUBMIT_MSG$|| 99.Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>99</Map>
+				<NextScreenId>90</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<!-- Transaction PIN change Start -->
+	<Screen>
+	<Id>234</Id>
+		<Receivable>
+			<ReceivableName>oldPasswordPIN</ReceivableName>
+			<Type>value</Type>
+			<ValidatePattern>[0-9]*</ValidatePattern> 
+		</Receivable>
+		<PrevScreenId>196</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<TextTemplates>
+			<Success>Enter your existing USSD Txn PIN 99.Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu </Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>235</NextScreenId>
+			</Action>
+			<Action>
+				<Map>99</Map>
+				<NextScreenId>90</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+	<Id>235</Id>
+		<Receivable>
+			<ReceivableName>newFirstPasswordPIN</ReceivableName>
+			<Type>value</Type>
+			<ValidatePattern>[0-9]*</ValidatePattern> 
+		</Receivable>
+		<PrevScreenId>234</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<TextTemplates>
+			<Success>Enter your New USSD Txn PIN.</Success>
+			<Error>%5Cn%5Cn99.Main Menu </Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>236</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+	<Id>236</Id>
+		<Receivable>
+			<ReceivableName>newSecondPasswordPIN</ReceivableName>
+			<Type>value</Type>
+			<ValidatePattern>[0-9]*</ValidatePattern> 
+		</Receivable>
+		<PrevScreenId>235</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<TextTemplates>
+			<Success>For validation purposes, re-enter the New USSD Txn PIN that you just entered.</Success>
+			<Error>%5Cn%5Cn99.Main Menu </Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>237</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+	<Id>237</Id>
+		<Receivable>
+			<ReceivableName></ReceivableName>
+			<Type></Type>
+			<ValidatePattern>[1-2]</ValidatePattern>
+			
+		</Receivable>
+		<PrevScreenId>236</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<UserOptions>1,2,3</UserOptions>
+		<TextTemplates>
+			<Success>Are you sure to change the USSD Txn PIN? 1.Confirm 99.Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>1</Map>
+				<NextScreenId>238</NextScreenId>
+			</Action>
+			<Action>
+				<Map>99</Map>
+				<NextScreenId>90</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+	<Id>238</Id>
+		<Receivable>
+			<ReceivableName></ReceivableName>
+			<Type></Type>
+			<ValidatePattern></ValidatePattern>
+		</Receivable>
+		<PrevScreenId>237</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>CHANGEUSSDPINTXN</ServiceName>
+				<Parameters>oldPasswordPIN,newFirstPasswordPIN,newSecondPasswordPIN</Parameters>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>Your USSD Txn PIN has been changed 99.Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>2</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<!-- Transaction PIN change End -->
+	<Screen>
+		<Id>239</Id>
+		<PrevScreenId>196</PrevScreenId>
+		<Receivable>
+			<ReceivableName>changeLangCat</ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1-2,99]</ValidatePattern>
+		</Receivable>
+		<RecordsPerPage>0</RecordsPerPage>
+		<UserOptions>1,2</UserOptions>
+		<TextTemplates>
+			<Success>Please select the language%5Cn1.English%5Cn2.Luganda%5Cn%5Cn99.Main Menu</Success>
+			<Error> </Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>1</Map>
+				<NextScreenId>240</NextScreenId>
+			</Action>
+			<Action>
+				<Map>2</Map>
+				<NextScreenId>241</NextScreenId>
+			</Action>
+			<Action>
+				<Map>99</Map>
+				<NextScreenId>90</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+	<Id>240</Id>
+		<Receivable>
+			<ReceivableName></ReceivableName>
+			<Type></Type>
+			<ValidatePattern>[1,99]</ValidatePattern>			
+		</Receivable>
+		<PrevScreenId>239</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<UserOptions>1,2,3</UserOptions>
+		<TextTemplates>
+			<Success>Are you sure to change the language to English?%5Cn1.Confirm%5Cn99.Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>1</Map>
+				<NextScreenId>242</NextScreenId>
+			</Action>
+			<Action>
+				<Map>99</Map>
+				<NextScreenId>90</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+	<Id>241</Id>
+		<Receivable>
+			<ReceivableName></ReceivableName>
+			<Type></Type>
+			<ValidatePattern>[1,99]</ValidatePattern>			
+		</Receivable>
+		<PrevScreenId>239</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<UserOptions>1,2,3</UserOptions>
+		<TextTemplates>
+			<Success>Are you sure to change the language to Luganda?%5Cn1.Confirm%5Cn99.Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>1</Map>
+				<NextScreenId>242</NextScreenId>
+			</Action>
+			<Action>
+				<Map>99</Map>
+				<NextScreenId>90</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>242</Id>
+		<Receivable>
+			<Type>index</Type>
+			<ValidatePattern>[1]</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>239</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>USSDCHANGELANG</ServiceName>
+				<Parameters>changeLangCat</Parameters>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>The Language has been changed to %changeLangCat%.%5Cn9.Logout%5Cn99.Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>9</Map>
+				<NextScreenId>38</NextScreenId>
+			</Action>
+			<Action>
+				<Map>99</Map>
+				<NextScreenId>90</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<!-- Forex Starts -->
+	<Screen>
+		<Id>1008</Id>
+		<PrevScreenId>2</PrevScreenId>
+		<Receivable>
+			<ReceivableName>forexCurrencyFrom</ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1-9]</ValidatePattern>
+		</Receivable>
+		<RecordsPerPage>0</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>USSD_FOREX_CURR</ServiceName>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+					<UserOptionKey>currencyDesc</UserOptionKey>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>Please select From currency :%5Cn ||$counter$.$currencyDesc$|| 99.Main Menu</Success>
+			<Error> </Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>1009</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>1009</Id>
+		<PrevScreenId>1008</PrevScreenId>
+		<Receivable>
+			<ReceivableName>forexCurrencyTo</ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1-9]</ValidatePattern>
+		</Receivable>
+		<RecordsPerPage>0</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>USSD_FOREX_CURR</ServiceName>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+					<UserOptionKey>currencyDesc</UserOptionKey>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>Please select To currency :%5Cn ||$counter$.$currencyDesc$|| 99.Main Menu</Success>
+			<Error> </Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>1010</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>1010</Id>
+		<ReceivableName></ReceivableName>
+		<PrevScreenId>1009</PrevScreenId>
+		<RecordsPerPage>5</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>CUSTOMFOREXRATES</ServiceName>
+				<Parameters>forexCurrencyFrom,forexCurrencyTo</Parameters>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>||$CUSTOMFOREXRATESLIST$|| 99.Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu.</Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>2</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<!-- Forex Ends -->
+	<!-- Winthin Transfer Starts -->
+	<Screen>
+		<Id>1060</Id>
+		<PrevScreenId>106</PrevScreenId>
+		<Receivable>
+			<ReceivableName>fromAccIdLocalTrf</ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1-9]</ValidatePattern>
+		</Receivable>
+		<RecordsPerPage>6</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>BAYACCT%20OPR</ServiceName>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+					<MaskableFields entity_type="ACCOUNTID">AccountId</MaskableFields>
+					<UserOptionKey>AccountId</UserOptionKey>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>Please choose a from account%5Cn||$counter$.$AccountId$|| 99.Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu.</Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>1061</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>1061</Id>
+		<Receivable>
+			<ReceivableName>localTrfBnfName</ReceivableName>
+			<Type>value</Type>
+			<ValidatePattern>[a-zA-Z0-9_-]*</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>1060</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<TextTemplates>
+			<Success>Please Enter  Beneficiary Account</Success>
+			<Error>%5Cn%5Cn99.Main Menu.</Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>1062</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>1062</Id>
+		<Receivable>
+			<ReceivableName>amount</ReceivableName>
+			<Type>value</Type>
+			<ValidatePattern>(?!^0*$)(?!^0*\.0*$)^\d{1,15}(\.\d{1,2})?$</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>1061</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<TextTemplates>
+			<Success>Please enter the amount you wish to transfer</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>1063</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>	
+	<Screen>
+		<Id>1063</Id>
+		<Receivable>
+			<ReceivableName></ReceivableName>
+			<Type>index</Type>
+			<ValidatePattern>[1,99]</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>1062</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>DUMMYSERVICE</ServiceName>
+				<Parameters></Parameters>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.ConfirmationScreenResponseHandler</ResponseHandlerName>
+					<MaskableFields entity_type="ACCOUNTID">fromAccIdMobMoney</MaskableFields>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>You have selected from account: %fromAccIdLocalTrf%, Beneficiary: %localTrfBnfName%, Amount: %amount%.%5CnPress 1.Proceed%5Cn99.MainMenu </Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>1</Map>
+				<NextScreenId>1065</NextScreenId>
+			</Action>
+			<Action>
+				<Map>99</Map>
+				<NextScreenId>90</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>1064</Id>
+		<Receivable>
+			<ReceivableName>txnPassword</ReceivableName>
+			<Type>value</Type>
+			<ValidatePattern>[0-9]{6}</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>1063</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<TextTemplates>
+			<Success>Please Enter your transaction PIN to authorize</Success>
+			<Error>Press 99.For Main Menu</Error>
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>pass</Map>
+				<NextScreenId>1065</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<Screen>
+		<Id>1065</Id>
+		<Receivable>
+			<Type>index</Type>
+			<ValidatePattern>[1]</ValidatePattern>
+		</Receivable>
+		<PrevScreenId>1063</PrevScreenId>
+		<RecordsPerPage>0</RecordsPerPage>
+		<Services>
+			<Service>
+				<ServiceName>WITHIN_TRANSFER_SUBMIT_UG</ServiceName>
+				<Parameters>fromAccIdLocalTrf,localTrfBnfName,amount</Parameters>
+				<ResponseHandler>
+					<ResponseHandlerName>com.inm.mba.framework.ussd.StringResponseHandler</ResponseHandlerName>
+				</ResponseHandler>
+			</Service>
+		</Services>
+		<TextTemplates>
+			<Success>||$WITHIN_TRANSFER_SUBMIT_UG_MSG$|| 99.Main Menu</Success>
+			<Error>%5Cn%5Cn99.Main Menu</Error>	
+		</TextTemplates>
+		<Actions>
+			<Action>
+				<Map>99</Map>
+				<NextScreenId>90</NextScreenId>
+			</Action>
+		</Actions>
+	</Screen>
+	<!-- Within Transfer Ends -->
+</MenuTree>

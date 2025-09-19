@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>DashboardPagea</pageName>
+        <Header>ISIN Enquiry</Header>
+	<Record>	
+		<Question>What is iPhone_DematISINInput</Question>
+		<Answer>iPhone_DematISINInput</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

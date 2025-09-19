@@ -1,0 +1,10 @@
+<Help>
+    	<pageName>IMPSBENFFundsTransfer</pageName>
+        <Header>IMPSBENFFundsTransfer</Header>
+	<Record>	
+		<Question>What is IMPSBENFFundsTransfer?</Question>
+		<Answer>The screen where you can do a new Fund Transfer!</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>
+

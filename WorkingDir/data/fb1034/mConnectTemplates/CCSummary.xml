@@ -1,0 +1,139 @@
+<CCSummaryRq>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<BtnValue>%BACK%</BtnValue>
+					<Style>%btnBack%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__BACK__>
+			</List>
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Credit Card Details</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnLogOut%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</LogOut>
+			</List>
+			<List>
+				<__HOME__>
+					<Type>Button</Type>
+					<BtnValue>%HOME%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnHome%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__HOME__>
+			</List>
+		</ComboList>
+	</Combo1>
+	<SelectCreditCard>
+		<Type>Display</Type>
+		<Content>Select Credit Card:</Content>
+	</SelectCreditCard>
+		<CreditCardsDisplayTable border="0">
+			<Type>Table</Type>
+			<Style>AccountsDisplayTableStyle</Style>
+			<CreditCardsHeader>
+				<Type>THeader</Type>
+				<Column1>
+					<cc1>
+						<Type>Display</Type>
+					<Content></Content>
+					</cc1>
+				</Column1>
+				<Column2>
+					<cc2>
+						<Type>Display</Type>
+						<Content>Credit Card No.</Content>
+					</cc2>
+				</Column2>
+				<Column3>
+					<cc3>
+						<Type>Display</Type>
+						<Content>Total Amt. Due</Content>
+					</cc3>
+				</Column3>
+				<Column4>
+					<cc4>
+						<Type>Display</Type>
+						<Content>As On Date</Content>
+					</cc4>
+				</Column4>
+			</CreditCardsHeader>
+			<CREDCARD>
+				<CreditCards>
+					<Column1>
+						<cc1>
+							<Type>RadioButton</Type>
+							<Options>
+								<Option>
+									<Value>%CARDNO%|%AMOUNT%|%DATE%</Value>
+									<Checked>%check%</Checked>
+
+								</Option>
+							</Options>
+						</cc1>
+					</Column1>
+					<Column2>
+						<cc2>
+							<Type>Display</Type>
+							<Content>%ENCODEDCARDNO%</Content>
+						</cc2>
+					</Column2>
+					<Column3>
+						<cc3>
+							<Type>Display</Type>
+							<Content>%AMOUNT%</Content>
+						</cc3>
+					</Column3>
+					<Column4>
+						<cc4>
+							<Type>Display</Type>
+							<Content>%DATE%</Content>
+						</cc4>
+					</Column4>
+				</CreditCards>
+			</CREDCARD>
+
+		</CreditCardsDisplayTable>
+
+
+	<CCTxnHistoryRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Transactions</BtnValue>
+		<Style>selectButton</Style>
+	</CCTxnHistoryRq>
+
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+	<CARD_NUMBER>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Card Details</BtnValue>
+		<ValidationEnabled>False</ValidationEnabled>
+		<Style>selectButton</Style>
+	</CARD_NUMBER>
+	<SessKey>%SESSKEY%</SessKey>
+</CCSummaryRq>

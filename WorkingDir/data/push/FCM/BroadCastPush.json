@@ -1,0 +1,8 @@
+{
+	"to": "/topics/topicname",
+  
+    "data":{
+	    "userId":"__ALL__",
+	    "type":"0"
+	}  
+}

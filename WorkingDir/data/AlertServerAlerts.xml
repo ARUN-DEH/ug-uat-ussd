@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl"?>
+<AlertServerAlerts>
+	<Alerts>
+		<Language languageId="001" >
+		
+			<Alert AlertName = "APLSUBALRT">
+				<AlertMessage>Your Online Application is Successfully Registered. This is your Applicant ID $$APPLN_ID$$ for future Reference.</AlertMessage>				
+				<AlertSubject>Applicant $$APPLN_ID$$ submitted successfully.</AlertSubject>
+			</Alert>
+			
+			<Alert AlertName = "APLAPRALRT">
+				<AlertMessage>Your Online Application is Successfully Approved. This is your Applicant ID $$APPLN_ID$$ And USER ID $$USER_ID$$</AlertMessage>
+				<AlertSubject>Applicant $$APPLN_ID$$ Approved Successfully.</AlertSubject>
+			</Alert>
+			
+			<Alert AlertName = "APLREJALRT">
+				<AlertMessage>Your Online Application is Rejected. Please Contact Bank Admin for further details.</AlertMessage>				
+				<AlertSubject>Applicant $$APPLN_ID$$ Rejected Successfully.</AlertSubject>
+			</Alert>
+			
+		</Language>		
+		
+	</Alerts>			
+</AlertServerAlerts>

@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_StateSelectionPage</pageName>
+        <Header>Panel_StateSelection</Header>
+	<Record>	
+		<Question>What is Panel_StateSelection</Question>
+		<Answer>Panel_StateSelection</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

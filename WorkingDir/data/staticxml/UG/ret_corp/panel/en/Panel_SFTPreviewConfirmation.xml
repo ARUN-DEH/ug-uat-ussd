@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_SFTPreviewConfirmationPage</pageName>
+        <Header>Panel_SFTPreviewConfirmation</Header>
+	<Record>	
+		<Question>What is Panel_SFTPreviewConfirmation</Question>
+		<Answer>Panel_SFTPreviewConfirmation</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

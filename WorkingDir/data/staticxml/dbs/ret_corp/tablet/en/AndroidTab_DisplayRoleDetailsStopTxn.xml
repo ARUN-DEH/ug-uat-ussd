@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>AndroidTab_DisplayRoleDetailsStopTxnPage</pageName>
+        <Header>AndroidTab_DisplayRoleDetailsStopTxn</Header>
+	<Record>	
+		<Question>What is AndroidTab_DisplayRoleDetailsStopTxn</Question>
+		<Answer>AndroidTab_DisplayRoleDetailsStopTxn</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

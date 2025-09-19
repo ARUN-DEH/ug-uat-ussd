@@ -1,0 +1,656 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE formfield-validation SYSTEM "validator.dtd"> 
+<validation-config>
+<validation>
+	<action-set language="en" country="US" variant="-" default="true">
+
+		
+		<!--  Vikram Start -->
+		  
+		
+		<action hif_requestId ="CONTINUE_TP_TXN" validateall="N">
+			            <property name="BENF_ID" depends="requiredSearch">             
+			               <arg name ="errors.requiredSearch" key="Benificiary" position="0"/>                
+			            </property>                
+			        </action> 
+			        <action hif_requestId ="CONTINUE_SCH_TP_TXN" validateall="N">
+			            <property name="BENF_ID" depends="requiredSearch">             
+			               <arg name ="errors.requiredSearch" key="BenificiaryList" position="0"/>                
+			            </property>                
+			        </action>      
+			        <action hif_requestId ="REQ_BILLER" validateall="N">
+			            <property name="BILL_ID" depends="requiredSearch">             
+			               <arg name ="errors.requiredSearch" key="Biller" position="0"/>                
+			            </property>                
+			        </action>   
+		<action hif_requestId ="REQ_SCH_BILLER" validateall="N">
+			            <property name="BILL_ID" depends="requiredSearch">             
+			               <arg name ="errors.requiredSearch" key="BillerList" position="0"/>                
+			            </property>                
+			        </action>
+					<!--  Sand Start -->
+			        
+			        <action hif_requestId ="REQ_SLF" validateall="N">
+			            <property name="ENTRY_AMT" depends="amountFormat,amountDecimal">             
+			               <arg name ="errors.amountFormat" key="amount" position="0"/>
+			                <arg name ="errors.amountDecimal" key="amount" position="0"/>                 
+			            </property>      
+			            
+			            <property name="INITOR_ID,TRAN_CP_ENTITY_ID" depends="sameAccounts">
+						    <arg name ="errors.sameAccounts" key="fromAcct" position="0"/>
+						    <arg name ="errors.sameAccounts" key="toAcct" position="1"/>
+					 </property>             
+			        </action>       
+			    	
+			    	<action hif_requestId ="REQ_SCH_SLF" validateall="N">
+			            <property name="ENTRY_AMT" depends="amountFormat,amountDecimal">             
+			               <arg name ="errors.amountFormat" key="amount" position="0"/> 
+			               <arg name ="errors.amountDecimal" key="amount" position="0" />             
+			            </property> 
+			            
+			            <property name="INITOR_ID,TRAN_CP_ENTITY_ID" depends="sameAccounts">
+						    <arg name ="errors.sameAccounts" key="fromAcct" position="0"/>
+						    <arg name ="errors.sameAccounts" key="toAcct" position="1"/>
+					 	</property>   		 
+					 			 	
+					  <property name="TXN_DATE" depends="dateFormat,pastDateRange">              
+			               <arg name ="errors.dateFormat" key="dateValidate" position="0"/> 
+			               <arg name ="errors.pastDateRange" key="dateValidate" position="0"/>               
+			            </property>                
+			        </action>       
+			        
+			        <action hif_requestId ="REC_TXN" validateall="N">
+			            <property name="ENTRY_AMT" depends="amountFormat,amountDecimal">             
+			               <arg name ="errors.amountFormat" key="amount" position="0"/>  
+			               <arg name ="errors.amountDecimal" key="amount" position="0" />            
+			            </property>  
+			            
+			            <property name="INITOR_ID,TRAN_CP_ENTITY_ID" depends="sameAccounts">
+						    <arg name ="errors.sameAccounts" key="fromAcct" position="0"/>
+						    <arg name ="errors.sameAccounts" key="toAcct" position="1"/>
+					 </property>    
+					 
+					 <property name="TXN_DATE" depends="dateFormat,pastDateRange">              
+			               <arg name ="errors.dateFormat" key="dateValidate" position="0"/> 
+			               <arg name ="errors.pastDateRange" key="dateValidate" position="0"/>               
+			            </property>             
+			        </action>
+			                       
+			        <action hif_requestId="REQ_SCHR_SLF" validateall="N">
+			            <property name="REC_INSTLMNT" depends="int">             
+			               <arg name ="errors.int" key="noOfInstallments" position="0"/>              
+			            </property>
+			            
+			            <property name="REC_NDAYS" depends="required,int" if="REC_FREQ=N">
+				    	<arg name ="errors.required" key="nameForm.sft.RecNDays" position="0"/>
+				    	<arg name ="errors.int" key="nameForm.sft.RecNDays" position="0"/>
+				    </property>
+			        </action>
+			        
+			         <action hif_requestId ="REQ_TPF" validateall="N">
+			            <property name="ENTRY_AMT" depends="amountFormat,amountDecimal">             
+			               <arg name ="errors.amountFormat" key="amount" position="0"/>
+			               <arg name ="errors.amountDecimal" key="amount" position="0" />              
+			            </property>                   
+			        </action>
+			        
+			        <action hif_requestId ="REQ_SCH_TPF" validateall="N">
+			            <property name="ENTRY_AMT" depends="amountFormat,amountDecimal">             
+			               <arg name ="errors.amountFormat" key="amount" position="0"/>
+			               <arg name ="errors.amountDecimal" key="amount" position="0" />              
+			            </property> 
+			            
+			            <property name="TXN_DATE" depends="dateFormat,pastDateRange">              
+			               <arg name ="errors.dateFormat" key="dateValidate" position="0"/> 
+			               <arg name ="errors.pastDateRange" key="dateValidate" position="0"/>               
+			            </property>                  
+			        </action>
+			                       
+			        <action hif_requestId ="TP_REC_TXN" validateall="N">
+			            <property name="ENTRY_AMT" depends="amountFormat,amountDecimal">             
+			               <arg name ="errors.amountFormat" key="amount" position="0"/>  
+			               <arg name ="errors.amountDecimal" key="amount" position="0" />            
+			            </property>
+			            
+			            <property name="TXN_DATE" depends="dateFormat,pastDateRange">              
+			               <arg name ="errors.dateFormat" key="dateValidate" position="0"/> 
+			               <arg name ="errors.pastDateRange" key="dateValidate" position="0"/>               
+			            </property>                    
+			        </action>
+			                       
+			        <action hif_requestId="REQ_SCHR_TPF" validateall="N">
+			            <property name="REC_INSTLMNT" depends="intDecimal">             
+			               <arg name ="errors.intDec" key="noOfInstallments" position="0"/>              
+			            </property>  
+			            
+			            <property name="REC_NDAYS" depends="required,intDecimal" if="REC_FREQ=N">
+				       <arg name ="errors.required" key="nameForm.sft.RecNDays" position="0"/>
+				       <arg name ="errors.intDec" key="nameForm.sft.RecNDays" position="0"/>
+				    </property>			
+			        </action>
+			        
+			        <action hif_requestId="DO_IMPSTransfer" validateall="N">
+			              <property name="amount" depends="amountFormat,amountDecimal">
+			                <arg name ="errors.amountFormat" key="IMPS.amount" position="0"/> 
+			                <arg name ="errors.amountDecimal" key="amount" position="0" />            
+			            </property>
+			            <property name="mobno" depends="mobileNo">            
+			                 <arg name ="errors.mobileNo" key="IMPS.mobileNo" position="0"/>            
+			              </property>
+			              <property name="mmid" depends="MMID">
+			                 <arg name ="errors.mmid" key="IMPS.mmid" position="0"/>              
+			              </property>
+			  		</action>
+			  		
+			  		<action hif_requestId="LIST_SCH_TXN" validateall="N">
+						<property name="TXN_DATE_FROM" depends="dateFormat,pastDateRange">
+							<arg name ="errors.dateFormat" key="fromDate" position="0"/>
+							<arg name ="errors.pastDateRange" key="fromDate" position="0"/>				
+						</property>
+			
+						<property name="TXN_DATE_TO" depends="dateFormat,pastDateRange">
+							<arg name ="errors.dateFormat" key="toDate" position="0"/>
+							<arg name ="errors.pastDateRange" key="toDate" position="0"/>		
+						</property>
+			
+						<property name="TXN_DATE_FROM,TXN_DATE_TO" depends="dateRange">
+							<arg name ="errors.dateRange" key="fromDate" position="0"/>
+							<arg name ="errors.dateRange" key="toDate" position="1"/>				
+						</property>
+			        </action>
+			        
+			        <action hif_requestId="REQ_Modify_SLF" validateall="N">
+			            <property name="TXN_DATE" depends="dateFormat,pastDateRange">             
+			               <arg name ="errors.dateFormat" key="dateValidate" position="0"/> 
+			               <arg name ="errors.pastDateRange" key="dateValidate" position="0"/>                               
+			            </property>                  
+			        </action>
+			        
+			        <action hif_requestId="REQ_Modify_SLF" validateall="N">
+			            <property name="ENTRY_AMT" depends="amountFormat,amountDecimal">             
+			               <arg name ="errors.amountFormat" key="amount" position="0"/>  
+			               <arg name ="errors.amountDecimal" key="amount" position="0" />            
+			            </property>                   
+			        </action>
+			        
+			       <action hif_requestId="REQ_Modify_SLF" validateall="N">
+					<property name="INITOR_ID,TRAN_CP_ENTITY_ID" depends="sameAccounts">
+						<arg name ="errors.sameAccounts" key="fromAcct" position="0"/>
+						<arg name ="errors.sameAccounts" key="toAcct" position="1"/>
+					 </property>
+			    	</action>
+			        
+			        <action hif_requestId="REQ_Modify_TP" validateall="N">
+			            <property name="TXN_DATE" depends="dateFormat,pastDateRange">             
+			               <arg name ="errors.dateFormat" key="dateValidate" position="0"/> 
+			               <arg name ="errors.pastDateRange" key="dateValidate" position="0"/>                               
+			            </property>                  
+			        </action>
+			        
+			        <action hif_requestId="REQ_Modify_TP" validateall="N">
+			            <property name="ENTRY_AMT" depends="amountFormat,amountDecimal">             
+			               <arg name ="errors.amountFormat" key="amount" position="0"/> 
+			               <arg name ="errors.amountDecimal" key="amount" position="0" />             
+			            </property>                   
+			        </action>
+			                      
+  		<!--  Sand End -->
+
+		<!--  Accounts Module Start -->
+					
+					<action hif_requestId="TXN_HISTORY" validateall="N">
+					
+						<property name="txnSrcLatestNoOfTxns" depends="int">
+						<arg name="errors.int" key="LastnTxn" position="0" />
+						</property>
+						
+						<property name="txnSrcFromDate" depends="dateFormat,currentDateRange"> 
+						<arg name ="errors.dateFormat" key="TxnCrit.fromdate" position="0"/> 
+						<arg name ="errors.currentDateRange" key="TxnCrit.fromdate" position="0"/> 
+						</property> 
+									
+						<property name="txnSrcToDate" depends="dateFormat,currentDateRange"> 
+						<arg name ="errors.dateFormat" key="TxnCrit.todate" position="0"/> 
+						<arg name ="errors.currentDateRange" key="TxnCrit.todate" position="0"/> 
+						</property> 
+		
+						<property name="txnSrcFromDate,txnSrcToDate" depends="dateRange">
+							<arg name="errors.dateRange" key="TxnCrit.fromdate" position="0" />
+							<arg name="errors.dateRange" key="TxnCrit.todate" position="1" />
+						</property>
+		
+				<property name="txnSrcMinAmt" depends="amountFormat,amountDecimal">								
+							<arg name="errors.amountFormat" key="TxnCrit.minAmt" position="0" />
+					<arg name ="errors.amountDecimal" key="TxnCrit.minAmt" position="0" /> 
+						</property>
+				<property name="txnSrcMaxAmt" depends="amountFormat,amountDecimal">
+							<arg name="errors.amountFormat" key="TxnCrit.maxAmt" position="0" />
+					<arg name ="errors.amountDecimal" key="TxnCrit.maxAmt" position="0" /> 
+						</property>
+		
+						<property name="txnSrcMinAmt,txnSrcMaxAmt" depends="acombinedNullCheck,amountRange">
+							<arg name="errors.acombinedNullCheck" key="TxnCrit.minAmt" position="0" />
+							<arg name="errors.acombinedNullCheck" key="TxnCrit.maxAmt" position="1" />
+							<arg name="errors.amountRange" key="TxnCrit.minAmt" position="0" />
+							<arg name="errors.amountRange" key="TxnCrit.maxAmt" position="1" />
+						</property>
+		
+						<property name="txnSrchBeginChkNo" depends="int">
+							<arg name="errors.int" key="TxnCrit.beginChkNo" position="0" />
+						</property>
+						<property name="txnSrchEndChkNo" depends="int">
+							<arg name="errors.int" key="TxnCrit.endChkNo" position="0" />
+						</property>
+		
+						<property name="txnSrchBeginChkNo,txnSrchEndChkNo" depends="acombinedNullCheck,chequeNoRange">
+						<arg name="errors.acombinedNullCheck" key="TxnCrit.beginChkNo" position="0" />
+							<arg name="errors.acombinedNullCheck" key="TxnCrit.endChkNo" position="1" />
+							<arg name="errors.chequeNoRange" key="TxnCrit.beginChkNo" position="0" />
+							<arg name="errors.chequeNoRange" key="TxnCrit.endChkNo" position="1" />
+						</property>
+		
+					</action>
+		
+					<action hif_requestId="DEP_TXN_HISTORY" validateall="N">
+					
+						<property name="txnSrcLatestNoOfTxns" depends="int">
+						<arg name="errors.int" key="LastnTxn" position="0" />
+						</property>
+					
+						<property name="txnSrcFromDate" depends="dateFormat,currentDateRange"> 
+						<arg name ="errors.dateFormat" key="TxnCrit.fromdate" position="0"/> 
+						<arg name ="errors.currentDateRange" key="TxnCrit.fromdate" position="0"/> 
+						</property> 
+									
+						<property name="txnSrcToDate" depends="dateFormat,currentDateRange"> 
+						<arg name ="errors.dateFormat" key="TxnCrit.todate" position="0"/> 
+						<arg name ="errors.currentDateRange" key="TxnCrit.todate" position="0"/> 
+						</property>
+		
+						<property name="txnSrcFromDate,txnSrcToDate" depends="dateRange">
+							<arg name="errors.dateRange" key="TxnCrit.fromdate" position="0" />
+							<arg name="errors.dateRange" key="TxnCrit.todate" position="1" />
+						</property>
+				<property name="txnSrcMinAmt" depends="amountFormat,amountDecimal">								
+							<arg name="errors.amountFormat" key="TxnCrit.minAmt" position="0" />
+					<arg name ="errors.amountDecimal" key="TxnCrit.minAmt" position="0" /> 
+						</property>
+				<property name="txnSrcMaxAmt" depends="amountFormat,amountDecimal">
+							<arg name="errors.amountFormat" key="TxnCrit.maxAmt" position="0" />
+					<arg name ="errors.amountDecimal" key="TxnCrit.maxAmt" position="0" /> 
+						</property>
+		
+						<property name="txnSrcMinAmt,txnSrcMaxAmt" depends="acombinedNullCheck,amountRange">
+						<arg name="errors.acombinedNullCheck" key="TxnCrit.minAmt" position="0" />
+							<arg name="errors.acombinedNullCheck" key="TxnCrit.maxAmt" position="1" />
+							<arg name="errors.amountRange" key="TxnCrit.minAmt" position="0" />
+							<arg name="errors.amountRange" key="TxnCrit.maxAmt" position="1" />
+						</property>
+		
+						<property name="txnSrchBeginChkNo" depends="int">
+							<arg name="errors.int" key="TxnCrit.beginChkNo" position="0" />
+						</property>
+						<property name="txnSrchEndChkNo" depends="int">
+							<arg name="errors.int" key="TxnCrit.endChkNo" position="0" />
+						</property>
+						<property name="txnSrchBeginChkNo,txnSrchEndChkNo" depends="chequeNoRange">
+							<arg name="errors.chequeNoRange" key="TxnCrit.beginChkNo" position="0" />
+							<arg name="errors.chequeNoRange" key="TxnCrit.endChkNo" position="1" />				
+						</property>
+					</action>
+		
+					<action hif_requestId="LON_TXN_HISTORY" validateall="N">
+					
+						<property name="txnSrcLatestNoOfTxns" depends="int">
+						<arg name="errors.int" key="LastnTxn" position="0" />
+						</property>
+						
+						<property name="txnSrcFromDate" depends="dateFormat,currentDateRange"> 
+						<arg name ="errors.dateFormat" key="TxnCrit.fromdate" position="0"/> 
+						<arg name ="errors.currentDateRange" key="TxnCrit.fromdate" position="0"/> 
+						</property> 
+									
+						<property name="txnSrcToDate" depends="dateFormat,currentDateRange"> 
+						<arg name ="errors.dateFormat" key="TxnCrit.todate" position="0"/> 
+						<arg name ="errors.currentDateRange" key="TxnCrit.todate" position="0"/> 
+						</property>
+		
+						<property name="txnSrcFromDate,txnSrcToDate" depends="dateRange">
+							<arg name="errors.dateRange" key="TxnCrit.fromdate" position="0" />
+							<arg name="errors.dateRange" key="TxnCrit.todate" position="1" />
+						</property>
+				<property name="txnSrcMinAmt" depends="amountFormat,amountDecimal">								
+							<arg name="errors.amountFormat" key="TxnCrit.minAmt" position="0" />
+					<arg name ="errors.amountDecimal" key="TxnCrit.minAmt" position="0" /> 
+						</property>
+				<property name="txnSrcMaxAmt" depends="amountFormat,amountDecimal">
+							<arg name="errors.amountFormat" key="TxnCrit.maxAmt" position="0" />
+					<arg name ="errors.amountDecimal" key="TxnCrit.maxAmt" position="0" /> 
+						</property>
+		
+						<property name="txnSrcMinAmt,txnSrcMaxAmt" depends="acombinedNullCheck,amountRange">
+						<arg name="errors.acombinedNullCheck" key="TxnCrit.minAmt" position="0" />
+							<arg name="errors.acombinedNullCheck" key="TxnCrit.maxAmt" position="1" />
+							<arg name="errors.amountRange" key="TxnCrit.minAmt" position="0" />
+							<arg name="errors.amountRange" key="TxnCrit.maxAmt" position="1" />
+						</property>
+		
+						<property name="txnSrchBeginChkNo" depends="int">
+							<arg name="errors.int" key="TxnCrit.beginChkNo" position="0" />
+						</property>
+						<property name="txnSrchEndChkNo" depends="int">
+							<arg name="errors.int" key="TxnCrit.endChkNo" position="0" />
+						</property>
+						<property name="txnSrchBeginChkNo,txnSrchEndChkNo" depends="chequeNoRange">
+							<arg name="errors.chequeNoRange" key="TxnCrit.beginChkNo" position="0" />
+							<arg name="errors.chequeNoRange" key="TxnCrit.endChkNo" position="1" />					
+						</property>
+					</action>
+		
+					<action hif_requestId="TXNHISTORY_DETAILS" validateall="N">	
+								
+						<property name="TXN_FROM_DATE" depends="dateFormat,currentDateRange"> 
+						<arg name ="errors.dateFormat" key="fromDate" position="0"/> 
+						<arg name ="errors.currentDateRange" key="fromDate" position="0"/> 
+						</property> 
+									
+						<property name="TXN_TO_DATE" depends="dateFormat,currentDateRange"> 
+						<arg name ="errors.dateFormat" key="toDate" position="0"/> 
+						<arg name ="errors.currentDateRange" key="toDate" position="0"/> 
+						</property>
+		
+						<property name="TXN_FROM_DATE,TXN_TO_DATE" depends="dateRange">
+							<arg name="errors.dateRange" key="nameForm.TransactionFromDate.displayName"
+								position="0" />
+							<arg name="errors.dateRange" key="nameForm.TransactionToDate.displayName"
+								position="1" />
+						</property>
+					</action>
+		
+					<action hif_requestId="CHK_INQUIRE" validateall="N">
+						<property name="FROM_DATE" depends="dateFormat,currentDateRange">
+							<arg name="errors.dateFormat" key="chequeBookInq.fromdate"
+								position="0" />
+							<arg name ="errors.currentDateRange" key="chequeBookInq.fromdate" position="0"/> 
+						</property>
+		
+						<property name="TO_DATE" depends="dateFormat,currentDateRange">
+							<arg name="errors.dateFormat" key="chequeBookInq.todate"
+								position="0" />
+							<arg name ="errors.currentDateRange" key="chequeBookInq.todate" position="0"/> 
+						</property>
+		
+						<property name="FROM_DATE,TO_DATE" depends="dateRange">
+							<arg name="errors.dateRange" key="chequeBookInq.fromdate"
+								position="0" />
+							<arg name="errors.dateRange" key="chequeBookInq.todate"
+								position="1" />
+						</property>
+					</action>
+			<!--  Accounts Module end -->
+		
+		<!--Ayesha-->
+		
+		<action hif_requestId ="REQ_SRS_NXT" validateall="N">
+           
+            <property name="FromDate" depends="dateFormat,currentDateRange">             
+               <arg name ="errors.dateFormat" key="actInqFromDate" position="0"/>
+               <arg name ="errors.pastDateRange" key="actInqFromDate" position="0"/>  
+            </property>
+            <property name="ToDate" depends="dateFormat,currentDateRange">             
+               <arg name ="errors.dateFormat" key="actInqToDate" position="0"/>
+               <arg name ="errors.pastDateRange" key="actInqToDate" position="0"/>  
+            </property> 
+				<property name="FromDate,ToDate" depends="dateRange">
+					<arg name="errors.dateRange" key="actInqFromDate" position="0" />
+					<arg name="errors.dateRange" key="actInqToDate" position="1" />
+				</property>
+                    
+        </action>
+        
+        
+         <action hif_requestId ="SUBMIT_USER_DETAILED_ACTIVITY" validateall="N">
+         <property name="ActInqFromDate" depends="dateFormat">             
+               <arg name ="errors.dateFormat" key="actInqFromDate" position="0"/>
+               <arg name ="errors.pastDateRange" key="actInqFromDate" position="0"/>  
+            </property> 
+            <property name="ActInqToDate" depends="dateFormat">             
+               <arg name ="errors.dateFormat" key="actInqToDate" position="0"/>
+               <arg name ="errors.pastDateRange" key="actInqToDate" position="0"/>  
+            </property>
+         </action>
+         
+         <action hif_requestId ="VIEW_REC_TXNS" validateall="N">
+         <property name="REC_FROM_DATE" depends="dateFormat,pastDateRange">             
+               <arg name ="errors.dateFormat" key="recFromDate" position="0"/>
+               <arg name ="errors.pastDateRange" key="recFromDate" position="0"/>
+            </property> 
+            <property name="REC_TO_DATE" depends="dateFormat,pastDateRange">             
+               <arg name ="errors.dateFormat" key="recToDate" position="0"/>
+               <arg name ="errors.pastDateRange" key="recToDate" position="0"/>
+				</property>
+				<property name="REC_FROM_DATE,REC_TO_DATE" depends="dateRange">
+					<arg name="errors.dateRange" key="recFromDate" position="0" />
+					<arg name="errors.dateRange" key="recToDate" position="1" />
+            </property>
+         </action>
+         
+         <action hif_requestId ="REQ_MODIFY_REC_TXN" validateall="N">
+          <property name="TXN_DATE" depends="dateFormat,pastDateRange">             
+               <arg name ="errors.dateFormat" key="txnDate" position="0"/>
+               <arg name ="errors.pastDateRange" key="txnDate" position="0"/>  
+            </property> 
+				<property name="ENTRY_AMT" depends="amountFormat,amountDecimal">
+					<arg name="errors.amountFormat" key="amount" position="0" />
+					<arg name="errors.amountDecimal" key="amount" position="0" />
+				</property>
+				<property name="REC_INSTLMNT" depends="int">
+					<arg name="errors.int" key="noOfInstallments" position="0" />
+				</property>
+
+				<property name="REC_NDAYS" depends="required,int" if="REC_FREQ=N">
+					<arg name="errors.required" key="nameForm.sft.RecNDays"
+						position="0" />
+					<arg name="errors.int" key="nameForm.sft.RecNDays" position="0" />
+				</property>
+         </action>
+         
+			<action hif_requestId="VIEW_COMP_TXN_LIST" validateall="N">
+				<property name="TXN_DATE_FROM" depends="dateFormat,currentDateRange">
+					<arg name="errors.dateFormat" key="fromDate" position="0" />					
+					<arg name="errors.currentDateRange" key="fromDate" position="0" />
+				</property>
+				<property name="TXN_DATE_TO" depends="dateFormat,currentDateRange">
+					<arg name="errors.dateFormat" key="toDate" position="0" />					
+					<arg name="errors.currentDateRange" key="toDate" position="0" />
+				</property>
+				<property name="TXN_DATE_FROM,TXN_DATE_TO" depends="dateRange">
+					<arg name="errors.dateRange" key="fromDate" position="0" />
+					<arg name="errors.dateRange" key="toDate" position="1" />
+				</property>
+			</action>
+         
+         <action hif_requestId ="VIEW_INCOMP_TXN_LIST" validateall="N">
+         <property name="TXN_DATE_FROM" depends="dateFormat">             
+					<arg name="errors.dateFormat" key="fromDate" position="0" />					
+				</property>
+				<property name="TXN_DATE_TO" depends="dateFormat">
+					<arg name="errors.dateFormat" key="toDate" position="0" />					
+				</property>
+				<property name="TXN_DATE_FROM,TXN_DATE_TO" depends="dateRange">
+					<arg name="errors.dateRange" key="fromDate" position="0" />
+					<arg name="errors.dateRange" key="toDate" position="1" />
+				</property>
+         </action>
+         
+         
+         <action hif_requestId ="SUBMIT_NXT_LOR" validateall="N">
+				<property name="LoanStartDate" depends="dateFormat,pastDateRange">
+					<arg name="errors.dateFormat" key="startDate" position="0" />
+					<arg name="errors.pastDateRange" key="startDate" position="0" />
+				</property>
+				<property name="LoanAmount" depends="amountFormat,amountDecimal">
+					<arg name="errors.amountFormat" key="loanAmount" position="0" />
+					<arg name="errors.amountDecimal" key="loanAmount" position="0" />
+				</property>
+			</action>
+
+			<action hif_requestId="SUBMIT_NXT_FDOPEN" validateall="N">
+				<property name="depositAmount" depends="amountFormat,amountDecimal">
+					<arg name="errors.amountFormat" key="depositAmount" position="0" />
+					<arg name="errors.amountDecimal" key="depositAmount" position="0" />
+				</property>
+				<property name="accountOpenDate" depends="dateFormat,pastDateRange">
+					<arg name="errors.dateFormat" key="accountOpenDate" position="0" />
+					<arg name="errors.pastDateRange" key="accountOpenDate"
+						position="0" />
+            </property> 
+            </action>
+            
+            <action hif_requestId ="REQ_ACO" validateall="N">
+				<property name="MinAmount" depends="amountFormat,amountDecimal">
+					<arg name="errors.amountFormat" key="amount" position="0" />
+					<arg name="errors.amountDecimal" key="amount" position="0" />
+				</property>
+				<property name="ProcessingDate" depends="dateFormat,pastDateRange">
+               <arg name ="errors.dateFormat" key="processingDate" position="0"/>
+               <arg name ="errors.pastDateRange" key="processingDate" position="0"/>              
+            </property> 
+            </action>
+            
+            <action hif_requestId ="REQ_CCL" validateall="N">
+         <property name="NewLimit" depends="amountFormat">             
+               <arg name ="errors.amountFormat" key="newLimit" position="0"/>               
+            </property>
+            </action>
+            <action hif_requestId ="REQ_SCR" validateall="N">
+         <property name="CHEQUE_NUMBER" depends="alphanumeric">             
+               <arg name ="errors.alphanumeric" key="chqNo" position="0"/>               
+            </property>
+            </action>
+			
+			<!--Ayesha end-->
+			
+			<!-- Shilpa Start -->
+  		
+  		  <action hif_requestId ="REQ_BILL_PAY" validateall="N">
+            <property name="ENTRY_AMT" depends="amountFormat">             
+            <arg name ="errors.amountFormat" key="bill.Amount" position="0"/>              
+            </property>
+            </action>
+            
+            <action hif_requestId ="REQ_SCH_BILL_PAY" validateall="N">    
+             <property name="ENTRY_AMT" depends="amountFormat">             
+             <arg name ="errors.amountFormat" key="bill.Amount" position="0"/>              
+            </property>
+            
+             <property name="TXN_DATE" depends="dateFormat,pastDateRange">              
+               <arg name ="errors.dateFormat" key="dateValidate" position="0"/> 
+               <arg name ="errors.pastDateRange" key="dateValidate" position="0"/>               
+            </property>
+            </action>
+            
+             <action hif_requestId ="REQ_REC_TXN" validateall="N">  
+            <property name="REC_NDAYS" depends="int">              
+               <arg name ="errors.numberFormat" key="bill.recNoOfDays" position="0"/> 
+            </property>
+            
+            <property name="REC_INSTLMNT" depends="int">              
+               <arg name ="errors.numberFormat" key="bill.NoOfInstallments" position="0"/> 
+            </property>
+            </action>
+            
+            <action hif_requestId ="REQ_RGB_TXN" validateall="N"> 
+             <property name="BILLER_NAME" depends="name">              
+               <arg name ="errors.name" key="bill.Name" position="0"/> 
+            </property>
+            
+             <property name="BILLER_NICK_NAME" depends="name">              
+               <arg name ="errors.name" key="bill.Nickname" position="0"/> 
+            </property>
+           
+        </action>
+  	<!-- Shilpa End -->
+
+        <!-- DOWNLOAD MODULE START-->
+	<action hif_requestId="DownloadMbClientCommand" validateall="N" >
+	    <property name="DATE_OF_BIRTH" depends="dateFormat,currentDateRange">
+		<arg name ="errors.dateFormat" key="DownloadMbClient.dateofbirth" position="0"/>
+		<arg name ="errors.currentDateRange" key="DownloadMbClient.dateofbirth" position="0"/>
+	     </property>
+	     <property name="ZIP_CODE" depends="int">
+		<arg name ="errors.int" key="DownloadMbClient.zipcode" position="0"/>
+	     </property>
+	     <property name="MOBILE_NO" depends="mobileNo">
+		<arg name ="errors.mobileNo" key="DownloadMbClient.mobileNo" position="0"/>
+	     </property>
+	</action>
+
+	<action hif_requestId="StoreMPIN" validateall="N" >
+	     <property name="MPIN1" depends="mpinValidate">
+		<arg name ="errors.mpin" key="StoreMpin.mpin" position="0"/>
+	     </property>
+	</action>
+	<!-- DOWNLOAD MODULE END-->  
+<!-- COUNTERPARTY VALIDATION START --> 
+		<action hif_requestId="REQ_HBK" validateall="N" >
+			
+			<property name="BNF_NAME" depends="regex" regex="^[a-zA-Z. ]+$">
+				<arg name ="errors.regex" key="cnprty.beneficiaryName" position="0"/>
+				<arg name ="errors.regex" key="name.digitsAndSplChars" position="1"/>
+			</property>
+			
+			<property name="BNF_NICK_NAME" depends="regex" regex="^[a-zA-Z. ]+$">
+				<arg name ="errors.regex" key="cnprty.beneficiaryNickName" position="0"/>
+				<arg name ="errors.regex" key="name.digitsAndSplChars" position="1"/>
+			</property>
+			
+			<property name="BNF_ACCT_NUMBER" depends="regex" regex="^[a-zA-Z0-9 _-]+$">
+				<arg name ="errors.regex" key="nameForm.AccountNumber.displayName" position="0"/>
+				<arg name ="errors.regex" key="accountnumber.specialchars" position="1"/>
+				
+			</property>
+			<property name="BANK_IDENTIFIER" depends="alphanumeric">
+				<arg name ="errors.alphanumeric" key="nameForm.BankIdentifier.displayName" position="0"/>
+			</property>
+		</action>
+		
+		<action hif_requestId="REQ_ABK" validateall="N" >
+			
+			 <property name="BNF_NAME" depends="regex" regex="^[a-zA-Z. ]+$">
+				<arg name ="errors.regex" key="cnprty.beneficiaryName" position="0"/>
+				<arg name ="errors.regex" key="name.digitsAndSplChars" position="1"/>
+			</property>
+			
+			<property name="BNF_NICK_NAME" depends="regex" regex="^[a-zA-Z. ]+$">
+				<arg name ="errors.regex" key="cnprty.beneficiaryNickName" position="0"/>
+				<arg name ="errors.regex" key="name.digitsAndSplChars" position="1"/>
+			</property>
+			<property name="BNF_ACCT_NUMBER" depends="regex" regex="^[a-zA-Z0-9 _-]+$">
+				<arg name ="errors.regex" key="nameForm.AccountNumber.displayName" position="0"/>
+				<arg name ="errors.regex" key="accountnumber.specialchars" position="1"/>
+				
+			</property>
+			<property name="BNF_BANK_NAME" depends="name">
+				<arg name ="errors.name" key="nameForm.BankName.displayName" position="0"/>
+			</property>
+			<property name="BNF_OTHERBANK_BRANCH" depends="alphanumeric">
+				<arg name ="errors.alphanumeric" key="nameForm.OtherBankBranch.displayName" position="0"/>
+			</property>
+			<property name="BNF_BANK_ADDRESS" depends="address">
+				<arg name ="errors.address" key="nameForm.BankAddress.displayName" position="0"/>
+			</property>
+			
+			<property name="BNF_BANK_CITY" depends="name">
+				<arg name ="errors.name" key="nameForm.BankCity.displayName" position="0"/>
+			</property>
+			<property name="BNF_BANK_ZIP" depends="int">
+				<arg name ="errors.int" key="nameForm.BankZip.displayName" position="0"/>
+			</property>
+			
+
+		</action>
+		<!--  COUNTERPARTY VALIDATIONS END -->
+	</action-set>
+</validation>
+</validation-config>

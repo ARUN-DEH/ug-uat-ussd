@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_ViewPaymentSubModulesPage</pageName>
+        <Header>Panel_ViewPaymentSubModules</Header>
+	<Record>	
+		<Question>What is Panel_ViewPaymentSubModules</Question>
+		<Answer>Panel_ViewPaymentSubModules</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

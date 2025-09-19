@@ -1,0 +1,56 @@
+
+
+<Viewcontainer id="Panel_IMPS_Register_Success" styleclass="clsFMBViewcontainer" pagetype="New" bgcolor="#FFFFFF" bordercolor="#000000" sepspacing="0" left="2" top="2">
+   <Panel id="masterPanel" styleclass="clsFMBmasterpanelstyle" layout="vertical" vscrollable="true" showscrollbar="both">
+     <Panel id="header_panel" styleclass="clsFMBHeaderPanel" showscrollbar="both" sepspacing="0">
+       <IncludeJSP styleclass="sample" id="headerJSP"></IncludeJSP>
+       </Panel>
+     <Panel id="module_header" styleclass="clsFMBModuleHeaderPanel" showscrollbar="both">
+       <Panel id="moduleLabelPanel" styleclass="clsFMBModulecontentpnl" showscrollbar="both" height="20%" left="92" top="97" width="244">
+        <Label id="module_label" styleclass="clsFMBModuleLabel" fontcolor="#000000">
+          Register MMID</Label>
+      </Panel>      
+       <Panel id="favPanel" styleclass="clsFMBFavPanel" showscrollbar="both" height="20%" width="50%"><FAVORITE styleclass="clsFMBFavPanel" id="favorite"></FAVORITE></Panel>
+     </Panel>
+     <Panel id="body_panel" styleclass="clsFMBBodyPanel" layout="vertical" showscrollbar="both" height="80%" sepspacing="0">
+       <Panel id="pnl_mmidGen" showscrollbar="both" styleclass="clsFMBTwoLabelsPanel" height="20%" left="80" top="159" width="247">
+         <Label id="mmidGenLabel" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000" left="95" top="54">
+           MMID successfully generated</Label>
+       </Panel>
+       <Panel id="pnl_mmid" styleclass="clsFMBRowStyle" showscrollbar="both" height="20%" left="102" top="141" width="225">
+         <Panel id="mmidLabelPanel" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" left="54" top="37" width="171">
+           <Label id="lbl_mmid" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000" left="79" top="2">
+             MMID</Label>
+         </Panel>
+         <Panel id="mmidValuePanel" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" left="83" top="78" width="142">
+           <Label id="lbl_mmidValue" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000" left="41" top="2">
+             123456</Label>
+         </Panel>
+       </Panel>
+       <Panel id="pnl_mobileno" styleclass="clsFMBRowStyle" showscrollbar="both" height="20%" left="79" top="282" width="248">
+         <Panel id="mobilenoLabelPanel" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" left="134" top="37" width="114">
+           <Label id="lbl_mobileNo" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000" left="11" top="2">
+             Mobile No</Label>
+         </Panel>
+         <Panel id="mobilenoValuePanel" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" left="75" top="83" width="173">
+           <Label id="lbl_mobileNoValue" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000" left="67" top="2">
+             9999999999</Label>
+         </Panel>
+       </Panel>
+       <Panel id="pnl_accNo" styleclass="clsFMBRowStyle" layout="vertical" valign="top" showscrollbar="both" width="100%" height="30%">
+         <Panel id="accNoLabelPanel" styleclass="clsFMBElementStyle1" showscrollbar="both">
+           <Label id="lbl_accNo" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+             Account No</Label>
+         </Panel>
+         <Panel id="accNoValuePanel" styleclass="clsFMBElementStyle2" showscrollbar="both">
+           <Label id="accNoValue" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000" left="151" top="219">
+             xxx123</Label>
+         </Panel>
+       </Panel>
+       <Panel id="pnl_buttons" styleclass="clsFMBSingleContinueButtonPanel" layout="horizontal" showscrollbar="none" width="100%" sepspacing="0">
+       <Button id="ButtonConfirm" styleclass="clsFMBSingleContinueButton" type="button" name="ButtonConfirm" anchor="Panel_IMPSMenu">
+           Ok</Button>
+       </Panel>
+       </Panel>
+   </Panel>
+ </Viewcontainer>

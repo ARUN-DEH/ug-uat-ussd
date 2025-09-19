@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='ISO-8859-1'?>
+<USSDResponse>
+	<ResponseCode>%RespCode%</ResponseCode>
+	<FormId>%FormId%</FormId>
+	<SessionId>%SessionId%</SessionId>
+	<LOOP>
+		<ResponseMsg>%RespMsg%</ResponseMsg>
+	</LOOP>
+</USSDResponse>

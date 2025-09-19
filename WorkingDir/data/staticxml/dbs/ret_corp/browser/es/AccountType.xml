@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>AccountType</pageName>
+        <Header>AccountType</Header>
+	<Record>	
+		<Question>What is AccountType_es</Question>
+		<Answer>AccountType_es</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

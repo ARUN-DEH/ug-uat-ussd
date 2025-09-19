@@ -1,0 +1,9 @@
+<Help>
+	<pageName>RegisterConfirmation</pageName>
+	<Header>Confirmation</Header>
+	<Record>
+		<Question>What is Confirmation?</Question>
+		<Answer>The screen where user can confirm the selected/de-selected channels for Registration/De-Registration!</Answer>
+	</Record>
+	<Footer>This is help page</Footer>
+</Help>

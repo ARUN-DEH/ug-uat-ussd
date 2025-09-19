@@ -1,0 +1,64 @@
+
+
+<Viewcontainer id="IMPSBENFFundsTransferConfirmation" styleclass="clsFMBViewcontainer" pagetype="New" bgcolor="#FFFFFF" bordercolor="#000000" sepspacing="0" left="2" top="2">
+   <Panel id="masterPanel" styleclass="clsFMBmasterpanelstyle" layout="vertical" vscrollable="true" showscrollbar="both">
+     <Panel id="header_panel" styleclass="clsFMBHeaderPanel" showscrollbar="both" sepspacing="0">
+       <IncludeJSP styleclass="sample" id="headerJSP"></IncludeJSP>
+       </Panel>
+     <Panel id="module_header" styleclass="clsFMBModuleHeaderPanel" showscrollbar="both">
+       <Panel id="moduleLabelPanel" styleclass="clsFMBModulecontentpnl" showscrollbar="both" height="20%" left="92" top="97" width="244">
+        <Label id="module_label" styleclass="clsFMBModuleLabel" fontcolor="#000000">
+          Using IMPS Beneficiary</Label>
+      </Panel>
+       <Panel id="helpPanel" styleclass="clsFMBHelpPanel" showscrollbar="both" height="20%" left="108" top="9" width="136">
+         <HELP styleclass="clsFMBHelpPanel" id="help"></HELP>
+         </Panel>
+       <Panel id="favPanel" styleclass="clsFMBFavPanel" showscrollbar="both" height="20%" left="93" top="9" width="151"></Panel>
+     </Panel>
+     <Panel id="body_panel" styleclass="clsFMBBodyPanel" layout="vertical" showscrollbar="both" height="80%" sepspacing="0">
+       <Panel id="acctPanel" styleclass="clsFMBRowStyle" layout="vertical" valign="top" showscrollbar="both" width="100%" height="30%">
+         <Panel id="accLabelPanel" styleclass="clsFMBElementStyle1" showscrollbar="both">
+           <Label id="lbl_accLabel" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+             From</Label>
+         </Panel>
+         <Panel id="accInputPanel" styleclass="clsFMBElementStyle2" showscrollbar="both">
+           <Label id="acctValue" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000" left="74" top="158">
+             xxx789</Label>
+         </Panel>
+       </Panel>
+        <Label id="details" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000" left="86" top="170">
+          mmid</Label>
+       <Panel id="amountPanel" styleclass="clsFMBRowStyle" showscrollbar="both" height="20%" left="41" top="163" width="286">
+         <Panel id="amountLabelPanel" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" left="28" top="30" width="258">
+           <Label id="amtLabel" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000" left="97" top="144">
+             Amount:</Label>
+         </Panel>
+         <Panel id="amountInputPanel" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" left="135" top="73" width="151">
+           <Label id="amountValueLabel" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000" left="129" top="143">
+             amount</Label>
+          
+         </Panel>
+       </Panel>
+       <Panel id="remarksPanel" showscrollbar="both" styleclass="clsFMBRowStyle" height="20%" left="154" top="151" width="173">
+         <Panel id="remarksLabelPanel" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" left="77" top="26" width="96">
+           <Label id="remarksLabel" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000" left="129" top="158">
+             Remarks</Label>
+         </Panel>
+         <Panel id="remarksInputPanel" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" left="98" top="70" width="75">
+           <Label id="remarksValue" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000" left="196" top="170">
+             eeeee</Label>
+         </Panel>
+       </Panel>
+      
+       <Panel id="authPanel" styleclass="clsFMBAuthPanel" showscrollbar="both" height="20%" left="109" top="140" width="218">
+        <AUTHORIZATION styleclass="clsFMBAuthPanel" id="auth"></AUTHORIZATION>
+        </Panel>
+       <Panel id="pnl_buttons" styleclass="clsFMBButtonPanel" layout="horizontal" showscrollbar="none" width="100%" sepspacing="0">
+         <Button id="Button" styleclass="clsFMBButtonCancel" name="Button" type="button" anchor="Panel_IMPSMenu">
+       Cancel</Button>
+         <Button id="BtnIMPSBenfFTConfirm" styleclass="clsFMBContinueButton" type="submit" name="BtnIMPSBenfFTConfirm">
+           Submit</Button>
+       </Panel>
+     </Panel>
+   </Panel>
+ </Viewcontainer>

@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>ApprovalMenu_TransactionPage</pageName>
+        <Header>ApprovalMenu_Transaction</Header>
+	<Record>	
+		<Question>What is ApprovalMenu_Transaction</Question>
+		<Answer>ApprovalMenu_Transaction</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

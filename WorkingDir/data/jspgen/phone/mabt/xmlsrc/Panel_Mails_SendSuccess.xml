@@ -1,0 +1,23 @@
+
+
+<Viewcontainer id="Panel_Mails_SendSuccess" pagetype="New" styleclass="clsFMBViewcontainer" bgcolor="#FFFFFF" bordercolor="#000000" left="0" top="0">
+  <Panel id="master_panel" showscrollbar="both" styleclass="clsFMBmasterpanelstyle" width="466" height="558">
+    <Panel id="header_panel" showscrollbar="both" styleclass="clsFMBHeaderPanel" width="461" height="102">
+     <IncludeJSP styleclass="sample" id="include_jsp"></IncludeJSP>
+     </Panel>
+    <Panel id="Moduleheaderpanel" showscrollbar="both" styleclass="clsFMBModuleHeaderPanel" left="2" top="110" width="455" height="105">
+ <Label id="moduleheaderlabel" styleclass="clsFMBModuleLabel" textalignment="left" fontcolor="#000000" left="87" top="22" width="223" height="49">
+       Label</Label>
+   </Panel>
+    <Panel id="body_panel" showscrollbar="both" styleclass="clsFMBBodyPanel" left="2" top="223" width="447" height="301">
+      <Panel id="successmsg_panel" styleclass="clsFMBMailsDetailsPanel" showscrollbar="both" left="24" top="18" width="340" height="89">
+       <Label id="successmsg_lbl" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000" left="57" top="23" width="232" height="36">
+         Label</Label>
+     </Panel>
+      <Panel id="button_panel" showscrollbar="both" styleclass="clsFMBSingleButtonPanel" left="40" top="136" width="323" height="72">
+       <Button id="ok_button" styleclass="clsFMBSingleButton" type="button" name="ok_button" width="219" height="44" left="51" top="15" anchor="Panel_Mails_Inbox">
+         OK</Button>
+     </Panel>
+    </Panel>
+  </Panel>
+</Viewcontainer>

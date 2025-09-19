@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>DashboardPagea</pageName>
+        <Header>Deactivate User</Header>
+	<Record>	
+		<Question>What is iPhone_DeactivateUser_Success_es</Question>
+		<Answer>iPhone_DeactivateUser_Success_es</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

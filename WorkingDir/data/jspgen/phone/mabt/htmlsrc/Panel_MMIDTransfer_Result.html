@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+<title>Untitled</title>
+<!--Srikanth_Dyapa_Using google maps--><script type="text/javascript" src="http://maps.google.com/maps/api/js?v=3&amp;sensor=false"></script>
+<script type="text/javascript" src="dojo/dojo.js" data-dojo-config="'parseOnLoad':true,'async':true,'packages':[{'name':'gridx','location':'../gridx'},{'name':'clipart','location':'../../clipart'},{'name':'maqettaSamples','location':'../../../samples'},{'name':'maqettaTemplates','location':'../../../templates'},{'name':'maqetta','location':'../../maqetta'},{'name':'shapes','location':'../../shapes'},{'name':'widgets','location':'../../custom'}],'themeMap':[['Android','',['themes/android/android.css']],['BlackBerry','',['themes/blackberry/blackberry.css']],['iPad','',['themes/ipad/ipad.css']],['iPhone','',['themes/iphone/iphone.css']],['.*','',['themes/iphone/iphone.css']]],'mblThemeFiles':[],'mblLoadCompatPattern':''"></script>
+<script type="text/javascript">
+require([
+  "dijit/dijit",
+  "dojo/parser",
+  "maqetta/space",
+  "maqetta/AppStates",
+  "dojox/mobile",
+  "dojox/mobile/deviceTheme",
+  "dojox/mobile/compat",
+  "dojox/mobile/Viewcontainer",
+  "dojox/mobile/Panel"
+]);
+</script>
+<style>@import "themes/claro/claro.css";@import "app.css";
+</style>
+<script type="text/javascript" src="app.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no"></meta>
+</head>
+<body class="claro" data-maq-device="android_340x480" data-maq-flow-layout="false" data-maq-comptype="mobile" data-maq-ws="collapse" id="myapp" data-maq-appstates="{}">
+ <div data-dojo-type="dojox.mobile.Viewcontainer" id="Panel_MMIDTransfer_Success" styleclass="clsFMBViewcontainer" sepspacing="0" style="border-color: #000000; background-color: #FFFFFF; overflow: auto; background-size: 100% 100%; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box; position: absolute; z-index: 900; left: 2px; top: 2px;" pagetype="New">
+   <div data-dojo-type="dojox.mobile.Panel" id="masterPanel" styleclass="clsFMBmasterpanelstyle" layout="vertical" vscrollable="true" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box; position: absolute; z-index: 900;" showscrollbar="both">
+     <div data-dojo-type="dojox.mobile.Panel" id="header_panel" styleclass="clsFMBHeaderPanel" layout="none" sepspacing="0" style="white-space: nowrap; background-size: 100% 100%; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box;" showscrollbar="both">
+       <Custom dvwidget="html.custom" id="headerJSP" datatypename="IncludeJSP" name-valuepair="styleclass=sample" style="outline-width: 1px; outline-style: dotted; outline-color: #808080; width: 322px; height: 34px; position: absolute; z-index: 900; left: 2px; top: 52px;" widget-id="IncludeJSPWidget_prathamesh_r"></Custom>
+     </div>
+     <div data-dojo-type="dojox.mobile.Panel" id="module_header" styleclass="clsFMBModuleHeaderPanel" layout="none" style="white-space: nowrap; background-size: 100% 100%; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box;" showscrollbar="both">
+       <div data-dojo-type="dojox.mobile.Panel" id="moduleLabelPanel" styleclass="clsFMBModulecontentpnl" layout="none" style="height: 20%; white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box; position: absolute; z-index: 900; left: 92.59165954589844px; top: 97px; width: 244.8833465576172px;" showscrollbar="both">
+         <Label dvwidget="html.label" id="module_label" styleclass="clsFMBModuleLabel" style="white-space: normal; word-wrap: break-word; overflow: hidden; color: #000000;">
+           Using MMID &amp; Mobile No</Label>
+       </div>
+       <div data-dojo-type="dojox.mobile.Panel" id="helpPanel" styleclass="clsFMBHelpPanel" layout="none" style="height: 20%; white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box; position: absolute; z-index: 900; left: 108.41667175292969px; top: 9.841667175292969px; width: 136.4666748046875px;" showscrollbar="both">
+       </div>
+       <div data-dojo-type="dojox.mobile.Panel" id="favPanel" styleclass="clsFMBFavPanel" layout="none" style="height: 20%; white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box; position: absolute; z-index: 900; left: 93.41667175292969px; top: 9.850006103515625px; width: 151.4666748046875px;" showscrollbar="both"></div>
+     </div>
+     <div data-dojo-type="dojox.mobile.Panel" id="body_panel" styleclass="clsFMBBodyPanel" layout="vertical" sepspacing="0" style="white-space: nowrap; background-size: 100% 100%; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box; height: 80%;" showscrollbar="both">
+       <div data-dojo-type="dojox.mobile.Panel" id="transResultPanel" styleclass="clsFMBSummaryLabel" layout="none" style="height: 20%; white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box; position: absolute; z-index: 900; left: 128px; top: 157px; width: 199.4666748046875px;" showscrollbar="both">
+         <Label dvwidget="html.label" id="details" styleclass="clsFMBLabelMedium" style="color: #000000; white-space: normal; word-wrap: break-word; text-align: left; overflow: hidden; position: absolute; z-index: 900; left: 86px; top: 170px;">
+           your trans was completed</Label>
+       </div>
+       <div data-dojo-type="dojox.mobile.Panel" id="pnl_buttons" styleclass="clsFMBFormTwoButton" layout="horizontal" showscrollbar="none" sepspacing="0" style="white-space: nowrap; background-size: 100% 100%; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box; width: 100%;">
+         <Button dvwidget="html.button" id="AnotherReqRq" styleclass="clsFMBButtonPanel66pc" type="button" name="AnotherReqRq" anchor="Panel_IMPSTransferInitiate" style="background-size: 100% 100%; background-position: center; overflow: hidden; type: button;">
+           Make Another Transfer</Button>
+         <Button dvwidget="html.button" id="Button" styleclass="clsFMBButtonPanel33pc" name="Button" anchor="Panel_IMPSMenu" style="background-size: 100% 100%; background-position: center; overflow: hidden; type: button;">
+           Ok</Button>
+       </div>
+     </div>
+   </div>
+ </div>
+</body>
+</html>

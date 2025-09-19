@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Android_SelfEnrollSmsAndUssdPwd</pageName>
+        <Header>Android_SelfEnrollSmsAndUssdPwd</Header>
+	<Record>	
+		<Question>What is Android_SelfEnrollSmsAndUssdPwd</Question>
+		<Answer>this is  Android_SelfEnrollSmsAndUssdPwd page. </Answer>		
+	</Record>
+        <Footer>this is help page Android_SelfEnrollSmsAndUssdPwd</Footer>
+</Help>

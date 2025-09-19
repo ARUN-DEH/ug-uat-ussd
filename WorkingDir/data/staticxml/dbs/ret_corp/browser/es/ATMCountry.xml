@@ -1,0 +1,17 @@
+<Help>
+
+<pageName>ATMCountry</pageName>
+
+<Header>ATM Country</Header>
+
+<Record> 
+
+<Question>What is Country_es</Question>
+
+<Answer>ATM Country_es</Answer> 
+
+</Record>
+
+<Footer>this is help page</Footer>
+
+</Help>

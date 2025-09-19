@@ -1,0 +1,159 @@
+<AddCounterparty>
+
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<BtnValue>%BACK%</BtnValue>
+					<Style>%btnBack%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__BACK__>
+			</List>
+
+
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Add Counterparty</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<Style>%btnLogOut%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<ValidationEnabled>False</ValidationEnabled>
+					<DisplayType>Submit</DisplayType>
+				</LogOut>
+			</List>
+
+			<List>
+				<__HOME__>
+					<Type>Button</Type>
+					<BtnValue>%HOME%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnHome%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__HOME__>
+			</List>
+
+		</ComboList>
+	</Combo1>
+	%SUBHEADER%
+	<Combo2>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<Tab>
+					<Type>Button</Type>
+					<DisplayType>Submit</DisplayType>
+					<Style>%style1%</Style>
+					<BtnValue>Home Bank</BtnValue>
+					<ValidationEnabled>False</ValidationEnabled>
+				</Tab>
+			</List>
+
+			<List>
+				<Tab>
+					<Type>Button</Type>
+					<DisplayType>Submit</DisplayType>
+					<Style>%style2%</Style>
+					<BtnValue>Other Bank</BtnValue>
+					<ValidationEnabled>False</ValidationEnabled>
+				</Tab>
+			</List>
+		</ComboList>
+	</Combo2>
+	<BNF_NAME>
+		<Type>Text</Type>
+		<Title>Name</Title>
+		<Size>25</Size>
+		<Value></Value>
+		<Rqd>True</Rqd>
+		<Style>BodyText</Style>
+	</BNF_NAME>
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+	<BNF_NICK_NAME>
+		<Type>Text</Type>
+		<Title>Nick Name</Title>
+		<Size>25</Size>
+		<Value></Value>
+		<Rqd>True</Rqd>
+		<Style>BodyText</Style>
+	</BNF_NICK_NAME>
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+	<BNF_ENTITY_TYPE>
+		<Type>Options</Type>
+		<Style>BodyText</Style>
+		<Title>Entity Type</Title>
+		<Rqd>True</Rqd>
+		<Options>
+			<Option>
+				<Content>Select</Content>
+				<Value>-1</Value>
+			</Option>
+			%ENTITY_TYPE%
+		</Options>
+	</BNF_ENTITY_TYPE>
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+	%BNF_ACCESS_TYPE%
+	<BNF_ACCT_NUMBER>
+		<Type>Text</Type>
+		<Title>A/c. No.</Title>
+		<Size>25</Size>
+		<Value></Value>
+		<Rqd>True</Rqd>
+		<Style>BodyText</Style>
+	</BNF_ACCT_NUMBER>
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+	%ADDITIONAL_FIELDS%
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+
+	<AddHomeBnfConfrm>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Proceed</BtnValue>
+		<Style>selectButton</Style>
+	</AddHomeBnfConfrm>
+
+	<Tab_Value>
+		<Type>HiddenDisplay</Type>
+		<Content>%CounterpartyType%</Content>
+	</Tab_Value>
+
+	<HiddenHead>
+		<Type>HiddenDisplay</Type>
+		<Content>Add Counterparty</Content>
+	</HiddenHead>
+
+
+	<SessKey>%SESSKEY%</SessKey>
+
+
+</AddCounterparty>

@@ -1,0 +1,91 @@
+
+
+<Viewcontainer id="Panel_SelfEnrollSetMPINRq" pagetype="New" styleclass="clsFMBViewcontainer">
+   <Panel id="master_panel" styleclass="clsFMBmasterpanelstyle" showscrollbar="both" sepspacing="0">
+     <Panel id="header_panel" styleclass="clsFMBHeaderPanel" showscrollbar="both">
+       <IncludeJSP styleclass="sample" id="header_jsp"></IncludeJSP>
+       </Panel>
+     <Panel id="module_header_panel" styleclass="clsFMBModuleHeaderPanel" showscrollbar="both">
+       <Panel id="module_panel" styleclass="clsFMBModulecontentpnl" showscrollbar="both">
+     <Label id="module_label" styleclass="clsFMBModuleLabel" textalignment="left" fontcolor="#000000">
+           ModuleLabel</Label>
+       </Panel>
+       <Panel id="help_panel" showscrollbar="both" styleclass="clsFMBHelpPanel">
+        <HELP styleclass="clsFMBHelpPanel" isforMpin="true" id="help"></HELP>
+        </Panel>
+     </Panel>
+     <Panel id="body_panel" styleclass="clsFMBBodyPanel" showscrollbar="both">
+       <Panel id="mpin_panel" styleclass="clsFMBRowStyle" showscrollbar="both" widget-id="PPassword_prathamesh_r">
+         <Panel id="panel_mpin_label" styleclass="clsFMBElementStyle1" showscrollbar="both">
+           <Label id="newmpin_label" styleclass="clsFMBLabel"></Label>
+         </Panel>
+         <Panel id="mpin_input" styleclass="clsFMBElementStyle2" showscrollbar="both">
+           <Input id="Activation_NewMPIN" styleclass="clsFMBPasswordTextbox" name="Activation_NewMPIN" type="password" height="45" width="300" fontsize="16" border="1"></Input>
+         </Panel>
+       </Panel>
+       <Panel id="password_indicator" styleclass="clsFMBPasswrdStrngthStyle" showscrollbar="both" hidden="1">
+        <PwdCustomIndicatorTrxnLoginPwd value="1" styleclass="abc" name="PwdCustomIndicator_loginPwd1" id="PwdCustomIndicator_loginPwd1"></PwdCustomIndicatorTrxnLoginPwd>
+        <PWD_STRENGTH_INDICATOR id="PWD_STRENGTH_INDICATOR" styleclass="abc"
+                                        PWD_FIELDS="${PWD_FIELDS}"
+                />
+
+        <PWD_STRENGTH_RULES_CUSTOM styleclass="abc" id="PWD_STRENGTH_RULES_CUSTOM"
+                                  WEAK_PWD_RULE="${WEAK_PWD_RULE}"
+                                  FAIR_PWD_RULE="${FAIR_PWD_RULE}"
+                                  STRONG_PWD_RULE="${STRONG_PWD_RULE}"
+                                  VSTRONG_PWD_RULE="${VSTRONG_PWD_RULE}"
+                                  MIN_LENGTH_OF_PASSWORD="${MIN_LENGTH_OF_PASSWORD}"
+                                />
+        
+        </Panel>
+       <Panel id="confirm_mpin_panel" styleclass="clsFMBRowStyle" showscrollbar="both" widget-id="PPassword_prathamesh_r">
+         <Panel id="confirm_mpin" styleclass="clsFMBElementStyle1" showscrollbar="both">
+           <Label id="newmpin_confirmlabel" styleclass="clsFMBLabel"></Label>
+         </Panel>
+         <Panel id="confirmmpin_input" styleclass="clsFMBElementStyle2" showscrollbar="both">
+           <Input id="Activation_ConfirmMPIN" styleclass="clsFMBPasswordTextbox" name="Activation_ConfirmMPIN" type="password" height="45" width="300" fontsize="16" border="1"></Input>
+         </Panel>
+       </Panel>
+       <Panel id="device_name_panel" styleclass="clsFMBRowStyle" showscrollbar="both" widget-id="PPassword_prathamesh_r">
+         <Panel id="device_name_label" styleclass="clsFMBElementStyle1" showscrollbar="both">
+           <Label id="devicename" styleclass="clsFMBLabel"></Label>
+         </Panel>
+         <Panel id="Activation_DeviceName_input" styleclass="clsFMBElementStyle2" showscrollbar="both">
+           <Input id="Activation_DeviceName" styleclass="clsFMBTextbox" name="Activation_DeviceName" type="text"></Input>
+         </Panel>
+       </Panel>
+       <Panel id="device_id_panel" styleclass="clsFMBRowStyle" showscrollbar="both" widget-id="PPassword_prathamesh_r">
+         <Panel id="deviceid_label" styleclass="clsFMBElementStyle1" showscrollbar="both">
+           <Label id="deviceid" styleclass="clsFMBLabel"></Label>
+         </Panel>
+         <Panel id="deviceid_input" styleclass="clsFMBElementStyle2" showscrollbar="both">
+           <Input id="deviceID_display" styleclass="clsFMBTextbox" name="deviceID_display" type="text"></Input>
+         </Panel>
+       </Panel>
+       <Panel id="button_panel" styleclass="clsFMBButtonPanel" showscrollbar="both" widget-id="FMBFormTwoButton_sivanagaraju_k">
+         <Button id="Cancel" styleclass="clsFMBButtonCancel" type="button" name="Cancel" anchor="Panel_LoginRq"></Button>
+        <Button id="SelfEnroll_MPIN" styleclass="clsFMBContinueButton" type="submit" name="SelfEnroll_MPIN"></Button>
+         </Panel>
+     </Panel>
+   </Panel>
+  <Panel id="license_mpin_panel" styleclass="abc">
+<License_Data id="license" styleclass="abc"
+            LICENSE_USERID="${LICENSE_USERID}" 
+            LICENSE_CLIENTID="${LICENSE_CLIENTID}" 
+            LICENSE_SEED="${LICENSE_SEED}"/>
+
+      <MPINRULES_CUSTOM id="mpin" styleclass="abc"
+            MIN_LENGTH_OF_MPIN="${MIN_LENGTH_OF_MPIN}" 
+            MAX_LENGTH_OF_MPIN="${MAX_LENGTH_OF_MPIN}" 
+            MPIN_SPECIAL_CHAR_MANDATORY="${MPIN_SPECIAL_CHAR_MANDATORY}"
+            MPIN_SPECIAL_CHARSET="${MPIN_SPECIAL_CHARSET}"
+            MPINDIGITMAND="${MPINDIGITMAND}"
+            MPIN_NUM_CHARACTERS_EXCLUDE="${MPIN_NUM_CHARACTERS_EXCLUDE}"
+            MPINALPHAMAND="${MPINALPHAMAND}"
+            MPIN_CHARACTERS_CASE_TYPE="${MPIN_CHARACTERS_CASE_TYPE}"
+            MPIN_ALPHA_CHARACTERS_EXCLUDE="${MPIN_ALPHA_CHARACTERS_EXCLUDE}"
+            MPINFOURCHARMAND="${MPINFOURCHARMAND}"
+            RET_MAX_MPIN_IN_HISTORY="${RET_MAX_MPIN_IN_HISTORY}"/>
+
+   </Panel>
+ </Viewcontainer>

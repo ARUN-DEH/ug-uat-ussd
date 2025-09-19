@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Deactivate Device</pageName>
+        <Header>Deactivate Device</Header>
+	<Record>	
+		<Question>What is Deactivate Device</Question>
+		<Answer>Deactivate Device</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

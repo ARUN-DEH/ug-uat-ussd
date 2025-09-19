@@ -1,0 +1,36 @@
+ <PersonalizationUrlRq> 
+	 <L1> 
+		 <Type>LineBreak</Type> 
+	 </L1> 
+	 <L2> 
+		 <Type>LineBreak</Type> 
+	 </L2> 
+	 <CngLoginPassRq> 
+		 <Type>HyperlinkDisplay</Type> 
+		 <Content>Change Login Password</Content> 
+		 <Style>MenuStyle</Style> 
+		 <URL>CngLoginPassUrlRq</URL> 
+	 </CngLoginPassRq> 
+	 <L3> 
+		<Type>LineBreak</Type> 
+	 </L3> 
+	 <CngTransPassRq> 
+		 <Type>HyperlinkDisplay</Type> 
+		 <Content>Change Transaction Password</Content> 
+		 <Style>MenuStyle</Style> 
+		 <URL>CngTransPassUrlRq</URL> 
+	 </CngTransPassRq> 
+	 <L4> 
+		 <Type>LineBreak</Type> 
+	 </L4> 
+	 <L5> 
+		<Type>LineBreak</Type> 
+	 </L5> 
+	 <BackRq> 
+		 <Type>Button</Type> 
+		 <DisplayType>Submit</DisplayType> 
+		 <BtnValue>Back</BtnValue> 
+		 <Style>CancelButton</Style> 
+	 </BackRq> 
+	 <SessKey>%SESSKEY%</SessKey>
+ </PersonalizationUrlRq>

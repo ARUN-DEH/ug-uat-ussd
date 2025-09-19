@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_Recurring_BeneficiaryTransfer_NotificationDetailsPage</pageName>
+        <Header>Panel_Recurring_BeneficiaryTransfer_NotificationDetails</Header>
+	<Record>	
+		<Question>What is Panel_Recurring_BeneficiaryTransfer_NotificationDetails</Question>
+		<Answer>Panel_Recurring_BeneficiaryTransfer_NotificationDetails</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

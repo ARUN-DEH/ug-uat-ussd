@@ -1,0 +1,192 @@
+<CheqStatusRq>
+
+	<SelectLeaf>
+
+		<Type>Display</Type>
+
+		<Content>Select a cheque Leaf:</Content>
+
+		<ChequeLeafDisplayTable>
+
+			<Type>Table</Type>
+
+			<ChequeLeafsHeader>
+
+				<Type>THeader</Type>
+
+				<Column1>
+
+					<CHEQUE_NUMBER>
+
+						<Type>Display</Type>
+
+						<Content>Select</Content>
+
+					</CHEQUE_NUMBER>
+
+				</Column1>
+
+
+				<Column2>
+
+					<acc2>
+
+						<Type>Display</Type>
+
+						<Content>Cheque Leaf no.</Content>
+
+					</acc2>
+
+				</Column2>
+
+				<Column3>
+
+					<acc3>
+
+						<Type>Display</Type>
+
+						<Content>Status</Content>
+
+					</acc3>
+
+				</Column3>
+
+			</ChequeLeafsHeader>
+
+			<REPEATLEAF>
+
+				<ChequeLeafs>
+
+					<Column1>
+
+						<CHEQUE_NUMBER>
+
+							<Type>RadioButton</Type>
+
+							<Options>
+
+								<Option>
+
+									<Value>%CHEQUENO%</Value>
+
+									<Checked>1</Checked>
+
+								</Option>
+
+							</Options>
+
+						</CHEQUE_NUMBER>
+
+					</Column1>
+
+					<Column2>
+
+						<acc2>
+
+							<Type>Display</Type>
+
+							<Content>%CHEQUENO%</Content>
+
+						</acc2>
+
+					</Column2>
+
+					<Column3>
+
+						<acc3>
+
+							<Type>Display</Type>
+
+							<Content>%CHEQUESTATUS%</Content>
+
+						</acc3>
+
+					</Column3>
+
+				</ChequeLeafs>
+
+			</REPEATLEAF>
+
+		</ChequeLeafDisplayTable>
+
+	</SelectLeaf>
+
+	<line5>
+
+		<Type>LineBreak</Type>
+
+	</line5>
+
+	<Combo1>
+
+		<Type>Combo</Type>
+
+		<ComboList>
+
+			<List>
+
+				<SCR>
+
+					<Type>Button</Type>
+
+					<DisplayType>Submit</DisplayType>
+
+					<BtnValue>Stop Cheque</BtnValue>
+
+					<Style>SelectButton</Style>
+
+				</SCR>
+
+			</List>
+
+			<List>
+
+				<Space>
+
+					<Type>Space</Type>
+
+					<Value>
+						&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;
+					</Value>
+
+				</Space>
+
+			</List>
+
+			<List>
+
+				<CancelRq>
+
+					<Type>Button</Type>
+
+					<DisplayType>Submit</DisplayType>
+
+					<BtnValue>Back</BtnValue>
+
+					<Style>CancelButton</Style>
+
+				</CancelRq>
+
+			</List>
+
+		</ComboList>
+
+	</Combo1>
+
+
+
+
+
+
+	<SessKey>%SESSKEY%</SessKey>
+
+	<accountId>
+
+		<Type>HiddenDisplay</Type>
+
+		<Content>%ACCOUNTID%</Content>
+
+	</accountId>
+
+</CheqStatusRq>
+

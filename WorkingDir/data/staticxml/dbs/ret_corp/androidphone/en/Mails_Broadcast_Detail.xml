@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Mails_Broadcast_Detail</pageName>
+        <Header>Broadcast Message</Header>
+	<Record>	
+		<Question>What is Broadcast Message Details></Question>
+		<Answer>Broadcast Message Details</Answer>		
+	</Record>
+        <Footer>this is help page of details of Broadcast Messages</Footer>
+</Help>

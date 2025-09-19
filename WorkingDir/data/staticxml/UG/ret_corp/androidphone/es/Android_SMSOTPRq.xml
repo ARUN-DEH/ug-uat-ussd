@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>SMS OTP Credentials</pageName>
+        <Header>SMS OTP Credentials</Header>
+	<Record>	
+		<Question>What is SMS OTP Credentials_es</Question>
+		<Answer>SMS OTP Credentials_es</Answer>		
+	</Record>
+        <Footer>this is help page SMS OTP Credentials</Footer>
+</Help>

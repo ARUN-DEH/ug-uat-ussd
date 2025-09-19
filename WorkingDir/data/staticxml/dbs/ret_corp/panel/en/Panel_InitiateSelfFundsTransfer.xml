@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_InitiateSelfFundsTransferPage</pageName>
+        <Header>Panel_InitiateSelfFundsTransfer</Header>
+	<Record>	
+		<Question>What is Panel_InitiateSelfFundsTransfer</Question>
+		<Answer>Panel_InitiateSelfFundsTransfer</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

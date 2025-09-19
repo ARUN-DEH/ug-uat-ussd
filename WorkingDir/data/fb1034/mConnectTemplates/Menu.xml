@@ -1,0 +1,57 @@
+<Menu>
+
+	<Templates iPhone="tRss" HighEndAjax="tRss" BB="tRss"
+		HighEnd="tRss" Medium="tRss" CHTML6="tRss" Rest="tRss" J2ME="tRss"
+		WML="tRss" />
+
+	<message>
+		<Type>Display</Type>
+		<Content>Welcome to Finacle Mobile Banking</Content>
+		<Style>WFMB</Style>
+	</message>
+
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+
+	<Menu1>
+		<Type>Template</Type>
+		<MenuList>
+			<row>
+				<Item1>
+					<Content>Login</Content>
+					<URL>THICK_SignOnRetRq</URL>
+					<TemplateImages tImages_Icon="acct.png"
+						tImage_ScaleFactor="" tImage_Width="" tImage_Height="" tRss_Icon="Services.png"
+						tRss_ScaleFactor=".3" tRss_Width="" tRss_Height="" tTile_Icon="Services.png"
+						tTile_ScaleFactor="" tTile_Width="" tTile_Height=""
+						tTab_On_Icon='web/images/Archive_mo.gif' tTab_Off_Icon="zone.png"
+						tTab_Off_ScaleFactor="" tTab_Off_Width="" tTab_Off_Height=""
+						iNav_Icon="nav.png" iNav_ScaleFactor="" iNav_Width="" iNav_Height=""
+						tBground_Icon="web/images/panel_2.png" tBground_ScaleFactor=""
+						tBground_Width="" tBground_Height="" />
+				</Item1>
+				<Item2>
+					<Content>Mobile Express</Content>
+					<URL>SMSMainMenu</URL>
+					<TemplateImages tImages_Icon="acct.png"
+						tImage_ScaleFactor="" tImage_Width="" tImage_Height="" tRss_Icon="smsIcon.png"
+						tRss_ScaleFactor=".3" tRss_Width="" tRss_Height="" tTile_Icon="smsIcon.png"
+						tTile_ScaleFactor="" tTile_Width="" tTile_Height=""
+						tTab_On_Icon='web/images/Archive_mo.gif' tTab_Off_Icon="zone.png"
+						tTab_Off_ScaleFactor="" tTab_Off_Width="" tTab_Off_Height=""
+						iNav_Icon="nav.png" iNav_ScaleFactor="" iNav_Width="" iNav_Height=""
+						tBground_Icon="web/images/panel_2.png" tBground_ScaleFactor=""
+						tBground_Width="" tBground_Height="" />
+				</Item2>
+			</row>
+		</MenuList>
+	</Menu1>
+
+	<ExitRq>
+		<Type>Button</Type>
+		<DisplayType>Button</DisplayType>
+		<BtnValue>Exit</BtnValue>
+	</ExitRq>
+
+</Menu>

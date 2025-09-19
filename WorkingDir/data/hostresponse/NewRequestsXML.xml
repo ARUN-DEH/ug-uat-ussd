@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<NEWRQST><Header><ERRORS><ERROR_CODE>0000</ERROR_CODE><ERROR_DESC>SUCCESS</ERROR_DESC><ERROR_TYPE>SU</ERROR_TYPE></ERRORS><PAGINATION><CURRENT_PAGE_SIZE>1
+</CURRENT_PAGE_SIZE><NUM_REC_RETURNED>10</NUM_REC_RETURNED><HAS_MORE_RECORDS>false</HAS_MORE_RECORDS></PAGINATION></Header>
+<RESPONSE>
+<REQUESTSLIST>
+<REQUEST index="1">
+<ServiceRequestSFG.REQSTID_ARRAY>LCR</ServiceRequestSFG.REQSTID_ARRAY><ServiceRequestSFG.REQDESC_ARRAY>Report Lost Card</ServiceRequestSFG.REQDESC_ARRAY>
+</REQUEST>
+<REQUEST index="2">
+<ServiceRequestSFG.REQSTID_ARRAY>CCL</ServiceRequestSFG.REQSTID_ARRAY><ServiceRequestSFG.REQDESC_ARRAY>Change Credit Limit</ServiceRequestSFG.REQDESC_ARRAY>
+</REQUEST>
+<REQUEST index="3">
+<ServiceRequestSFG.REQSTID_ARRAY>CHK</ServiceRequestSFG.REQSTID_ARRAY>
+<ServiceRequestSFG.REQDESC_ARRAY>New Cheque Book</ServiceRequestSFG.REQDESC_ARRAY>
+</REQUEST>
+<REQUEST index="4">
+<ServiceRequestSFG.REQSTID_ARRAY>LORRequest</ServiceRequestSFG.REQSTID_ARRAY>
+<ServiceRequestSFG.REQDESC_ARRAY>Loan Account Opening</ServiceRequestSFG.REQDESC_ARRAY>
+</REQUEST>
+<REQUEST index="5">
+<ServiceRequestSFG.REQSTID_ARRAY>ACO</ServiceRequestSFG.REQSTID_ARRAY><ServiceRequestSFG.REQDESC_ARRAY>Operative Account Opening</ServiceRequestSFG.REQDESC_ARRAY>
+</REQUEST>
+<REQUEST index="6">
+<ServiceRequestSFG.REQSTID_ARRAY>FDR</ServiceRequestSFG.REQSTID_ARRAY><ServiceRequestSFG.REQDESC_ARRAY>Fixed Deposit Renewal</ServiceRequestSFG.REQDESC_ARRAY>
+</REQUEST>
+<REQUEST index="7">
+<ServiceRequestSFG.REQSTID_ARRAY>FDO</ServiceRequestSFG.REQSTID_ARRAY>
+<ServiceRequestSFG.REQDESC_ARRAY>Fixed Deposit Opening</ServiceRequestSFG.REQDESC_ARRAY>
+</REQUEST>
+<REQUEST index="8">
+<ServiceRequestSFG.REQSTID_ARRAY>SCR</ServiceRequestSFG.REQSTID_ARRAY>
+<ServiceRequestSFG.REQDESC_ARRAY>Stop Cheque</ServiceRequestSFG.REQDESC_ARRAY>
+</REQUEST>
+<REQUEST index="9">
+<ServiceRequestSFG.REQSTID_ARRAY>SRS</ServiceRequestSFG.REQSTID_ARRAY>
+<ServiceRequestSFG.REQDESC_ARRAY>Status Of Service Requests</ServiceRequestSFG.REQDESC_ARRAY>
+</REQUEST>
+</REQUESTSLIST>
+</RESPONSE></NEWRQST>

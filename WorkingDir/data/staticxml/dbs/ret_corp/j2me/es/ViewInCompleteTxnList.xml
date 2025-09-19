@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>View Incomplete Requests</pageName>
+        <Header>View Incomplete Requests</Header>
+	<Record>	
+		<Question>What is View Incomplete Requests_es</Question>
+		<Answer>View Incomplete Requests_es</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

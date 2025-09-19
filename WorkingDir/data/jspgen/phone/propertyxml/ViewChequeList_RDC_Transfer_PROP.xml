@@ -1,0 +1,158 @@
+<VIEWCHEQUELIST_RDC_TRANSFER>
+<PROPFILERECORD>
+	<KEY>LABEL|#document.ViewChequeList_RDC_Transfer.masterPanel.bodyPanel.chequeList.tableheader_pnl.amount_pnl.amt_lbl</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>rdc.label.amount</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.ViewChequeList_RDC_Transfer.masterPanel.titlePanel.moduleLabelPanel.module_label</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>rdc.label.viewcheque</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.ViewChequeList_RDC_Transfer.masterPanel.bodyPanel.chequeList.tablerow_pnl.status_val_pnl.status_val_lbl|CHEQUEDETAILS</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>RDC_CHEQUE_DETAILS|transactionStatus</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST>ChequeDetails</LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INCLUDEJSP|#document.ViewChequeList_RDC_Transfer.masterPanel.headerPanel.customJSP</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Panel_Header.jsp</VALUE>
+	<TYPE>IncludeJSP</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.ViewChequeList_RDC_Transfer.masterPanel.bodyPanel.chequeList.tablerow_pnl.ref_no_val_pnl.ref_no_val_lbl|CHEQUEDETAILS</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>RDC_CHEQUE_DETAILS|transactionId</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST>ChequeDetails</LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.ViewChequeList_RDC_Transfer.masterPanel.bodyPanel.chequeList.tableheader_pnl.status_pnl.status_lbl</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>rdc.label.status</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.ViewChequeList_RDC_Transfer.masterPanel.bodyPanel.chequeList.tableheader_pnl.ref_no_pnl.ref_no_lbl</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>rdc.label.refno</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>EVENT|#document.ViewChequeList_RDC_Transfer.masterPanel.bodyPanel.chequeList.tablerow_pnl_click_anchor|CHEQUEDETAILS</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Event</TYPE>
+	<LIST>ChequeDetails</LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.ViewChequeList_RDC_Transfer.masterPanel.bodyPanel.chequeList.tablerow_pnl.amt_val_pnl.amt_val_lbl|CHEQUEDETAILS</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>RDC_CHEQUE_DETAILS|userEnteredAmount</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST>ChequeDetails</LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>FAVORITE|#document.ViewChequeList_RDC_Transfer.masterPanel.titlePanel.favPanel.favorite</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>FAVORITE</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.ViewChequeList_RDC_Transfer.masterPanel.bodyPanel.chequeList.tableheader_pnl.date_pnl.date_lbl</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>rdc.label.date</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>HELP|#document.ViewChequeList_RDC_Transfer.masterPanel.titlePanel.helpPanel.help</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>HELP</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.ViewChequeList_RDC_Transfer.masterPanel.bodyPanel.chequeList.tablerow_pnl.date_val_pnl.date_val_lbl|CHEQUEDETAILS</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>RDC_CHEQUE_DETAILS|submitDate</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST>ChequeDetails</LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+</VIEWCHEQUELIST_RDC_TRANSFER>

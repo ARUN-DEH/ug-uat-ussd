@@ -1,0 +1,9 @@
+<Help>
+	<pageName>SelfEnrollmentOnlineDebit</pageName>
+	<Header>Authorization</Header>
+	<Record>
+		<Question>What is Authorization?</Question>
+		<Answer>The screen where user can enter his credit card details for authorization for self-enrollment process!</Answer>
+	</Record>
+	<Footer>This is help page</Footer>
+</Help>

@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>DashboardPagea</pageName>
+        <Header>View Payment Details</Header>
+	<Record>	
+		<Question>What is iPhone_IncompleteCompletePmtCriteria</Question>
+		<Answer>iPhone_IncompleteCompletePmtCriteria</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

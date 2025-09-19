@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Response>
+<text>UNIQUEIDENTIFIERS_LIST</text>
+<errCode />
+<scenarioCode>01</scenarioCode>
+<sessiondestroyflag>True</sessiondestroyflag>
+<serviceResponse>
+	<UNIQUEIDENTIFIERLIST>
+		<UniqueIdentifier>
+			<UniqueIdentifierName>Mobile number</UniqueIdentifierName>
+			<UniqueIdentifierId>1</UniqueIdentifierId>
+			<UniqueIdentifierCategory>Category1</UniqueIdentifierCategory>
+			<UniqueIdentifierDescription>test</UniqueIdentifierDescription>
+			<Selected>true</Selected>
+		</UniqueIdentifier>
+		<UniqueIdentifier>
+			<UniqueIdentifierName>Account number</UniqueIdentifierName>
+			<UniqueIdentifierId>2</UniqueIdentifierId>
+			<UniqueIdentifierCategory>Category2</UniqueIdentifierCategory>
+			<UniqueIdentifierDescription>test</UniqueIdentifierDescription>
+			<Selected>true</Selected>
+		</UniqueIdentifier>
+		<UniqueIdentifier>
+			<UniqueIdentifierName>Card Number</UniqueIdentifierName>
+			<UniqueIdentifierId>3</UniqueIdentifierId>
+			<UniqueIdentifierCategory>Category3</UniqueIdentifierCategory>
+			<UniqueIdentifierDescription>test</UniqueIdentifierDescription>
+			<Selected>true</Selected>
+		</UniqueIdentifier>
+		<UniqueIdentifier>
+			<UniqueIdentifierName>Customer Id</UniqueIdentifierName>
+			<UniqueIdentifierId>4</UniqueIdentifierId>
+			<UniqueIdentifierCategory>Category4</UniqueIdentifierCategory>
+			<UniqueIdentifierDescription>test</UniqueIdentifierDescription>
+			<Selected>true</Selected>
+		</UniqueIdentifier>
+	</UNIQUEIDENTIFIERLIST>
+</serviceResponse>
+</Response>

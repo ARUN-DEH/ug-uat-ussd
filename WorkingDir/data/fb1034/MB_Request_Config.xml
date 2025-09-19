@@ -1,0 +1,1808 @@
+<pages>
+	<!-- 
+		Sample tag for Button clicks - START ## Replace page_name and
+		formfields of that particular page ## ## FormField includes buttons
+		and input fields ## ## NOTE: NO HYPERLINKS ## <page
+		name="@page_name@"> <form_fields>
+		<form_field>@FormField_1@</form_field>
+		<form_field>@FormField_2@</form_field>
+		<form_field>@FormField_3@</form_field>
+		<form_field>@FormField_4@</form_field>
+		<form_field>@FormField_5@</form_field>
+		<form_field>@FormField_6@</form_field>
+		<form_field>@FormField_7@</form_field>
+		<form_field>@FormField_8@</form_field> </form_fields> <client_params>
+		<client_param>User_Agent</client_param> </client_params> </page> END
+		of sample tag
+	 -->
+<!--Biller Search-->
+
+<page name="PaymentRq">
+		<form_fields>
+			<form_field>BillerNickName</form_field>
+			<form_field>BillerName</form_field>
+			<form_field>BILL_ID</form_field>
+			<form_field type="button">Search</form_field>
+			<form_field type="button">ContinueTransferRq</form_field>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">BACKBS</form_field>
+			<form_field type="button">BACKACCT</form_field>
+			<form_field type="button">dashBoard</form_field>
+			<form_field type="button">LogOut</form_field>
+		</form_fields>
+	</page>
+
+<page name="PayRq">
+		<form_fields>
+			<form_field>BillerNickName</form_field>
+			<form_field>BillerName</form_field>
+			<form_field>BILL_ID</form_field>
+			<form_field type="button">Search</form_field>
+			<form_field type="button">ContinueTransferRq</form_field>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">BACKBS</form_field>
+			<form_field type="button">BACKACCT</form_field>
+			<form_field type="button">dashBoard</form_field>
+			<form_field type="button">LogOut</form_field>
+		</form_fields>
+	</page>
+
+	<page name="SignOnRetRq">
+		<form_fields>
+			<form_field>CorpId</form_field>
+			<form_field>PassWord</form_field>
+			<form_field>USER_TYPE</form_field>
+			<form_field>MBLocale</form_field>
+			<form_field>AUTHENTICATION_REQUEST</form_field>
+			<form_field type="button">__AUTHENTICATE__</form_field>
+			<form_field type="button">SignOnRetCancelRq</form_field>
+			<form_field>DBAccounts</form_field>
+		</form_fields>
+	</page>
+
+	<page name="ImpsFundsTransfer">
+		<form_fields>
+			<form_field>ff1</form_field>
+			<form_field>ff2</form_field>
+
+		</form_fields>
+
+	</page>
+	<page name="LoginRs">
+		<form_fields>
+			<form_field type="button">dashBoard</form_field>
+			<form_field type="button">LogOut</form_field>
+		</form_fields>
+	</page>
+
+	<page name="AccountsUrlRq">
+		<form_fields>
+		</form_fields>
+	</page>
+
+	<page name="AccountsMenuRq">
+		<form_fields>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">LogOut</form_field>
+		</form_fields>
+	</page>
+
+	<page name="MiniStatementRq">
+		<form_fields>
+		</form_fields>
+	</page>
+
+	<page name="OperMiniAccIDSelectRq">
+		<form_fields>
+			<form_field>MiniStmt</form_field>
+			<form_field type="button">Go</form_field>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">BACK</form_field>
+			<form_field type="button">LogOut</form_field>
+			<form_field type="button">Search</form_field>
+			<form_field>FilteredTxnHist_TC</form_field>
+		</form_fields>
+	</page>
+
+	<page name="AccountIDSelectRq">
+		<form_fields>
+			<form_field>acc1</form_field>
+			<form_field>MAIN_ACCOUNT_TYPE</form_field>
+			<form_field type="button">BalInqRq</form_field>
+			<form_field type="button">QueryRq</form_field>
+			<form_field type="button">MiniStatRq</form_field>
+			<form_field type="button">CheqBookInqRq</form_field>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">__BACK__</form_field>
+			<form_field type="button">LogOut</form_field>
+		</form_fields>
+	</page>
+
+	<page name="DashBoardMenuRq">
+		<form_fields>
+			<form_field type="button">DB_ACCOUNT_TYPE</form_field>
+			<form_field type="button">DB_ACCOUNT_ID</form_field>
+			<form_field type="button">LogOut</form_field>
+			<form_field>DB_ACCOUNT_TYPE</form_field>
+			<form_field>DB_ACCOUNT_ID</form_field>
+		</form_fields>
+	</page>
+
+	<page name="DashboardAccountDetailsRq">
+		<form_fields>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">BACK</form_field>
+			<form_field type="button">LogOut</form_field>
+			<form_field type="button">dashBoard</form_field>
+		</form_fields>
+	</page>
+
+	<page name="BalanceInqRq">
+		<form_fields>
+		</form_fields>
+	</page>
+
+	<page name="GetMiniTxnRq">
+		<form_fields>
+			<form_field type="button">dashBoard</form_field>
+			<form_field type="button">BACK</form_field>
+			<form_field type="button">LogOut</form_field>
+			<form_field type="button">Search</form_field>
+			<form_field>FilteredTxnHist_TC</form_field>
+		</form_fields>
+	</page>
+
+	<page name="QueryRq">
+		<form_fields>
+			<form_field>txnSrcLatestNoOfTxns</form_field>
+			<form_field>txnSrcFromDate</form_field>
+			<form_field>txnSrcToDate</form_field>
+			<form_field>txnSrcMaxAmt</form_field>
+			<form_field>txnSrcMinAmt</form_field>
+			<form_field>txnSrchBeginChkNo</form_field>
+			<form_field>txnSrchEndChkNo</form_field>
+			<form_field>txnSrcMinAmt</form_field>
+			<form_field>TxnType</form_field>
+			<form_field>ACCOUNT_ID</form_field>
+			<form_field>MAIN_ACCOUNT_TYPE</form_field>
+			<form_field>ACCOUNT_TYPE</form_field>
+			<form_field type="button">FullStmtInqRq</form_field>
+			<form_field type="button">__BACK__</form_field>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">LogOut</form_field>
+			<form_field type="button">dashBoard</form_field>
+		</form_fields>
+	</page>
+
+	<page name="TranHistoryRq">
+		<form_fields>
+		</form_fields>
+	</page>
+
+	<page name="AccountTypeSelectRq">
+		<form_fields>
+			<form_field>MAIN_ACCOUNT_TYPE</form_field>
+			<form_field type="button">Submit</form_field>
+			<form_field type="button">__BACK__</form_field>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">LogOut</form_field>
+		</form_fields>
+	</page>
+
+	<page name="ChequeInqRq">
+		<form_fields>
+		</form_fields>
+	</page>
+	<page name="CheqBookInqRq">
+		<form_fields>
+			<form_field>FROM_DATE</form_field>
+			<form_field>TO_DATE</form_field>
+			<form_field>ACCOUNT_ID</form_field>
+			<form_field type="button">GetCheqBooksRq</form_field>
+			<form_field type="button">__BACK__</form_field>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">LogOut</form_field>
+			<form_field type="button">dashBoard</form_field>
+		</form_fields>
+	</page>
+
+
+	<page name="GetCheqBooksRq">
+		<form_fields>
+			<form_field>acc1</form_field>
+			<form_field type="button">CheqStatusRq</form_field>
+			<form_field type="button">__BACK__</form_field>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">LogOut</form_field>
+			<form_field type="button">dashBoard</form_field>
+		</form_fields>
+	</page>
+
+	<page name="CheqStatusRq">
+		<form_fields>
+			<form_field>CHEQUE_NUMBER</form_field>
+			<form_field>REASON_CODE</form_field>
+			<form_field type="button">SCR</form_field>
+			<form_field>REQUESTID</form_field>
+			<form_field>HiddenHead</form_field>
+			<form_field type="button">__BACK__</form_field>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">LogOut</form_field>
+			<form_field type="button">DashBoard</form_field>
+		</form_fields>
+	</page>
+	<page name="CCSummaryUrlRq">
+		<form_fields>
+		</form_fields>
+	</page>
+	<page name="CCSummaryRq">
+		<form_fields>
+			<form_field>cc1</form_field>
+			<form_field>CARD_NUMBER</form_field>
+			<form_field type="button">CARD_NUMBER</form_field>
+			<form_field type="button">CCTxnHistoryRq</form_field>
+			<form_field type="button">LogOut</form_field>
+			<form_field type="button">__BACK__</form_field>
+			<form_field type="button">__HOME__</form_field>
+
+		</form_fields>
+	</page>
+
+	<page name="CCNumberRq">
+		<form_fields>
+		</form_fields>
+	</page>
+
+	<page name="CCTXNCriteria">
+		<form_fields>
+			<form_field>TXN_FROM_DATE</form_field>
+			<form_field>TXN_TO_DATE</form_field>
+			<form_field type="button">SubmitOfflineRq</form_field>
+			<form_field type="button">__BACK__</form_field>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">LogOut</form_field>
+
+		</form_fields>
+	</page>
+
+	<page name="getBalInqRq">
+		<form_fields>
+			<form_field type="button">__BACK__</form_field>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">LogOut</form_field>
+		</form_fields>
+	</page>
+
+	<page name="FullStmtInqRq">
+		<form_fields>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">__BACK__</form_field>
+			<form_field type="button">dashBoard</form_field>
+			<form_field type="button">LogOut</form_field>
+		</form_fields>
+	</page>
+
+	<page name="CCTxnQueryRq">
+		<form_fields>
+			<form_field type="button">__BACK__</form_field>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">LogOut</form_field>
+		</form_fields>
+	</page>
+
+	<page name="CCDetailsRq">
+		<form_fields>
+			<form_field type="button">__BACK__</form_field>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">LogOut</form_field>
+		</form_fields>
+	</page>
+
+	<!-- Sand Starts -->
+	<page name="TransactionUrlRq">
+		<form_fields>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">__BACK__</form_field>
+			<form_field type="button">LogOut</form_field>
+			<form_field>SessKey</form_field>
+		</form_fields>
+	</page>
+
+	<!-- Self Funds Transfer Start -->
+	<page name="SelfTransferUrlRq">
+		<form_fields>
+			<form_field>INITOR_ID</form_field>
+			<form_field>TRAN_CP_ENTITY_ID</form_field>
+			<form_field>TXN_CRN</form_field>
+			<form_field>ENTRY_AMT</form_field>
+			<form_field>REMARKS</form_field>
+			<form_field type="button">TransferRq</form_field>
+			<form_field type="button">LogOut</form_field>
+			<form_field type="button">__BACK__</form_field>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">DashBoard</form_field>
+			<form_field>HiddenHead</form_field>
+			<form_field>SessKey</form_field>
+		</form_fields>
+	</page>
+
+
+	<page name="SuccessSelfTxn">
+		<form_fields>
+			<form_field type="button">LogOut</form_field>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">DashBoard</form_field>
+			<form_field>SessKey</form_field>
+		</form_fields>
+	</page>
+
+	<!-- Self Funds Transfer End -->
+
+	<!-- Schedule Self Funds Transfer Start -->
+	<page name="TransferUrlRq">
+		<form_fields>
+			<form_field>FREQ_TYPE</form_field>
+			<form_field>INITOR_ID</form_field>
+			<form_field>TRAN_CP_ENTITY_ID</form_field>
+			<form_field>TXN_CRN</form_field>
+			<form_field>ENTRY_AMT</form_field>
+			<form_field>TXN_DATE</form_field>
+			<form_field>Holiday_Criteria</form_field>
+			<form_field>REMARKS</form_field>
+			<form_field type="button">TransferRq</form_field>
+			<form_field type="button">LogOut</form_field>
+			<form_field type="button">__BACK__</form_field>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">DashBoard</form_field>
+			<form_field>SessKey</form_field>
+			<form_field>HiddenHead</form_field>
+		</form_fields>
+	</page>
+
+	<page name="RecTransferUrlRq">
+		<form_fields>
+			<form_field>REC_FREQ</form_field>
+			<form_field>REC_NDAYS</form_field>
+			<form_field>REC_INSTLMNT</form_field>
+			<form_field type="button">SubmitTransferRq</form_field>
+			<form_field type="button">LogOut</form_field>
+			<form_field type="button">__BACK__</form_field>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">DashBoard</form_field>
+			<form_field>SessKey</form_field>
+			<form_field>HiddenHead</form_field>
+		</form_fields>
+	</page>
+
+	<page name="SuccessSelfSchTxn">
+		<form_fields>
+			<form_field type="button">LogOut</form_field>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">DashBoard</form_field>
+			<form_field>SessKey</form_field>
+		</form_fields>
+	</page>
+
+	<!-- Schedule Self Funds Transfer End -->
+
+	<!-- ThirdParty Transfer start -->
+	<page name="CounterPartyUrlRq">
+		<form_fields>
+			<form_field>BENF_ID</form_field>
+			<form_field>NickName</form_field>
+			<form_field>PayeeName</form_field>
+			<form_field>AccountNo</form_field>
+			<form_field type="button">Search</form_field>
+			<form_field type="button">ContinueTransferRq</form_field>
+			<form_field type="button">LogOut</form_field>
+			<form_field type="button">BSBACK</form_field>
+			<form_field type="button">__BACK__</form_field>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">DashBoard</form_field>
+			<form_field>SessKey</form_field>
+		</form_fields>
+	</page>
+
+	<page name="ThirdPartyTransferUrl">
+		<form_fields>
+			<form_field>INITOR_ID</form_field>
+			<form_field>TXN_CRN</form_field>
+			<form_field>ENTRY_AMT</form_field>
+			<form_field>REMARKS</form_field>
+			<form_field type="button">TransferRq</form_field>
+			<form_field type="button">LogOut</form_field>
+			<form_field type="button">__BACK__</form_field>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">DashBoard</form_field>
+			<form_field>SessKey</form_field>
+			<form_field>HiddenHead</form_field>
+		</form_fields>
+	</page>
+
+	<page name="SuccessTPTxn">
+		<form_fields>
+			<form_field type="button">LogOut</form_field>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">DashBoard</form_field>
+			<form_field>SessKey</form_field>
+		</form_fields>
+	</page>
+	<!-- ThirdParty Transfer end -->
+
+	<!-- Schedule ThirdParty Transfer start -->
+	<page name="SelectCounterPartyUrlRq">
+		<form_fields>
+			<form_field>BENF_ID</form_field>
+			<form_field>NickName</form_field>
+			<form_field>PayeeName</form_field>
+			<form_field>AccountNo</form_field>
+			<form_field type="button">Search</form_field>
+			<form_field type="button">ContinueTransferRq</form_field>
+			<form_field type="button">LogOut</form_field>
+			<form_field type="button">BSBACK</form_field>
+			<form_field type="button">__BACK__</form_field>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">DashBoard</form_field>
+			<form_field>SessKey</form_field>
+		</form_fields>
+	</page>
+
+	<page name="ThirdPartyUrlRq">
+		<form_fields>
+			<form_field>FREQ_TYPE</form_field>
+			<form_field>INITOR_ID</form_field>
+			<form_field>TXN_CRN</form_field>
+			<form_field>ENTRY_AMT</form_field>
+			<form_field>TXN_DATE</form_field>
+			<form_field>Holiday_Criteria</form_field>
+			<form_field>REMARKS</form_field>
+			<form_field type="button">TransferRq</form_field>
+			<form_field type="button">LogOut</form_field>
+			<form_field type="button">__BACK__</form_field>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">DashBoard</form_field>
+			<form_field>SessKey</form_field>
+			<form_field>HiddenHead</form_field>
+		</form_fields>
+	</page>
+
+	<page name="TPRecTransferUrlRq">
+		<form_fields>
+			<form_field>REC_FREQ</form_field>
+			<form_field>REC_NDAYS</form_field>
+			<form_field>REC_INSTLMNT</form_field>
+			<form_field type="button">SubmitTransferRq</form_field>
+			<form_field type="button">LogOut</form_field>
+			<form_field type="button">__BACK__</form_field>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">DashBoard</form_field>
+			<form_field>SessKey</form_field>
+			<form_field>HiddenHead</form_field>
+		</form_fields>
+	</page>
+
+	<page name="SuccessTPSchTxn">
+		<form_fields>
+			<form_field type="button">LogOut</form_field>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">DashBoard</form_field>
+			<form_field>SessKey</form_field>
+		</form_fields>
+	</page>
+	<!-- Schedule ThirdParty Transfer end -->
+
+	<!-- IMPS start -->
+
+	<page name="IMPSMenuRq">
+		<form_fields>
+			<form_field type="button">LogOut</form_field>
+			<form_field type="button">__BACK__</form_field>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">DashBoard</form_field>
+		</form_fields>
+	</page>
+
+	<page name="IMPSFundsTransferRq">
+		<form_fields>
+			<form_field>fromacct</form_field>
+			<form_field>mmid</form_field>
+			<form_field>mobno</form_field>
+			<form_field>amount</form_field>
+			<form_field>password</form_field>
+			<form_field>__BACK__</form_field>
+			<form_field>__HOME__</form_field>
+			<form_field type="button">SubmitRq</form_field>
+			<form_field type="button">LogOut</form_field>
+			<form_field type="button">__BACK__</form_field>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">DashBoard</form_field>
+		</form_fields>
+	</page>
+
+	<page name="IMPSsuccessRq">
+		<form_fields>
+			<form_field type="button">LogOut</form_field>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">DashBoard</form_field>
+		</form_fields>
+	</page>
+
+	<page name="IMPSRegRq">
+		<form_fields>
+			<form_field>account</form_field>
+			<form_field type="button">SubmitRq</form_field>
+			<form_field type="button">LogOut</form_field>
+			<form_field type="button">__BACK__</form_field>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">DashBoard</form_field>
+		</form_fields>
+	</page>
+
+	<page name="IMPSsuccessRegRq">
+		<form_fields>
+			<form_field type="button">LogOut</form_field>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">DashBoard</form_field>
+		</form_fields>
+	</page>
+
+	<page name="IMPSViewMMIDRq">
+		<form_fields>
+			<form_field>account</form_field>
+			<form_field type="button">SubmitRq</form_field>
+			<form_field type="button">LogOut</form_field>
+			<form_field type="button">__BACK__</form_field>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">DashBoard</form_field>
+		</form_fields>
+	</page>
+
+	<page name="IMPSsuccessViewRq">
+		<form_fields>
+			<form_field type="button">LogOut</form_field>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">DashBoard</form_field>
+		</form_fields>
+	</page>
+
+	<!-- IMPS end -->
+
+	<!-- VIEW SCHEDULED TRANSACTIONS START -->
+	<page name="SelectTxnType">
+		<form_fields>
+			<form_field>TXN_TYPE</form_field>
+			<form_field type="button">ContinueRq</form_field>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">__BACK__</form_field>
+			<form_field type="button">LogOut</form_field>
+		</form_fields>
+	</page>
+
+	<page name="ScheduledInfoRq">
+		<form_fields>
+			<form_field>INITOR_ID</form_field>
+			<form_field>TXN_DATE_FROM</form_field>
+			<form_field>TXN_DATE_TO</form_field>
+			<form_field type="button">InputRq</form_field>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">__BACK__</form_field>
+			<form_field type="button">LogOut</form_field>
+		</form_fields>
+	</page>
+
+	<page name="ScheduledListRq">
+		<form_fields>
+			<form_field>SELECTED_TXN</form_field>
+			<form_field>Hidden</form_field>
+			<form_field type="button">ViewRq</form_field>
+			<form_field type="button">ModifyRq</form_field>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">__BACK__</form_field>
+			<form_field type="button">LogOut</form_field>
+		</form_fields>
+	</page>
+
+	<page name="ViewSchTxnRq">
+		<form_fields>
+			<form_field>AcctNo</form_field>
+			<form_field>Curr</form_field>
+			<form_field>TxnDate</form_field>
+			<form_field>Amt</form_field>
+			<form_field type="button">ModifyRq</form_field>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">__BACK__</form_field>
+			<form_field type="button">LogOut</form_field>
+		</form_fields>
+	</page>
+
+	<page name="ModifySelfTransferRq">
+		<form_fields>
+			<form_field>INITOR_ID</form_field>
+			<form_field>TRAN_CP_ENTITY_ID</form_field>
+			<form_field>TXN_CRN</form_field>
+			<form_field>TXN_DATE</form_field>
+			<form_field>Holiday_Criteria</form_field>
+			<form_field>ENTRY_AMT</form_field>
+			<form_field>REMARKS</form_field>
+			<form_field>HiddenHead</form_field>
+			<form_field type="button">TransferRq</form_field>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">__BACK__</form_field>
+			<form_field type="button">LogOut</form_field>
+		</form_fields>
+	</page>
+
+	<page name="ModifyThirdPartyTransferRq">
+		<form_fields>
+			<form_field>INITOR_ID</form_field>
+			<form_field>BENF_ID</form_field>
+			<form_field>TXN_CRN</form_field>
+			<form_field>TXN_DATE</form_field>
+			<form_field>Holiday_Criteria</form_field>
+			<form_field>ENTRY_AMT</form_field>
+			<form_field>REMARKS</form_field>
+			<form_field>HiddenHead</form_field>
+			<form_field type="button">TransferRq</form_field>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">__BACK__</form_field>
+			<form_field type="button">LogOut</form_field>
+		</form_fields>
+	</page>
+
+	<page name="SuccessModifyTxn">
+		<form_fields>
+			<form_field>Success</form_field>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">LogOut</form_field>
+		</form_fields>
+	</page>
+	<!-- VIEW SCHEDULED TRANSACTIONS end -->
+
+	<!-- Sand Ends -->
+
+	<!-- Ayesha -->
+	<page name="newRequestsUrlRq">
+		<form_fields>
+		</form_fields>
+
+	</page>
+
+	<page name="RequestLinksRq">
+		<form_fields>
+			<form_field type="button">Btn</form_field>
+			<form_field>Btn</form_field>
+			<form_field type="button">__BACK__</form_field>
+			<form_field type="button">LogOut</form_field>
+			<form_field type="button">__HOME__</form_field>
+			<form_field>SessKey</form_field>
+		</form_fields>
+	</page>
+
+	<page name="LORRequest">
+		<form_fields>
+		</form_fields>
+	</page>
+
+	<page name="ACO">
+		<form_fields>
+		</form_fields>
+	</page>
+
+	<page name="FDO">
+		<form_fields>
+		</form_fields>
+	</page>
+
+	<page name="FDR">
+		<form_fields>
+		</form_fields>
+	</page>
+
+	<page name="CHK">
+		<form_fields>
+		</form_fields>
+	</page>
+
+	<page name="SCR">
+		<form_fields>
+		</form_fields>
+	</page>
+
+	<page name="NAP">
+		<form_fields>
+		</form_fields>
+	</page>
+
+	<page name="LCR">
+		<form_fields>
+		</form_fields>
+	</page>
+
+	<page name="CCL">
+		<form_fields>
+		</form_fields>
+	</page>
+
+	<page name="SRS">
+		<form_fields>
+		</form_fields>
+	</page>
+
+	<page name="LOR">
+		<form_fields>
+			<form_field type="button">SelectRq</form_field>
+			<form_field type="button">__BACK__</form_field>
+			<form_field type="button">LogOut</form_field>
+			<form_field type="button">__HOME__</form_field>
+			<form_field>SessKey</form_field>
+		</form_fields>
+	</page>
+
+
+	<page name="LoadRs">
+		<form_field>CardNumber</form_field>
+		<form_field>Remarks</form_field>
+		<form_field>SessKey</form_field>
+		<form_field>REQUESTID</form_field>
+		<form_field type="button">SubmitOfflineRq</form_field>
+		<form_field>NewLimit</form_field>
+		<form_field>HomeUrlRq</form_field>
+		<form_field>ChargeAccountID</form_field>
+		<form_field>Address4</form_field>
+		<form_field>Address3</form_field>
+		<form_field>Address2</form_field>
+		<form_field>Address1</form_field>
+		<form_field>AddresseeName</form_field>
+		<form_field type="button">NextRq</form_field>
+		<form_field>PrefRate</form_field>
+		<form_field>InterestRate</form_field>
+		<form_field>DisAccountId</form_field>
+		<form_field>DisbursementMode</form_field>
+		<form_field>LoanCurrency</form_field>
+		<form_field>LoanStartDate</form_field>
+		<form_field>Leaves</form_field>
+		<form_field>LoanAmount</form_field>
+		<form_field>AccountID</form_field>
+		<form_field>DrChargeAcid</form_field>
+		<form_field>SelectAcid</form_field>
+		<form_field>SelectCurrency</form_field>
+		<form_field>IntPaymentMode</form_field>
+		<form_field>PrinPaymentMode</form_field>
+		<form_field>PrinAccountId</form_field>
+		<form_field>IntAccountId</form_field>
+		<form_field>MinAmount</form_field>
+		<form_field>ProcessingDate</form_field>
+		<form_field type="button">__BACK__</form_field>
+		<form_field type="button">__HOME__</form_field>
+		<form_field type="button">DashBoard</form_field>
+		<form_field type="button">SubmitOnlineRq</form_field>
+		<form_field>REASON_CODE</form_field>
+		<form_field>CHEQUE_NUMBER</form_field>
+		<form_field>SELECT_ID</form_field>
+		<form_field>depositAmount</form_field>
+		<form_field>depositDurationYears</form_field>
+		<form_field>depositDurationMonths</form_field>
+		<form_field>depositDurationDays</form_field>
+		<form_field>accountOpenDate</form_field>
+		<form_field>debitAccount</form_field>
+		<form_field>debitAccountMyAccount</form_field>
+		<form_field>fixedDepositBranch</form_field>
+		<form_field>taxOperative</form_field>
+		<form_field>principalMaturityFlag</form_field>
+		<form_field>interstPaymentFlag</form_field>
+		<form_field>principalMyAccount</form_field>
+		<form_field>redeemMyAccount</form_field>
+		<form_field>depositAccount</form_field>
+		<form_field>renewalInstructions</form_field>
+		<form_field>intInstructType</form_field>
+		<form_field>intCalPeriodInflow</form_field>
+		<form_field>intCalPeriodOutflow</form_field>
+		<form_field>fDRenewMonths</form_field>
+		<form_field>fDRenewDays</form_field>
+		<form_field>DrChargeAcid</form_field>
+		<form_field>fixedDepositBranch</form_field>
+		<form_field>Status</form_field>
+		<form_field>DrChargeAcid</form_field>
+		<form_field>HiddenHead</form_field>
+		<form_field type="button">LogOut</form_field>
+		<form_field type="button">OptionsRq</form_field>
+
+	</page>
+
+	<page name="LorSubNxt">
+		<form_field>IntPaymentMode</form_field>
+		<form_field>IntAccountId</form_field>
+		<form_field>PrinPaymentMode</form_field>
+		<form_field>PrinAccountId</form_field>
+		<form_field>DrChargeAcid</form_field>
+		<form_field>REQUESTID</form_field>
+		<form_field>PrefRate</form_field>
+		<form_field>REQUESTID</form_field>
+		<form_field>HiddenHead</form_field>
+		<form_field type="button">SubmitOnlineRq</form_field>
+		<form_field type="button">LogOut</form_field>
+		<form_field type="button">__BACK__</form_field>
+		<form_field type="button">__HOME__</form_field>
+		<form_field>SessKey</form_field>
+	</page>
+
+	<page name="SRSRs">
+		<form_field type="button">__BACK__</form_field>
+		<form_field type="button">LogOut</form_field>
+		<form_field type="button">__HOME__</form_field>
+		<form_field type="button">SubmitOnlineRq</form_field>
+		<form_field>FromDate</form_field>
+		<form_field>ToDate</form_field>
+		<form_field>ReferenceId</form_field>
+		<form_field>REQUESTID</form_field>
+		<form_field>SessKey</form_field>
+	</page>
+
+	<page name="SubmitRs">
+		<form_fields>
+			<form_field type="button">__BACK__</form_field>
+			<form_field type="button">LogOut</form_field>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">DBHOME</form_field>
+			<form_field>SessKey</form_field>
+		</form_fields>
+	</page>
+
+	<page name="TransMode">
+		<form_fields>
+			<form_field>Mode</form_field>
+			<form_field type="button">TransRq</form_field>
+			<form_field type="button">__BACK__</form_field>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">LogOut</form_field>
+			<form_field type="button">DashBoard</form_field>
+			<form_field>MB_TXN_TYPE</form_field>
+			<form_field>SessKey</form_field>
+			<form_field>Mode</form_field>
+		</form_fields>
+	</page>
+
+<page name="TransModeCorp">
+		<form_fields>
+			<form_field>Mode</form_field>
+			<form_field type="button">TransRq</form_field>
+			<form_field type="button">__BACK__</form_field>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">CancelRq</form_field>
+			<form_field type="button">LogOut</form_field>
+			<form_field>MB_TXN_TYPE</form_field>
+			<form_field>REMARKS</form_field>
+			<form_field>SessKey</form_field>
+		</form_fields>
+	</page>
+
+	<page name="ViewRecTxn">
+		<form_fields>
+			<form_field type="button">OkRq</form_field>
+			<form_field type="button">__BACK__</form_field>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">LogOut</form_field>
+			<form_field>TXN_TYPE</form_field>
+			<form_field>SessKey</form_field>
+		</form_fields>
+	</page>
+
+	<page name="ViewRecTxnCont">
+		<form_fields>
+			<form_field type="button">OkRq</form_field>
+			<form_field type="button">__BACK__</form_field>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">LogOut</form_field>
+			<form_field>INITOR_ID</form_field>
+			<form_field>REC_FROM_DATE</form_field>
+			<form_field>REC_TO_DATE</form_field>
+			<form_field>SessKey</form_field>
+		</form_fields>
+	</page>
+
+	<page name="ViewRecTxnList">
+		<form_fields>
+			<form_field type="button">OkRq</form_field>
+			<form_field type="button">ModifyRq</form_field>
+			<form_field type="button">__BACK__</form_field>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">LogOut</form_field>
+			<form_field>TxnType</form_field>
+			<form_field>REF_ID</form_field>
+			<form_field>SessKey</form_field>
+		</form_fields>
+	</page>
+
+	<page name="ModifySelfRecTxn">
+		<form_fields>
+			<form_field type="button">SubmitRq</form_field>
+			<form_field type="button">__BACK__</form_field>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">LogOut</form_field>
+			<form_field>INITOR_ID</form_field>
+			<form_field>TRAN_CP_ENTITY_ID</form_field>
+			<form_field>TXN_DATE</form_field>
+			<form_field>TXN_CRN</form_field>
+			<form_field>REC_FREQ</form_field>
+			<form_field>REC_NDAYS</form_field>
+			<form_field>REC_INSTLMNT</form_field>
+			<form_field>ENTRY_AMT</form_field>
+			<form_field>HolidayCrit</form_field>
+			<form_field>SessKey</form_field>
+			<form_field>HiddenHead</form_field>
+		</form_fields>
+	</page>
+
+	<page name="ModifyTPRecTxn">
+		<form_fields>
+			<form_field type="button">SubmitRq</form_field>
+			<form_field type="button">__BACK__</form_field>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">LogOut</form_field>
+			<form_field>INITOR_ID</form_field>
+			<form_field>BENF_ID</form_field>
+			<form_field>TXN_DATE</form_field>
+			<form_field>TXN_CRN</form_field>
+			<form_field>REC_FREQ</form_field>
+			<form_field>REC_NDAYS</form_field>
+			<form_field>REC_INSTLMNT</form_field>
+			<form_field>ENTRY_AMT</form_field>
+			<form_field>HolidayCrit</form_field>
+			<form_field>SessKey</form_field>
+			<form_field>HiddenHead</form_field>
+		</form_fields>
+	</page>
+
+	<page name="TransactionSupUrlRq">
+	<form_fields>
+	<form_field type="button">__BACK__</form_field>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">LogOut</form_field>
+		</form_fields>
+	</page>
+
+	<page name="ViewTxns">
+		<form_fields>
+			<form_field type="button">OkRq</form_field>
+			<form_field type="button">__BACK__</form_field>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">LogOut</form_field>
+			<form_field>TXN_TYPE</form_field>
+			<form_field>SessKey</form_field>
+		</form_fields>
+	</page>
+
+	<page name="AccountsList">
+		<form_fields>
+			<form_field type="button">OkRq</form_field>
+			<form_field type="button">__BACK__</form_field>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">LogOut</form_field>
+			<form_field>INITOR_ID</form_field>
+			<form_field>TXN_DATE_FROM</form_field>
+			<form_field>TXN_DATE_TO</form_field>
+			<form_field>SessKey</form_field>
+		</form_fields>
+	</page>
+
+	<page name="ViewCompTxnList">
+		<form_fields>
+			<form_field type="button">OkRq</form_field>
+			<form_field type="button">__BACK__</form_field>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">LogOut</form_field>
+			<form_field>REF_ID</form_field>
+			<form_field>SessKey</form_field>
+		</form_fields>
+	</page>
+
+	<page name="ViewCompTxnListDetails">
+		<form_fields>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">LogOut</form_field>
+			<form_field>SessKey</form_field>
+		</form_fields>
+	</page>
+
+	<page name="ViewInCompTxns">
+		<form_fields>
+			<form_field>TXN_TYPE</form_field>
+			<form_field type="button">OkRq</form_field>
+			<form_field type="button">__BACK__</form_field>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">LogOut</form_field>
+			<form_field>SessKey</form_field>
+		</form_fields>
+	</page>
+
+	<page name="AccountsListInComp">
+		<form_fields>
+			<form_field type="button">OkRq</form_field>
+			<form_field type="button">__BACK__</form_field>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">LogOut</form_field>
+			<form_field>INITOR_ID</form_field>
+			<form_field>TXN_DATE_FROM</form_field>
+			<form_field>TXN_DATE_TO</form_field>
+			<form_field>SessKey</form_field>
+		</form_fields>
+	</page>
+
+	<page name="ViewInCompTxnList">
+		<form_fields>
+			<form_field type="button">OkRq</form_field>
+			<form_field type="button">__BACK__</form_field>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">LogOut</form_field>
+			<form_field>REFR_ID</form_field>
+			<form_field>SessKey</form_field>
+		</form_fields>
+	</page>
+
+	<page name="ViewInCompTxnListDetails">
+		<form_fields>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">__BACK__</form_field>
+			<form_field type="button">LogOut</form_field>
+			<form_field>SessKey</form_field>
+		</form_fields>
+	</page>
+
+	<page name="ActInqyUrlRq">
+		<form_fields>
+			<form_field>ActInqFromDate</form_field>
+			<form_field>ActInqToDate</form_field>
+			<form_field type="button">ActInqyRq</form_field>
+			<form_field type="button">__CANCEL__</form_field>
+			<form_field type="button">__BACK__</form_field>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">LogOut</form_field>
+			<form_field>SessKey</form_field>
+		</form_fields>
+	</page>
+
+	<page name="ActInqyUrlRsltRq">
+		<form_fields>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">LogOut</form_field>
+			<form_field>SessKey</form_field>
+		</form_fields>
+	</page>
+
+	<page name="SignOffUrlRq">
+		<form_fields>
+			<form_field type="button">__LOGOUT__</form_field>
+			<form_field type="button">__BACK__</form_field>
+			<form_field>SessKey</form_field>
+		</form_fields>
+	</page>
+
+	<page name="LogOutRs">
+		<form_fields>
+			<form_field type="button">ReLoginRq</form_field>
+		</form_fields>
+	</page>
+
+	<page name="StopCheqSubmitRq">
+		<form_fields>
+			<form_field type="button">SubmitOnlineRq</form_field>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">__BACK__</form_field>
+			<form_field type="button">LogOut</form_field>
+			<form_field>SELECT_ID</form_field>
+			<form_field>CHEQUE_NUMBER</form_field>
+			<form_field>REASON_CODE</form_field>
+			<form_field>HiddenHead</form_field>
+			<form_field>REQUESTID</form_field>
+			<form_field>SessKey</form_field>
+		</form_fields>
+	</page>
+
+	<page name="ViewRecTxnDet">
+		<form_fields>
+			<form_field type="button">ModifyRq</form_field>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">__BACK__</form_field>
+			<form_field type="button">LogOut</form_field>
+		</form_fields>
+	</page>
+	
+	<page name="FDONXT">
+		<form_field>principalMaturityFlag</form_field>
+		<form_field>principalMyAccount</form_field>
+		<form_field>interstPaymentFlag</form_field>
+		<form_field>redeemInterstSelect</form_field>
+		<form_field>redeemMyAccount</form_field>
+		<form_field>Remarks</form_field>
+		<form_field>DrChargeAcid</form_field>
+		<form_field>REQUESTID</form_field>
+		<form_field>SessKey</form_field>
+		<form_field>HiddenHead</form_field>
+		<form_field type="button">SubmitOnlineRq</form_field>
+		<form_field type="button">__HOME__</form_field>
+		<form_field type="button">__BACK__</form_field>
+		<form_field type="button">LogOut</form_field>
+
+	</page>
+	<!-- Ayesha End -->
+
+	<!-- Added by Dency for Corporate Login -->
+	<page name="SignOnCorpRq">
+		<form_fields>
+			<form_field>CorporateId</form_field>
+			<form_field>CorpId</form_field>
+			<form_field>PassWord</form_field>
+			<form_field>USER_TYPE</form_field>
+			<form_field>MBLocale</form_field>
+			<form_field>AUTHENTICATION_REQUEST</form_field>
+			<form_field type="button">__AUTHENTICATE__</form_field>
+			<form_field type="button">SignOnCorpCancelRq</form_field>
+		</form_fields>
+	</page>
+	<!-- Added by Dency for Corporate Login -->
+	<!-- Entries for Workflow Module by Dency Start-->
+
+	<page name="ApprovalUrlRq"></page>
+	<page name="TransactionTypeSelectRq">
+		<form_fields>
+			<form_field>TransactionType</form_field>
+			<form_field type="button">TransactionTypeSelectBut</form_field>
+			<form_field type="button">__BACK__</form_field>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">LogOut</form_field>
+		</form_fields>
+	</page>
+
+	<page name="SearchListRq">
+		<form_fields>
+			<form_field>TransactionType</form_field>
+			<form_field>TransactionStatus</form_field>
+			<form_field>MyRole</form_field>
+			<form_field type="button">SearchList</form_field>
+			<form_field type="button">__BACK__</form_field>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">LogOut</form_field>
+		</form_fields>
+	</page>
+
+	<page name="ApproveRq">
+		<form_fields>
+			<form_field>app1</form_field>
+			<form_field type="button">ApproveBtnRq</form_field>
+			<form_field>ApproveBtnRq</form_field>
+			<form_field type="button">Reject</form_field>
+			<form_field>Reject</form_field>
+			<form_field type="button">__BACK__</form_field>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">LogOut</form_field>
+			<form_field>HiddenHead</form_field>
+		</form_fields>
+	</page>
+
+	
+	<page name="ApproveResultRqCnf">
+		<form_fields>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">LogOut</form_field>
+		</form_fields>
+	</page>
+
+	
+	<page name="AfterRejection">
+		<form_fields>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">LogOut</form_field>
+		</form_fields>
+	</page>
+
+
+	<page name="BillApproveRq">
+		<form_fields>
+			<form_field>app1</form_field>
+			<form_field type="button">ApproveBtnRq2</form_field>
+			<form_field>ApproveBtnRq2</form_field>
+			<form_field type="button">Reject2</form_field>
+			<form_field>Reject2</form_field>
+			<form_field type="button">__BACK__</form_field>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">LogOut</form_field>
+			<form_field>HiddenHead</form_field>
+		</form_fields>
+	</page>
+
+	
+
+	<page name="BillApproveResultRqCnf">
+		<form_fields>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">LogOut</form_field>
+		</form_fields>
+	</page>
+
+
+
+	<page name="AfterBillerRejection">
+		<form_fields>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">LogOut</form_field>
+		</form_fields>
+	</page>
+
+
+	<page name="CPSearchRq">
+		<form_fields>
+			<form_field>BNF_ENTITY_TYPE</form_field>
+			<form_field type="button">SearchList</form_field>
+			<form_field type="button">__BACK__</form_field>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">LogOut</form_field>
+		</form_fields>
+	</page>
+
+	<page name="ApproveCPRq">
+		<form_fields>
+			<form_field>app1</form_field>
+			<form_field type="button">ApproveBtnRq1</form_field>
+			<form_field>ApproveBtnRq1</form_field>
+			<form_field type="button">Reject1</form_field>
+			<form_field>Reject1</form_field>
+			<form_field type="button">__BACK__</form_field>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">LogOut</form_field>
+			<form_field>HiddenHead</form_field>
+		</form_fields>
+	</page>
+
+	<page name="ApproveConfRq">
+		<form_fields>
+			<form_field>Remarks</form_field>
+			<form_field>TxnPwd</form_field>
+			<form_field type="button">SubmitUrlRq</form_field>
+			<form_field type="button">__BACK__</form_field>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">LogOut</form_field>
+		</form_fields>
+	</page>
+
+	<page name="CPApproveResultRq">
+		<form_fields>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">LogOut</form_field>
+		</form_fields>
+	</page>
+
+	<page name="PreviewCpRejectionRq">
+		<form_fields>
+			<form_field>Remarks</form_field>
+			<form_field>TxnPwd</form_field>
+			<form_field type="button">RejectRq</form_field>
+			<form_field type="button">__BACK__</form_field>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">LogOut</form_field>
+		</form_fields>
+	</page>
+
+	<page name="AfterCPRejection">
+		<form_fields>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">LogOut</form_field>
+		</form_fields>
+	</page>
+	<!-- Entries for Workflow Module by Dency End-->
+
+	<!-- Ayesha End -->
+	<page name="Thick_Dashboard">
+			<form_fields>
+				<form_field type="button">ConfigureBtnRq</form_field>
+				<form_field type="button">DashboardToMyFavouritesRq</form_field>
+				<form_field type="button">LogOutRq</form_field>
+			<form_field type="button">DashboardToMainMenuRq</form_field>
+				<form_field>SessKey</form_field>
+			</form_fields>
+	</page>
+	<page name="MyFavouritesPage">
+		<form_fields>
+			<form_field>RadioButton_Transactions</form_field>
+			<form_field type="button">__BACK__</form_field>
+			<form_field type="button">ProceedBtn</form_field>
+			<form_field type="button">HomeBtn</form_field>
+			<form_field>SessKey</form_field>
+		</form_fields>
+	</page>
+	<page name="DBAccountTypes">
+			<form_fields>
+				<form_field type="button">NextBtn</form_field>
+				<form_field type="button">DashboardBtn</form_field>
+				<form_field>DBAccounts</form_field>
+				<form_field>AccountTypesRdBtn</form_field>
+			</form_fields>
+	</page>
+
+	<page name="AccDisp">
+			<form_fields>
+				<form_field type="button">SaveRq</form_field>
+			<form_field type="button">__BACK__</form_field>
+				<form_field>AcctsCheckBox</form_field>
+			</form_fields>
+	</page>
+	<page name="DBMainMenu">
+		<form_fields>
+			<form_field type="button">__BACK__</form_field>
+		</form_fields>
+	</page>
+	<page name="DBAccountsService">
+		<url_params>
+			<url_param>DB_ACCOUNT_ID</url_param>
+		</url_params>
+	</page>
+	
+	<!-- Added by Shilpa for bills module START-->
+	<page name="BillsMainUrlRq"></page>
+	<page name="BillPresentmentRq"></page>
+	<page name="BillViewRejectedRq"></page>
+	<page name="recdetails">
+	<form_fields>
+	<form_field type="button">SubmitTransferRq</form_field>
+		<form_field type="button">__BACK__</form_field>
+		<form_field type="button">__HOME__</form_field>
+		<form_field type="button">LogOut</form_field>
+		</form_fields>
+	</page>
+	<page name="BillPaymentRq"></page>
+
+	<page name="ListBillers">
+		<form_fields>
+			<form_field>BNF_NICKNAME_ARRAY</form_field>
+			<form_field>INITOR_ID</form_field>
+			<form_field>TXN_CRN</form_field>
+			<form_field>ENTRY_AMT</form_field>
+			<form_field>Holiday_Criteria</form_field>
+			<form_field>ENTRY_REMARKS</form_field>
+			<form_field>FREQ_TYPE</form_field>
+			<form_field>TXN_DATE</form_field>
+			<form_field>HiddenHead</form_field>
+			<form_field type="button">MakePmtRq</form_field>
+			<form_field type="button">__BACK__</form_field>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">LogOut</form_field>
+		</form_fields>
+	</page>
+
+	<page name="ScheduleBillPayURL">
+		<form_fields>
+			<form_field>TRANSACTION_PASSWORD</form_field>
+			<form_field type="button">SubmitTransferRq</form_field>
+			<form_field type="button">__BACK__</form_field>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">LogOut</form_field>
+		</form_fields>
+	</page>
+	<page name="RecBillPayUrlRq">
+		<form_fields>
+			<form_field>REC_FREQ</form_field>
+			<form_field>REC_NDAYS</form_field>
+			<form_field>REC_INSTLMNT</form_field>
+			<form_field>HiddenHead</form_field>
+			<form_field type="button">SubmitTransferRq</form_field>
+			<form_field type="button">__BACK__</form_field>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">LogOut</form_field>
+		</form_fields>
+	</page>
+<page name="SubmitBillPayRq">
+	<form_fields>
+	<form_field type="button">__BACK__</form_field>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">LogOut</form_field>
+			</form_fields>
+	</page>
+	<page name="BillsSupportLinkRq">
+	<form_fields>
+	<form_field type="button">__BACK__</form_field>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">LogOut</form_field>
+			</form_fields>
+	</page>
+
+	<page name="RejectedBillsRq">
+		<form_fields>
+			<form_field>REQ_ID</form_field>
+			<form_field type="button">Details</form_field>
+			<form_field type="button">__BACK__</form_field>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">LogOut</form_field>
+		</form_fields>
+	</page>
+
+	<page name="DetailsRejectedBillsRq">
+		<form_fields>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">LogOut</form_field>
+		</form_fields>
+	</page>
+
+	<page name="REGISTERBILLERMAINURLRQ">
+		<form_fields>
+			<form_field>BILLER_NAME</form_field>
+			<form_field type="button">BillerRegisterRq</form_field>
+			<form_field type="button">__BACK__</form_field>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">LogOut</form_field>
+		</form_fields>
+	</page>
+
+	<page name="REGISTERBILLERRQ">
+		<form_fields>
+			<form_field>BILLER_NAME</form_field>
+			<form_field>Header</form_field>
+			<form_field>BILLER_NICK_NAME</form_field>
+			<form_field>BILLER_TYPE</form_field>
+			<form_field>SUBSCRIPTION_START_DATE</form_field>
+			<form_field>AUTO_PAY_REQUIRED</form_field>
+			<form_field>BILLER_ID</form_field>
+			<form_field>CONSUMER_CODE</form_field>
+			<form_field>CONSUMER_CODE_0</form_field>
+			<form_field>CONSUMER_CODE_1</form_field>
+			<form_field>CONSUMER_CODE_2</form_field>
+			<form_field>CONSUMER_CODE_3</form_field>
+			<form_field>CONSUMER_CODE_4</form_field>
+			<form_field>CONSUMER_CODE_5</form_field>
+			<form_field>CONSUMER_CODE_6</form_field>
+			<form_field>CONSUMER_CODE_7</form_field>
+			<form_field>CONSUMER_CODE_8</form_field>
+			<form_field>CONSUMER_CODE_9</form_field>
+			<form_field>CONSUMER_CODE_10</form_field>
+			<form_field>USER_ID</form_field>
+			<form_field>HiddenHead</form_field>
+			<form_field type="button">BillerDetailsSubmitRq</form_field>
+			<form_field type="button">__BACK__</form_field>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">LogOut</form_field>
+		</form_fields>
+	</page>
+
+	<page name="REGISTERBILLERSUBMITRQ">
+		<form_fields>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">LogOut</form_field>
+		</form_fields>
+	</page>
+
+
+	<page name="BillsPresRq">
+		<form_fields>
+			<form_field>BILLER_ID</form_field>
+			<form_field>AMOUNT</form_field>
+			<form_field>DATE</form_field>
+			<form_field type="button">ViewBillsDueRq</form_field>
+			<form_field type="button">__BACK__</form_field>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">LogOut</form_field>
+
+		</form_fields>
+	</page>
+
+	<page name="PresBillViewRq">
+		<form_fields>
+			<form_field>BilRefNoRq</form_field>
+			<form_field>BilIdRq</form_field>
+			<form_field>BnfNameRq</form_field>
+			<form_field>BilAmtRq</form_field>
+			<form_field type="button">AcceptBillDetRq</form_field>
+			<form_field type="button">RejectBillDetRq</form_field>
+			<form_field type="button">__BACK__</form_field>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">LogOut</form_field>
+
+		</form_fields>
+	</page>
+
+	<page name="BillPresAcceptRq">
+		<form_fields>
+			<form_field>INITOR_ACCOUNT</form_field>
+			<form_field>TXN_CRN</form_field>
+			<form_field>ENTRY_REMARKS</form_field>
+			<form_field>HiddenHead</form_field>
+			<form_field>BilRefNoRq</form_field>
+			<form_field>BnfNameRq</form_field>
+			<form_field>BilAmtRq</form_field>
+			<form_field type="button">CancelRq</form_field>
+			<form_field type="button">UpdatePenBillsDetailsRq</form_field>
+			<form_field type="button">__BACK__</form_field>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">LogOut</form_field>
+		</form_fields>
+	</page>
+
+	<page name="AcceptBillDetRq">
+		<form_fields>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">LogOut</form_field>
+		</form_fields>
+	</page>
+
+	<page name="BillPresRejectRq">
+		<form_fields>
+			<form_field>BilRefNoRq</form_field>
+			<form_field>BnfNameRq</form_field>
+			<form_field>BilAmtRq</form_field>
+			<form_field>HiddenHead</form_field>
+			<form_field>ENTRY_REMARKS</form_field>
+			<form_field type="button">RejBillTxnValRq</form_field>
+			<form_field type="button">__BACK__</form_field>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">LogOut</form_field>
+		</form_fields>
+	</page>
+
+	<page name="RejectBillDetRq">
+		<form_fields>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">LogOut</form_field>
+		</form_fields>
+	</page>
+<page name="SuccessSchTxn">
+<form_fields>
+			<form_field type="button">__BACK__</form_field>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">LogOut</form_field>
+		</form_fields>
+</page>
+
+	<page name="LoadBillerIdRq">
+		<form_fields>
+			<form_field>BNF_NICKNAME_ARRAY</form_field>
+			<form_field>INITOR_ID</form_field>
+			<form_field>TXN_CRN</form_field>
+			<form_field>ENTRY_AMT</form_field>
+			<form_field>REMARKS</form_field>
+			<form_field>HiddenHead</form_field>
+			<form_field>DATE</form_field>
+			<form_field type="button">MakePmtRq</form_field>
+			<form_field type="button">__BACK__</form_field>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">LogOut</form_field>
+		</form_fields>
+	</page>
+	
+	<page name="BillsMenuRq">
+	<form_fields>
+		<form_field type="button">__BACK__</form_field>
+		<form_field type="button">__HOME__</form_field>
+		<form_field type="button">LogOut</form_field>
+	</form_fields>
+	</page>
+	<!-- Added by Shilpa for bills module START-->
+	<!-- ADD COUNTERPARTY START -->
+	
+		<page name="AddCounterparty">
+			<form_fields>
+				<form_field type="button">Tab</form_field>
+				<form_field>Tab</form_field>
+			<form_field>HiddenHead</form_field>
+				<form_field>Tab_Value</form_field>
+				<form_field>BNF_NAME</form_field>
+				<form_field>BNF_NICK_NAME</form_field>
+				<form_field>BNF_ENTITY_TYPE</form_field>
+				<form_field>BNF_ACCT_NUMBER</form_field>
+				<form_field>BANK_IDENTIFIER</form_field>
+				<form_field>BNF_ACCT_CRN</form_field>
+				<form_field>BNF_ACCOUNT_TYPE</form_field>
+				<form_field>BNF_BANK_NAME</form_field>
+				<form_field>BNF_OTHERBANK_BRANCH</form_field>
+				<form_field>BNF_BANK_ADDRESS</form_field>
+				<form_field>BNF_BANK_CITY</form_field>
+				<form_field>BNF_BANK_ZIP</form_field>
+				<form_field>BNF_BANK_COUNTRY</form_field>
+				<form_field>PASSWORD</form_field>
+				<form_field type="button">AddHomeBnfConfrm</form_field>
+				<form_field type="button">__HOME__</form_field>
+			<form_field type="button">__BACK__</form_field>
+				<form_field type="button">LogOut</form_field>
+			</form_fields>
+		</page>
+		
+	<page name="AddCounterpartyRq"></page>
+		<page name="CnfrmAddHmeBnfRq">
+			<form_fields>
+				<form_field>Result</form_field>
+				<form_field type="button">__HOME__</form_field>
+			<form_field type="button">__BACK__</form_field>
+				<form_field type="button">LogOut</form_field>
+				</form_fields>
+		</page>
+<!-- ADD COUNTERPARTY END -->
+	<!-- Added for User Reg by Sahana Start -->
+	<page name="Ota_SignOnRetRq">
+		<form_fields>
+			<form_field>CorpId</form_field>
+			<form_field>PassWord</form_field>
+			<form_field>USER_TYPE</form_field>
+			<form_field>MBLocale</form_field>
+			<form_field>AUTHENTICATION_REQUEST</form_field>
+			<form_field type="button">__AUTHENTICATE__</form_field>
+			<form_field type="button">CancelRq</form_field>
+
+		</form_fields>
+	</page>
+
+	<page name="RegistrationUrlRq">
+		<form_fields>
+			<form_field>MyData</form_field>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">__BACK__</form_field>
+			<form_field type="button">LogOut</form_field>
+			<form_field type="button">UpdateRq</form_field>
+
+		</form_fields>
+	</page>
+	<page name="UpdateRq">
+		<form_fields>
+			<form_field>Success</form_field>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">__BACK__</form_field>
+			<form_field type="button">LogOut</form_field>
+		</form_fields>
+	</page>
+	<page name="OTALoginRs">
+		<form_fields>
+			<form_field type="button">LogOut</form_field>
+		</form_fields>
+	</page>
+
+	<!-- Added for User Reg by Sahana End -->
+	<!-- VIEW COUNTERPARTY START -->
+		<page name="ViewCounterpartyList">
+			<form_fields>
+				<form_field>BNF_ID_ARRAY</form_field>
+				<form_field>BNFID</form_field>
+				<form_field type="button">EditCP</form_field>
+				<form_field type="button">__HOME__</form_field>
+				<form_field type="button">__BACK__</form_field>
+				<form_field type="button">LogOut</form_field>
+			</form_fields>
+		</page>
+		<page name="EditCounterpartyRq">
+			<form_fields>
+				<form_field>BNF_ID</form_field>
+				<form_field>HiddenHead</form_field>
+				<form_field>Counterparty_Type</form_field>
+				<form_field>BNF_NAME</form_field>
+				<form_field>BNF_NICK_NAME</form_field>
+				<form_field>BNF_ENTITY_TYPE</form_field>
+				<form_field>BNF_ACCT_NUMBER</form_field>
+				<form_field>BNF_ACCT_CRN</form_field>
+				<form_field>BNF_ACCOUNT_TYPE</form_field>
+				<form_field>BNF_BANK_NAME</form_field>
+				<form_field>BNF_OTHERBANK_BRANCH</form_field>
+				<form_field>BNF_BANK_ADDRESS</form_field>
+				<form_field>BNF_BANK_CITY</form_field>
+				<form_field>BNF_BANK_ZIP</form_field>
+				<form_field>BNF_BANK_COUNTRY</form_field>
+				<form_field type="button">UpdateOther</form_field>
+				<form_field type="button">__HOME__</form_field>
+				<form_field type="button">__BACK__</form_field>
+				<form_field type="button">LogOut</form_field>
+			</form_fields>
+		</page>
+		<page name="EditHomeCounterpartyRq">
+			<form_fields>
+				<form_field>BNF_ID</form_field>
+				<form_field>BNF_NAME</form_field>
+				<form_field>BNF_NICK_NAME</form_field>
+				<form_field>BNF_ENTITY_TYPE</form_field>
+				<form_field>BNF_ACCT_NUMBER</form_field>
+				<form_field>BANK_IDENTIFIER</form_field>
+				<form_field>Counterparty_Type</form_field>
+				<form_field type="button">UpdateHome</form_field>
+				<form_field type="button">__HOME__</form_field>
+				<form_field type="button">__BACK__</form_field>
+				<form_field type="button">LogOut</form_field>
+			</form_fields>
+		</page>
+		<page name="EditCPRq">
+			<form_fields>
+				<form_field>Result</form_field>
+				<form_field type="button">__HOME__</form_field>
+				<form_field type="button">__BACK__</form_field>
+				<form_field type="button">LogOut</form_field>
+			</form_fields>
+		</page>
+	<!-- VIEW COUNTERPARTY END -->
+		
+	<!-- DOWNLOAD MODULE START -->
+	
+	 	<page name="DownloadUrlRq">
+			<form_fields>
+				<form_field>ThickGPRSLink</form_field>
+				<form_field type="button">__HOME__</form_field>
+				<form_field type="button">__BACK__</form_field>
+				<form_field type="button">LogOut</form_field>
+			</form_fields>
+		</page>
+		<page name="ThickGPRSUrlRq">
+			<form_fields>
+				<form_field>DATE_OF_BIRTH</form_field>
+				<form_field >ZIP_CODE</form_field>
+				<form_field >MOBILE_NO</form_field>
+				<form_field type="button">SubmitRq</form_field>
+				<form_field type="button">__HOME__</form_field>
+				<form_field type="button">__BACK__</form_field>
+				<form_field type="button">LogOut</form_field>
+			</form_fields>
+		</page>
+		<page name="MpinRq">
+			<form_fields>
+				<form_field>MPIN1</form_field>
+				<form_field type="button">DownloadRq</form_field>
+				<form_field type="button">__HOME__</form_field>
+				<form_field type="button">__BACK__</form_field>
+				<form_field type="button">LogOut</form_field>
+			</form_fields>
+			<client_params>	
+				<client_param>User-Agent</client_param> 
+			</client_params>
+		</page>
+		
+		<page name="DownloadRq">
+			<form_fields>
+				<form_field type="button">__HOME__</form_field>
+				<form_field type="button">__BACK__</form_field>
+				<form_field type="button">LogOut</form_field>
+			</form_fields>
+		</page>
+		
+	<!-- DOWNLOAD MODULE END -->
+	
+	<page name="BAYFT"></page>
+	
+	<page name="CBAYTFT"></page>
+	
+	<page name="BAYBAL"></page>
+	
+	<page name="MINITRAN"></page>
+	
+	<page name="BAYXFRBNF"></page>
+	
+	<page name="BAYREG"></page>
+	
+	<page name="BAYDEREG"></page>
+	
+	<page name="RBLREGBNF"></page>
+	
+	<page name="RBLBILLPAY"></page>
+	
+	<page name="BAYCHQSTOP"></page>
+	
+	<page name="BAYACCT"></page>
+	
+	<page name="FRMACT"></page>
+	
+	<page name="USSDLOGIN"></page>
+	
+	<page name="USSDLOGOFF"></page>
+	<page name="stopChequeRs">
+		<form_fields>
+			<form_field type="button">__HOME__</form_field>
+			<form_field type="button">__BACK__</form_field>
+			<form_field type="button">LogOut</form_field>
+		</form_fields>
+	</page>
+	
+	<!--  MPIN START -->
+<page name="SignOnRetRq_OTP">
+            <form_fields>
+			<form_field>CorpId</form_field>
+			<form_field>OTP</form_field>
+			<form_field>USER_TYPE</form_field>
+			<form_field>MBLocale</form_field>
+			<form_field>AUTHENTICATION_REQUEST</form_field>
+			<form_field>DBAccounts</form_field>
+			<form_field type="button">__AUTHENTICATE__</form_field>
+			<form_field type="button">CancelRq</form_field>
+
+            </form_fields>
+      </page>
+            <!--  MPIN END -->
+
+</pages>

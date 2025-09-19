@@ -1,0 +1,33 @@
+<AppError>
+
+	<tag16>
+		<Type>Display</Type>
+		<Content>Connection Failed</Content>
+		<Style>ErrorTextBold</Style>
+</tag16>
+<LineBreak>
+		<Type>LineBreak</Type>
+</LineBreak>
+<tag17>
+		<Type>Display</Type>
+		<Content>We are sorry for the inconvenience...</Content>
+		<Style>ErrorText</Style>
+</tag17>
+<tag18>
+		<Type>Display</Type>
+		<Content>Unable to access Future Bank Mobile Banking Application due to some connectivity issue.</Content>
+		<Style>ErrorText</Style>
+</tag18>
+<tag19>
+		<Type>Display</Type>
+		<Content>Please try re-launching the application.</Content>
+		<Style>ErrorText</Style>
+</tag19>	
+	<Exit>
+			<Type>Button</Type>
+			<DisplayType>Submit</DisplayType>
+			<BtnValue>Exit</BtnValue>
+			<MethodOnClick></MethodOnClick>
+			<AccessKey>2</AccessKey>
+	</Exit>
+</AppError>

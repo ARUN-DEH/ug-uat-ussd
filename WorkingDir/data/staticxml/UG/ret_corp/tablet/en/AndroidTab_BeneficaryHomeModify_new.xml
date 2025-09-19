@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>AndroidTab_BeneficaryHomeModify_newPage</pageName>
+        <Header>AndroidTab_BeneficaryHomeModify_new</Header>
+	<Record>	
+		<Question>What is AndroidTab_BeneficaryHomeModify_new</Question>
+		<Answer>AndroidTab_BeneficaryHomeModify_new</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

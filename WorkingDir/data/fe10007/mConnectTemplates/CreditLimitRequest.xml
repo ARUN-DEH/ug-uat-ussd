@@ -1,0 +1,78 @@
+
+<LoadRs>
+	<CardNumber>
+		<Type>Options</Type>
+		<Style>BodyText</Style>
+		<Title>Card Number :</Title>
+		<Rqd>True</Rqd>
+		<Options>
+			<Option>
+				<Content>Select</Content>
+				<Value>-1</Value>
+			</Option>
+			<CCLLIST>
+				<Option>
+					<Content>%CCLID%</Content>
+					<Value>%CCLID%</Value>
+				</Option>
+			</CCLLIST>
+		</Options>
+	</CardNumber>
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<NewLimit>
+		<Type>Text</Type>
+		<Title>New Limit :</Title>
+		<Size>25</Size>
+		<Rqd>True</Rqd>
+	</NewLimit>
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<Remarks>
+		<Type>Text</Type>
+		<Title>Remarks :</Title>
+		<Size>25</Size>
+		<Rqd>False</Rqd>
+	</Remarks>
+	<SessKey>%SESSKEY%</SessKey>
+
+	<REQUESTID>
+		<Type>HiddenDisplay</Type>
+		<Content>CCL</Content>
+	</REQUESTID>
+	<Line10>
+		<Type>LineBreak</Type>
+	</Line10>
+	<Combo4>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<SubmitOfflineRq>
+					<Type>Button</Type>
+					<DisplayType>Submit</DisplayType>
+					<BtnValue>Submit Offline</BtnValue>
+					<Style>SelectButton</Style>
+				</SubmitOfflineRq>
+			</List>
+			<List>
+				<Space>
+					<Type>Space</Type>
+					<Value>
+						&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;
+					</Value>
+				</Space>
+			</List>
+			<List>
+				<CancelRq>
+					<Type>Button</Type>
+					<DisplayType>Submit</DisplayType>
+					<BtnValue>Back</BtnValue>
+					<Style>CancelButton</Style>
+					<ValidationEnabled>False</ValidationEnabled>
+				</CancelRq>
+			</List>
+		</ComboList>
+	</Combo4>
+</LoadRs>

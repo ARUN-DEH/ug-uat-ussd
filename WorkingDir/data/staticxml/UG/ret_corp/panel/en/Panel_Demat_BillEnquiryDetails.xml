@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_Demat_BillEnquiryDetailsPage</pageName>
+        <Header>Panel_Demat_BillEnquiryDetails</Header>
+	<Record>	
+		<Question>What is Panel_Demat_BillEnquiryDetails</Question>
+		<Answer>Panel_Demat_BillEnquiryDetails</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

@@ -1,0 +1,43 @@
+<stopChequeRs>
+	<Header>
+		<Type>Display</Type>
+		<Content>
+			Your request has been submitted succesfully.Your Reference
+			Number:%REFERENCENO%
+		</Content>
+	</Header>
+	<line5>
+		<Type>LineBreak</Type>
+	</line5>
+	<Combo1>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<HomeUrlRq>
+					<Type>Button</Type>
+					<DisplayType>Submit</DisplayType>
+					<BtnValue>Home</BtnValue>
+					<Style>CancelButton</Style>
+				</HomeUrlRq>
+
+			</List>
+			<List>
+				<Space>
+					<Type>Space</Type>
+					<Value>
+						&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;
+					</Value>
+				</Space>
+			</List>
+			<List>
+				<BackUrlRq>
+					<Type>Button</Type>
+					<DisplayType>Submit</DisplayType>
+					<BtnValue>Back</BtnValue>
+					<Style>CancelButton</Style>
+				</BackUrlRq>
+				<SessKey>%SESSKEY%</SessKey>
+			</List>
+		</ComboList>
+	</Combo1>
+</stopChequeRs>

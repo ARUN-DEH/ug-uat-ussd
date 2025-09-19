@@ -1,0 +1,24 @@
+
+
+<Viewcontainer id="Panel_Mails_DeleteSuccess" pagetype="New" styleclass="clsFMBViewcontainer" bgcolor="#FFFFFF" bordercolor="#000000" left="0" top="0">
+  <Panel id="master_panel" showscrollbar="both" styleclass="clsFMBmasterpanelstyle" width="466" height="440">
+    <Panel id="header_panel" showscrollbar="both" styleclass="clsFMBHeaderPanel" width="408" height="93">
+      <IncludeJSP styleclass="sample" id="include_jsp"></IncludeJSP>
+      </Panel>
+    <Panel id="Moduleheaderpanel" showscrollbar="both" styleclass="clsFMBModuleHeaderPanel" left="9" top="110" width="441" height="94">
+     <Label id="moduleheaderlabel" styleclass="clsFMBModuleLabel" textalignment="left" fontcolor="#000000" left="112" top="26" width="200" height="38">
+       Label</Label>
+   </Panel>
+    <Panel id="body_panel" showscrollbar="both" styleclass="clsFMBBodyPanel" left="20" top="227" width="376" height="129">
+      <Panel id="deletesuccessmsg_panel" styleclass="clsFMBMailsDetailsPanel" showscrollbar="both" width="308" height="65">
+       <Label id="deletesuccessmessage_lbl" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000" left="44" top="22">
+         Label</Label>
+     </Panel>
+     <Panel id="button_panel" showscrollbar="both" styleclass="clsFMBSingleButtonPanel" left="47" top="382" width="337" height="45">
+          <Button id="ok_button" styleclass="clsFMBContinueButton" name="ok_button" type="button" width="221" height="19" left="63" top="12">
+            OK</Button>
+   </Panel>
+    </Panel>
+    
+  </Panel>
+</Viewcontainer>

@@ -1,0 +1,15 @@
+{
+"PushUrl":"https://fcm.googleapis.com/fcm/send",
+
+"Headers":"AIzaSyAz9_YVS2F07PFKJhB78oo-P98j7GNm-Us",
+
+"PushServerType":"FCM",
+
+"ConnectorImpl":"com.infosys.push.connector.impl.FCMPushConnector",
+
+"ErrorMsg":"Unable to process request. Please try later.",
+
+"NoRecordExists":"No record exists for the user",
+
+"ACAO":"*"
+}

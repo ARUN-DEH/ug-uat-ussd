@@ -1,0 +1,97 @@
+
+
+<Viewcontainer id="Panel_IMPSIFSCFundsTransfer" styleclass="clsFMBViewcontainer" pagetype="New" bgcolor="#FFFFFF" bordercolor="#000000" sepspacing="0" left="2" top="2">
+   <Panel id="masterPanel" styleclass="clsFMBmasterpanelstyle" layout="vertical" vscrollable="true" showscrollbar="both">
+     <Panel id="header_panel" styleclass="clsFMBHeaderPanel" showscrollbar="both" sepspacing="0">
+       <IncludeJSP styleclass="sample" id="headerJSP"></IncludeJSP>
+       </Panel>
+     <Panel id="module_header" styleclass="clsFMBModuleHeaderPanel" showscrollbar="both">
+       <Panel id="moduleLabelPanel" styleclass="clsFMBModulecontentpnl" showscrollbar="both" height="20%" left="92" top="97" width="244">
+         <Label id="module_label" styleclass="clsFMBModuleLabel" fontcolor="#000000">
+           Using IFSC And Account No</Label>
+       </Panel>
+       <Panel id="helpPanel" styleclass="clsFMBHelpPanel" showscrollbar="both" height="20%" left="108" top="9" width="136">
+       </Panel>
+       <Panel id="favPanel" styleclass="clsFMBFavPanel" showscrollbar="both" height="20%" left="93" top="9" width="151"></Panel>
+     </Panel>
+     <Panel id="body_panel" styleclass="clsFMBBodyPanel" layout="vertical" showscrollbar="both" height="80%" sepspacing="0">
+       <Panel id="acctPanel" styleclass="clsFMBRowStyle" layout="vertical" valign="top" showscrollbar="both" width="100%" height="30%">
+         <Panel id="accLabelPanel" styleclass="clsFMBElementStyle1" showscrollbar="both">
+           <Label id="lbl_accLabel" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+             From</Label>
+         </Panel>
+         <Panel id="accInputPanel" styleclass="clsFMBElementStyle2" showscrollbar="both">
+           <Label id="acctValue" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000" left="74" top="158">
+             xxx789</Label>
+         </Panel>
+       </Panel>
+       <Panel id="ifscPanel" styleclass="clsFMBRowStyle" showscrollbar="both" height="20%" left="128" top="157" width="199">
+         <Panel id="ifscLabelPanel" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" left="53" top="22" width="146">
+           <Label id="ifscLabel" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000" left="96" top="119">
+             Beneficiary IFSC</Label>
+         </Panel>
+         <Panel id="ifscInputPanel" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" left="120" top="61" width="79">
+           <Label id="ifscValue" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000" left="86" top="170">
+             ifsc</Label>
+         </Panel>
+       </Panel>
+       <Panel id="benfAccountPanel" styleclass="clsFMBRowStyle" showscrollbar="both" height="20%" left="179" top="140" width="148">
+         <Panel id="benfAcctLabelPanel" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" left="28" top="13" width="119">
+           <Label id="benfAcctLabel" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000" left="96" top="148">
+             Beneficiary Account</Label>
+         </Panel>
+         <Panel id="benfAcctInputPanel" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" left="63" top="65" width="84">
+           <Label id="benfAcctValue" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000" left="86" top="243">
+             xxx7788</Label>
+         </Panel>
+       </Panel>
+       <Panel id="amountPanel" styleclass="clsFMBRowStyle" showscrollbar="both" height="20%" left="41" top="163" width="286">
+         <Panel id="amountLabelPanel" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" left="28" top="30" width="258">
+           <Label id="amtLabel" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000" left="97" top="144">
+             Amount:</Label>
+         </Panel>
+         <Panel id="amountInputPanel" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" left="135" top="73" width="151">
+           <Label id="amountValueLabel" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000" left="131" top="138">
+             INR</Label>
+         </Panel>
+       </Panel>
+       <Panel id="datePanel" styleclass="clsFMBRowStyle" showscrollbar="both" height="20%" left="145" top="183" width="182">
+         <Panel id="dateLabelPanel" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" left="78" top="36" width="104">
+           <Label id="dateLabel" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000" left="119" top="151">
+             Date</Label>
+         </Panel>
+         <Panel id="dateInputPanel" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" left="59" top="75" width="123">
+           <Label id="dateValueLabel" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000" left="172" top="216">
+             25.6.2014</Label>
+         </Panel>
+       </Panel>
+       <Panel id="remarksPanel" showscrollbar="both" styleclass="clsFMBRowStyle" height="20%" left="154" top="151" width="173">
+         <Panel id="remarksLabelPanel" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" left="77" top="26" width="96">
+           <Label id="remarksLabel" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000" left="129" top="158">
+             Remarks</Label>
+         </Panel>
+         <Panel id="remarksInputPanel" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" left="98" top="70" width="75">
+           <Label id="remarksValue" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000" left="196" top="170">
+             eeeee</Label>
+         </Panel>
+       </Panel>
+       <Panel id="hiddenInputPanel" styleclass="clsFMBOneLineLabelPanel" showscrollbar="both" height="20%" left="92" top="143" width="235">
+        <Input id="account" styleclass="clsFMBTextbox" name="account" type="text" value="account" hidden="1" height="45" width="300" left="39" top="136" fontsize="16" border="1"></Input>
+        <Input id="ENTRY_AMT" styleclass="clsFMBTextbox" name="ENTRY_AMT" type="text" value="amount" hidden="1" height="45" width="300" left="39" top="227" fontsize="16" border="1"></Input>
+        <Input id="BNF_ACCT_NUMBER" styleclass="clsFMBTextbox" name="BNF_ACCT_NUMBER" type="text" value="accnumber" hidden="1" height="45" width="300" left="39" top="308" fontsize="16" border="1"></Input>
+        <Input id="IFSCCode" styleclass="clsFMBTextbox" name="IFSCCode" type="text" value="ifsccode" hidden="1" height="45" width="300" left="39" top="381" fontsize="16" border="1"></Input>
+        <Input id="Remarks" styleclass="clsFMBTextbox" name="Remarks" type="text" value="remarks" hidden="1" height="45" width="300" left="39" top="142" fontsize="16" border="1"></Input>
+      </Panel>
+      
+       <Panel id="authPanel" styleclass="clsFMBAuthPanel" showscrollbar="both" height="20%" left="109" top="140" width="218">
+        <AUTHORIZATION styleclass="clsFMBAuthPanel" id="auth"></AUTHORIZATION>
+        </Panel>
+       <Panel id="pnl_buttons" styleclass="clsFMBButtonPanel" layout="horizontal" showscrollbar="none" width="100%" sepspacing="0">
+       <Button id="Button" styleclass="clsFMBButtonCancel" name="Button" type="button" anchor="Panel_IMPSMenu">
+           Cancel</Button>
+         <Button id="SubmitRq" styleclass="clsFMBContinueButton" type="submit" name="SubmitRq">
+           Submit</Button>
+       </Panel>
+       </Panel>
+   </Panel>
+ </Viewcontainer>

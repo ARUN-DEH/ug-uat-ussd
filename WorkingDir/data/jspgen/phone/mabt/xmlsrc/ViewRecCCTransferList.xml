@@ -1,0 +1,59 @@
+
+
+<Viewcontainer id="ViewRecCCTransferList" styleclass="clsFMBViewcontainer" pagetype="New" bgcolor="#FFFFFF" bordercolor="#000000"  left="2" top="2" width="317" height="403">
+   <Panel id="pnl_master" styleclass="clsFMBmasterpanelstyle" showscrollbar="both" left="1" top="10" width="313" height="401">
+     <Panel id="header_panel" styleclass="clsFMBHeaderPanel" showscrollbar="none" widget-id="LoggedInHeaderWidget_prathamesh_r" left="2" top="135" width="300" height="49">
+       <IncludeJSP styleclass="sample" id="INC_HEADER"></IncludeJSP>
+       </Panel>
+     <Panel id="module_header" styleclass="clsFMBModuleHeaderPanel" showscrollbar="both" widget-id="FMBModuleHeader_sumalatha_kotturu" height="47" left="2" top="6" width="300">
+       <Panel id="pnl_modullabel" styleclass="clsFMBModulecontentpnl" showscrollbar="both" height="20%" left="61" top="18" width="194">
+         <Label id="module_label" styleclass="clsFMBModuleLabel" fontcolor="#000000" width="293" height="44" left="2" top="13">
+           View Transfer Details</Label>
+       </Panel>
+       <Panel id="module_help_panel" styleclass="clsFMBHelpPanel" showscrollbar="both" height="20%" left="109" top="35" width="146"></Panel>
+     </Panel>
+     <Panel id="body_panel" styleclass="clsFMBBodyPanel" vscrollable="true" showscrollbar="both" sepspacing="0" left="7" top="5" width="288" height="385">
+      <Panel id="ministmnttbl" styleclass="clsFMBoverallTablepanel" showscrollbar="both" width="271" height="197" left="46" top="228">
+        <Panel id="header" styleclass="clsFMBTable" showscrollbar="both" width="261" left="14" top="13" height="119">
+          <Panel id="headerrefpnl" styleclass="clsFMBTableHeader25pc" showscrollbar="both" left="23" top="6" width="238" height="17">
+            <Label id="refidlbl" styleclass="clsFMBTableHeaderLabel" textalignment="left" fontcolor="#000000" left="65" top="2">
+              Label</Label>
+          </Panel>
+          <Panel id="headerdatepnl" styleclass="clsFMBTableHeader25pc" showscrollbar="both" left="23" top="20" width="238" height="39">
+            <Label id="datelbl" styleclass="clsFMBTableHeaderLabel" textalignment="left" fontcolor="#000000" left="32" top="2">
+              Label</Label>
+          </Panel>
+          <Panel id="headeramtpnl" styleclass="clsFMBTableHeader25pc" showscrollbar="both" left="23" top="41" width="238" height="58">
+            <Label id="amtlbl" styleclass="clsFMBTableHeaderLabel" textalignment="left" fontcolor="#000000" left="32" top="2">
+              Label</Label>
+          </Panel>
+          <Panel id="headerstatuspnl" styleclass="clsFMBTableHeader25pc" showscrollbar="both" height="20%" left="39" top="70" width="243">
+            <Label id="statuslbl" styleclass="clsFMBTableHeaderLabel" textalignment="left" fontcolor="#000000" left="140" top="9">
+              Label</Label>
+          </Panel>
+        </Panel>
+        <Panel id="tRow" styleclass="clsFMBTable" showscrollbar="both" padding="2" left="22" top="154" width="274" height="58" list="REC_LIST">
+          <Panel id="bodyrefidpnl" styleclass="clsFMBTabledata25pc" showscrollbar="both" height="20%" left="46" top="18" width="228">
+            <Label id="refidlblval" styleclass="clsFMBTabledataLabel" textalignment="left" fontcolor="#000000" left="16" top="2">
+              Label</Label>
+          </Panel>
+          <Panel id="bodydatepnl" styleclass="clsFMBTabledata25pc" showscrollbar="both" width="228" height="102" left="92" top="314">
+            <Label id="datelblval" styleclass="clsFMBTabledataLabel" textalignment="left" fontcolor="#000000" left="16" top="2">
+              Label</Label>
+          </Panel>
+          <Panel id="bodyamtpnl" styleclass="clsFMBTabledata25pc" showscrollbar="both" height="20%" width="228" left="41" top="38">
+            <Label id="amtlblval" styleclass="clsFMBTabledataLabel" textalignment="left" fontcolor="#000000" left="16" top="2">
+              Label</Label>
+          </Panel>
+          <Panel id="bodystatuspnl" styleclass="clsFMBTabledata25pc" showscrollbar="both" height="20%" width="228" left="82" top="320">
+            <Label id="statuslblval" styleclass="clsFMBTabledataLabel" textalignment="left" fontcolor="#000000" left="16" top="2">
+              Label</Label>
+          </Panel>
+          <Events>
+            <Event type="click" action="anchor" pageid="ViewRecCCTransferDetails&amp;position=${position.index}"></Event>
+          </Events>
+        </Panel>
+      </Panel>
+    </Panel>
+   </Panel>
+ </Viewcontainer>

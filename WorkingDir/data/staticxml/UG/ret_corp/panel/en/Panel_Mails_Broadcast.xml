@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_Mails_BroadcastPage</pageName>
+        <Header>Panel_Mails_Broadcast</Header>
+	<Record>	
+		<Question>What is Panel_Mails_Broadcast</Question>
+		<Answer>Panel_Mails_Broadcast</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

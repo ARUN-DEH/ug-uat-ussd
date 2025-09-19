@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>View Other Transfer</pageName>
+        <Header>View Other Transfer</Header>
+	<Record>	
+		<Question>What is View Other Transfer</Question>
+		<Answer>The  screen is View Other Transfer !!</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

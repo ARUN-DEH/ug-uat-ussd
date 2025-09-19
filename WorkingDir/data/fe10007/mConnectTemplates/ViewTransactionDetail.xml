@@ -1,0 +1,113 @@
+<DetailBillpaidRq>
+<Header>
+<Type>Display</Type>
+<Content>Payments Made Details</Content>
+</Header>
+<LineBreak><Type>LineBreak</Type></LineBreak>
+<PAYEE_NAME>
+           <Type>Combo</Type>
+        <ComboList>
+        <Style>Combo</Style>
+          <List>
+          <PAYEE_NAME_VALUE>         
+                <Type>Display</Type> 
+                <Content>PayeeName : =</Content>                
+                <Style>BodyText</Style>
+                </PAYEE_NAME_VALUE >                 
+                <PAYEE_NAME_VALUE >
+                <Type>Display</Type>
+                <Content>%PayeeName%</Content> 
+                <Style>BodyText</Style>
+           </PAYEE_NAME_VALUE >
+          </List>
+        </ComboList>
+</PAYEE_NAME>
+<LineBreak><Type>LineBreak</Type></LineBreak>
+<PAYMENT_DATE>
+           <Type>Combo</Type>
+        <ComboList>
+        <Style>Combo</Style>
+          <List>
+          <PAYMENT_DATE_VALUE>         
+                <Type>Display</Type> 
+                <Content>Payments Date : =</Content>                
+                <Style>BodyText</Style>
+                </PAYMENT_DATE_VALUE >                 
+                <PAYMENT_DATE_VALUE >
+                <Type>Display</Type>
+                <Content>%pmtdate%</Content> 
+                <Style>BodyText</Style>
+           </PAYMENT_DATE_VALUE >
+          </List>
+        </ComboList>
+</PAYMENT_DATE>
+<LineBreak><Type>LineBreak</Type></LineBreak>
+<PAYMENT_AMT>
+           <Type>Combo</Type>
+        <ComboList>
+        <Style>Combo</Style>
+          <List>
+          <PAYMENT_AMT_VALUE>         
+                <Type>Display</Type> 
+                <Content>Payments Amount : =</Content>                
+                <Style>BodyText</Style>
+                </PAYMENT_AMT_VALUE >                 
+                <PAYMENT_AMT_VALUE >
+                <Type>Display</Type>
+                <Content>%pmtamount%</Content> 
+                <Style>BodyText</Style>
+           </PAYMENT_AMT_VALUE >
+          </List>
+        </ComboList>
+</PAYMENT_AMT>
+<LineBreak><Type>LineBreak</Type></LineBreak>
+<USER_REMARKS>
+           <Type>Combo</Type>
+        <ComboList>
+        <Style>Combo</Style>
+          <List>
+          <USER_REMARKS_VALUE>         
+                <Type>Display</Type> 
+                <Content>Payments User Remarks : =</Content>                
+                <Style>BodyText</Style>
+                </USER_REMARKS_VALUE >                 
+                <USER_REMARKS_VALUE >
+                <Type>Display</Type>
+                <Content>%userRemarks%</Content> 
+                <Style>BodyText</Style>
+           </USER_REMARKS_VALUE >
+          </List>
+        </ComboList>
+</USER_REMARKS>
+<LineBreak><Type>LineBreak</Type></LineBreak>
+<PAYMENT_STAT>
+           <Type>Combo</Type>
+        <ComboList>
+        <Style>Combo</Style>
+          <List>
+          <PAYMENT_STAT_VALUE>         
+                <Type>Display</Type> 
+                <Content>Payments Status : =</Content>                
+                <Style>BodyText</Style>
+                </PAYMENT_STAT_VALUE >                 
+                <PAYMENT_STAT_VALUE >
+                <Type>Display</Type>
+                <Content>%status%</Content> 
+                <Style>BodyText</Style>
+           </PAYMENT_STAT_VALUE >
+          </List>
+        </ComboList>
+</PAYMENT_STAT>
+<LineBreak><Type>LineBreak</Type></LineBreak>
+<BillPmtMadeBackRq>
+	<Type>Button</Type>
+	<DisplayType>Submit</DisplayType>
+	<BtnValue>Home</BtnValue>
+	<Style>CancelButton</Style>
+</BillPmtMadeBackRq>
+			
+<SessKey>%SESSKEY%</SessKey>
+
+</DetailBillpaidRq>
+
+

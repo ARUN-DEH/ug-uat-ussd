@@ -1,0 +1,9 @@
+<Help>
+	<pageName>ViewChequeList_RDC_Transfer</pageName>
+	<Header>View Deposited Cheque</Header>
+	<Record>
+		<Question>Test question</Question>
+		<Answer>Test answer</Answer>
+	</Record>
+	<Footer></Footer>
+</Help>

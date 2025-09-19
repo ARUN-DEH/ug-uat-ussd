@@ -1,0 +1,23 @@
+a:link {/*text-decoration: none;*/ color: #256AA9;}
+a:visited {/*text-decoration: none;*/ color: #256AA9;}
+a:active {/*text-decoration: none;*/ color: #256AA9;}
+a:hover {/*text-decoration: none;*/ color: #000000;}
+
+.TemplateLinks{color: #256AA9;}
+.DetailsLinkStyle{
+	background-color:grey;
+		color:white;
+		}
+	.clsMConError
+	{
+		color : red;
+	}
+	.FullTable{
+		width:100%;
+	}
+	.clsArrow{
+	 border:0;
+	}
+	.clsPaginationLine2 {}
+	.clsPageNumStyle {}
+	.clsPaginationLine1 {}

@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>iPhone_RegisterOnlineSetSmsAndUssdPwd</pageName>
+        <Header>iPhone_RegisterOnlineSetSmsAndUssdPwd</Header>
+	<Record>	
+		<Question>What is iPhone_RegisterOnlineSetSmsAndUssdPwd</Question>
+		<Answer>iPhone_RegisterOnlineSetSmsAndUssdPwd</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

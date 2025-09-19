@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_IncompleteCompleteTxnCriteriaPage</pageName>
+        <Header>Panel_IncompleteCompleteTxnCriteria</Header>
+	<Record>	
+		<Question>What is Panel_IncompleteCompleteTxnCriteria</Question>
+		<Answer>Panel_IncompleteCompleteTxnCriteria</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

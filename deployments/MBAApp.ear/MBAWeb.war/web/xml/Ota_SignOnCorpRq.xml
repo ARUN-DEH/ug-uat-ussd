@@ -1,0 +1,80 @@
+<SignOnCorpRq>
+	<Header>Welcome to PNB Mobile Banking</Header>
+	<CorpId>
+		<Type>Text</Type>
+		<Title>Enter Corporate Id</Title>
+		<Value></Value>
+		<Size>25</Size>
+		<Rqd>False</Rqd>
+		<Style>TextInputBox</Style>
+		
+	</CorpId>
+	<UserId>
+		<Type>Text</Type>
+		<Title>Enter User Id</Title>
+		<Value></Value>
+		<Size>25</Size>
+		<Rqd>False</Rqd>
+		<Style>TextInputBox</Style>
+		
+	</UserId>
+	<PassWord>
+		<Type>Password</Type>
+		<Title>Enter Password</Title>
+		<Value></Value>
+		<Size>25</Size>
+		<Rqd>False</Rqd>
+		<Style>TextInputBox</Style>
+		
+	</PassWord>
+	<CorporateSignonMPin>
+	   		 <Type>Password</Type> 
+	   		  <Title>mPIN</Title> 
+	   		  <Value></Value>
+	   		  <Size>6</Size> 
+	   		  <Rqd>False</Rqd> 
+	   		  <Style>TextInputBox</Style> 
+	   		  
+	 </CorporateSignonMPin>
+	      
+	      <CorporateSignonPasscode>
+	   		  <Type>Password</Type> 
+	   		  <Title>PassCode</Title> 
+	   		  <Value></Value>
+	   		  <Size>12</Size> 
+	   		  <Rqd>False</Rqd> 
+	   		  <Style>TextInputBox</Style> 
+	   		  
+	      </CorporateSignonPasscode>
+	   	  
+	   	<LoginMode>
+	   		<Type>RadioButton</Type>
+	   		<DisplayStyle>OBO</DisplayStyle>
+	   		<Title>Choose Login Mode </Title>
+	   		<Options>
+	   		<Option>
+	   		<Content>Login using MobiToken</Content>
+	   		<Value>M</Value>
+	   		</Option>
+	   		<Option>
+	   		<Content>Login using Password</Content>
+	   		<Value>N</Value>
+	   		</Option>
+	   		</Options>
+	</LoginMode>
+	<LoginRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Login</BtnValue>
+	</LoginRq>
+	<CancelRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Cancel</BtnValue>
+		<ValidationEnabled>False</ValidationEnabled>
+	</CancelRq>
+	<UserType>
+		<Type>HiddenDisplay</Type>
+		<Content>2</Content>
+	</UserType>
+</SignOnCorpRq>

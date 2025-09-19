@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_ChangeMPINPage</pageName>
+        <Header>Panel_ChangeMPIN</Header>
+	<Record>	
+		<Question>What is Panel_ChangeMPIN</Question>
+		<Answer>Panel_ChangeMPIN</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

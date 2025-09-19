@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<USRRESG>
+    <Header>
+        <ERRORS>
+            <ERROR_CODE>0000</ERROR_CODE>
+            <ERROR_DESC>SUCCESS</ERROR_DESC>
+            <ERROR_TYPE>SU</ERROR_TYPE>
+        </ERRORS>        
+    </Header>
+    <RESPONSE>
+        <UsrRegistrationSFG.THICK_CLIENT_GPRS>1</UsrRegistrationSFG.THICK_CLIENT_GPRS>
+		<UsrRegistrationSFG.BROWSER_BASED_GPRS>1</UsrRegistrationSFG.BROWSER_BASED_GPRS>
+		<UsrRegistrationSFG.BROWSER_BASED_WAP>1</UsrRegistrationSFG.BROWSER_BASED_WAP>
+		<UsrRegistrationSFG.MANUAL_SMS>0</UsrRegistrationSFG.MANUAL_SMS>
+		<UsrRegistrationSFG.THICK_CLIENT_SMS>1</UsrRegistrationSFG.THICK_CLIENT_SMS>
+		<UsrRegistrationSFG.MANULMOBILENO>9999999999</UsrRegistrationSFG.MANULMOBILENO>
+		<UsrRegistrationSFG.J2MEMOBILENO>9999999999</UsrRegistrationSFG.J2MEMOBILENO>    
+    </RESPONSE>
+</USRRESG>

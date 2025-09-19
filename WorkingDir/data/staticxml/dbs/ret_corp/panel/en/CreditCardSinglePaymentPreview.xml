@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>CreditCardSinglePaymentPreviewPage</pageName>
+        <Header>CreditCardSinglePaymentPreview</Header>
+	<Record>	
+		<Question>What is CreditCardSinglePaymentPreview</Question>
+		<Answer>CreditCardSinglePaymentPreview</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

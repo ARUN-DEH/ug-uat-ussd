@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Set MPIN</pageName>
+        <Header>Set MPIN</Header>
+	<Record>	
+		<Question>What is Set MPIN</Question>
+		<Answer>Set MPIN</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

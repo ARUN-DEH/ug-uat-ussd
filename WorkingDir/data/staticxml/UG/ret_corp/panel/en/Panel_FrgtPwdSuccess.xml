@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_FrgtPwdSuccessPage</pageName>
+        <Header>Panel_FrgtPwdSuccess</Header>
+	<Record>	
+		<Question>What is Panel_FrgtPwdSuccess</Question>
+		<Answer>Panel_FrgtPwdSuccess</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

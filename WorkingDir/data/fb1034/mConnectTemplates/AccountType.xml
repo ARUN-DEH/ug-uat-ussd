@@ -1,0 +1,95 @@
+<AccountTypeSelectRq>
+<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<BtnValue>%BACK%</BtnValue>
+					<Style>%btnBack%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__BACK__>
+			</List>
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>%ModuleName%</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnLogOut%</Style>
+					<ValidationEnabled>False</ValidationEnabled>
+					<DisplayType>Submit</DisplayType>
+				</LogOut>
+			</List>
+			<List>
+				<__HOME__>
+					<Type>Button</Type>
+					<BtnValue>%HOME%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnHome%</Style>
+					<ValidationEnabled>False</ValidationEnabled>
+					<DisplayType>Submit</DisplayType>
+				</__HOME__>
+			</List>
+		</ComboList>
+	</Combo1>
+	<line8>
+		<Type>LineBreak</Type>
+	</line8>
+	%BREADCRUMBBAR%
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+
+	<MAIN_ACCOUNT_TYPE>
+		<Rqd>True</Rqd>
+		<Type>Options</Type>
+		<Style>Bodytext</Style>
+		<Title>Select A/c. Type:</Title>
+		<Options>
+			<Option>
+				<Content>Select</Content>
+				<Value>-1</Value>
+			</Option>
+			%ACCOUNT_TYPE%
+		</Options>
+
+	</MAIN_ACCOUNT_TYPE>
+
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+	<Submit>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Proceed</BtnValue>
+		<Style>selectButton</Style>
+	</Submit>
+
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+	<SessKey>%SESSKEY%</SessKey>
+
+	<AccountRequestType>
+		<Type>HiddenDisplay</Type>
+		<Content>%ACCREQ%</Content>
+	</AccountRequestType>
+
+
+</AccountTypeSelectRq>

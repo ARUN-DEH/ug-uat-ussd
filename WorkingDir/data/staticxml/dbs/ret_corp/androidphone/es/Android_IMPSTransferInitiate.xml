@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>IMPS Transfer</pageName>
+        <Header>IMPS Transfer</Header>
+	<Record>	
+		<Question>What is IMPS Transfer_es</Question>
+		<Answer>IMPS Transfer_es</Answer>		
+	</Record>
+        <Footer>this is help page list the billers</Footer>
+</Help>

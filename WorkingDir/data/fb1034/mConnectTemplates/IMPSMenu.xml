@@ -1,0 +1,78 @@
+<IMPSMenuRq>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<BtnValue>%BACK%</BtnValue>
+					<Style>%btnBack%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<ValidationEnabled>False</ValidationEnabled>
+					<DisplayType>Submit</DisplayType>
+				</__BACK__>
+			</List>
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>IMPS Menu</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<Style>%btnLogOut%</Style>
+					<ScaleFactor>.2</ScaleFactor>					
+					<ValidationEnabled>False</ValidationEnabled>
+					<DisplayType>Submit</DisplayType>
+				</LogOut>
+			</List>
+			<List>
+				%ButtonDisplay% </List>
+		</ComboList>
+	</Combo1>
+
+	<line7>
+		<Type>LineBreak</Type>
+	</line7>
+
+
+	<IMPS>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Fund Transfer</Content>
+		<Style>MainMenuStyle</Style>
+		<URL>IMPSFundsTransferRq</URL>
+	</IMPS>
+	
+	
+	
+	<IMPSReg>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Register IMPS</Content>
+		<Style>MainMenuStyle</Style>
+		<URL>IMPSRegRq</URL>
+	</IMPSReg>
+
+	
+
+	<IMPSView>
+		<Type>HyperlinkDisplay</Type>
+		<Content>View MMID</Content>
+		<Style>MainMenuStyle</Style>
+		<URL>IMPSViewMMIDRq</URL>
+	</IMPSView>
+
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+
+
+	<SessKey>%SESSKEY%</SessKey>
+</IMPSMenuRq>

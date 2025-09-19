@@ -1,0 +1,61 @@
+<Thick_SMSOTPRq>
+	<message>
+		<Type>Display</Type>
+		<Content>SMS OTP</Content>
+		<Style>WFMB</Style>
+		<Rqd>True</Rqd>
+	</message>
+	<Help>
+      <Type>Button</Type>
+      <Value>Help</Value>      
+      <Style>btnhelp</Style>
+      <ScaleFactor>.2</ScaleFactor>
+      <ValidationEnabled>False</ValidationEnabled>
+      <DisplayType>Submit</DisplayType>
+    </Help>
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<message>
+		<Type>Display</Type>
+		<Content>Please enter the OTP sent to you by SMS.</Content>
+	</message>
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<SMSOTP>
+		<Type>Number</Type>
+		<Title>SMS OTP</Title>
+		<Value></Value>
+		<Size>10</Size>
+		<Style>TextInputBox</Style>
+		<Rqd>True</Rqd>
+	</SMSOTP>
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<Submit_SMSOTP>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Activate</BtnValue>
+		<Value>Activate</Value>
+		<Rqd>true</Rqd>
+	</Submit_SMSOTP>
+	<__BACK__>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Back</BtnValue>
+		<Value>Back</Value>
+	</__BACK__>
+	<helpPage>
+
+<Type>HiddenDisplay</Type>
+
+<Content>Thick_SMSOTPRq</Content>
+
+</helpPage>
+	<SessKey>%SESSKEY%</SessKey>
+</Thick_SMSOTPRq>

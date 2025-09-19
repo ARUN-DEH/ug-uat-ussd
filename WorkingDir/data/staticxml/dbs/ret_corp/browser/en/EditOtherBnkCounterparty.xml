@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Modify Counterparty</pageName>
+        <Header>Modify Counterparty</Header>
+	<Record>	
+		<Question>What is Modify Counterparty</Question>
+		<Answer>Modify Counterparty</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

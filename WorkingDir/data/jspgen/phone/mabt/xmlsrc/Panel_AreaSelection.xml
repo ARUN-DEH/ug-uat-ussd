@@ -1,0 +1,91 @@
+
+
+<Viewcontainer id="Panel_AreaSelection" styleclass="clsFMBViewcontainer" pagetype="New" left="0" top="0">
+  <Panel id="master_panel" styleclass="clsFMBmasterpanelstyle" showscrollbar="both" sepspacing="0">
+    <Panel id="header_panel" styleclass="clsFMBHeaderPanel" showscrollbar="both">
+      <IncludeJSP styleclass="sample" id="headerJSP"></IncludeJSP>
+     </Panel>
+    <Panel id="module_header_panel" styleclass="clsFMBModuleHeaderPanel" showscrollbar="both">
+    <Panel id="module_content_panel" styleclass="clsFMBModulecontentpnl" showscrollbar="both">
+     <Label id="module_label" styleclass="clsFMBModuleLabel" textalignment="left" fontcolor="#000000">
+         Location Search</Label>
+     </Panel>
+      <Panel id="help_panel" styleclass="clsFMBHelpPanel" showscrollbar="both">
+       <HELP styleclass="clsFMBHelpPanel" id="help"></HELP>
+       </Panel>
+    </Panel>
+    <Panel id="body_panel" styleclass="clsFMBBodyPanel" showscrollbar="both">
+   <Pivot detailsheight="90%" id="PivotId" selectedpivot="1"
+	styleclass="abc" summaryheight="10%" type="pivotsegment">
+<Pivotview id="Seg1" styleclass="abc">
+<Summary id="SummaryId1" styleclass="pivotpanel_LOCATEUS">
+<Label id="Seg1" name="Seg1"
+	styleclass="clsFMBPivotTransfersSummaryLabel">Zip code</Label>
+</Summary>
+<Details id="Seg1_Details" styleclass="abc">
+      <Panel id="Seg1_Panel" styleclass="clsFMBMainList" showscrollbar="both">
+        <Input id="TextZip" styleclass="clsFMBAmountTextbox" name="TextZip" placeholder="Type Zip Code" type="text" height="45" width="300" fontsize="16" border="1"></Input>
+        <Panel id="seg1_button_panel" styleclass="clsFMBButtonPanel" showscrollbar="none">
+          <Button id="ButtonZipSearch" styleclass="clsFMBSingleButton" type="submit" name="ButtonZipSearch" height="45" width="300">
+            Search</Button>
+        </Panel>
+      </Panel>
+        </Details>
+</Pivotview>
+<Pivotview id="Seg2" styleclass="abc">
+<Summary id="SummaryId2" styleclass="pivotpanel_LOCATEUS">
+<Label id="Seg2" name="Seg2"
+	styleclass="clsFMBPivotTransfersSummaryLabel">Region</Label>
+</Summary>
+<Details id="Seg2_Details" styleclass="abc">
+      <Panel id="Seg2_Panel" styleclass="clsFMBMainList" showscrollbar="both">
+        <Label id="country_label" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+           Country</Label>
+      <Panel id="state_panel" styleclass="clsFMBRowStyle" showscrollbar="both" widget-id="FMBAMOUNT_sumalatha_kotturu" width="270">
+        <Panel id="selectedstate" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+       <Label id="state_text" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+           Country</Label>
+       </Panel>
+        <Panel id="state_value" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+         <Label id="state" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+   Country</Label>
+         <Button id="ButtonStateModify" type="submit" name="ButtonStateModify" styleclass="clsFMBSingleButtonOnRight" height="45" width="300">
+           Update</Button>
+       </Panel>
+      </Panel>
+      <Panel id="city_panel" styleclass="clsFMBRowStyle" showscrollbar="both" widget-id="FMBAMOUNT_sumalatha_kotturu" width="270">
+      <Panel id="selectedcity" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+       <Label id="city_text" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+           Country</Label>
+       </Panel>
+        <Panel id="city_value" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+         <Label id="city" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+     Country</Label>
+         <Button id="ButtonCityModify" type="submit" name="ButtonCityModify" styleclass="clsFMBSingleButtonOnRight" height="45" width="300">
+           Update</Button>
+       </Panel>
+      </Panel>
+      <Panel id="area_panel" styleclass="clsFMBRowStyle" showscrollbar="both" widget-id="FMBAMOUNT_sumalatha_kotturu" width="270">
+        <Panel id="select_area" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+       <Label id="area_text" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+           Country</Label>
+       </Panel>
+        <Panel id="area_value" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+         <Select id="DropDownArea" name="DropDownArea" styleclass="clsFMBFromAcctDropDown" viewmode="picker" height="45" width="300">
+          <Option dvwidget="html.option" id="opt1" value="Item 1">
+            Item 1</Option>
+        </Select>
+       </Panel>
+      </Panel>
+    
+      <Panel id="button_panel" styleclass="clsFMBButtonPanel" showscrollbar="both" widget-id="FMBFormTwoButton_sivanagaraju_k">
+       <Button id="ButtonRegionSearch" styleclass="clsFMBButtonCancel" type="submit" name="ButtonRegionSearch">
+         Go</Button>
+     </Panel>
+     </Panel>
+      </Details>
+</Pivotview>
+</Pivot>
+    </Panel>
+  </Panel>
+</Viewcontainer>

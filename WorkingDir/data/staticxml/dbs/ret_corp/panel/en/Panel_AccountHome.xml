@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_AccountHomePage</pageName>
+        <Header>Panel_AccountHome</Header>
+	<Record>	
+		<Question>What is Panel_AccountHome</Question>
+		<Answer>Panel_AccountHome</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

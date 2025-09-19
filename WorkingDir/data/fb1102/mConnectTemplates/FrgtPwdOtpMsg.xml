@@ -1,0 +1,108 @@
+<FrgtPwdOtpMsg>
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>			
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Forgot Password</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+			<List>
+				<Help>
+			      <Type>Button</Type>
+			      <Value></Value>
+			      <BtnValue></BtnValue>
+			      <Style>btnhelp</Style>
+			      <ScaleFactor>.2</ScaleFactor>
+			      <ValidationEnabled>False</ValidationEnabled>
+			      <DisplayType>Submit</DisplayType>
+			    </Help>
+			</List>
+		
+		</ComboList>
+	</Combo1>
+
+	<l5>
+		<Type>LineBreak</Type>
+	</l5>
+
+	<PwdExpDisplay>
+		<Type>Display</Type>
+		<Content>Have you received the OTP?</Content>
+		<Style>PwdExpDisplay</Style>
+	</PwdExpDisplay>
+
+	<Line20>
+		<Type>LineBreak</Type>
+	</Line20>
+
+	<Type>Combo</Type>
+	<ComboList>
+		<List>
+			<NoRq>
+				<Type>Button</Type>
+				<DisplayType>Submit</DisplayType>
+				<Value>No</Value>
+				<Style>selectButton</Style>
+			</NoRq>
+		</List>
+		
+		<List>
+			<Space>
+				<Type>Space</Type>
+				<Value>&amp;#160&amp;#160&amp;#160&amp;#160&amp;#160&amp;#160
+				</Value>
+			</Space>
+		</List>
+
+		<List>
+			<YesRq>
+				<Type>Button</Type>
+				<DisplayType>Submit</DisplayType>
+				<Value>Yes</Value>
+				<Style>selectButton</Style>
+			</YesRq>
+		</List>
+		
+		<List>
+			<Space>
+				<Type>Space</Type>
+				<Value>&amp;#160&amp;#160&amp;#160&amp;#160&amp;#160&amp;#160
+				</Value>
+			</Space>
+		</List>
+
+		<List>
+			<CancelFlow>
+				<Type>Button</Type>
+				<DisplayType>Submit</DisplayType>
+				<Value>Cancel</Value>
+				<Style>selectButton</Style>
+			</CancelFlow>
+		</List>
+		
+	</ComboList>
+
+    <USER_TYPE>
+		<Type>HiddenDisplay</Type>
+		<Content>1</Content>
+	</USER_TYPE>
+	
+	<MBLocale>
+		<Type>HiddenDisplay</Type>
+		<Content>%LOCALE%</Content>
+	</MBLocale>
+	
+	<helpPage>
+				
+				<Type>HiddenDisplay</Type>
+				
+				<Content>FrgtPwdOtpMsg</Content>
+				
+</helpPage>
+	<SessKey>%SESSKEY%</SessKey>
+
+</FrgtPwdOtpMsg>

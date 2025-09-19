@@ -1,0 +1,47 @@
+<LogOutRs>
+
+
+	<Header>
+		<Type>Display</Type>
+		<Content>You have been unregistered for this channel and successfully logged out. Please contact Bank Administrator.</Content>
+	</Header>
+
+<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<Header>
+		<Type>Display</Type>
+		<Content>Thank you for using Finacle Mobile Banking</Content>
+	</Header>
+
+	<line1>
+		<Type>LineBreak</Type>
+	</line1>
+
+	
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<message>
+		<Type>Display</Type>
+		<Content>About the Bank</Content>
+		<Style>AboutBank_Head</Style>
+		<Rqd>True</Rqd>
+	</message>
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<message>
+		<Type>Display</Type>
+		<Content>This Bank offers a wide range of banking products and financial
+			services to corporate and retail customers through a variety of
+			delivery channels and through its specialised subsidiaries in the
+			areas of investment banking, life and non-life insurance, venture
+			capital and asset management. </Content>
+		<Style>Bodytext</Style>
+		<Rqd>True</Rqd>
+	</message>
+
+
+
+</LogOutRs>

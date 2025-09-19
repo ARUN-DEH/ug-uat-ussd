@@ -1,0 +1,17 @@
+<SignOffUrlRq>
+<Header>
+<Type>Display</Type>
+<Content>
+ Click on 'Logout' to confirm your exit  or 'Cancel' go back to main menu </Content>
+</Header>
+<LogOutRq>
+<Type>Button</Type>
+<DisplayType>Submit</DisplayType>
+<BtnValue>LogOut</BtnValue>
+</LogOutRq><CancelRq>
+<Type>Button</Type>
+<DisplayType>Submit</DisplayType>
+<BtnValue>Cancel</BtnValue>
+</CancelRq>
+<SessKey>%SESSKEY%</SessKey>
+</SignOffUrlRq>

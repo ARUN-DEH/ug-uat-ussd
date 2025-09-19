@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<XService>
+<response>
+	<header>
+		<ERRORS>
+		<ERROR>
+			<ERROR_CODE>0000</ERROR_CODE>
+			<ERROR_DESC>Counterparty added successfully. Counterparty ID 116</ERROR_DESC>
+			<ERROR_TYPE>SU</ERROR_TYPE>
+			</ERROR>
+		</ERRORS>
+	</header>
+	<RESPONSE>
+		<CounterPartyMaintenanceServiceSFG.BNF_NAME>NAME1</CounterPartyMaintenanceServiceSFG.BNF_NAME>
+		<CounterPartyMaintenanceServiceSFG.BNF_PARTY_TYPE>NN</CounterPartyMaintenanceServiceSFG.BNF_PARTY_TYPE>
+		<CounterPartyMaintenanceServiceSFG.BNF_NICK_NAME>NAMENICK1</CounterPartyMaintenanceServiceSFG.BNF_NICK_NAME>
+		<CounterPartyMaintenanceServiceSFG.BNF_ENTITY_TYPE>RC</CounterPartyMaintenanceServiceSFG.BNF_ENTITY_TYPE>
+		<CounterPartyMaintenanceServiceSFG.ACCESS_TYPE>G</CounterPartyMaintenanceServiceSFG.ACCESS_TYPE>
+		<CounterPartyMaintenanceServiceSFG.BNF_ACCT_NUMBER>ACCOUNT1</CounterPartyMaintenanceServiceSFG.BNF_ACCT_NUMBER>
+		<CounterPartyMaintenanceServiceSFG.BNF_BANK_NAME>BANK1</CounterPartyMaintenanceServiceSFG.BNF_BANK_NAME>
+		<CounterPartyMaintenanceServiceSFG.BNF_OTHERBANK_BRANCH>BRANCH1</CounterPartyMaintenanceServiceSFG.BNF_OTHERBANK_BRANCH>
+		<CounterPartyMaintenanceServiceSFG.BNF_BANK_ADDRESS>ADDRESS1</CounterPartyMaintenanceServiceSFG.BNF_BANK_ADDRESS>
+		<CounterPartyMaintenanceServiceSFG.BNF_BANK_CITY>CITY1</CounterPartyMaintenanceServiceSFG.BNF_BANK_CITY>
+		<CounterPartyMaintenanceServiceSFG.BNF_BANK_ZIP>ZIP1</CounterPartyMaintenanceServiceSFG.BNF_BANK_ZIP>
+		<CounterPartyMaintenanceServiceSFG.BNF_BANK_CITYZIP>CITY1|ZIP1</CounterPartyMaintenanceServiceSFG.BNF_BANK_CITYZIP>
+		<CounterPartyMaintenanceServiceSFG.BNF_BANK_COUNTRY>COUNTRY1</CounterPartyMaintenanceServiceSFG.BNF_BANK_COUNTRY>
+		<CounterPartyMaintenanceServiceSFG.BNF_BANK_TYPE>ABK</CounterPartyMaintenanceServiceSFG.BNF_BANK_TYPE>
+		<CounterPartyMaintenanceServiceSFG.BNF_ACCT_CRN>INR</CounterPartyMaintenanceServiceSFG.BNF_ACCT_CRN>
+		<CounterPartyMaintenanceServiceSFG.BNF_ACCOUNT_TYPE>SBA</CounterPartyMaintenanceServiceSFG.BNF_ACCOUNT_TYPE>
+		<CounterPartyMaintenanceServiceSFG.BNF_ID>116</CounterPartyMaintenanceServiceSFG.BNF_ID>
+	</RESPONSE>
+	</response>
+</XService>

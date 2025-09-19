@@ -1,0 +1,10 @@
+<Help>
+    	<pageName>Android_SelectRegisterMode</pageName>
+        <Header>Android_SelectRegisterMode</Header>
+	<Record>	
+		<Question>What is Android_SelectRegisterMode</Question>
+		<Answer>this is  Android_SelectRegisterMode page. </Answer>		
+	</Record>
+        <Footer>this is help page Android_SelectRegisterMode</Footer>
+</Help>
+

@@ -1,0 +1,97 @@
+<ATMLocateRq>
+	<Header>
+		<Type>Display</Type>
+		<NameAnchor />
+		<Content>Please Enter</Content>
+		<Style>HeaderDisplay</Style>
+                
+	</Header>
+
+	<Line2>
+		<Type>LineBreak</Type>
+	</Line2>	
+	
+	<txtZipCode>
+	<Type>Number</Type>
+	<Title>Zip Code *</Title>
+	<Value></Value>
+	<Size>25</Size>
+	<Rqd>False</Rqd>
+	<Style>TextInputBox</Style>
+	</txtZipCode>	
+	
+	<LineBreak1>
+		<Type>LineBreak</Type>
+	</LineBreak1>	
+	
+	<CenterDisplay1>
+	      <Type>CenterDisplay</Type> 
+	      <Content>Or</Content> 	   
+	</CenterDisplay1>
+	
+	<LineBreak1>
+		<Type>LineBreak</Type>
+	</LineBreak1>	
+	
+	<txtState>
+	<Type>Text</Type>
+	<Title>State *</Title>
+	<Value></Value>
+	<Size>25</Size>
+	<Rqd>False</Rqd>
+	<Style>TextInputBox</Style>
+	</txtState>	
+	
+	<txtCity>
+	<Type>Text</Type>
+	<Title>City *</Title>
+	<Value></Value>
+	<Size>25</Size>
+	<Rqd>False</Rqd>
+	<Style>TextInputBox</Style>
+	</txtCity>	
+	
+	<txtArea>
+	<Type>Text</Type>
+	<Title>Area (minimum 3 characters)</Title>
+	<Value></Value>
+	<Size>25</Size>
+	<Rqd>False</Rqd>
+	<Style>TextInputBox</Style>
+	</txtArea>	
+
+	
+<Line1>
+  <Type>LineBreak</Type> 
+</Line1>
+
+	<ConfirmRq1>
+	  <Type>Button</Type>
+	  <DisplayType>Submit</DisplayType>
+	  <BtnValue>Locate</BtnValue>
+          <MethodOnClick>LocatesATMRes</MethodOnClick>
+        </ConfirmRq1>
+
+        <ConfirmRq2>
+	  <Type>Button</Type>
+	  <DisplayType>Submit</DisplayType>
+	  <BtnValue>Map</BtnValue>
+          <MethodOnClick>LocatesATMRes</MethodOnClick>
+        </ConfirmRq2>
+
+	
+	<BackRq>
+	  <Type>Button</Type> 
+	  <DisplayType>Button</DisplayType>
+	  <BtnValue>Back</BtnValue>
+          <MethodOnClick>ATMHome</MethodOnClick>
+	</BackRq>
+
+
+        <CloseRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Exit</BtnValue>
+	</CloseRq>
+
+</ATMLocateRq>

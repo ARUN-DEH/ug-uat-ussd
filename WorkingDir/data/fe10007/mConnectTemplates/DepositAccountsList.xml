@@ -1,0 +1,84 @@
+
+<AccountIDSelectRq>
+	<SelectAccount>
+		<Type>Display</Type>
+		<Content>Select a Deposit Account:</Content>
+	</SelectAccount>
+	<AccountsDisplayTable border="1">
+		<Type>Table</Type>
+		<AccountsHeader>
+			<Type>THeader</Type>
+			<Column1>
+				<acc1>
+					<Type>Display</Type>
+					<Content>Select</Content>
+				</acc1>
+			</Column1>
+			<Column2>
+				<acc2>
+					<Type>Display</Type>
+					<Content>Account ID</Content>
+				</acc2>
+			</Column2>
+			<Column3>
+				<acc3>
+					<Type>Display</Type>
+					<Content>Account Type</Content>
+				</acc3>
+			</Column3>
+			<Column4>
+				<acc4>
+					<Type>Display</Type>
+					<Content>Currency</Content>
+				</acc4>
+			</Column4>
+		</AccountsHeader>
+		<ACCOUNTLIST><Accounts>
+			<Column1>
+				<acc1>
+					<Type>RadioButton</Type>
+					<Options>
+						<Option>
+							<Value>DEP|%ACCOUNTID%|%ACCOUNTTYPE%</Value>
+							<Checked>%CHKFLAG%</Checked>
+						</Option>
+					</Options>
+				</acc1>
+			</Column1>
+			<Column2>
+				<acc2>
+					<Type>Display</Type>
+					<Content>%ACCOUNTID%</Content>
+				</acc2>
+			</Column2>
+			<Column3>
+				<acc3>
+					<Type>Display</Type>
+					<Content>%ACCOUNTTYPE%</Content>
+				</acc3>
+			</Column3>
+			<Column4>
+				<acc4>
+					<Type>Display</Type>
+					<Content>%CURRENCY%</Content>
+				</acc4>
+			</Column4>
+		</Accounts></ACCOUNTLIST>
+	</AccountsDisplayTable>
+	<BalInqRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>View Balance</BtnValue>
+	</BalInqRq>
+	<QueryRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Query</BtnValue>
+	</QueryRq>
+	<CancelRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Cancel</BtnValue>
+	</CancelRq>
+	<SessKey>%SESSKEY%</SessKey>
+</AccountIDSelectRq>

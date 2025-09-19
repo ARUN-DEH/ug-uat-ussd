@@ -1,0 +1,10 @@
+<Help>
+    	<pageName>DeleteIMPSBeneficiary</pageName>
+        <Header>DeleteIMPSBeneficiary</Header>
+	<Record>	
+		<Question>What is DeleteIMPSBeneficiary?</Question>
+		<Answer>The screen where you can delete a Beneficiary!</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>
+

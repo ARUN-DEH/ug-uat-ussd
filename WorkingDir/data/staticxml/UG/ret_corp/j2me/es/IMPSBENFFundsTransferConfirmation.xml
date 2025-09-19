@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>IMPSBENFFundsTransferConfirmation</pageName>
+        <Header>IMPSBENFFundsTransferConfirmation</Header>
+	<Record>	
+		<Question>What is IMPSBENFFundsTransferConfirmation?_es</Question>
+		<Answer>The screen where you confirm the details for a Fund Transfer!_es</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

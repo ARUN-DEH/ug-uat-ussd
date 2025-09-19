@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>DashboardPage</pageName>
+        <Header>Mini statement</Header>
+	<Record>	
+		<Question>What is MiniStatement_es</Question>
+		<Answer>Ministatement_es</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

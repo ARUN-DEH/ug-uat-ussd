@@ -1,0 +1,26 @@
+<LoginPageUrlRq>
+	<Header>Welcome to PNB Mobile Banking</Header>
+	<message>
+		<Type>Display</Type>
+		<Content>Select the type of banking from the below links.</Content>
+		<Style>Bodytext</Style>
+		<Rqd>True</Rqd>
+	</message>
+	<RetailUser>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Retail m-Banking</Content>
+		<URL>HomePage</URL>
+		<Style>Bodytext</Style>
+	</RetailUser>
+	<CorpUser>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Corporate m-Banking</Content>
+		<URL>Thin_SignOnCorpRq</URL>
+		<Style>Bodytext</Style>
+	</CorpUser>
+	<CancelRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Cancel</BtnValue>
+	</CancelRq>
+</LoginPageUrlRq>

@@ -1,0 +1,53 @@
+<DBAccountTypes>
+	<HeaderDisplay>
+		<Type>Display</Type>
+		<Content>Accounts Dashboard</Content>
+		<Style>headerText</Style>
+	</HeaderDisplay>
+	<AccountTypesRdBtn>
+		<Type>RadioButton</Type>
+		<Title>Select account type</Title>
+		<DisplayStyle>OBO</DisplayStyle>
+		<Rqd>True</Rqd>
+		<Options>
+			<Option>
+				<Content>Operative Accounts</Content>
+				<Value>0</Value>
+				<Checked>1</Checked>
+			</Option>
+			<Option>
+				<Content>Deposit Accounts</Content>
+				<Value>1</Value>
+			</Option>
+			<Option>
+				<Content>Loan Accounts</Content>
+				<Value>2</Value>
+			</Option>
+		</Options>
+	</AccountTypesRdBtn>
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+	<DBAccounts>
+		<Type>HiddenDisplay</Type>
+		<Content>%ACCOUNTS%</Content>
+	</DBAccounts>
+
+	<NextBtn>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<Value>Next</Value>
+		<Style>CancelButton</Style>
+	</NextBtn>
+
+	<DashboardBtn>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<Value>Dashboard</Value>
+		<Style>CancelButton</Style>
+	</DashboardBtn>
+
+	<SessKey>%SESSKEY%</SessKey>
+
+</DBAccountTypes>

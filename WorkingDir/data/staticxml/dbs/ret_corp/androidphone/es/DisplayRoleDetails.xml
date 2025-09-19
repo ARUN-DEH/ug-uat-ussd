@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>DisplayRoleDetails</pageName>
+        <Header>DisplayRoleDetails</Header>
+	<Record>	
+		<Question>What is DisplayRoleDetails_es</Question>
+		<Answer>The  screen is DisplayRoleDetails dude!!_es</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

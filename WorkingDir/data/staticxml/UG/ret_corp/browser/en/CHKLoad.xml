@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>New Chequebook request</pageName>
+        <Header>New Chequebook request</Header>
+	<Record>	
+		<Question>What is New Chequebook request</Question>
+		<Answer>New Chequebook request</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

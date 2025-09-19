@@ -1,0 +1,97 @@
+
+
+<Viewcontainer id="Panel_AdhocTransfers_BeneficiaryBankDetails" pagetype="New" styleclass="clsFMBViewcontainer" bgcolor="#FFFFFF" bordercolor="#000000"  sepspacing="0" height="478" left="2" top="2">
+  <Panel id="pnl_master" styleclass="clsFMBmasterpanelstyle" showscrollbar="both" height="20%" left="2" top="45" width="192">
+  <Panel id="header_panel" styleclass="clsFMBHeaderPanel" showscrollbar="both" width="270" left="34" top="260" height="34">
+      <IncludeJSP styleclass="sample" id="INC_HEADER"></IncludeJSP>
+      </Panel>
+    <Panel id="module_header" styleclass="clsFMBModuleHeaderPanel" showscrollbar="both" width="258" left="10" top="12" height="29">
+      <Panel id="pnl_modulelabel" styleclass="clsFMBModulecontentpnl" showscrollbar="both" height="20%" left="87" top="3" width="204">
+        <Label id="module_label" styleclass="clsFMBModuleLabel" fontcolor="#000000">
+          Adhoc Transfer</Label>
+      </Panel>
+      <Panel id="pnl_help" styleclass="clsFMBHelpPanel" showscrollbar="both" height="20%" left="152" top="58" width="186">
+       <HELP styleclass="clsFMBHelpPanel" id="help"></HELP>
+       </Panel>
+      </Panel>
+    <Panel id="body_panel" styleclass="clsFMBBodyPanel" layout="vertical" showscrollbar="both" sepspacing="0" width="270" height="178" left="32" top="22">
+      <Label id="lbl_submodule" styleclass="clsFMBModuleHeaderLabelPanel" fontcolor="#000000">
+        Beneficiary Bank Details</Label>
+      <Panel id="pbl_BankDetails" styleclass="clsFMBRowStyle" showscrollbar="both" width="326" left="2" top="12" height="30">
+        <Panel id="pnllbl_bank" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" left="39" top="3" width="254">
+          <Label id="lbl_bank" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000" height="18" left="26" top="12" width="103">
+            Bank</Label>
+        </Panel>
+        <Panel id="pnl_bank" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" left="2" top="17" width="291">
+          <Select id="BankName" styleclass="clsFMBFromAcctDropDown" name="BankName" viewmode="picker" width="160" height="29" left="140" top="7">
+            <Option dvwidget="html.option" id="actno1" value="xxxxxxxx01">
+              xxxxxxxx01</Option>
+            <Option dvwidget="html.option" id="actno2" value="xxxxxxxx02">
+              xxxxxxxx02</Option>
+            <Option dvwidget="html.option" id="actno3" value="xxxxxxxx03">
+              xxxxxxxx03</Option>
+          </Select>
+        </Panel>
+      </Panel>
+      <Panel id="pnl_RoutingNum" styleclass="clsFMBRowStyle" showscrollbar="both" width="320" left="3" top="133" height="20">
+        <Panel id="pnllbl_RoutingNum" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" left="32" top="1" width="260">
+       <Label id="lbl_RoutingNum" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000" width="169" height="12" left="23" top="9">
+         Routing Number</Label>
+       </Panel>
+        <Panel id="pnl_InputRoutingNum" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" left="98" top="13" width="194">
+         <Input id="Routing_Num" styleclass="clsFMBAmountTextbox" name="Routing_Num" type="text" height="45" width="300" left="40" top="2" fontsize="16" border="1"></Input>
+       </Panel>
+      </Panel>
+      <Panel id="pnl_Amount" styleclass="clsFMBRowStyle" showscrollbar="both" width="320" left="3" top="133" height="20">
+        <Panel id="pnllbl_amt" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" left="32" top="1" width="260">
+          <Label id="lbl_amount" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000" width="169" height="12" left="23" top="9">
+            Amount</Label>
+        </Panel>
+        <Panel id="pnl_seg1amt" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" left="98" top="13" width="194">
+          <Input id="ENTRY_AMT" styleclass="clsFMBAmountTextbox" name="ENTRY_AMT" placeholder="0.0" maxlength="16" type="number" width="159" left="138" top="8" height="31" fontsize="16" border="1"></Input>
+        </Panel>
+      </Panel>
+      <Panel id="pnl_currency" styleclass="clsFMBRowStyle" showscrollbar="both" width="321" left="5" top="85" height="27">
+        <Panel id="pnllbl_currency" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" left="36" top="13" width="254">
+          <Label id="lbl_currency" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000" left="22" top="13" width="103">
+            Currency</Label>
+        </Panel>
+        <Panel id="pnl_seg1currency" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" left="12" top="7" width="277">
+          <Select id="TXN_CRN" styleclass="clsFMBSelectCurrFreqDropDown" name="TXN_CRN" viewmode="picker" width="165" height="32" left="135" top="5">
+            <Option dvwidget="html.option" id="curency1" value="AED">
+              AED</Option>
+          </Select>
+        </Panel>
+      </Panel>
+      <Panel id="pnl_Date" styleclass="clsFMBRowStyle" showscrollbar="both" width="317" left="4" top="268" height="37">
+        <Panel id="pnllbl_date" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" left="96" top="13" width="194">
+          <Label id="lbl_date" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000" left="23" top="16" width="100">
+            Date</Label>
+        </Panel>
+        <Panel id="pnl_seg1date" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" left="46" top="2" width="208">
+         <Date id="TXN_DATE" styleclass="clsFMBDatePicker" format="dd-mm-yyyy" width="158" left="138" top="10" height="35" border="1" name="TXN_DATE">Mar-13-2014</Date>
+       </Panel>
+      </Panel>
+      <Panel id="pnl_Remarks" styleclass="clsFMBRowStyle" showscrollbar="both" left="2" top="334" width="318" height="32">
+        <Panel id="pnllbl_remarks" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" left="51" top="15" width="239">
+          <Label id="lbl_remarks" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000" left="24" top="14" width="102">
+            Remarks</Label>
+        </Panel>
+        <Panel id="pnl_seg1remarks" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" left="21" top="13" width="268">
+          <Input id="REMARKS" styleclass="clsFMBRemarksTextbox" name="REMARKS" maxlength="30" type="text" width="156" height="36" left="141" top="6" fontsize="16" border="1"></Input>
+        </Panel>
+      </Panel>
+      <Panel id="pnl_beneficiarychkbox" styleclass="clsFMBCheckBoxPanel" showscrollbar="both" height="20%" left="122" top="45" width="216">
+        <Input id="ADD_BENEFICIARY" styleclass="clsFMBCheckbox" name="ADD_BENEFICIARY" type="checkbox" value="Y" height="45" width="300" left="28" top="2" fontsize="16" checked="1"></Input>
+        <Label id="lbl_checkbox" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000" left="198" top="202">
+          Add to Beneficiary List</Label>
+      </Panel>
+      <Panel id="pnl_buttons" styleclass="clsFMBFormTwoButton" showscrollbar="none" width="327" left="2" top="188" height="40">
+        <Button id="CancelRq" styleclass="clsFMBButtonCancel" name="CancelRq" height="45" width="300" left="27" top="2" anchor="Panel_TransactionMenu">
+          Cancel</Button>
+        <Button id="AdhocTransfersPaymentConfirmationDetailsRq" styleclass="clsFMBContinueButton" type="submit" name="AdhocTransfersPaymentConfirmationDetailsRq" height="45" width="300" left="2" top="18">
+          Continue</Button>
+      </Panel>
+    </Panel>
+  </Panel>
+  </Viewcontainer>

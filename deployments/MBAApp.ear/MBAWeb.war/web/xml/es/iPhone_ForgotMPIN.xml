@@ -1,0 +1,132 @@
+<iPhone_ForgotMPIN>
+
+    <NavigationHeader>
+        <Type>Navigation</Type>
+        <Title></Title>
+        <ImgSrc>Finacle_Logo.png</ImgSrc>
+        <Style></Style>
+    </NavigationHeader> 
+    
+    
+    <BackButton>
+        <Type>Button</Type>
+        <DisplayType>NavigationButton</DisplayType>
+        <Alignment>Left</Alignment> 
+        <Title>Back</Title>
+        <ImgSrc>back.png</ImgSrc>
+        <Target Action="Cancel"></Target>
+        <Style>10.2.1_LogoutButtonStyle_Back</Style>
+    </BackButton>
+    
+    
+    <DashBoard_MainHeader>
+        <Type>Image</Type>
+        <ImgSrc>tobbar_bg.png</ImgSrc>
+        <AltText></AltText>
+        <Style>FMB_10.2.1_LoginPage_Welcomeheader</Style>
+    </DashBoard_MainHeader>
+    
+    <DashBoard_MainHeaderDisplay>
+        <Type>Display</Type>
+        <Content>Forgot MPIN</Content>
+        <Style>FMB_10.2.1_LoginPage_WelcomeDisplay</Style>
+    </DashBoard_MainHeaderDisplay>
+    
+    
+       <HelpButton>
+                    <Type>Button</Type>
+                    <DisplayType>Image</DisplayType>
+                    <Style>FMB_10.2.1_LoginPage_SwitchUserButton_two</Style>
+                    <ImgSrc>faq_btn.png</ImgSrc>
+                    <Target Action="New">NonLoggedInnContextHelp_Android_Iphone&amp;helpPage=iPhone_ForgotMPIN&amp;__AUTHENTICATE__=true&amp;USER_TYPE=1&amp;AUTHENTICATION_REQUEST=True</Target>
+        </HelpButton>
+    
+    
+    <TableHeaderDisplay>
+        <Type>Display</Type>
+        <Content>Please enter User ID to request for SMS OTP</Content>
+        <Style>FMB_10.2.1_Activation_SecurityHeader_OTP</Style>
+        
+        
+    </TableHeaderDisplay>
+    
+    <!--FMB_10.2.1_ChequeBookRequestSuccessHeaderGenericView -->
+    <ActivationSMSOTPGenericView border="1">
+        <Type>Table</Type>
+        <Style></Style>
+        <Mode View="GenericView" X="4" Y="90" Width="312" Height="170"/>
+        <Rec1>
+            <Frame X="4" Y="90" Width="312" Height="170" Style=""/>
+            <Column1>
+                
+                <ActivationSecurityQuestionGenericViewBGImage>
+                    <Type>Image</Type>
+                    <ImgSrc>box_314x81.png</ImgSrc>
+                    <AltText></AltText>
+                    <Frame X="0" Y="0" Width="312" Height="170" />
+                    <Style>FMB_10.2.1_Activation_SecurityQuestionsGenericBGImage</Style>
+                </ActivationSecurityQuestionGenericViewBGImage>
+                
+                
+                
+                <SMSOTPDisplay>
+                    <Type>Display</Type>
+                    <Content>User ID</Content>
+                    <Style>FMB_10.2.1_NormalDisplayStyle</Style>
+                    <Frame X="10" Y="40" Width="100" Height="30" />
+                    
+                </SMSOTPDisplay>
+                
+                <CorpId>
+                    <Type>Text</Type>
+                    <Title></Title>
+                    <Rqd>True</Rqd>
+                    <Style>FMB_10.2.1_SearchTransactions_TextStyle</Style>
+                    <Placeholder></Placeholder>
+                    <Frame X="120" Y="40" Width="150" Height="26" />
+                </CorpId> 
+                
+            </Column1>
+           
+            
+            <CancelButton>
+                <Type>Button</Type>
+                <DisplayType>Image</DisplayType>
+                <Value>Back</Value>
+                <Style>FMB_10.2.1_Activation_SMSOTPActivateButton</Style>
+                <ImgSrc>cancel_normal.png</ImgSrc>
+                <Target Action="Back"></Target>
+                <Frame X="65" Y="120" Width="80" Height="30" />
+            </CancelButton>
+            
+             <__AUTHENTICATE__>
+                <Type>Button</Type>
+                <DisplayType>Image</DisplayType>
+                <Value>Get OTP</Value>                      
+                <Style>FMB_10.2.1_ChangeCreditLimit_CancelButton</Style>
+                <ImgSrc>go_normal.png</ImgSrc>
+                <Target Action="Submit"></Target>
+                <Frame X="155" Y="130" Width="80" Height="30" />
+            </__AUTHENTICATE__>
+            
+            
+        </Rec1>
+    </ActivationSMSOTPGenericView>
+     
+     
+     <USER_TYPE>
+		<Type>HiddenDisplay</Type>
+		<Content>1</Content>
+	</USER_TYPE>
+	<Language>
+		<Type>HiddenDisplay</Type>
+		<Content>es</Content>
+	</Language>
+	
+	<AUTHENTICATION_REQUEST>
+		<Type>HiddenDisplay</Type>
+		<Content>True</Content>
+	</AUTHENTICATION_REQUEST>
+    
+
+</iPhone_ForgotMPIN>

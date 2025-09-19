@@ -1,0 +1,17 @@
+<Viewcontainer id="Panel_Session_Error" pagetype="New" presentmodally="true"  styleclass="clsFMBErrorContainer" >
+
+       <Panel  id="body_panel" styleclass="clsFMBErrorMessagebodyPanel">
+<!-- Panel for 1st label -->
+            <Panel id="pnl_modulelabel" styleclass="clsFMBErrorPanel" >                                                        
+                  <Label id="successMsg"  styleclass="clsFMBErrorMessage"   >
+                           Session Expired. Please login again
+                  </Label>                                        
+            </Panel> 
+                               
+            <Panel id="ButtonPanel"  styleclass="clsFMBSingleButtonPanel"  >
+                 <Button id="ErrorButton" type="button" value="Login" styleclass="clsFMBSingleButton">
+                       Login
+                 </Button>           
+             </Panel>
+      </Panel>
+</Viewcontainer>

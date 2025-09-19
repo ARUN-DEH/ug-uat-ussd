@@ -1,0 +1,17 @@
+<HIFConfig>
+	<implementationConfigList>
+		<implementationConfig>
+			<requestConfigList>
+				<!--
+					Example 
+					<requestConfig requestName="SubmitUserDetailedActivityCommand">
+						<requestToMessageConfigList>
+						 <requestToMessageConfig messageName="SubmitUserDetailedActivityMessage"/>
+						</requestToMessageConfigList>
+					</requestConfig>				
+				-->				
+				
+			</requestConfigList>
+		</implementationConfig>
+	</implementationConfigList>
+</HIFConfig>

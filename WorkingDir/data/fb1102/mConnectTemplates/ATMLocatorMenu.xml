@@ -1,0 +1,78 @@
+<ATMLocatorMenu>
+
+	<message>
+		<Type>Display</Type>
+		<Content>ATM Locator Menu</Content>
+		<Style>WFMB</Style>
+	</message>
+
+	<SearchRadioBtn>
+		<Type>RadioButton</Type>
+		<Title>Select the search mode</Title>
+		<DisplayStyle>OBO</DisplayStyle>
+		<Options>
+			<Option>
+				<Content>ATM NearBy</Content>
+				<Value>NearBy</Value>
+			</Option>
+			<Option>
+				<Content>ATM By Location</Content>
+				<Value>Location</Value>
+			</Option>
+		</Options>
+	</SearchRadioBtn>
+
+	<UserType>
+		<Type>HiddenDisplay</Type>
+		<Content>1</Content>
+	</UserType>
+
+	<ATMNearBy>
+		<Type>Location</Type>
+		<Service>GoogleMap</Service>
+		<OnSubmit>True</OnSubmit>
+		<Action>LoadMapKit</Action>
+	</ATMNearBy>
+
+	<SearchFor>
+		<Type>HiddenDisplay</Type>
+		<Content>ATM</Content>
+	</SearchFor>
+
+	<__AUTHENTICATE__>
+		<Type>Button</Type>
+		<DisplayType>Image</DisplayType>
+		<BtnImgPath>ProceedBtn.png</BtnImgPath>
+		<DisplayStyle>IMG</DisplayStyle>
+		<Style>ImageBtn</Style>
+	</__AUTHENTICATE__>
+
+	<ExitRq>
+		<Type>Button</Type>
+		<DisplayType>Button</DisplayType>
+		<BtnValue>Exit</BtnValue>
+		<Value>Exit</Value>
+		<OnClick>Menu</OnClick>
+	</ExitRq>
+
+	<HomeBtn>
+		<Type>Button</Type>
+		<DisplayType>Button</DisplayType>
+		<BtnValue>Home</BtnValue>
+		<Value>Home</Value>
+		<OnClick>Menu</OnClick>
+	</HomeBtn>
+
+	<BackRq>
+		<Type>Button</Type>
+		<DisplayType>Button</DisplayType>
+		<BtnValue>Back</BtnValue>
+		<Value>Back</Value>
+		<OnClick>OtherServices</OnClick>
+	</BackRq>
+	
+	<AUTHENTICATION_REQUEST>
+		<Type>HiddenDisplay</Type>
+		<Content>True</Content>
+	</AUTHENTICATION_REQUEST>
+</ATMLocatorMenu>

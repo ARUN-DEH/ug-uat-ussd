@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>AndroidTab_TransactionApprovals</pageName>
+        <Header>AndroidTab_TransactionApprovals</Header>
+	<Record>	
+		<Question>What is AndroidTab_TransactionApprovals</Question>
+		<Answer>AndroidTab_TransactionApprovals</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

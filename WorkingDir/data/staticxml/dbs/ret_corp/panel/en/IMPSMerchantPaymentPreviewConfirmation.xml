@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>IMPSMerchantPaymentPreviewConfirmationPage</pageName>
+        <Header>IMPSMerchantPaymentPreviewConfirmation</Header>
+	<Record>	
+		<Question>What is IMPSMerchantPaymentPreviewConfirmation</Question>
+		<Answer>IMPSMerchantPaymentPreviewConfirmation</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

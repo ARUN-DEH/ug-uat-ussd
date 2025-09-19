@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Transfer funds using MMID</pageName>
+        <Header>Transfer funds using MMID</Header>
+	<Record>	
+		<Question>What is Transfer funds using MMID</Question>
+		<Answer>Transfer funds using MMID</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

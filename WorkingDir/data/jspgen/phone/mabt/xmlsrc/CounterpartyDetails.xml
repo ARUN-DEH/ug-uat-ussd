@@ -1,0 +1,86 @@
+<Viewcontainer bgcolor="#FFFFFF" bordercolor="#000000" id="CounterpartyDetails" left="0" pagetype="New" styleclass="clsFMBViewcontainer" top="0">
+   <Panel height="1" id="master_panel" left="2" showscrollbar="both" styleclass="clsFMBmasterpanelstyle" top="724" width="347">
+     <Panel height="71" id="header_panel" showscrollbar="both" styleclass="clsFMBHeaderPanel" width="460">
+       <IncludeJSP id="header_jsp" styleclass="sample">
+       Panel_header.jsp
+</IncludeJSP>
+       </Panel>
+     <Panel height="65" id="Moduleheaderpanel" showscrollbar="both" styleclass="clsFMBModuleHeaderPanel" width="451">
+       <Panel height="20%" id="module_panel" showscrollbar="both" styleclass="clsFMBModulecontentpnl" width="50%">
+         <Label fontcolor="#000000" height="26" id="moduleheaderlabel" left="2" styleclass="clsFMBModuleLabel" textalignment="left" top="2" width="141">
+           Beneficiary</Label>
+       </Panel>
+       <Panel height="20%" id="module_help_panel" showscrollbar="both" styleclass="clsFMBHelpPanel" width="50%">
+         <HELP id="help" styleclass="clsFMBHelpPanel"/>
+         </Panel>
+     </Panel>
+     <Panel height="698" id="body_panel" showscrollbar="both" styleclass="clsFMBBodyPanel" vscrollable="true" width="457">
+       <Panel height="84" id="benfid_panel" left="2" showscrollbar="both" styleclass="clsFMBRowStyle" top="77" width="451">
+         <Panel height="20%" id="benfid_lbl_panel" showscrollbar="both" styleclass="clsFMBElementStyle1" width="50%">
+           <Label fontcolor="#000000" id="benfid_lbl" styleclass="clsFMBLabel" textalignment="left">
+             Beneficiary ID</Label>
+         </Panel>
+         <Panel height="20%" id="benfid_val_panel" showscrollbar="both" styleclass="clsFMBElementStyle2" width="50%">
+           <Label fontcolor="#000000" height="24" id="benfid_val" left="2" styleclass="clsFMBLabelMedium" textalignment="left" top="30" width="152">
+             111</Label>
+         </Panel>
+       </Panel>
+       <Panel height="20%" id="benfname_panel" showscrollbar="both" styleclass="clsFMBRowStyle" width="50%">
+         <Panel height="20%" id="benfname_lbl_panel" showscrollbar="both" styleclass="clsFMBElementStyle1" width="50%">
+           <Label fontcolor="#000000" id="benfname_lbl" styleclass="clsFMBLabel" textalignment="left">
+             Beneficiary Name</Label>
+         </Panel>
+         <Panel height="20%" id="benfname_val_panel" showscrollbar="both" styleclass="clsFMBElementStyle2" width="50%">
+           <Label fontcolor="#000000" id="benfname_val" styleclass="clsFMBLabelMedium" textalignment="left">
+             Label</Label>
+         </Panel>
+       </Panel>
+       <Panel height="20%" id="bnickname_panel" showscrollbar="both" styleclass="clsFMBRowStyle" width="50%">
+         <Panel height="20%" id="bnickname_lbl_panel" showscrollbar="both" styleclass="clsFMBElementStyle1" width="50%">
+           <Label fontcolor="#000000" id="bnickname_lbl" styleclass="clsFMBLabel" textalignment="left">
+             Beneficiary Nickname</Label>
+         </Panel>
+         <Panel height="20%" id="bnickname_val_panel" showscrollbar="both" styleclass="clsFMBElementStyle2" width="50%">
+           <Label fontcolor="#000000" id="bnickname_val" styleclass="clsFMBLabelMedium" textalignment="left">
+             detail</Label>
+         </Panel>
+       </Panel>
+       <Panel height="74" id="reqtype_panel" left="6" showscrollbar="both" styleclass="clsFMBRowStyle" top="263" width="437">
+         <Panel height="20%" id="reqtype_lbl_panel" showscrollbar="both" styleclass="clsFMBElementStyle1" width="50%">
+           <Label fontcolor="#000000" height="26" id="reqtype_lbl" left="6" styleclass="clsFMBLabel" textalignment="left" top="15" width="105">
+             Request Type</Label>
+         </Panel>
+         <Panel height="20%" id="reqtype_val_panel" showscrollbar="both" styleclass="clsFMBElementStyle2" width="50%">
+           <Label fontcolor="#000000" id="reqtype_val" left="12" styleclass="clsFMBLabelMedium" textalignment="left" top="50" width="76">
+             4</Label>
+         </Panel>
+       </Panel>
+       <Panel height="72" id="reqby_panel" left="2" showscrollbar="both" styleclass="clsFMBRowStyle" top="551" width="429">
+         <Panel height="20%" id="reqby_lbl_panel" showscrollbar="both" styleclass="clsFMBElementStyle1" width="50%">
+          <Label fontcolor="#000000" id="reqby_lbl" styleclass="clsFMBLabel" textalignment="left">
+            Requested by</Label>
+        </Panel>
+         <Panel height="20%" id="reqby_val_panel" showscrollbar="both" styleclass="clsFMBElementStyle2" width="50%">
+          <Label fontcolor="#000000" height="26" id="reqby_val" left="7" styleclass="clsFMBLabelMedium" textalignment="left" top="27" width="71">
+            12121</Label>
+        </Panel>
+       </Panel>
+       <Panel height="131" id="reqdate_panel" left="4" showscrollbar="both" styleclass="clsFMBRowStyle" top="176" width="439">
+         <Panel height="20%" id="reqdate_lbl_panel" showscrollbar="both" styleclass="clsFMBElementStyle1" width="50%">
+          <Label fontcolor="#000000" height="28" id="reqdate_lbl" styleclass="clsFMBLabel" textalignment="left" width="118">
+            Requested Date</Label>
+        </Panel>
+         <Panel height="20%" id="reqdate_val_panel" showscrollbar="both" styleclass="clsFMBElementStyle2" width="50%">
+          <Label fontcolor="#000000" height="23" id="reqdate_val" left="10" styleclass="clsFMBLabelMedium" textalignment="left" top="34" width="71">
+            12-09-2014</Label>
+        </Panel>
+       </Panel>
+       <Panel height="20%" id="btn_panel" showscrollbar="both" styleclass="clsFMBButtonPanel" width="50%">
+         <Button id="CptyRejectRq" name="CptyRejectRq" styleclass="clsFMBButtonCancel" type="submit">
+   Reject</Button>
+         <Button id="CptyApproveRq" name="CptyApproveRq" styleclass="clsFMBContinueButton" type="submit">
+           Approve</Button>
+       </Panel>
+     </Panel>
+   </Panel>
+ </Viewcontainer>

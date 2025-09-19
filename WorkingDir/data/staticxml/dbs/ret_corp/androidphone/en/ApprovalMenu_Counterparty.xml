@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>ApprovalMenu_Counterparty</pageName>
+        <Header>ApprovalMenu Counterparty</Header>
+	<Record>	
+		<Question>What is ApprovalMenu Counterparty</Question>
+		<Answer>The  screen is ApprovalMenu Counterparty dude!!</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>AndroidTab_PaymentsViewInCompletePage</pageName>
+        <Header>AndroidTab_PaymentsViewInComplete</Header>
+	<Record>	
+		<Question>What is AndroidTab_PaymentsViewInComplete</Question>
+		<Answer>AndroidTab_PaymentsViewInComplete</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DPC_INITIATE_SUBMIT_TO_HOSTResponse
+	xmlns="http://www.infosys.com/response/DPC_INITIATE_SUBMIT_TO_HOST"
+	xmlns:ft="http://www.infosys.com/response/footer" xmlns:hd="http://www.infosys.com/response/header"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://www.infosys.com/response/DPC_INITIATE_SUBMIT_TO_HOST DPC_INITIATE_SUBMIT_TO_HOSTResponse.xsd">
+	<hd:header>
+		<hd:STATUS>
+			<hd:MESSAGE>
+				<hd:MESSAGE_CODE>104737</hd:MESSAGE_CODE>
+				<hd:MESSAGE_DESC>Request with Reference Id 16054 is submitted successfully</hd:MESSAGE_DESC>
+				<hd:MESSAGE_TYPE>BC</hd:MESSAGE_TYPE>
+			</hd:MESSAGE>
+		</hd:STATUS>
+	</hd:header>
+	<DPC_INITIATE_SUBMIT_TO_HOST>
+		<FORM_REQUEST_TXN_ID>16054</FORM_REQUEST_TXN_ID>
+		<FORM_REQ_STATE>ENT</FORM_REQ_STATE>
+		<CARDNUMBER>000123456</CARDNUMBER>
+		<PIN_NUMBER>rnnq</PIN_NUMBER>
+		<NEW_PIN_NUMBER>vrru</NEW_PIN_NUMBER>
+		<PIN_NUMBER_CONFIRM>5678</PIN_NUMBER_CONFIRM>
+		<INITIALACCOUNTID>R1_SB8</INITIALACCOUNTID>
+		<DONTKNOWPIN>-1</DONTKNOWPIN>
+		<TXN_TYPE>ODL</TXN_TYPE>
+		<REQSTID>DPC</REQSTID>
+		<REQUESTTYPE>O</REQUESTTYPE>
+		<TRACKERTYPE />
+		<AUTHORIZATION>Y</AUTHORIZATION>
+		<RMAPPROVAL>N</RMAPPROVAL>
+		<USER_TYPE>2</USER_TYPE>
+		<REQUEST_MODE>O</REQUEST_MODE>
+		<CUST_ID />
+		<RESP_CODE />
+		<NO_RM_DAEMON_TRIES>0</NO_RM_DAEMON_TRIES>
+		<PRODUCT_ID>FINACLECORE</PRODUCT_ID>
+		<BACKEND_REF_ID />
+		<BRANCH_ID />
+		<ENABLED_ONLINE>Y</ENABLED_ONLINE>
+		<CARDNUMBER_LIST />
+		<SELECTED_CARDNUMBER />
+		<RQST_STATUS />
+		<RM_REMARKS />
+	</DPC_INITIATE_SUBMIT_TO_HOST>
+	<ft:footer>
+		<ft:CODEDESCRIPTION />
+	</ft:footer>
+</DPC_INITIATE_SUBMIT_TO_HOSTResponse>

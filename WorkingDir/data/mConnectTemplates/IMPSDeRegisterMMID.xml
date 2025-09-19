@@ -1,0 +1,151 @@
+<IMPSDeRegisterMMID>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<Value>%BACK%</Value>
+					<Style>%btnBack%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<ValidationEnabled>False</ValidationEnabled>
+					<DisplayType>Submit</DisplayType>
+				</__BACK__>
+			</List>
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>De Register IMPS</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<Value>%LOGOUT%</Value>
+					<Style>%btnLogOut%</Style>
+					<ScaleFactor>.2</ScaleFactor>					
+					<ValidationEnabled>False</ValidationEnabled>
+					<DisplayType>Submit</DisplayType>
+				</LogOut>
+			</List>
+			<List>%FAVORITES%</List>
+			<List>
+				<Help>
+					<Type>Button</Type>
+					<Value>%HELP%</Value>
+					<Style>%btnhelp%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<ValidationEnabled>False</ValidationEnabled>
+					<DisplayType>Submit</DisplayType>
+			</Help>
+			</List>
+
+			<List>
+				<DashBoard>
+					<Type>Button</Type>
+					<Value>%DASHBOARD%</Value>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnDashboard%</Style>
+					<ValidationEnabled>False</ValidationEnabled>
+					<DisplayType>Submit</DisplayType>
+				</DashBoard>
+				<__HOME__>
+					<Type>Button</Type>
+					<Value>%HOME%</Value>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnHome%</Style>
+					<ValidationEnabled>False</ValidationEnabled>
+					<DisplayType>Submit</DisplayType>
+				</__HOME__>
+			</List>
+		</ComboList>
+	</Combo1>
+
+	<line7>
+		<Type>LineBreak</Type>
+	</line7>
+	<!-- recon : 1024SUP ; Ticket 685998 : Styling Issue Fixes -->
+
+	<DR_ACC>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<Text>
+					<Type>Display</Type>
+					<Content>Select A/c No. :</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+				</Text>
+			</List>
+			<List>
+				<account>
+					<Type>Options</Type>
+					<Rqd>True</Rqd>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+					<InputFieldStyle>dropdown_large</InputFieldStyle>
+					<Options>
+						<Option>
+							<Content>Select</Content>
+							<Value>-1</Value>
+						</Option>
+						%accountList%
+					</Options>
+				</account>
+			</List>
+		</ComboList>
+	</DR_ACC>
+
+	<DR_ACC_DISP>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<Text>
+					<Type>Display</Type>
+					<Content>Register IMPS for the A/c No :</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+				</Text>
+			</List>
+			<List>
+				<Text>
+					<Type>Display</Type>
+					<Content>%maskFromAccount%</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+				</Text>
+			</List>
+		</ComboList>
+	</DR_ACC_DISP>
+
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+
+
+	<SubmitRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<ValidationEnabled>True</ValidationEnabled>
+		<Value>Submit</Value>
+		<Style>selectButton</Style>
+	</SubmitRq>
+
+	<Update>
+		<Type>HiddenDisplay</Type>
+		<Content>%acct%</Content>
+	</Update>
+
+	<SessKey>%SESSKEY%</SessKey>
+
+    <helpPage>
+      <Type>HiddenDisplay</Type>
+      <Content>IMPSDeRegisterMMID</Content>
+     </helpPage>
+</IMPSDeRegisterMMID>

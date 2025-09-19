@@ -1,0 +1,212 @@
+<SampleHome>
+	
+	<Buttons>
+		<Type>HyperlinkDisplay</Type>
+		<Content>1. Test For Buttons</Content>
+		<URL>TestButton</URL>
+		<Style>ContentText</Style>	
+	</Buttons>
+	
+	<CheckBox>
+		<Type>HyperlinkDisplay</Type>
+		<Content>2. Test For CheckBox</Content>
+		<URL>TestCheckBox</URL>
+		<Style>ContentText</Style>	
+	</CheckBox>
+	
+	<Combo>
+		<Type>HyperlinkDisplay</Type>
+		<Content>3. Test For Combo</Content>
+		<URL>TestCombo</URL>
+		<Style>ContentText</Style>	
+	</Combo>
+	
+	<Date>
+		<Type>HyperlinkDisplay</Type>
+		<Content>4. Test For Date</Content>
+		<URL>TestDate</URL>
+		<Style>ContentText</Style>	
+	</Date>
+	
+	<Display>
+		<Type>HyperlinkDisplay</Type>
+		<Content>5. Test For Display(includes errordisplay, centerdisplay, hiddendisplay)</Content>
+		<URL>TestDisplay</URL>
+		<Style>ContentText</Style>	
+	</Display>	
+	
+	<FooterCombo>
+		<Type>HyperlinkDisplay</Type>
+		<Content>7. Test For FooterCombo</Content>
+		<URL>TestFooterCombo</URL>
+		<Style>ContentText</Style>	
+	</FooterCombo>
+	
+	<HL2Anchor>
+		<Type>HyperlinkDisplay</Type>
+		<Content>10. Test For HyperLinkToAnchor</Content>
+		<URL>TestHLToAnchor</URL>
+		<Style>ContentText</Style>	
+	</HL2Anchor>
+	
+	<Image>
+		<Type>HyperlinkDisplay</Type>
+		<Content>12. Test For Image</Content>
+		<URL>TestImages</URL>
+		<Style>ContentText</Style>	
+	</Image>
+	
+	<ImageLink>
+		<Type>HyperlinkDisplay</Type>
+		<Content>13. Test For ImageLink</Content>
+		<URL>TestImageLink</URL>
+		<Style>ContentText</Style>	
+	</ImageLink>
+	
+	<LineBreak>
+	  <Type>LineBreak</Type> 
+	</LineBreak>
+	<Line>
+	  <Type>Line</Type> 
+	</Line>
+	
+	<Line>
+		<Type>Display</Type>
+		<Content>14. Above and Below are 2 lines.</Content>
+		<Style>ContentText</Style>	
+	</Line>
+	
+	<Line>
+	  <Type>Line</Type> 
+	</Line>
+	
+	<LineBreak>
+	  <Type>LineBreak</Type> 
+	</LineBreak>
+	
+	<MapView>
+		<Type>HyperlinkDisplay</Type>
+		<Content>16. Test For MapView</Content>
+		<URL>TestMapView</URL>
+		<Style>ContentText</Style>
+	</MapView>
+	
+	<Number>
+		<Type>HyperlinkDisplay</Type>
+		<Content>17. Test For Number</Content>
+		<URL>TestNumber</URL>
+		<Style>ContentText</Style>
+	</Number>
+	
+	<DropDown>
+		<Type>HyperlinkDisplay</Type>
+		<Content>18. Test For options</Content>
+		<URL>TestDropDown</URL>
+		<Style>ContentText</Style>
+	</DropDown>
+	
+		
+	<Pwd>
+		<Type>HyperlinkDisplay</Type>
+		<Content>19. Test For Password</Content>
+		<URL>TestPwd</URL>
+		<Style>ContentText</Style>
+	</Pwd>
+	
+	<PhoneNum>
+		<Type>HyperlinkDisplay</Type>
+		<Content>20. Test PhoneNum</Content>
+		<URL>TestPhNo</URL>
+		<Style>ContentText</Style>
+	</PhoneNum>
+	
+	<RadioButton>
+		<Type>HyperlinkDisplay</Type>
+		<Content>21. Test RadioButton</Content>
+		<URL>TestRadioButton</URL>
+		<Style>ContentText</Style>
+	</RadioButton>
+	
+	<Text>
+		<Type>HyperlinkDisplay</Type>
+		<Content>22. Test Text</Content>
+		<URL>TestText</URL>
+		<Style>ContentText</Style>
+	</Text>
+	
+	<TextArea>
+		<Type>HyperlinkDisplay</Type>
+		<Content>23. Test TextArea</Content>
+		<URL>TestTextArea</URL>
+		<Style>ContentText</Style>
+	</TextArea>
+	
+	<Tickerheader>
+		<Type>Display</Type>
+		<Content>24. Below is a marquee content</Content>
+		<Style>ContentText</Style>
+	</Tickerheader>
+	
+	
+	<Ticker>
+	  	<Type>Ticker</Type> 
+		<Content>Marquee content</Content>
+	</Ticker>
+	
+	<Tabledatatype>
+		<Type>HyperlinkDisplay</Type>
+		<Content>28. Test Tables</Content>
+		<URL>TestTable</URL>
+		<Style>ContentText</Style>
+	</Tabledatatype>
+	
+	<Email>
+		<Type>HyperlinkDisplay</Type>
+		<Content>29. Test Email</Content>
+		<URL>TestEmail</URL>
+		<Style>ContentText</Style>
+	</Email>
+	
+	<TemplateChooser>
+		<Type>HyperlinkDisplay</Type>
+		<Content>30. TemplateChooser</Content>
+		<URL>TemplateChooser</URL>
+		<Style>ContentText</Style>
+	</TemplateChooser>
+	
+	<PhoneInput>
+		<Type>HyperlinkDisplay</Type>
+		<Content>31. Test PhoneInput</Content>
+		<URL>TestPhoneInput</URL>
+		<Style>ContentText</Style>
+	</PhoneInput>
+	
+	<TestPagination>
+		<Type>HyperlinkDisplay</Type>
+		<Content>32. Test Structured Combo</Content>
+		<URL>TestStructuredCombo</URL>
+		<Style>ContentText</Style>
+	</TestPagination>
+	
+	<DataTypes>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Other Data Types</Content>
+		<URL>TestOthers</URL>
+		<Style>ContentText</Style>
+	</DataTypes>
+		
+	<TestPagination>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Test for Pagination</Content>
+		<URL>TestPagination</URL>
+		<Style>ContentText</Style>
+	</TestPagination>
+	
+	<MultilingualLink>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Click for Multilingual Page</Content>
+		<URL>MultiLingual</URL>
+		<ScriptOverride>cat_BB,cat_AJAX,cat_HIGH,cat_iP,cat_android</ScriptOverride>
+	</MultilingualLink>
+		
+</SampleHome>

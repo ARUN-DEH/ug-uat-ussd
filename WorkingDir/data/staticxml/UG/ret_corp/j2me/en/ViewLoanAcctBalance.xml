@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Balance Inquiry</pageName>
+        <Header>Balance Inquiry</Header>
+	<Record>	
+		<Question>What is Balance Inquiry</Question>
+		<Answer>Balance Inquiry</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

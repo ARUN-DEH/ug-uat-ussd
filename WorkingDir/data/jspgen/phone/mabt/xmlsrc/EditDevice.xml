@@ -1,0 +1,41 @@
+<Viewcontainer id="EditDevice" pagetype="New" styleclass="clsFMBViewContainer" >
+ <Panel id="master_panel" styleclass="clsFMBmasterpanelstyle" showscrollbar="none">
+ <Panel id="header_panel" styleclass="clsFMBHeaderPanel" showscrollbar="both">
+    <IncludeJSP styleclass="sample" id="headerjsp"></IncludeJSP>
+    </Panel>
+    <Panel id="moduleheader_panel" styleclass="clsFMBModuleHeaderPanel" showscrollbar="both">
+	 <Panel id="module_panel" styleclass="clsFMBModulecontentpnl" >
+   <Label id="module_label" styleclass="clsFMBModuleLabel" textalignment="left" fontcolor="#000000">
+       ModuleLabel</Label>
+	    </Panel>
+	    <Panel id="help_panel" styleclass="clsFMBHelpPanel" >
+       <HELP styleclass="clsFMBHelpPanel" id="help"></HELP>
+      </Panel>  
+    </Panel>
+    <Panel id="bodypanel" styleclass="clsFMBBodyPanel" showscrollbar="both">
+      <Panel id="device_name_panel" styleclass="clsFMBRowStyle" showscrollbar="both" widget-id="PPassword_prathamesh_r">
+        <Panel id="device_name" styleclass="clsFMBElementStyle1" showscrollbar="both">
+          <Label id="deivcename_label" styleclass="clsFMBLabel">
+            Device Name</Label>
+        </Panel>
+        <Panel id="device_name_text" styleclass="clsFMBElementStyle2" showscrollbar="both">
+          <Input id="deviceName" styleclass="clsFMBTextbox" type="text" name="deviceName">abc</Input>
+        </Panel>
+      </Panel>
+      <Panel id="device_id_panel" styleclass="clsFMBRowStyle" showscrollbar="both" widget-id="PPassword_prathamesh_r">
+        <Panel id="device_id_label" styleclass="clsFMBElementStyle1" showscrollbar="both">
+       <Label id="deviceIDLabel" styleclass="clsFMBLabel">
+           Device ID</Label>
+       </Panel>
+        <Panel id="device_id_value" styleclass="clsFMBElementStyle2" showscrollbar="both">
+         <Label id="_deviceID" styleclass="clsFMBLabel">
+           Device Name</Label>
+       </Panel>
+      </Panel>
+      <Panel id="button_panel" styleclass="clsFMBButtonPanel" showscrollbar="both" widget-id="FMBFormTwoButton_sivanagaraju_k">
+        <Button id="Cancel" styleclass="clsFMBButtonCancel" type="button" name="Cancel" anchor="ManageDevices"></Button>
+        <Button id="Confirm" styleclass="clsFMBContinueButton" type="button" name="Confirm"></Button>
+        </Panel>
+    </Panel>
+  </Panel>
+</Viewcontainer>

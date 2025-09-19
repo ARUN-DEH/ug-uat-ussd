@@ -1,0 +1,654 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE formfield-validation SYSTEM "validator-rules.dtd">
+<formfield-validation>
+	<global>
+	<!-- RDC Start -->
+		<validator name="validateChequeImage"
+			classname="com.infosys.mba.framework.validator.IsEmptyValidator"
+			method="validate"
+			methodParams="com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.requiredImage" />
+	<!-- RDC End -->
+
+<validator name="requiredImps"
+				classname="com.infosys.mba.framework.validator.IsEmptyValidator"
+				method="validate"
+				methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.requiredimpsAccount" />
+
+
+
+          <validator name="txntypeCombinedCheck"
+	  			classname="com.infosys.mba.framework.validator.TxnTypeCombiValidator"
+	  			method="validate"
+	  			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="txntypeselect"/>
+
+
+
+		<validator name="required"
+			classname="com.infosys.mba.framework.validator.IsEmptyValidator"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.required" />
+			
+		<validator name="futuredatecheck"
+			classname="com.infosys.mba.framework.validator.FutureDateValidatorForAllChannel"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.futuredatecheck" />
+			
+		<validator name="alphanumericstring"
+			classname="com.infosys.mba.framework.validator.IsAlphaNumericStringValidator"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.alphanumeric" />
+			
+		<validator name="digitcount"
+			classname="com.infosys.mba.framework.validator.DigitCountValidator"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.digitcountrequired" />
+		
+		<validator name="numberonly"
+			classname="com.infosys.mba.framework.validator.DecimalPointCheck"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.invalidRoutingnumber" />
+			<!-- msg="errors.cardnocheck" /> -->
+			<validator name="monthDays"
+			classname="com.infosys.mba.framework.validator.MonthDaysValidator"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.daysExceeds" />
+		<validator name="andropdown"
+			classname="com.infosys.mba.framework.validator.IsEmptyValidator"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.andropDown" />
+		
+		<validator name="rdropdown"
+			classname="com.infosys.mba.framework.validator.IsEmptyValidator"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.requiredDropDown" />
+				
+		<validator name="requiredSearch"
+			classname="com.infosys.mba.framework.validator.IsEmptyValidator"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.requiredSearch" />
+
+		<validator name="int"
+			classname="com.infosys.mba.framework.validator.IsNumberValidator"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.int" />
+			<validator name="lastntxn"
+			classname="com.infosys.mba.framework.validator.IsNumberValidator"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.lastTxnNumber" />
+			<validator name="intDecimal"
+			classname="com.infosys.mba.framework.validator.IsNumberValidator"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.intDec" />
+			<validator name="intDecimalCheck"
+			classname="com.infosys.mba.framework.validator.IsNumberValidator"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.intDecimalCheck" />
+			<validator name="intValueCheck"
+			classname="com.infosys.mba.framework.validator.NumericCheckValidator"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.numericCheck" />
+			<validator name="accountCheck"
+			classname="com.infosys.mba.framework.validator.AccountCheckValidator"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.account" />
+			<validator name="pastDateValidatorForAllChannel"
+			classname="com.infosys.mba.framework.validator.PastDateValidatorForAllChannel"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.pastDateRange" />
+
+		<validator name="alphanumeric"
+			classname="com.infosys.mba.framework.validator.IsAlphaNumericValidator"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.alphanumeric" />
+
+		<validator name="dateFormat"
+			classname="com.infosys.mba.framework.validator.DateFormatValidator"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.dateFormat" />
+
+		<validator name="amountFormat"
+			classname="com.infosys.mba.framework.validator.AmountFormatValidator"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.amountFormat" />
+			
+		<validator name="amountCheck"
+			classname="com.infosys.mba.framework.validator.AmountValidator"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.amountCheck" />
+
+		<validator name="name"
+			classname="com.infosys.mba.framework.validator.NameValidator"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.name" />
+
+		<validator name="amountRange"
+			classname="com.infosys.mba.framework.validator.AmountRangeValidator"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.amountRange" />
+
+		<validator name="dateRange"
+			classname="com.infosys.mba.framework.validator.DateRangeValidator"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.dateRange" />
+       
+		<validator name="chequeNoRange"
+			classname="com.infosys.mba.framework.validator.ChequeBookNoRangeValidator"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.chequeNoRange" />
+		<validator name="regex"
+			classname="com.infosys.mba.framework.validator.RegexValidator"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.regex" />
+
+		<validator name="currentDateRange"
+			classname="com.infosys.mba.framework.validator.CurrentDateRangeValidator"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.currentDateRange" />
+
+		<validator name="dependencyFieldValidator"
+			classname="com.infosys.mba.framework.validator.DependencyFieldValidator"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.dependencyFieldValidator" />
+
+		<validator name="pastDateCheckRange"
+			classname="com.infosys.mba.framework.validator.pastDateCheckValidator"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.pastDateRange" />
+		<validator name="pastDateRange"
+			classname="com.infosys.mba.framework.validator.PastDateValidator"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.pastDateRange" />
+		<validator name="futureDateRange"
+			classname="com.infosys.mba.framework.validator.FutureDateValidator"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.futureDateRange" />
+
+		<validator name="currencyDecimalValidator"
+			classname="com.infosys.mba.framework.validator.CurrencyDecimalValidator"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.currencyDecimal" />
+
+		<validator name="dateDifference"
+			classname="com.infosys.mba.framework.validator.DateDifferenceValidator"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.dateDifference" />
+
+		<validator name="dependText"
+			classname="com.infosys.mba.framework.validator.DependTextFieldValidator"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.dependText" />
+
+		<validator name="maxNumber"
+			classname="com.infosys.mba.framework.validator.MaxNumberValidator"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.maxNumber" />
+
+		<validator name="address"
+			classname="com.infosys.mba.framework.validator.AddressValidator"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.address" />
+
+		<validator name="numberWithZero"
+			classname="com.infosys.mba.framework.validator.IsNumberWithZeroValidator"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.numberWithZero" />
+
+		<validator name="wholeNumber"
+			classname="com.infosys.mba.framework.validator.IsNumberWithZeroValidator"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.wholeNumber" />
+
+
+		<validator name="invalidDate"
+			classname="com.infosys.mba.framework.validator.DateFormatValidator"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.invalidDate" />
+
+		<validator name="ampersand"
+			classname="com.infosys.mba.framework.validator.AmpersandValidator"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.ampersand" />
+
+		<validator name="allZeroInFields"
+			classname="com.infosys.mba.framework.validator.AllZeroPeriodValidator"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.allZeroInFields" />
+
+		<!--  srinivas  changes for routing number starts here -->
+
+		<validator name="IsRoutingValidator"
+			classname="com.infosys.mba.framework.validator.IsRoutingValidator"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.routingValidator" />
+
+		<!--  srinivas changes for routing number ends here -->
+
+		<!--validator for MPIN starts-->
+
+		<validator name="fixedInt"
+			classname="com.infosys.mba.framework.validator.FixedIntValidator"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.fixedInt" />
+
+		<!--validator for MPIN ends-->
+		<validator name="mobileNo"
+			classname="com.infosys.mba.framework.validator.MobileNoValidator"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.mobileNo" />
+
+		<validator name="mpinValidate"
+			classname="com.infosys.mba.framework.validator.MpinValidator"
+			method="validate"
+			methodParams="com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.mpin" />
+
+		<!-- Sand Start -->
+
+		<validator name="sameAccounts"
+			classname="com.infosys.mba.framework.validator.SameAccountsValidator"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.sameAccounts" />
+
+		<validator name="mobileNo"
+			classname="com.infosys.mba.framework.validator.MobileNoValidator"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.mobileNo" />
+		<validator name="noCountryMobileNo"
+			classname="com.infosys.mba.framework.validator.NoCountryMobileNoValidator"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.mobileNo" />
+
+		<validator name="MMID"
+			classname="com.infosys.mba.framework.validator.MMIDValidator"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.mmid" />
+			
+		<!-- <validator name="amountLimits"
+			classname="com.infosys.mba.framework.validator.AmountLimitsValidator"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.amountLimits" /> -->
+		<validator name="amountDecimal"
+			classname="com.infosys.mba.framework.validator.AmountDecimalValidator"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.amountDecimal"/>	
+			<validator name="acombinedNullCheck"
+			classname="com.infosys.mba.framework.validator.CombinedNullCheckValidator"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.acombinedNullCheck"/>	
+		<validator name="mandatoryField"
+			classname="com.infosys.mba.framework.validator.MandatoryFieldValidator"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.mandatoryField" />
+			<validator name="eitherMand"
+			classname="com.infosys.mba.framework.validator.MandatoryFieldValidator"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.eitherMand" />
+
+		<!-- Sand End -->
+		<!-- Notification Starts -->
+		<validator name="benifCheck"
+			classname="com.infosys.mba.framework.validator.BenifDetailsValidator"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.benifDetails" />
+		<validator name="smsCheck"
+			classname="com.infosys.mba.framework.validator.SmsValidator"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.smsDetails" />
+		<validator name="emailCheck"
+			classname="com.infosys.mba.framework.validator.EmailValidator"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.emailDetails" />
+		<validator name="faxCheck"
+			classname="com.infosys.mba.framework.validator.FaxValidator"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.faxDetails" />
+		<!-- Notification Ends -->		
+		<validator name="AtleastOneValuePairIsMandatory"
+			classname="com.infosys.mba.framework.validator.AtleastOnePairIsMandatoryValidator"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.OneValueAtleastEntered" />	
+			<validator name="AtleastOneValuePairIsMandatoryOutOfTwo"
+			classname="com.infosys.mba.framework.validator.AtleastOnePairIsMandatoryOutOfTwoValidator"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.OneValueAtleastEnteredOutOfTwo" />	
+		<validator name="pastDateRangeForiPhoneAndroid"
+			classname="com.infosys.mba.framework.validator.PastDateValidatorForAndroidIphone"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.pastDateRange" />
+			
+			<!-- date Validator for android/iPhone Subhajit Start  -->
+		<validator name="dateRangeForAndroid"
+			classname="com.infosys.mba.framework.validator.DateRangeValidatorForAndroid"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.dateRange" />	
+						
+		<validator name="futureDateRangeForiPhoneAndroid"
+			classname="com.infosys.mba.framework.validator.FutureDateValidatorForAndroidIphone"
+			method="validate"
+		        methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.currentDateRange" />
+						
+			<!-- date Validator for android/iPhone Subhajit End -->
+		<validator name="noOfDaysValidator"
+			classname="com.infosys.mba.framework.validator.NoOfDaysValidator"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+
+			msg="errors.noOfDays" />	
+		<validator name="EmailIsMandatory"
+			classname="com.infosys.mba.framework.validator.DispatchValidator"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.dispatchcheck" />	
+
+
+
+		<validator name="checkFormat"
+					classname="com.infosys.mba.framework.validator.IsNumberValidator"
+					method="validate"
+					methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.amountFormat" />
+
+		<!-- password reset start -->
+		<!-- password change start -->		
+		<validator name="passwordChange"
+			classname="com.infosys.mba.framework.validator.PasswordChangeValidator"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.passwordChange" />
+			
+		<validator name="samePasswordChange"
+			classname="com.infosys.mba.framework.validator.PasswordChangeConfirmValidator"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.samePasswordChange" />
+			
+		<validator name="pwdMandatory"
+			classname="com.infosys.mba.framework.validator.PasswordMandatoryValidator"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.passwordMandatory" />	
+			
+		<validator name="pwd2Mandatory"
+			classname="com.infosys.mba.framework.validator.Password2MandatoryValidator"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.password2Mandatory" />	
+			
+		<validator name="pwdIgnore"
+			classname="com.infosys.mba.framework.validator.PasswordIgnoreValidator"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.passwordIgnore" />
+			
+		<validator name="noPwdSelection"
+			classname="com.infosys.mba.framework.validator.PasswordCheckBoxValidator"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.noPwdSelection" />				
+			
+		<validator name="noAllPwdSelection"
+			classname="com.infosys.mba.framework.validator.PasswordAllCheckBoxValidator"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.noAllPwdSelection" />
+			
+		<!-- Suhas -->	
+		<validator name="moreMenuPasswordChange"
+			classname="com.infosys.mba.framework.validator.PasswordChangeNoCheckBoxValidator"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.menuPasswordChange" />
+			
+		<validator name="moreMenuSamePasswordChange"
+			classname="com.infosys.mba.framework.validator.SamePasswordChangeNoCheckBoxValidator"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.menuSamePasswordChange" />
+			
+						
+		<!-- password change end -->
+		<!-- password reset end -->
+		
+			
+		<validator name="singleEmailCheck"
+			classname="com.infosys.mba.framework.validator.SingleEmailVaildator"
+	                method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.emailDetails" />
+			
+		<validator name="AlphabetsValidator"
+			classname="com.infosys.mba.framework.validator.AlphabetsValidator"
+	                method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.Msg" />
+			
+		<validator name="DOBValidator"
+			classname="com.infosys.mba.framework.validator.DateOfBirthValidator" method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.Msg" />
+			
+		<validator name="isValidBillDate"
+			classname="com.infosys.mba.framework.validator.ValidBillDateValidator"
+			method="validate"
+		        methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.billDate" />
+		<validator name="isValidBillDueDate"
+			classname="com.infosys.mba.framework.validator.ValidBillDateValidator"
+			method="validate"
+		        methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.billDueDate" />
+		<validator name="isValidBillExpDate"
+			classname="com.infosys.mba.framework.validator.ValidBillDateValidator"
+			method="validate"
+		        methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.billExpDate" />
+			
+			
+		<validator name="BillDateRangeForAndroid"
+			classname="com.infosys.mba.framework.validator.ValidBillDateValidatorForAndroid"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.billDate" />
+		<validator name="BillDueDateRangeForAndroid"
+			classname="com.infosys.mba.framework.validator.ValidBillDateValidatorForAndroid"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.billDueDate" />
+		<validator name="BillExpDateRangeForAndroid"
+			classname="com.infosys.mba.framework.validator.ValidBillDateValidatorForAndroid"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.billExpDate" />	
+			<validator name="requiredCheckBox"
+			classname="com.infosys.mba.framework.validator.IsEmptyValidator"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.selectMails" />
+			
+			<validator name="emptyCheck"
+			classname="com.infosys.mba.framework.validator.EmptyCheckValidator"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.empty" />
+			
+			<validator name="requiredOption"
+			classname="com.infosys.mba.framework.validator.IsEmptyValidator"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.empty" />
+			
+						<validator name="subscriptionDateRange"
+			classname="com.infosys.mba.framework.validator.PastDateValidator"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.subscriptionDateRange" />
+			
+			<validator name="subscriptiondateFormat"
+			classname="com.infosys.mba.framework.validator.DateFormatValidator"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.subscriptiondateFormat" />
+			
+			<validator name="limitamountCheck"
+			classname="com.infosys.mba.framework.validator.AmountValidator"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.limitamountCheck" />
+
+			<validator name="reEnterSamePwd"
+			classname="com.infosys.mba.framework.validator.IsReEnterSamePwdValidator"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.pwdNotMatch" />
+
+			<validator name="isValidChequeNumber"
+			classname="com.infosys.mba.framework.validator.IsNumberValidator"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.Msg" />
+			
+			<validator name="androidIphonePastDate"
+						classname="com.infosys.mba.framework.validator.AndroidIphonePastDateValidator"
+						method="validate"
+						methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.pastDateRange" />
+
+			<!-- SUMD -->
+			<validator name="pastDateTrueRange"
+			classname="com.infosys.mba.framework.validator.PastDateTrueValidator"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.pastDateTrueRange" />
+			<!-- SUMD! -->
+			<!--#641616 No. of installments validations check start:Jyoshna-->
+			<validator name="intDecCheck"
+			classname="com.infosys.mba.framework.validator.IsNumberValidator"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.intDecCheck" />
+			<!--#641616 No. of installments validations check end:Jyoshna-->
+			<validator name="dateRangeForAndroidTablet"
+			classname="com.infosys.mba.framework.validator.DateRangeValidatorForAndroidTablet"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.dateRange" />	
+			<!--#661927 No. of installments validations check starts:Suresh-->
+			<validator name="intDecimalOnecheck"
+			classname="com.infosys.mba.framework.validator.IsNumberCheckValidator"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.intDec" />	
+			<!--#661927 No. of installments validations check end:Suresh-->
+			
+			<!-- 639327 IFSC check start -->
+					<validator name="IFSCValidator"
+						classname="com.infosys.mba.framework.validator.IFSCValidator" method="validate"
+						methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+						msg="errors.Msg" />
+			<!-- 639327 IFSC check end -->
+			<!-- Added By Swagath for CR34 [Ticket ID: 656195] [Routing Number Text Box] Starts -->
+			<validator name="IsValidRoutingNumber" classname="com.infosys.mba.framework.validator.ValidRoutingNumberValidator"
+			method="validate" methodParams="com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.invalidRoutingnumber" />
+
+			<validator name="IsValidBankName"
+				classname="com.infosys.mba.framework.validator.ValidBankNameValidator"
+						method="validate"
+					    methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+						msg="errors.invalidBank" />
+						
+			<!-- Added By Swagath for CR34 [Ticket ID: 656195] [Routing Number Text Box] Ends -->
+			<validator name="consumerCode"
+						classname="com.infosys.mba.framework.validator.ConsumerCodeValidatorforTablet" method="validate"
+						methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+						msg="errors.code" />
+			<!-- MBK_008 Android Self Enrollment  start-->
+						<validator name="consumerMobNo"
+						classname="com.infosys.mba.framework.validator.ConsumerCodeMobNoValidatorforTablet" method="validate"
+						methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+						msg="errors.mobilecode" />						
+			
+			<validator name="ussdvalidate"
+						classname="com.infosys.mba.framework.validator.SelfEnrollmentUssdPinValidations" 
+						method="validate"
+						methodParams="com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+						msg="errors.ussdvalidate"/>
+			<validator name="smsvalidate"
+						classname="com.infosys.mba.framework.validator.SelfEnrollmentSmsPwdValidations" 
+						method="validate"
+						methodParams="com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+						msg="errors.smsvalidate"/>
+		<!-- MBK_008 Android Self Enrollment  start-->
+		<!-- 772493 fix:start-->
+		<validator name="checkBoxValidate"
+			classname="com.infosys.mba.framework.validator.IsEmptyValidator"
+			method="validate"
+			methodParams=" com.infosys.mba.framework.cachemanager.ICacheManager, java.lang.String"
+			msg="errors.requiredCheckBox" />
+			<!-- 772493 fix:end-->
+	</global>
+</formfield-validation>

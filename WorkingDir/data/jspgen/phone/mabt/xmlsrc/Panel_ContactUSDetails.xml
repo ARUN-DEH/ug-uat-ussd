@@ -1,0 +1,27 @@
+<Viewcontainer id="Panel_ContactUSDetails" styleclass="clsFMBViewcontainer" pagetype="New" bgcolor="#FFFFFF" bordercolor="#000000" sepspacing="0" left="0" top="0">
+  <Panel id="master_panel" styleclass="clsFMBmasterpanelstyle" showscrollbar="both" sepspacing="0">
+    <Panel id="header_panel" styleclass="clsFMBHeaderPanel" showscrollbar="both">
+     <IncludeJSP style="sample" id="header_jsp"></IncludeJSP>
+     </Panel>
+    <Panel id="module_header_panel" styleclass="clsFMBModuleHeaderPanel" showscrollbar="both">
+   <Panel id="module_panel" styleclass="clsFMBModulecontentpnl" showscrollbar="both">
+      <Label id="module_label" styleclass="clsFMBModuleLabel" textalignment="left" fontcolor="#000000">
+        ModuleLabel</Label>
+    </Panel>
+  <Panel id="help_panel" styleclass="clsFMBHelpPanel" >
+       <HELP styleclass="clsFMBHelpPanel" id="help"></HELP>
+      </Panel>  
+   </Panel>
+    <Panel id="body_panel" styleclass="clsFMBBodyPanel" showscrollbar="both">
+         <Label id="currentstateregion" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000" left="86" top="170">
+          mmid</Label>
+       <Label id="phonenumberlist" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000" left="86" top="170">
+          mmid</Label>
+      <Panel id="hidden_inputs" styleclass="clsFMBHiddenPanel" showscrollbar="both">
+        <Input id="AUTHENTICATION_REQUEST" styleclass="abc" name="AUTHENTICATION_REQUEST" value="True" type="text" hidden="1" height="45" width="300" fontsize="16" border="1"></Input>
+        <Input id="DRPDWN_REGION" styleclass="abc" name="DRPDWN_REGION" value="Go" type="text" hidden="1" height="45" width="300" fontsize="16" border="1"></Input>
+        <Input id="DRPDWN_STATE" styleclass="abc" name="serviceType" value="DRPDWN_STATE" type="text" hidden="1" height="45" width="300" fontsize="16" border="1"></Input>
+      </Panel>
+    </Panel>
+  </Panel>
+</Viewcontainer>

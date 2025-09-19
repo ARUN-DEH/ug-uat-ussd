@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Transactions Details</pageName>
+        <Header>Accounts</Header>
+	<Record>	
+		<Question>What is Transactions details</Question>
+		<Answer>StatmentDetails</Answer>		
+	</Record>
+        <Footer>this is help page list the billers</Footer>
+</Help>

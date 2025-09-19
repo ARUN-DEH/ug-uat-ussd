@@ -1,0 +1,402 @@
+<TestLanguage>
+<JavaScriptFile>SampleJavaScript.js</JavaScriptFile>
+<LoadScript>
+			<ScriptOverride>cat_BB,cat_AJAX,cat_HIGH,cat_iP,cat_android</ScriptOverride>
+			<OnLoad>testscript()</OnLoad>
+</LoadScript>
+
+
+	<MultilingualLink>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Click for Multilingual Page</Content>
+		<URL>TestHome</URL>
+		<ScriptOverride>cat_BB,cat_AJAX,cat_HIGH,cat_iP,cat_android</ScriptOverride>
+		<OnClick>onclickHyperlink()</OnClick>
+	</MultilingualLink>
+	<SessionPage1>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Session_Page1</Content>
+		<URL>session1</URL>
+		<Style>ContentText</Style>
+	</SessionPage1>
+	<TestFormAction>
+		<Type>HyperlinkDisplay</Type>
+		<Content>TestFormAction</Content>
+		<URL>TestController</URL>
+		<Style>ContentText</Style>
+	</TestFormAction>
+	<TableHome>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Click for Tables</Content>
+		<URL>TestTable</URL>
+		<Style>ContentText</Style>
+	</TableHome>
+	<TableHome>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Click To View the contents in the sessionpage2</Content>
+		<URL>session3</URL>
+		<Style>ContentText</Style>
+	</TableHome>
+	<TableHome>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Test UME</Content>
+		<URL>TestUME</URL>
+		<Style>ContentText</Style>
+	</TableHome>
+	<TemplateChooser>
+		<Type>HyperlinkDisplay</Type>
+		<Content>TemplateChooser</Content>
+		<URL>TemplateChooser</URL>
+		<Style>ContentText</Style>
+	</TemplateChooser>
+	<index322>
+		<Type>HyperlinkDisplay</Type>
+		<Content>323Pages</Content>
+		<URL>index</URL>
+		<Style>ContentText</Style>
+	</index322>
+	<TestTemplates>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Templates</Content>
+		<URL>TestTemplate</URL>
+		<Style>ContentText</Style>
+	</TestTemplates>
+	<DataTypes>
+		<Type>HyperlinkDisplay</Type>
+		<Content>New Data Types- Page1</Content>
+		<URL>TestPage4</URL>
+		<Style>ContentText</Style>
+	</DataTypes>
+	<DataTypes>
+		<Type>HyperlinkDisplay</Type>
+		<Content>New Data Types - Page2</Content>
+		<URL>TestPage5</URL>
+		<Style>ContentText</Style>
+	</DataTypes>
+	<DataTypes>
+		<Type>HyperlinkDisplay</Type>
+		<Content>special characters</Content>
+		<URL>scRq</URL>
+		<Style>ContentText</Style>
+	</DataTypes>
+	<AdTest>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Test Ads</Content>
+		<URL>TestAds</URL>
+		<Style>ContentText</Style>
+	</AdTest>
+		<AdTest>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Test Offline</Content>
+		<URL>TestOffLine</URL>
+		<Style>ContentText</Style>
+	</AdTest>
+	<AdTest2>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Test mapviewhelper</Content>
+		<URL>TestMVH</URL>
+		<Style>ContentText</Style>
+	</AdTest2>
+	<AdTest2>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Test Charts</Content>
+		<URL>TestChart</URL>
+		<Style>ContentText</Style>
+	</AdTest2>
+	<javaScriptLink>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Test JavaScript</Content>
+		<URL>TestJavaScript</URL>
+	</javaScriptLink>
+
+	<mazdathick>
+		<Type>HyperlinkDisplay</Type>
+		<Content>mazda thick link</Content>
+		<URL>mhomepage</URL>
+		<Style>ContentText</Style>
+	</mazdathick>
+
+	<mazdathick>
+		<Type>HyperlinkDisplay</Type>
+		<Content>test generic table</Content>
+		<URL>GenericViewTable</URL>
+		<Style>ContentText</Style>
+	</mazdathick>
+
+	<DataTypeText>
+		<Type>Display</Type>
+		<Content>21. Text</Content>
+		<Style>Bodytext</Style>
+	</DataTypeText>
+
+	<LineBrk>
+		<Type>LineBreak</Type>
+	</LineBrk>
+
+	<LoginName>
+		<Type>Text</Type>
+		<Title></Title>
+		<Size>25</Size>
+		<Rqd>True</Rqd>
+		<OnKeyPress>onkeypress()</OnKeyPress>
+	<ScriptOverride>cat_BB,cat_AJAX,cat_HIGH,cat_iP,cat_android</ScriptOverride>
+	</LoginName>
+
+	<Line>
+		<Type>Line</Type>
+	</Line>
+
+
+	<DataTypePassword>
+		<Type>Display</Type>
+		<Content>18.Password</Content>
+		<Style>Bodytext</Style>
+	</DataTypePassword>
+
+	<LineBrk>
+		<Type>LineBreak</Type>
+	</LineBrk>
+
+	<Password>
+		<Type>Password</Type>
+		<Title>Preferred Password :</Title>
+		<Size>25</Size>
+		<Rqd>True</Rqd>
+	</Password>
+
+	<Line>
+		<Type>Line</Type>
+	</Line>
+
+	<DataType>
+		<Type>Display</Type>
+		<Content>16. Number</Content>
+		<Style>Bodytext</Style>
+	</DataType>
+
+	<LineBrk>
+		<Type>LineBreak</Type>
+	</LineBrk>
+
+	<SSNNumber>
+		<Type>Number</Type>
+		<Title>SS Number :</Title>
+		<Size>25</Size>
+		<Rqd>True</Rqd>		
+	</SSNNumber>
+	<Line>
+		<Type>Line</Type>
+		
+	</Line>
+
+	<DataTypeRadioButton1>
+		<Type>Display</Type>
+		<Content>20.RadioButton(C)</Content>
+		<Style>Bodytext</Style>
+	</DataTypeRadioButton1>
+
+	
+	<Line>
+		<Type>Line</Type>
+	</Line>
+
+	<DataTypeRadioButton2>
+		<Type>Display</Type>
+		<Content>20. RadioButton (OBO)</Content>
+		<Style>Bodytext</Style>
+	</DataTypeRadioButton2>
+
+	<LineBrk>
+		<Type>LineBreak</Type>
+	</LineBrk>
+
+
+	<DataTypeOptions>
+		<Type>Display</Type>
+		<Content>17. Options</Content>
+		<Style>Bodytext</Style>
+	</DataTypeOptions>
+
+	<LineBrk>
+		<Type>LineBreak</Type>
+	</LineBrk>
+
+	
+
+	<DataTypeCheckBox>
+		<Type>Display</Type>
+		<Content>2. CheckBox (OBO)</Content>
+		<Style>Bodytext</Style>
+	</DataTypeCheckBox>
+
+
+
+	<Line>
+		<Type>Line</Type>
+	</Line>
+
+	<DataTypeCheckBox1>
+		<Type>Display</Type>
+		<Content>2. CheckBox (C)</Content>
+		<Style>Bodytext</Style>
+	</DataTypeCheckBox1>
+
+
+
+
+	<LineBrk>
+		<Type>LineBreak</Type>
+	</LineBrk>
+
+
+
+	<Line>
+		<Type>Line</Type>
+	</Line>
+ <DateOfBirth>
+					   <Type>Date</Type> 
+					   <Title>Date of Birth:</Title> 
+					   <DefDay>01</DefDay>
+					   <DefMonth>05</DefMonth>
+					   <DefYear>2008</DefYear>
+					   <Rqd>True</Rqd> 
+					</DateOfBirth>
+					<LineBrk>
+		<Type>LineBreak</Type>
+	</LineBrk>
+
+
+
+	<Line>
+		<Type>Line</Type>
+	</Line>
+	<DataType>
+		<Type>Display</Type>
+		<Content>22. Textarea</Content>
+		<Style>Bodytext</Style>
+	</DataType>
+
+	<LineBrk>
+		<Type>LineBreak</Type>
+	</LineBrk>
+
+	<Comments>
+		<Type>TextArea</Type>
+		<Title>Comments :</Title>
+		<Value></Value>
+		<Size>50</Size>
+		<TRows>4</TRows>
+		<TCols>4</TCols>
+		<Rqd>True</Rqd>
+	</Comments>
+
+
+
+	<Line>
+		<Type>Line</Type>
+	</Line>
+
+	<DataTypeButton>
+		<Type>Display</Type>
+		<Content>1. Button (Submit)</Content>
+		<Style>Bodytext</Style>
+	</DataTypeButton>
+
+	<LineBrk>
+		<Type>LineBreak</Type>
+	</LineBrk>
+
+	<Register>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Register</BtnValue>
+		<ScriptOverride>cat_BB,cat_AJAX,cat_HIGH,cat_iP,cat_android</ScriptOverride>
+		<OnClick>onclickbutton()</OnClick>
+	</Register>
+
+	<Line>
+		<Type>Line</Type>
+	</Line>
+
+	<DataTypeButton1>
+		<Type>Display</Type>
+		<Content>1. Button (Image)</Content>
+		<Style>Bodytext</Style>
+	</DataTypeButton1>
+
+	<LineBrk>
+		<Type>LineBreak</Type>
+	</LineBrk>
+
+	<SearchButton>
+		<Type>Button</Type>
+		<DisplayType>Image</DisplayType>
+		<BtnValue>TestResult</BtnValue>
+		<BtnImgPath>Logo/truelocal_search_167.gif</BtnImgPath>
+		<ScriptOverride>cat_BB,cat_AJAX,cat_HIGH,cat_iP,cat_android</ScriptOverride>
+		<OnClick>onclickimagebutton()</OnClick>
+	</SearchButton>
+
+	<Line>
+		<Type>Line</Type>
+	</Line>
+	<DataTypeCombo>
+		<Type>Display</Type>
+		<Content>24. Combo: (Display + RadioButton + Display + CheckBox + ImageHyperLink)
+		</Content>
+		<Style>Bodytext</Style>
+	</DataTypeCombo>
+	<LineBrk>
+		<Type>LineBreak</Type>
+	</LineBrk>
+
+	<Searchcombo>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<SearchDisplay>
+					<Type>Display</Type>
+					<Content>Choose Dress For :</Content>
+
+				</SearchDisplay>
+			</List>
+			<List>
+				<SearchDisplayText>
+					<Type>Display</Type>
+					<Content>From :</Content>
+
+				</SearchDisplayText>
+			</List>
+
+		</ComboList>
+	</Searchcombo>
+
+	<backend>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Click here for Testing Back end call.</Content>
+		<URL>BackendCall</URL>
+		<Style>Bodytext</Style>
+	</backend>
+</TestLanguage>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

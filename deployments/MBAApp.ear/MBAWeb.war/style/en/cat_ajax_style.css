@@ -1,0 +1,1034 @@
+
+
+
+
+
+
+#MINISTMT_Column2{word-break: break-word;word-break: break-all;width:100%;}
+
+#MINISTMT_Column1{width:50%;text-align:center;}
+
+#MINISTMT_Column3{word-break: break-word;word-break: break-all;width:50%; text-align:center;}
+
+#MINISTMT_Column4{word-break: break-word;word-break: break-all;width:50%; text-align:center;}
+
+ 
+
+/*****************/
+
+#STMT_column2{width:40%;text-align:center;word-break: break-word;word-break: break-all;word-wrap: break-word;}
+
+
+
+.MainMenuStyle {
+	/*background:url(../../web/images/en/tab_bar.png) no-repeat;*/
+	background-color: #FFFFFF;
+	display: inline-block;
+	padding: 12px 0% 13px 8px !important;
+	height: 25px;
+	width: 100%;
+	color: #256AA9 !important;
+	text-decoration: none;
+	font-family: verdana;
+	font-size: 18px !important;
+	font-weight: bold;
+	font-align: center;
+	border-bottom: thin solid;
+	border-bottom-color: #FFFFFF;;
+}
+
+.MainMenuStyle:hover {
+	/*background:url(../../images/en/selected_tab_bar.png) no-repeat;*/
+	background-color: #E1FFE1;
+	display: inline-block;
+	padding: 12px 0% 13px 8px !important;
+	height: 25px;
+	width: 100%;
+	color: #000000 !important;
+	text-decoration: none;
+	font-family: verdana;
+	font-size: 18px !important;
+	font-weight: bold;
+	font-align: center;
+	border-bottom: thin solid;
+	border-bottom-color: #FFFFFF;;
+	
+}
+
+
+
+/* Added by Shama for Window phones */
+
+
+
+.Search {
+	padding: 0px 2px 2px 2px;
+	text-align: center;
+	font-weight: bold;
+	font-size: 16px !important;
+	border: 1px;
+	-moz-border-radius: 3px; /* Firefox */
+	-webkit-border-radius: 3px; /* Safari and Chrome */
+	-o-border-radius: 3px; /* Opera */
+	border-radius: 3px;
+}
+
+.tableAmount {
+	text-align: center;
+	padding: 3px 3px 3px 3px;
+	width: 35%;
+	word-break: break-word;
+	word-break: break-all;
+	font-size:16px !important;
+}
+
+.THmini {
+	width: 33%;
+	padding: 6px 3px 6px 3px;
+	font-style: italic;
+}
+
+.tableCol1 {
+	padding: 3px 3px 3px 3px;
+	font-size: 16px !important;
+	padding: 0px 0px 0px 10px;
+	font-weight: bold;
+	width: 40%;
+}
+
+.Header {
+	font-size: 16px !important;
+	font-weight: bold;
+}
+.Header2 {
+	font-size: 12px;
+	font-weight: bold;
+	text-align: left;
+	padding-left:3px;
+	
+}
+
+.Footer {
+	margin-left: 0px !important;
+}
+
+.clsLine {
+	margin-left: 0px !important;
+	margin-right: 0px !important;
+	height: 1px;
+	border: none;
+	width: 480px !important;
+}
+
+.DBLine {
+	margin-left: 0px !important;
+	margin-right: 0px !important;
+	height: 1px;
+	border: none;
+	width: 100%;
+}
+.Bodytext {
+	font-size: 16px !important;
+	padding-left:0px; 
+}
+
+.BodyText {
+	font-size: 16px !important;
+	font-family: verdana;
+	color: #256AA9;
+	padding-left:0px; 
+	width: 50%;
+}
+
+
+.Footerlinks {
+	font-size: 16px !important;
+}
+
+.selectButton:hover {
+	padding: 0px 3px 2px 5px;
+	text-align: center;
+	cursor: pointer;
+	margin-right: 5%;
+	font-family: verdana;
+	font-weight: bold;
+	border: 1px;
+	border-p: 2px solid rgb(0, 179, 154);
+	border-right: 2px solid rgb(0, 179, 154);
+	-moz-border-radius: 5px; /* Firefox */
+	-webkit-border-radius: 5px; /* Safari and Chrome */
+	-o-border-radius: 5px; /* Opera */
+	border-radius: 5px;
+	float: right;
+	margin-top:5px;
+}
+
+.selectButton {
+	padding: 0px 3px 2px 5px;
+	text-align: center;
+	cursor: pointer;
+	margin-right: 5%;
+	font-family: verdana;
+	font-weight: bold;
+	border: 1px;
+	-moz-border-radius: 5px; /* Firefox */
+	-webkit-border-radius: 5px; /* Safari and Chrome */
+	-o-border-radius: 5px; /* Opera */
+	border-radius: 5px;
+	float: right;
+	margin-top:5px;
+}
+
+.Padding {
+	margin-left: 10%;
+}
+
+.TabStyle {
+	display: inline-block;
+	font-family: verdana;
+	font-size: 15px !important;
+	padding: 3px 0 3px 6px;
+	text-decoration: none;
+	width: 100%;
+	text-decoration: none;
+	
+}
+.TabStyle:hover {
+	display: inline-block;
+	font-family: verdana;
+	font-size: 13px !important;
+	font-weight: bold;
+	padding: 3px 0 3px 6px;
+	text-decoration: none;
+	width: 100%;
+	text-decoration: underline;
+}
+
+.steps {
+	display: inline-block;
+	padding: 3% 0% 3% 3%;
+	height: 20px;
+	text-decoration: none;
+	font-family: verdana;
+	font-size: 12px !important;
+}
+
+.Tab {
+	display: inline-block;
+	padding: 1% 0% 1% 0%;
+	width: 100%;
+	text-decoration: none;
+	text-align: left;
+	font-weight: normal;
+	font-size: 12px !important;
+	border-width: 1px;
+	border-bottom: medium solid;
+}
+
+.CrText {
+	font-weight: bold;
+	display: inline-block;
+	width: 100%;
+	text-decoration: none;
+	font-family: verdana;
+	font-size: 12px !important;
+	margin-left: 10px;
+}
+
+.DrText {
+	font-weight: bold;
+	display: inline-block;
+	width: 100%;
+	color: red;
+	text-decoration: none;
+	font-family: verdana;
+	font-size: 12px !important;
+	margin-left: 10px;
+}
+
+.Name {
+	display: inline-block;
+	padding: 5px 0% 0% 0%;
+	height: 20px;
+	width: 30%;
+	text-decoration: none;
+	font-family: verdana;
+	font-size: 16px !important;
+	text-align: left;
+	font-weight: bold;
+	border-left: 1px solid white;
+}
+
+.Name1 {
+	display: inline-block;
+	padding: 5px 0% 0% 0%;
+	width: 40%;
+	text-decoration: none;
+	font-family: Arial;
+	font-size: 16px !important;
+	text-align: left;
+	border-left: 1px solid white;
+}
+
+.head {
+	padding: 0% 0% 0% 0%;
+	width: 80%;
+	text-decoration: none;
+	font-size: 16px !important;
+	text-align: left;
+	font-weight: normal;
+	border: 0px solid white;
+}
+
+
+
+#page_style {
+	padding: 0px 0px 0px 0px;
+	width: 100%;
+}
+
+#CorpId {
+	margin-right: 20px;
+}
+
+.SelectedAccountTab {
+	background-color: #256AA9;
+	color: white;
+	font-family: verdana;
+	width: auto;
+}
+
+.UnselectedAccountTab {
+	background-color: transparent;
+	color: #E46713;
+	font-family: verdana;
+	width: auto;
+}
+
+.HyperButton {
+	/*background:url(../../web/images/en/select.png) no-repeat;*/
+	cursor: pointer;
+	border: 0px;
+	text-decoration: underline;
+}
+
+.userNameStyle {
+	color: #256AA9;
+	font-family: verdana;
+	font-size: 17px !important;
+	font-weight: bold;
+}
+
+.LastLoginStyle {
+	color: #256AA9;
+	font-family: calibri;
+	font-size: 14px !important;
+}
+
+.btnBack {
+	background: url(../../web/images/en/back20x20.png);
+	width: 30px;
+	height: 20px;
+	background-repeat: no-repeat;
+	border: none;
+	float: left;
+}
+
+.btnHome {
+	background: url(../../web/images/en/home20x20.png);
+	width: 30px;
+	height: 20px;
+	background-repeat: no-repeat;
+	border: none;
+	float: right;
+}
+
+.btnDashboard {
+	background: url(../../web/images/en/dashboard20x20.png);
+	width: 30px;
+	height: 20px;
+	background-repeat: no-repeat;
+	border: none;
+	float: right;
+}
+
+.btnLogOut {
+	background: url(../../web/images/en/logout20x20.png);
+	background-position: right center;
+	width: 20px;
+	height: 20px;
+	background-repeat: no-repeat;
+	border: none;
+	float: right;
+}
+
+.headerText {
+	font-size: 16px !important;
+	font-weight: bold;
+	font-family: verdana;
+	color: rgb(255, 0, 0);
+	font-weight: bold;
+	margin-botm: 2px;
+	text-align: center;
+	vertical-align: -40%;
+}
+
+#ApplicationHeader {
+	background: url(../../web/images/en/Header-Background.GIF);
+	background-repeat: repeat-x;
+}
+
+.backButton:hover {
+background-color: grey;
+	padding: 0px 3px 2px 5px !important;
+	text-align: center;
+	cursor: pointer;
+	margin-right: 5%;
+	font-weight: normal;
+	border: 1px;
+	-moz-border-radius: 5px; /* Firefox */
+	-webkit-border-radius: 5px; /* Safari and Chrome */
+	-o-border-radius: 5px; /* Opera */
+	border-radius: 5px;
+}
+
+.backButton {
+	padding: 0px 3px 2px 5px;
+	text-align: center;
+	cursor: pointer;
+	margin-right: 5%;
+	font-weight: normal;
+	border: 1px;
+	border-top: 2px solid rgb(51, 114, 50);
+	border-right: 2px solid rgb(51, 114, 50);
+	border-bottom: 1px solid rgb(51, 114, 50);
+	border-right: 1px solid rgb(51, 114, 50);
+	border-left: 2px solid rgb(51, 114, 50);
+	-moz-border-radius: 5px; /* Firefox */
+	-webkit-border-radius: 5px; /* Safari and Chrome */
+	-o-border-radius: 5px; /* Opera */
+	border-radius: 5px;
+}
+
+#cat {
+	padding: 2px 2px 2px 2px;
+	border: 1px solid grey;
+	-moz-border-radius: 3px; /* Firefox */
+	-webkit-border-radius: 3px; /* Safari and Chrome */
+	-o-border-radius: 3px; /* Opera */
+	border-radius: 3px;
+	width: 30%;
+}
+
+#successLinkBar {
+	font-family: verdana;
+	width: 100%;
+}
+
+.headerBarText {
+	text-align: center;
+	padding: 0px 0px 0px 0px;
+	height: 25px;
+	width: 100%;
+}
+
+select {
+	border: 1px solid grey;
+	-moz-border-radius: 3px; /* Firefox */
+	-webkit-border-radius: 3px; /* Safari and Chrome */
+	-o-border-radius: 3px; /* Opera */
+	border-radius: 3px;
+	font-size: 16px !important;
+	width: auto;
+	margin-left: 3px;
+}
+
+
+.Language:HOVER {
+	display: inline-block;
+	height: 20px;
+	width: 32%;
+	text-decoration: none;
+	font-family: verdana;
+	font-size: 13px !important;
+	font-weight: bold;
+	font-align: center;
+	text-align: center;
+	text-decoration: underline;
+	padding: .5% 0% 0% 0%;
+}
+
+.Language {
+	display: inline-block;
+	height: 20px;
+	width: 32%;
+	text-decoration: none;
+	font-family: verdana;
+	font-size: 15px !important;
+	font-weight: bold;
+	font-align: center;
+	text-align: center;
+	padding: .5% 0% 0% 0%;
+}
+.Language_Selected {
+	background-color: #256AA9;
+	display: inline-block;
+	height: 20px;
+	width: 32%;
+	color: white;
+	text-decoration: none;
+	font-family: verdana;
+	font-size: 15px !important;
+	font-weight: bold;
+	font-align: center;
+	text-align: center;
+	padding: .5% 0% 0% 0%;
+}
+
+
+#Header1 {
+	width: 100%;
+}
+
+.backSuccessIcon {
+	float: left;
+}
+
+.AccountsDisplayTableStyle {
+	text-align: left;
+	}
+
+.RequestTabsMain {
+	font-family: verdana;
+	width: auto;
+}
+
+.RequestTabs {
+	font-family: verdana;
+	width: auto;
+}
+
+.SelectButton:hover {
+	padding: 0px 3px 2px 5px;
+	text-align: center;
+	cursor: pointer;
+	margin-right: 5%;
+	font-family: verdana;
+	font-weight: bold;
+	border: 1px;
+	-moz-border-radius: 5px; /* Firefox */
+	-webkit-border-radius: 5px; /* Safari and Chrome */
+	-o-border-radius: 5px; /* Opera */
+	border-radius: 5px;
+	float: right;
+	margin-top:5px;
+}
+
+.SelectButton {
+	padding: 0px 3px 2px 5px;
+	text-align: center;
+	cursor: pointer;
+	margin-right: 5%;
+	font-family: verdana;
+	font-weight: bold;
+	border: 1px;
+	-moz-border-radius: 5px; /* Firefox */
+	-webkit-border-radius: 5px; /* Safari and Chrome */
+	-o-border-radius: 5px; /* Opera */
+	border-radius: 5px;
+	float: right;
+	margin-top:5px;
+}
+
+
+.SelectLoginButton:hover {
+	background-color: rgb(0, 179, 154);
+	padding: 0px 3px 2px 5px;
+	text-align: center;
+	cursor: pointer;
+	margin-right: 50%;
+	font-family: verdana;
+	font-weight: bold;
+	color: white;
+	border: 1px;
+	border-p: 2px solid rgb(0, 179, 154);
+	border-right: 2px solid rgb(0, 179, 154);
+	-moz-border-radius: 5px; /* Firefox */
+	-webkit-border-radius: 5px; /* Safari and Chrome */
+	-o-border-radius: 5px; /* Opera */
+	border-radius: 5px;
+	float: right;
+	margin-top:5px;
+}
+
+.SelectLoginButton {
+	background-color: rgb(255, 102, 51);
+	padding: 0px 3px 2px 5px;
+	text-align: center;
+	cursor: pointer;
+	margin-right: 50%;
+	font-family: verdana;
+	font-weight: bold;
+	color: white;
+	border: 1px;
+	border-p: 2px solid rgb(223, 103, 19);
+	border-right: 2px solid rgb(223, 103, 19);
+	-moz-border-radius: 5px; /* Firefox */
+	-webkit-border-radius: 5px; /* Safari and Chrome */
+	-o-border-radius: 5px; /* Opera */
+	border-radius: 5px;
+	float: right;
+	margin-top:5px;
+}
+
+.MenuStyle {
+	/*background:url(../../web/images/en/tab_bar.png) no-repeat;*/
+	display: inline-block;
+	padding: 1% 0% 1% 1%;
+	height: 20px;
+	width: 100%;
+	text-decoration: none;
+	font-family: verdana;
+	font-size: 15px !important;
+	font-weight: bold;
+	font-align: center;
+	border-bottom: medium solid;
+}
+
+.MenuStyle:hover {
+	/*background:url(../../images/en/selected_tab_bar.png) no-repeat;*/
+	display: inline-block;
+	padding: 1% 0% 1% 1%;
+	height: 20px;
+	width: 100%;
+	text-decoration: underline;
+	font-family: verdana;
+	font-size: 15px !important;
+	font-weight: bold;
+	font-align: center;
+}
+
+
+
+leStyle {
+	border: red;
+	display: inline;
+	text-align: center;
+	margin-left: 8px;
+}
+
+input {
+	background-color: white;
+	font-family: verdana;
+	border-color: #B8B8B8;
+	font-size: 15px !important;
+	padding-left: 2px;
+	border: solid;
+	border-width: 1px;
+	-moz-border-radius: 3px;
+	border-radius: 3px;
+}
+
+page_optionStyleMP {
+	padding: 3px 0px 0px 7px;
+	margin-left: 10px;
+	font-weight: bold;
+}
+
+.clsPaginationLine1{
+	color:gray;
+	text-align: center;
+	
+}
+.clsPaginationLine2{
+	color:gray;
+	text-align: center;
+}
+
+.clsPageNumStyle {
+		color: gray!important;	
+	font-size: 12px;
+	}
+	
+
+.counterPartyColumn1 {
+	width: 7%;
+}
+
+.counterPartyColumn2 {
+	font-size: 15px !important;
+font-family: verdana;
+	color: #256AA9;
+	width: 25%;
+
+}
+
+.Schedule_Head {
+	font-size: 16px !important;
+	padding-left:3px; 
+	font-weight: bold;
+}
+span {
+	font-size: 15px !important;
+	text-indent: 0px;
+}
+
+.BodytextCol1 {
+	font-size: 15px !important; 
+font-family: verdana;
+font-weight: bold;
+	color: #256AA9;
+	padding-left: 0px;
+	float: left;
+	width: 50%;
+}
+/*Prathamesh*/
+.TextInputBox1 {
+	font-size: 15px !important;
+	font-weight: bold;
+	padding-left: 3px;
+	float: left;
+	width: 49.5px;
+}
+
+.BodytextCol3 {
+	font-size: 15px !important;
+	font-family: verdana;
+	color: #256AA9;
+	padding-left: 0px;
+	float: left;
+	width: 50%;
+}
+/*Prathamesh*/
+.BodytextCol2 {
+	/*font-size: 12px;*/
+	font-family: Arial, Helvetica, sans-serif;
+	color: #256AA9 !important;
+	padding-left: 3px;
+	/*ms-word-wrap: break-word; */
+	word-break: break-word;
+    	float: left;
+	width: 40%;
+}
+
+.Address2 {
+	margin-right: 22%;
+	float: right;
+}
+
+.Address4 {
+	margin-right: 22%;
+	float: right;
+}
+
+.Address3 {
+	margin-right: 22%;
+	float: right;
+}
+
+#MiniStmt {
+	width: auto !important;
+	
+}
+
+
+#AccountsHeader_column1{
+	width:25%;
+}
+
+#AccountsHeader_column2{
+	width:30%;
+}
+#AccountsHeader_column3{
+	width:18%;
+}
+#AccountsHeader_column4{
+	width:25%;
+}
+
+/* Vikram Start */
+.HideBreadcrumb
+{
+	display: none;
+	font-size: 15px !important;
+	font-weight: bold;
+	margin-botm: 0px;
+	text-align: center;
+	vertical-align: -40%;
+	padding: 0px 10px 0px 2px;
+
+}
+.breadcrumbBar {
+	text-align: left;
+	padding: 0px 0px 0px 0px;
+	height: 25px;
+	width: 100%;
+	
+}
+.breadcrumbBarShow_OneTime{
+	text-align: left;
+	padding: 0px 0px 0px 0px;
+	height: 25px;
+	width: 100%;
+	display: none;
+	}
+	
+.breadcrumbBarShow_Recurring{
+	text-align: left;
+	padding: 0px 0px 0px 0px;
+	height: 25px;
+	width: 100%;
+	display: none;
+	}
+
+.breadcrumbActiveText {
+	font-size: 14px !important;
+	font-weight:bolder;
+	margin-botm: 0px;
+	text-align: center;
+	vertical-align: -40%;
+	padding: 0px 10px 0px 2px;
+}
+
+.breadcrumbText {
+	font-size: 14px !important;
+	font-weight: bold;
+	margin-botm: 0px;
+	text-align: center;
+	vertical-align: -40%;
+	padding: 0px 10px 0px 2px;
+}
+
+
+.breadcrumbTextLink {
+	font-size:15px !important;
+	font-weight: bold;
+	margin-botm: 0px;
+	text-align: center;
+	vertical-align: -40%;
+	padding: 0px 10px 0px 2px;
+}
+/* Vikram End */
+.errorStyle{
+        color:red !important;
+        font-size: 14px !important;
+        padding-left: 5px;      
+}
+
+.ProfileLink {
+      color: #256AA9 !important;
+      font-weight: bold;
+      font-family: verdana;
+      
+}
+.MobRechargeAmt{
+	font-size: 15px !important;
+	padding-left: 3px;
+	float: left;
+	width: 47%
+}
+
+.MobRechargeCurr{
+	font-size: 15px !important;
+	padding-left: 3px;	
+}
+.cctxn{
+font-weight: bold;
+}
+
+.TableBodyText {
+	font-size: 15px !important;
+font-family: verdana;
+	color: #256AA9;
+	padding-left:0px; 
+	width: 50%;
+}
+
+
+
+/*Kavyashree*/
+
+.BodytextCol4 {
+	font-size: 15px !important;
+	font-family: verdana;
+	color: #256AA9;
+	padding-left:430px; 
+}
+
+.BodytextCol5 {
+	font-size: 15px !important;
+	font-weight: bold;
+	font-family: verdana;
+	color: #256AA9;
+	padding-left:3px; 
+}
+
+.BodytextCol6 {
+	font-size: 15px !important;
+	font-family: verdana;
+	color: #256AA9;
+	padding-left:415px; 
+}
+
+.BodytextCol7 {
+	font-size: 15px !important;
+	font-family: verdana;
+	color: #256AA9;
+	padding-left:480px; 
+}
+
+/*Kavyashree*/
+.HeadtextCol1 {
+	font-size: 15px !important;
+	font-weight: bold;
+	padding-left: 3px;
+	float: left;
+	width: 50%;
+}
+
+.TableBodyText {
+	font-size: 15px !important;
+	font-family: verdana;
+	color: #256AA9;
+	padding-left:0px; 
+	width: 50%;
+}
+
+
+.TransCorpDispSelect {
+    border-radius: 3px 3px 3px 3px;
+    font-family: verdana;
+    padding: 2px;
+    text-decoration: none;
+    width: auto;
+}
+
+.TransCorpDispDeSelect {
+    border-radius: 3px 3px 3px 3px;
+    font-family: verdana;
+    padding: 2px;
+    text-decoration: none;
+    width: auto;
+}
+
+
+.commonbutton{
+ margin-left:.5%;
+ -moz-border-radius: 5px; /* Firefox */
+ -webkit-border-radius: 5px; /* Safari and Chrome */
+-o-border-radius: 5px; /* Opera */
+}
+
+.fetchcities{
+	margin-left:10%;
+
+	}
+.regionspace{ 
+margin-right:1.6%;
+}
+.cityspace{ 
+margin-right:2.3%;
+}
+
+
+#STANDARDBILLERS_column2_header{
+width: 25%;
+}
+
+
+.BodyTextNeft {
+	font-size: 16px !important;
+	font-family: verdana;
+	color: #256AA9;
+	padding-left:3px; 
+	width: 50%;
+}
+
+#ModeOTP{
+margin-left:4px; 
+
+}
+
+#amountStyle{
+	color: #256AA9;
+	font-family: verdana;
+	font-size: 15px !important;	
+	float: right;
+	padding-right: 2px;
+}
+
+#amount1{
+	width: 5%;
+}
+
+
+.headerBarTextBank {
+	text-align: center;
+	padding: 0px 0px 0px 0px;
+	height: 25px;
+	width: 100%;
+}
+	
+
+#CorpId_td1{
+	font-size: 17px !important;
+	font-family: verdana;
+	color: #256AA9;
+	padding-bottom:10px !important; 
+}
+
+#PassWord_td1{
+	font-size: 17px !important;
+	font-family: verdana;
+	color: #256AA9;
+	padding-left:0px; 
+	padding-top:10px !important; 
+}
+
+
+
+#MiniStmt{
+width: 32% !important;
+}
+
+#DebitAcc, #TRAN_CP_ENTITY_ID, #INITOR_ID, #AccountID,#INITOR_ACCOUNT, #INITOR{
+width: 70% !important;
+}
+
+
+.SCBodytextCol1 {
+	font-size: 15px !important;
+	font-family: verdana;
+	font-weight: bold;
+	padding-left: 0px;
+	width: 50%;
+}
+
+
+.SCBodytextCol2{
+
+        color: #256AA9 !important;
+	font-size: 15px !important;
+	font-family: verdana;
+          padding-left: 3px;
+          margin-left:0px;
+	word-break: break-word;
+          word-break: break-all;
+	width: 100%;
+
+}
+ 
+.DecimalField {
+	font-size: 16px !important;
+	padding-left:0px; 
+}
+
+.RightAlign
+{
+ font-size: 16px !important;
+}
+/* Added for the ticket 685998 starts here */
+.clsBodyText {
+	font-size: 16px !important;
+}
+/* Added for the ticket 685998 ends here */

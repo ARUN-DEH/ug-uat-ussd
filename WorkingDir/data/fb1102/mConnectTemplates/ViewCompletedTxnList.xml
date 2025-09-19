@@ -1,0 +1,179 @@
+<ViewCompTxnList>
+<Header>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<WelcomeNote>
+					<Type>Display</Type>
+					<Content>%CURRENT_PROFILE_LABEL%</Content>
+					<Style>userNameStyle</Style>
+				</WelcomeNote>
+			</List>
+
+			<List>
+				<Space1>
+					<Type>Space</Type>
+					<Value>&amp;#32;</Value>
+				</Space1>
+			</List>
+
+			<List>
+				<CurrentProfileDisp>%USER_ALIAS_NAME%</CurrentProfileDisp>
+			</List>
+		</ComboList>
+	</Header>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<BtnValue>%BACK%</BtnValue>
+					<Value>%BACK%</Value>
+					<Style>%btnBack%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__BACK__>
+			</List>
+
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>View Completed Txns</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<Value>%LOGOUT%</Value>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnLogOut%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</LogOut>
+			</List>
+<List>
+				
+			   <Help>
+      <Type>Button</Type>
+      <Value>%HELP%</Value>
+      <BtnValue>%HELP%</BtnValue>
+      <Style>%btnhelp%</Style>
+      <ScaleFactor>.2</ScaleFactor>
+      <ValidationEnabled>False</ValidationEnabled>
+      <DisplayType>Submit</DisplayType>
+    </Help>
+</List>
+			<List>
+				<__HOME__>
+					<Type>Button</Type>
+					<BtnValue>%HOME%</BtnValue>
+					<Value>%HOME%</Value>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnHome%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__HOME__>
+
+			</List>
+
+		</ComboList>
+	</Combo1>
+
+	<Line2>
+		<Type>LineBreak</Type>
+	</Line2>
+	<AccountsDisplayTable>
+		<Type>Table</Type>
+		<Style>AccountsDisplayTableStyle</Style>
+		<AccountsHeader>
+			<Type>THeader</Type>
+			<Column1>
+				<Style>counterPartyColumn1</Style>
+				<acc1>
+					<Type>Display</Type>
+					<Content/>
+				</acc1>
+			</Column1>
+			<Column2>
+				<Style>counterPartyColumn2</Style>
+				<acc2>
+					<Type>Display</Type>
+					<Content>Ref Id|Txn Date</Content>
+				</acc2>
+			</Column2>
+			<Column3>
+				<Style>counterPartyColumn2</Style>
+				<acc2>
+					<Type>Display</Type>
+					<Content>Status</Content>
+				</acc2>
+			</Column3>
+
+		</AccountsHeader>
+		<REC_LIST>
+			<Accounts>
+				<Column1>
+					<Style>counterPartyColumn1</Style>
+					<REF_ID>
+						<Type>RadioButton</Type>
+						<DisplayStyle>OBO</DisplayStyle>
+						<Options>
+							<Option>
+								<Value>%toAcct%|%recDate%|%curr%|%amt%|%type%</Value>
+								<Checked>1</Checked>
+							</Option>
+						</Options>
+					</REF_ID>
+				</Column1>
+				<Column2>
+					<Style>counterPartyColumn2</Style>
+					<acc2>
+						<Type>Display</Type>
+						<Content>%refId%|%recDate%</Content>
+					</acc2>
+				</Column2>
+				<Column3>
+					<Style>counterPartyColumn2</Style>
+					<acc2>
+						<Type>Display</Type>
+						<Content>%STATUS%</Content>
+					</acc2>
+				</Column3>
+			</Accounts>
+		</REC_LIST>
+	</AccountsDisplayTable>
+
+	<Line5>
+		<Type>LineBreak</Type>
+	</Line5>
+
+
+	<OkRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>View Details</BtnValue>
+		<Value>View Details</Value>
+		<Style>SelectButton</Style>
+	</OkRq>
+
+	<Line74>
+		<Type>LineBreak</Type>
+	</Line74>
+
+	<SessKey>%SESSKEY%</SessKey>
+
+    <helpPage>
+      <Type>HiddenDisplay</Type>
+      <Content>ViewCompletedTxnList</Content>
+     </helpPage>
+</ViewCompTxnList>

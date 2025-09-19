@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Response>
+	<text>BANKLIST</text>
+	<errCode />
+	<scenarioCode>01</scenarioCode>
+	<sessionDestroyflag>false</sessionDestroyflag>
+	<serviceResponse>
+		<BANKLIST>
+			<bank>
+				<bankId>SBLLGB</bankId>
+				<bankName>Standard Bank London Plc</bankName>
+			</bank>
+			<bank>
+				<bankId>SBICTZ</bankId>
+				<bankName>Stanbic Bank Tanzania</bankName>
+			</bank>
+		</BANKLIST>
+	</serviceResponse>
+</Response>

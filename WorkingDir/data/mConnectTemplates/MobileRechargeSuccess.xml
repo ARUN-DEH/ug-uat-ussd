@@ -1,0 +1,95 @@
+<MobileRechargeSuccess>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>%Image%</Type>
+					<ImgSrc>backg20x20.png</ImgSrc>
+					<AltText></AltText>
+					<Style>backSuccessIcon</Style>
+				</__BACK__>
+
+			</List>
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Recharge Mobile</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<Value>%LOGOUT%</Value>
+					<Style>%btnLogOut%</Style>
+					<ScaleFactor>.2</ScaleFactor>					
+					<ValidationEnabled>False</ValidationEnabled>
+					<DisplayType>Submit</DisplayType>
+				</LogOut>
+			</List>
+			<List>%ButtonDisplay%</List>
+		</ComboList>
+	</Combo1>
+
+	<line7>
+		<Type>LineBreak</Type>
+	</line7>
+
+	<Success>
+		<Type>Display</Type>
+		<Content>%SUCCESS_MSG%</Content>
+		<Style>clsBodyText</Style>
+	</Success>
+<Line1>
+		<Type>LineBreak</Type>
+	</Line1>
+
+	<Line1>
+		<Type>LineBreak</Type>
+	</Line1>
+	<Line1>
+		<Type>LineBreak</Type>
+	</Line1>
+	<SampleDivStart>
+		<Type>DIVStart</Type>
+		<Value>successLinkBar</Value>
+	</SampleDivStart>
+	<message>
+		<Type>Display</Type>
+		<Content>You May like to browse other related services</Content>
+	</message>
+	<SampleDivEnd>
+		<Type>DIVEnd</Type>
+	</SampleDivEnd>
+
+
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+
+	<MENU_ID id="RCHG">
+	<MBMenuList>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Value Added Services</Content>
+		<Style>TabStyle</Style>
+		<URL>VASUrlRq&amp;menuId=VAS</URL>
+	</MBMenuList>
+	</MENU_ID>
+
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+
+	<SessKey>%SESSKEY%</SessKey>
+
+
+</MobileRechargeSuccess>

@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_AreaSelectionPage</pageName>
+        <Header>Panel_AreaSelection</Header>
+	<Record>	
+		<Question>What is Panel_AreaSelection</Question>
+		<Answer>Panel_AreaSelection</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

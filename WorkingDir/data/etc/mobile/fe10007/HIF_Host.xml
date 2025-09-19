@@ -1,0 +1,60 @@
+<HIFConfig >
+	<implementationConfigList>
+		<implementationConfig>
+			<hostConfigList>			
+				<hostConfig hostName="EBanking">
+					<channelConfigList>
+						<channelConfig channelName="XML/HTTP">
+							<protocolHandlerClassName>com.infosys.hif.host.protocolhandler.impl.XmlHttpProtocolHandler</protocolHandlerClassName>
+							<propertyConfig>
+								<properties>
+									<property name="portNumber" value="10" />
+									<property name="hostName" value="localhost" />
+									<property name="MessageFormat" value="XML"/>									
+									<property name="URL"	value="http://vamana:32359/corp/XService"/>									
+								</properties>
+							</propertyConfig>
+						</channelConfig>
+						
+						
+						<channelConfig channelName="EJB">
+							<protocolHandlerClassName>com.infosys.hif.host.protocolhandler.impl.EJBProtocolHandler</protocolHandlerClassName>
+							<propertyConfig>
+								<properties>
+									<property name="bootStrap" value="" />
+									<property name="helperPackage" value="com.infosys.hif.host.fe10007.servicehelper.impl." />
+								</properties>
+							</propertyConfig>
+						</channelConfig>	
+						
+						<channelConfig channelName="STATIC">
+							<protocolHandlerClassName>com.infosys.hif.host.protocolhandler.impl.NoHostProtocolHandler</protocolHandlerClassName>
+							<propertyConfig>
+								<properties>
+									<property name="bootStrap" value="" />																	
+								</properties>
+							</propertyConfig>
+						</channelConfig>
+							
+						<channelConfig channelName="STUB">
+							<protocolHandlerClassName>com.infosys.mba.framework.protocolhandler.impl.StubProtocolHandler</protocolHandlerClassName>
+							<propertyConfig>
+								<properties>
+									<property name="portNumber" value="10" />
+									<property name="hostName" value="localhost" />
+									<property name="MessageFormat" value="XML"/>														
+								</properties>
+							</propertyConfig>
+						</channelConfig>	
+											
+					</channelConfigList>
+					<propertyConfig>
+						<properties>
+							<property name="retryCount" value="1" />
+						</properties>
+					</propertyConfig>
+				</hostConfig>				
+			</hostConfigList>
+		</implementationConfig>
+	</implementationConfigList>
+</HIFConfig>

@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>DashboardPagea</pageName>
+        <Header>Demat Account</Header>
+	<Record>	
+		<Question>What is iPhone_DematMenu</Question>
+		<Answer>iPhone_DematMenu</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

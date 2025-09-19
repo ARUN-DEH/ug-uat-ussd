@@ -1,0 +1,267 @@
+
+
+<Viewcontainer id="Panel_Creditcard" styleclass="clsFMBViewcontainer" pagetype="New" left="0" top="0">
+  <Panel id="master_panel" styleclass="clsFMBmasterpanelstyle" showscrollbar="both" sepspacing="0">
+    <Panel id="header_panel" styleclass="clsFMBHeaderPanel" showscrollbar="both">
+     <IncludeJSP styleclass="sample" id="header_jsp"></IncludeJSP>
+     </Panel>
+    <Panel id="module_header_panel" styleclass="clsFMBModuleHeaderPanel" showscrollbar="both">
+	  <Panel id="module_panel" styleclass="clsFMBModulecontentpnl" >
+   <Label id="module_label" styleclass="clsFMBModuleLabel" textalignment="left" fontcolor="#000000">
+       Credit Card</Label>
+	    </Panel>
+  <Panel id="help_panel" styleclass="clsFMBHelpPanel" >
+       <HELP styleclass="clsFMBHelpPanel" id="help"></HELP>
+      </Panel>  
+   </Panel>
+    <Panel id="bodypanel" styleclass="clsFMBBodyPanel" showscrollbar="both">
+        
+      
+        <Pivot detailsheight="90%" id="PivotId" selectedpivot="0"
+      	styleclass="abc" summaryheight="10%" type="pivotsegment">
+      <Pivotview id="Seg1" styleclass="abc">
+      <Summary id="SummaryId1" itemwidth="220px" styleclass="abc">
+      <Label id="Seg1" name="Seg1"
+      	styleclass="clsFMBPivotTransfersSummaryLabel">Apply new Credit Card</Label>
+      </Summary><Details id="Seg1_Details" styleclass="abc">
+      
+      
+      
+      <Panel id="Seg1_Panel" styleclass="clsFMBMainList" layout="vertical" showscrollbar="both" widget-id="PUsername_prathamesh_r">
+        <Panel id="name_panel" styleclass="clsFMBRowStyle" showscrollbar="both" widget-id="FMBDATE_sumalatha_kotturu">
+          <Panel id="name_display" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+         <Label id="name_label" styleclass="clsFMBLabel">
+             Name</Label>
+         </Panel>
+          <Panel id="name_value" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+           <Input id="NAME" styleclass="clsFMBTextbox" name="NAME" type="text"></Input>
+         </Panel>
+        </Panel>
+        <Panel id="mailingaddr_panel" styleclass="clsFMBRowStyle" showscrollbar="both" widget-id="FMBAMOUNT_sumalatha_kotturu" width="270">
+          <Panel id="mailaddr_display" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+            <Label id="mailaddr_panel" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+              Mailing Address</Label>
+          </Panel>
+          <Panel id="mailingadrr_val" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+           <Input id="MADDR" name="MADDR" styleclass="clsFMBTextArea" type="textarea" height="45" width="300" fontsize="16" border="1" value=""></Input>
+         </Panel>
+        </Panel>
+        <Panel id="date_panel" styleclass="clsFMBRowStyle" showscrollbar="both" widget-id="FMBACCOUNTNO_sumalatha_kotturu" width="303" height="321" left="17" top="12">
+          <Panel id="date_display" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+           <Label id="dob_label" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+             Date of Birth</Label>
+         </Panel>
+          <Panel id="date_value" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+           <Date id="DOB" styleclass="clsFMBDatePicker" name="DOB" format="dd-mm-yyyy">Aug-23-2013</Date>
+         </Panel>
+        </Panel>
+        <Panel id="income_panel" styleclass="clsFMBRowStyle" showscrollbar="both" widget-id="FMBSELECTCURRENCYDROPDOWN_sumalatha_kotturu" height="20%" width="303">
+          <Panel id="income_display" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+            <Label id="income_label" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+              Income Per Month</Label>
+          </Panel>
+          <Panel id="income_val" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+            <Select id="INCOME" styleclass="clsFMBSelectCurrFreqDropDown" name="INCOME" viewmode="picker" height="45" width="181" left="116" top="2">
+              <Option dvwidget="html.option" id="i1" value="Item 1">
+                Item 1</Option>
+            </Select>
+          </Panel>
+        </Panel>
+        <Panel id="occupation_panel" styleclass="clsFMBRowStyle" showscrollbar="both" widget-id="FMBUSERNAME_prathamesh_r">
+          <Panel id="occup_display" styleclass="clsFMBElementStyle1" showscrollbar="both">
+            <Label id="occup_label" styleclass="clsFMBLabel">
+              Occupation</Label>
+          </Panel>
+          <Panel id="occup_value" styleclass="clsFMBElementStyle2" showscrollbar="both">
+            <Select id="OCCUPATION" styleclass="clsFMBSelectCurrFreqDropDown" name="OCCUPATION" viewmode="picker" height="45" width="181" left="116" top="2">
+              <Option dvwidget="html.option" id="o1" value="Item 1">
+                Item 1</Option>
+            </Select>
+          </Panel>
+        </Panel>
+        <Panel id="cardtype_panel" styleclass="clsFMBRowStyle" showscrollbar="both" widget-id="PPassword_prathamesh_r">
+        <Panel id="cardtype_display" styleclass="clsFMBElementStyle1" showscrollbar="both">
+            <Label id="cardtype_label" styleclass="clsFMBLabel">
+              Type Of Card</Label>
+          </Panel>
+          <Panel id="cardtype_value" styleclass="clsFMBElementStyle2" showscrollbar="both">
+            <Select id="CARDTYPE" styleclass="clsFMBFromAcctDropDown" name="CARDTYPE" viewmode="picker" height="45" width="300">
+              <Option dvwidget="html.option" id="c1" value="Item 1">
+                Item 1</Option>
+            </Select>
+          </Panel>
+        </Panel>
+        <Panel id="button_panel" styleclass="clsFMBFormTwoButton" showscrollbar="both" widget-id="FMBFormTwoButton_sivanagaraju_k">
+          <Button id="Cancel" styleclass="clsFMBButtonCancel" type="button" name="Cancel" anchor="Panel_ServiceRqs">
+        Cancel</Button>
+          <Button id="Confirm" styleclass="clsFMBContinueButton" type="submit" name="Confirm">
+            Continue</Button>
+        </Panel>
+      </Panel>
+      
+      </Details></Pivotview>
+
+<Pivotview id="Seg2" styleclass="abc">
+<Summary id="SummaryId2" itemwidth="220px" styleclass="abc">
+<Label id="Seg2" name="Seg2"
+	styleclass="clsFMBPivotTransfersSummaryLabel">Report Lost Card</Label>
+</Summary>
+<Details id="Seg2_Details" styleclass="abc">
+      
+      <Panel id="Seg2_Panel" styleclass="clsFMBMainList" layout="vertical" showscrollbar="both" widget-id="PUsername_prathamesh_r" >
+      <Panel id="card_panel" styleclass="clsFMBRowStyle" showscrollbar="both" widget-id="FMBACCOUNTNO_sumalatha_kotturu" width="303" height="321" left="17" top="12">
+        <Panel id="card_" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+          <Label id="card_label" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+            Card No.</Label>
+        </Panel>
+        <Panel id="card_val" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+          <Select id="CARDNO" styleclass="clsFMBFromAcctDropDown" name="CARDNO" viewmode="picker" height="45" width="300">
+            <Option dvwidget="html.option" id="cd1" value="Item 1">
+              Item 1</Option>
+          </Select>
+        </Panel>
+      </Panel>
+      <Panel id="remarks_panel" styleclass="clsFMBRowStyle" showscrollbar="both" widget-id="PPassword_prathamesh_r">
+      <Panel id="remark_display" styleclass="clsFMBElementStyle1" showscrollbar="both">
+          <Label id="remark_label" styleclass="clsFMBLabel">
+            Remarks</Label>
+        </Panel>
+        <Panel id="remark_val" styleclass="clsFMBElementStyle2" showscrollbar="both">
+          <Input id="REMARKS" styleclass="clsFMBTextbox" name="REMARKS" type="text"></Input>
+        </Panel>
+      </Panel>
+      <Panel id="panel_button" styleclass="clsFMBFormTwoButton" showscrollbar="both" widget-id="FMBFormTwoButton_sivanagaraju_k">
+        <Button id="Cancel_rq" styleclass="clsFMBButtonCancel" type="button" name="Cancel" anchor="Panel_ServiceRqs">
+      Cancel</Button>
+        <Button id="ContinueRq" styleclass="clsFMBContinueButton" type="submit" name="ContinueRq">
+          Continue</Button>
+      </Panel>
+    </Panel>
+    
+      </Details></Pivotview>
+
+<Pivotview id="Seg3" styleclass="abc">
+<Summary id="SummaryId3" itemwidth="220px" styleclass="abc">
+<Label id="Seg3" name="Seg3"
+	styleclass="clsFMBPivotTransfersSummaryLabel">Link Credit Card</Label>
+</Summary>
+<Details id="Seg3_Details" styleclass="abc">
+      
+      <Panel id="Seg3_Panel" styleclass="clsFMBMainList" layout="vertical" showscrollbar="both" widget-id="PUsername_prathamesh_r" >
+        <Panel id="cardno_panel" styleclass="clsFMBRowStyle" showscrollbar="both" widget-id="FMBAMOUNT_sumalatha_kotturu" width="270">
+          <Panel id="cardno_display" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+           <Label id="cardno_label" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+             Card No.</Label>
+         </Panel>
+          <Panel id="cardno_val" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+           <Input id="CARDNO_1" styleclass="clsFMBAmountTextbox" name="CARDNO" type="number"></Input>
+         </Panel>
+        </Panel>
+        <Panel id="mail_addr_panel" styleclass="clsFMBRowStyle" showscrollbar="both" widget-id="FMBACCOUNTNO_sumalatha_kotturu" width="303" height="321" left="17" top="12">
+          <Panel id="mail_addr_display" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+           <Label id="mail_addr_label" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+             Mailing Address</Label>
+         </Panel>
+          <Panel id="mail_addr_val" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+           <Input id="MADDR_1" name="MADDR" placeholder="Enter textarea data..." styleclass="clsFMBTextArea" type="textarea" height="45" width="300" fontsize="16" border="1" value=""></Input>
+         </Panel>
+        </Panel>
+        <Panel id="button_panel2" styleclass="clsFMBFormTwoButton" showscrollbar="both" widget-id="FMBFormTwoButton_sivanagaraju_k">
+          <Button id="Cancel_2" styleclass="clsFMBButtonCancel" type="button" name="Cancel" anchor="Panel_ServiceRqs">
+    Cancel</Button>
+          <Button id="Confirm_1" styleclass="clsFMBContinueButton" type="submit" name="Confirm_1">
+            Submit</Button>
+        </Panel>
+      </Panel>
+      
+       </Details></Pivotview>
+
+<Pivotview id="Seg4" styleclass="abc">
+<Summary id="SummaryId4" itemwidth="220px" styleclass="abc">
+<Label id="Seg4" name="Seg4"
+	styleclass="clsFMBPivotTransfersSummaryLabel">DeLink Credit Card</Label>
+</Summary>
+<Details id="Seg4_Details" styleclass="abc">
+      
+      <Panel id="Seg4_Panel" styleclass="clsFMBMainList" layout="vertical" showscrollbar="both" widget-id="PUsername_prathamesh_r" >
+      <Panel id="card_no_panel" styleclass="clsFMBRowStyle" showscrollbar="both" widget-id="FMBACCOUNTNO_sumalatha_kotturu" width="303" height="321" left="17" top="12">
+        <Panel id="card_display_panel" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+        <Label id="card_displaylabel" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+            Card No.</Label>
+        </Panel>
+        <Panel id="card_no_val_panel" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+         <Select id="CARDNO_2" styleclass="clsFMBFromAcctDropDown" name="CARDNO" viewmode="picker" height="45" width="300">
+          <Option dvwidget="html.option" id="card1" value="Item 1">
+            Item 1</Option>
+        </Select>
+       </Panel>
+      </Panel>
+      <Panel id="remark_panel" styleclass="clsFMBRowStyle" showscrollbar="both" widget-id="FMBAMOUNT_sumalatha_kotturu" width="270">
+      <Panel id="remarks_display_panel" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+        <Label id="remarks_label" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+            Remarks</Label>
+        </Panel>
+        <Panel id="remarks_val_panel" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+         <Input id="REMARKS_1" name="REMARKS" styleclass="clsFMBTextbox" type="text" height="45" width="300" fontsize="16" border="1"></Input>
+       </Panel>
+      </Panel>
+      <Panel id="button_panel_2" styleclass="clsFMBFormTwoButton" showscrollbar="both" widget-id="FMBFormTwoButton_sivanagaraju_k">
+        <Button id="Cancel_3" styleclass="clsFMBButtonCancel" type="button" name="Cancel" anchor="Panel_ServiceRqs">
+      Cancel</Button>
+        <Button id="Confirm_2" styleclass="clsFMBContinueButton" type="submit" name="Confirm_2">
+          Submit</Button>
+      </Panel>
+    </Panel>
+    
+       </Details></Pivotview>
+
+<Pivotview id="Seg5" styleclass="abc">
+<Summary id="SummaryId5" itemwidth="220px" styleclass="abc">
+<Label id="Seg5" name="Seg5"
+	styleclass="clsFMBPivotTransfersSummaryLabel">Change Credit Limit</Label>
+</Summary>
+<Details id="Seg5_Details" styleclass="abc">
+      
+      
+      <Panel id="Seg5_Panel" styleclass="clsFMBMainList" layout="vertical" showscrollbar="both" widget-id="PUsername_prathamesh_r" >
+        <Panel id="chcard_panel" styleclass="clsFMBRowStyle" showscrollbar="both" widget-id="FMBACCOUNTNO_sumalatha_kotturu" width="303" height="321" left="17" top="12">
+          <Panel id="chcard_display_panel" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+         <Label id="chcard_label" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+             Card No.</Label>
+         </Panel>
+          <Panel id="chcard_val" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+       <Select id="CARDNO_3" styleclass="clsFMBFromAcctDropDown" name="CARDNO" viewmode="picker" height="45" width="300">
+            <Option dvwidget="html.option" id="cd2" value="Item 1">
+              Item 1</Option>
+          </Select>
+         </Panel>
+          </Panel>
+        <Panel id="newlimitval_panel" styleclass="clsFMBRowStyle" showscrollbar="both" widget-id="FMBAMOUNT_sumalatha_kotturu" width="270">
+          <Panel id="newlimit_display" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+            <Label id="new_limit_label" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+              New Limit</Label>
+          </Panel>
+          <Panel id="newlimit_panel" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+            <Input id="NEWLIMIT" styleclass="clsFMBAmountTextbox" name="NEWLIMIT" type="number"></Input>
+          </Panel>
+        </Panel>
+        <Panel id="remarksother_panel" styleclass="clsFMBRowStyle" showscrollbar="both" widget-id="FMBDATE_sumalatha_kotturu">
+        <Panel id="remarksother_display" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+           <Label id="remarksother_label" styleclass="clsFMBLabel">
+             Remarks</Label>
+         </Panel>
+          <Panel id="remarksother_val" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+           <Input id="REMARKS_2" styleclass="clsFMBTextArea" placeholder="Enter textarea data..." name="REMARKS" type="textarea" height="45" width="300" fontsize="16" border="1" value=""></Input>
+         </Panel>
+        </Panel>
+        <Panel id="button_panel_3" styleclass="clsFMBFormTwoButton" showscrollbar="both" widget-id="FMBFormTwoButton_sivanagaraju_k">
+          <Button id="Cancel3" styleclass="clsFMBButtonCancel" type="button" name="Cancel" anchor="Panel_ServiceRqs">
+        Cancel</Button>
+          <Button id="Confirm_3" styleclass="clsFMBContinueButton" type="submit" name="Confirm">
+            Submit</Button>
+        </Panel>
+      </Panel>
+      </Details></Pivotview></Pivot>
+    </Panel>
+  </Panel>
+</Viewcontainer>

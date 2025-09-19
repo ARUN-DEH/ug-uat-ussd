@@ -1,0 +1,108 @@
+[Feb 6, 2018 7:07:15 PM]com.infosys.mba.framework.startup.task.FilePropertyCacheInitializer successfully registered for startup execution
+[Feb 6, 2018 7:07:15 PM]com.infosys.mba.framework.startup.task.PRPMCOCDInitializer successfully registered for startup execution
+[Feb 6, 2018 7:07:15 PM]com.infosys.mba.framework.startup.task.StandardBillerLogoIntializer successfully registered for startup execution
+[Feb 6, 2018 7:07:15 PM][TaskName : FilePropertyCacheInitializer]Startup Task to load and cache the frequently used property bundles
+[Feb 6, 2018 7:07:15 PM][TaskName : FilePropertyCacheInitializer]task status : true
+[Feb 6, 2018 7:07:15 PM][TaskName : PRPMCOCDInitializer]Startup Task to load and cache the frequently used property bundles
+[Feb 6, 2018 7:07:15 PM][TaskName : PRPMCOCDInitializer]Calling HostDataLookup.populateHostData
+[Feb 6, 2018 7:07:16 PM][TaskName : COCDFetchTransformerForStartup]Request for COCD Type SIC for ==>002
+[Feb 6, 2018 7:07:16 PM][TaskName : XmlHttpProtocolHandlerForStartup]Response from Host==>
+[Feb 6, 2018 7:07:16 PM]Error in fetching COCD data
+[Feb 6, 2018 7:07:16 PM][TaskName : COCDFetchTransformer]CriticalException in fromHostMessage com.infosys.mba.framework.common.exception.CriticalException
+[Feb 6, 2018 7:07:16 PM][TaskName : ]populateHostData()com.infosys.mba.framework.common.exception.CriticalException
+[Feb 6, 2018 7:07:16 PM][TaskName : PRPMCOCDInitializer]Exception in 
+[Feb 6, 2018 7:07:16 PM][TaskName : PRPMCOCDInitializer]task status : true
+[Feb 6, 2018 7:07:16 PM][TaskName : StandardBillerLogoIntializer]Startup Task to load and cache the frequently used property bundles
+[Feb 6, 2018 7:07:16 PM][TaskName : StandardBillerLogoIntializer]Calling HostDataLookup.populateBillerdata
+[Feb 6, 2018 7:07:16 PM][TaskName : StandardBillerFetchTransformer]StandardBillerFetchTransformer::toHostMessage()==><?xml version="1.0" encoding="UTF-8"?>
+<BillerListRequest xmlns="http://www.infosys.com/request/BillerList"
+xmlns:hd="http://www.infosys.com/request/header"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="http://www.infosys.com/request/BillerList BillerListRequest.xsd">
+<hd:header>
+<hd:BANK_ID>TZ</hd:BANK_ID>
+<hd:LANGUAGE_ID>002</hd:LANGUAGE_ID>
+<hd:CHANNEL_ID>I</hd:CHANNEL_ID>
+<hd:LOGIN_FLAG>2</hd:LOGIN_FLAG>
+<hd:__SRVCID__>RSTDPL</hd:__SRVCID__>
+<hd:OPFMT>XML</hd:OPFMT>
+<hd:IPFMT>XML</hd:IPFMT>
+<hd:LOGIN_TYPE></hd:LOGIN_TYPE>
+<hd:ISMULTIREC>Y</hd:ISMULTIREC>
+<hd:USER_PRINCIPAL>TZ.MBR</hd:USER_PRINCIPAL>
+<hd:CORP_PRINCIPAL>TZ</hd:CORP_PRINCIPAL>
+<hd:ACCESS_CODE>d#demo</hd:ACCESS_CODE>
+<hd:STATEMODE>N</hd:STATEMODE>
+<hd:FORM_ID></hd:FORM_ID>
+</hd:header>
+<BillerList>
+<BILLER_NAME></BILLER_NAME>
+<BILLER_TYPE></BILLER_TYPE>
+<BILLER_CITY></BILLER_CITY>
+<BILLER_STATE></BILLER_STATE>
+<BILLER_COUNTRY></BILLER_COUNTRY>
+<BUSINESS_CATEGORY></BUSINESS_CATEGORY>
+</BillerList></BillerListRequest>
+[Feb 6, 2018 7:07:16 PM][TaskName : XmlHttpProtocolHandlerForStartup]Response from Host==>
+[Feb 6, 2018 7:07:16 PM][TaskName : StandardBillerFetchTransformer]StandardBillerFetchTransformer::toHostMessage()==><?xml version="1.0" encoding="UTF-8"?>
+<BillerListRequest xmlns="http://www.infosys.com/request/BillerList"
+xmlns:hd="http://www.infosys.com/request/header"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="http://www.infosys.com/request/BillerList BillerListRequest.xsd">
+<hd:header>
+<hd:BANK_ID>TZ</hd:BANK_ID>
+<hd:LANGUAGE_ID>001</hd:LANGUAGE_ID>
+<hd:CHANNEL_ID>I</hd:CHANNEL_ID>
+<hd:LOGIN_FLAG>2</hd:LOGIN_FLAG>
+<hd:__SRVCID__>RSTDPL</hd:__SRVCID__>
+<hd:OPFMT>XML</hd:OPFMT>
+<hd:IPFMT>XML</hd:IPFMT>
+<hd:LOGIN_TYPE></hd:LOGIN_TYPE>
+<hd:ISMULTIREC>Y</hd:ISMULTIREC>
+<hd:USER_PRINCIPAL>TZ.MBR</hd:USER_PRINCIPAL>
+<hd:CORP_PRINCIPAL>TZ</hd:CORP_PRINCIPAL>
+<hd:ACCESS_CODE>d#demo</hd:ACCESS_CODE>
+<hd:STATEMODE>N</hd:STATEMODE>
+<hd:FORM_ID></hd:FORM_ID>
+</hd:header>
+<BillerList>
+<BILLER_NAME></BILLER_NAME>
+<BILLER_TYPE></BILLER_TYPE>
+<BILLER_CITY></BILLER_CITY>
+<BILLER_STATE></BILLER_STATE>
+<BILLER_COUNTRY></BILLER_COUNTRY>
+<BUSINESS_CATEGORY></BUSINESS_CATEGORY>
+</BillerList></BillerListRequest>
+[Feb 6, 2018 7:07:16 PM][TaskName : XmlHttpProtocolHandlerForStartup]Response from Host==><?xml version="1.0" encoding="UTF-8"?><BillerListResponse xmlns="http://www.infosys.com/response/BillerList" xmlns:ft="http://www.infosys.com/response/footer" xmlns:hd="http://www.infosys.com/response/header" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.infosys.com/response/BillerList BillerListResponse.xsd"><hd:header><hd:STATUS><hd:MESSAGE><hd:MESSAGE_CODE>106803</hd:MESSAGE_CODE><hd:MESSAGE_DESC>Unable to login. Try again or contact bank for more details./Invalid Login Credentials</hd:MESSAGE_DESC><hd:MESSAGE_TYPE>BE</hd:MESSAGE_TYPE></hd:MESSAGE></hd:STATUS></hd:header><ft:footer><ft:CODEDESCRIPTION/></ft:footer></BillerListResponse>
+[Feb 6, 2018 7:07:16 PM][TaskName : StandardBillerFetchTransformer]StandardBillerFetchTransformer::toHostMessage()==><?xml version="1.0" encoding="UTF-8"?>
+<BillerListRequest xmlns="http://www.infosys.com/request/BillerList"
+xmlns:hd="http://www.infosys.com/request/header"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="http://www.infosys.com/request/BillerList BillerListRequest.xsd">
+<hd:header>
+<hd:BANK_ID>TZ</hd:BANK_ID>
+<hd:LANGUAGE_ID>003</hd:LANGUAGE_ID>
+<hd:CHANNEL_ID>I</hd:CHANNEL_ID>
+<hd:LOGIN_FLAG>2</hd:LOGIN_FLAG>
+<hd:__SRVCID__>RSTDPL</hd:__SRVCID__>
+<hd:OPFMT>XML</hd:OPFMT>
+<hd:IPFMT>XML</hd:IPFMT>
+<hd:LOGIN_TYPE></hd:LOGIN_TYPE>
+<hd:ISMULTIREC>Y</hd:ISMULTIREC>
+<hd:USER_PRINCIPAL>TZ.MBR</hd:USER_PRINCIPAL>
+<hd:CORP_PRINCIPAL>TZ</hd:CORP_PRINCIPAL>
+<hd:ACCESS_CODE>d#demo</hd:ACCESS_CODE>
+<hd:STATEMODE>N</hd:STATEMODE>
+<hd:FORM_ID></hd:FORM_ID>
+</hd:header>
+<BillerList>
+<BILLER_NAME></BILLER_NAME>
+<BILLER_TYPE></BILLER_TYPE>
+<BILLER_CITY></BILLER_CITY>
+<BILLER_STATE></BILLER_STATE>
+<BILLER_COUNTRY></BILLER_COUNTRY>
+<BUSINESS_CATEGORY></BUSINESS_CATEGORY>
+</BillerList></BillerListRequest>
+[Feb 6, 2018 7:07:16 PM][TaskName : XmlHttpProtocolHandlerForStartup]Response from Host==>
+[Feb 6, 2018 7:07:16 PM][TaskName : StandardBillerLogoIntializer]After Calling HostDataLookup.populateBillerdata
+[Feb 6, 2018 7:07:16 PM][TaskName : StandardBillerLogoIntializer]task status : true

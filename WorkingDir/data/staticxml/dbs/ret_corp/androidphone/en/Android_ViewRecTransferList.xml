@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Android_ViewRecTransferList</pageName>
+        <Header>View Transfer Details</Header>
+	<Record>	
+		<Question>What is View Rec Transfer List</Question>
+		<Answer>Returns a list of recurring transfers scheduled</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

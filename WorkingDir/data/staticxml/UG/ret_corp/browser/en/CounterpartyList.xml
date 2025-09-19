@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Schedule Third Party Transfer</pageName>
+        <Header>Schedule Third Party Transfer</Header>
+	<Record>	
+		<Question>What is Schedule Third Party Transfer</Question>
+		<Answer>Schedule Third Party Transfer</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

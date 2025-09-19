@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>DeleteBillerPreviewConfirmation</pageName>
+        <Header>Modify Biller</Header>
+	<Record>	
+		<Question>What does this page do_es</Question>
+		<Answer>Allows you to Delete a registered biller_es</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>AndroidTab_ContactUsModifySearchPage</pageName>
+        <Header>AndroidTab_ContactUsModifySearch</Header>
+	<Record>	
+		<Question>What is AndroidTab_ContactUsModifySearch</Question>
+		<Answer>AndroidTab_ContactUsModifySearch</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

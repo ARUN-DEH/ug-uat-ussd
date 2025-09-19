@@ -1,0 +1,32 @@
+
+
+<Viewcontainer id="Panel_Mails_Sent" styleclass="clsFMBViewcontainer" pagetype="new" bgcolor="#FFFFFF" bordercolor="#000000" left="0" top="0">
+   <Panel id="master_panel" styleclass="clsFMBmasterpanelstyle" showscrollbar="both" width="323" height="462">
+     <Panel id="header_panel" styleclass="clsFMBHeaderPanel" showscrollbar="both" width="321" height="63">
+       <IncludeJSP styleclass="sample" id="sample"></IncludeJSP>
+       </Panel>
+     <Panel id="Moduleheaderpanel" styleclass="clsFMBModuleHeaderPanel" showscrollbar="both" left="2" top="63" width="314" height="64">
+       <Panel id="module_panel" styleclass="clsFMBModulecontentpnl_mails" showscrollbar="both" width="142" height="39" left="7" top="12">
+     <Label id="moduleheaderlabel" styleclass="clsFMBModuleLabel" textalignment="left" fontcolor="#000000" left="7" top="14" width="147" height="30">
+         Mails</Label>
+         </Panel>
+       <Panel id="menu_panel" showscrollbar="both" styleclass="clsFMBFavPanel" width="39" height="25" left="161" top="16">
+        <Button id="Mails_Menu" styleclass="clsFavoriteButton" type="button" name="Mails_Menu"  bgimagesrc="ic_menu.png" width="26" height="15" left="6" top="5" anchor="Panel_Mails_Menu">
+          Menu</Button>
+      </Panel>
+      <Panel id="module_fav_panel" showscrollbar="both" styleclass="clsFMBFavPanel" width="43" height="26" left="256" top="18">
+      <FAVORITE styleclass="clsFMBFavPanel" id="fav"></FAVORITE>
+      </Panel>
+       <Panel id="module_help_panel" showscrollbar="both" styleclass="clsFMBHelpPanel" width="41" height="28" left="208" top="18">
+    <HELP styleclass="clsFMBHelpPanel" id="help"></HELP>
+    </Panel>
+       
+       </Panel>
+     <Panel id="body_panel" styleclass="clsFMBBodyPanel" showscrollbar="both" left="2" top="138" width="316" height="320">
+       <Panel id="mails_list_panel" styleclass="clsFMBMainPanel_Mails" showscrollbar="both" width="312" height="80">
+       <Label id="mails_list" styleclass="clsFMBMainPanel_Mails" textalignment="left" fontcolor="#000000" width="170" height="44" left="18" top="18">
+           sent</Label>
+       </Panel>
+       </Panel>
+   </Panel>
+ </Viewcontainer>

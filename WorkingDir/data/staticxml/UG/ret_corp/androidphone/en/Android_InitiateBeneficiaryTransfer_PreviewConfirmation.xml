@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Android_InitiateBeneficiaryTransfer_PreviewConfirmation</pageName>
+        <Header>Account Transfer</Header>
+	<Record>	
+		<Question>What is Android_InitiateBeneficiaryTransfer_PreviewConfirmation</Question>
+		<Answer>Android_InitiateBeneficiaryTransfer_PreviewConfirmation</Answer>		
+	</Record>
+        <Footer>this is help page list the billers</Footer>
+</Help>

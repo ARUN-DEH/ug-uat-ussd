@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_Activation_UserAndPassowrdRqPage</pageName>
+        <Header>Panel_Activation_UserAndPassowrdRq</Header>
+	<Record>	
+		<Question>What is Panel_Activation_UserAndPassowrdRq</Question>
+		<Answer>Panel_Activation_UserAndPassowrdRq</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

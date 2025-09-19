@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>AndroidTab_ManageDevices</pageName>
+        <Header>AndroidTab_ManageDevices</Header>
+	<Record>	
+		<Question>What is AndroidTab_ManageDevices</Question>
+		<Answer>AndroidTab_ManageDevices</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

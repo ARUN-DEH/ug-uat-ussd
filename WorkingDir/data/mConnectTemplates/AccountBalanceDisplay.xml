@@ -1,0 +1,79 @@
+<getBalInqRq>
+<Header>
+<Type>Display</Type>
+<Content>
+***********Account Balance***********</Content>
+</Header>
+
+<ACCOUNTID>
+	<Type>Combo</Type>
+      <ComboList>
+       <Style>Combo</Style>
+         <List>
+          <CARDNUMBER_VALUE>         
+             <Type>Display</Type> 
+              <Content>ACCOUNT ID:</Content>                
+              <Style>Bodytext</Style>
+           </CARDNUMBER_VALUE >                 
+           <CARDNUMBER_VALUE >
+                <Type>Display</Type>
+                <Content>%ACCOUNTID%</Content> 
+                <Style>Bodytext</Style>
+           </CARDNUMBER_VALUE >
+          </List>
+        </ComboList>
+   </ACCOUNTID>
+
+<ACCOUNTTYPE>
+	<Type>Combo</Type>
+      <ComboList>
+       <Style>Combo</Style>
+         <List>
+          <ACCOUNTTYPE_VALUE>         
+             <Type>Display</Type> 
+              <Content>ACCOUNT TYPE:</Content>                
+              <Style>Bodytext</Style>
+           </ACCOUNTTYPE_VALUE >                 
+           <ACCOUNTTYPE_VALUE >
+                <Type>Display</Type>
+                <Content>%ACCOUNTTYPE%</Content> 
+                <Style>Bodytext</Style>
+           </ACCOUNTTYPE_VALUE >
+          </List>
+        </ComboList>
+   </ACCOUNTTYPE>
+
+<LEDGBALANCE>
+	<Type>Combo</Type>
+      <ComboList>
+       <Style>Combo</Style>
+         <List>
+          <LEDGBALANCE_VALUE>         
+             <Type>Display</Type> 
+              <Content>LEGDER BALANCE:</Content>                
+              <Style>Bodytext</Style>
+           </LEDGBALANCE_VALUE >                 
+           <LEDGBALANCE_VALUE >
+                <Type>Display</Type>
+                <Content>%CURRENCY%|</Content> 
+                <Style>Bodytext</Style>
+           </LEDGBALANCE_VALUE >
+           <LEDGBALANCE_VALUE >
+                <Type>Display</Type>
+                <Content>%BALANCE%</Content> 
+                <Style>Bodytext</Style>
+           </LEDGBALANCE_VALUE >
+          </List>
+        </ComboList>
+   </LEDGBALANCE>
+
+<linebreak><Type>LineBreak</Type></linebreak>
+<Line1><Type>LineBreak</Type></Line1>
+<CancelRq>
+<Type>Button</Type>
+<DisplayType>Submit</DisplayType>
+<BtnValue>Back</BtnValue>
+<Style>CancelButton</Style>
+</CancelRq>
+<SessKey>%SESSKEY%</SessKey>
+</getBalInqRq>

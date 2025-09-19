@@ -1,0 +1,27 @@
+
+
+<Viewcontainer id="Panel_SecondaryAuthentication" styleclass="clsFMBViewcontainer" pagetype="New" left="0" top="0">
+  <Panel id="masterpanel" styleclass="clsFMBmasterpanelstyle" showscrollbar="both" sepspacing="0">
+    <Panel id="header_panel" styleclass="clsFMBHeaderPanel" showscrollbar="both">
+     <IncludeJSP styleclass="sample" id="header_jsp"></IncludeJSP>
+     </Panel>
+    <Panel id="module_header_panel" styleclass="clsFMBModuleHeaderPanel" showscrollbar="both">
+    <Panel id="module_content_panel" styleclass="clsFMBModulecontentpnl" showscrollbar="both">
+     <Label id="module_label" styleclass="clsFMBModuleLabel" textalignment="left" fontcolor="#000000">
+         Secondary Auth</Label>
+     </Panel>
+      <Panel id="help_panel" styleclass="clsFMBHelpPanel" showscrollbar="both">
+       <HELP styleclass="clsFMBHelpPanel" id="help"></HELP>
+       </Panel>
+    </Panel>
+    <Panel id="body_panel" styleclass="clsFMBBodyPanel" showscrollbar="both">
+     <SECONDARYAUTHENTICATION styleclass="clsFMBAuthPanel" id="sec_auth"></SECONDARYAUTHENTICATION>
+     <Panel id="button_panel" showscrollbar="both" styleclass="clsFMBButtonPanel">
+       <Button id="ForceLogoutRq" styleclass="clsFMBButtonCancel" type="button" name="ForceLogoutRq">
+         Button</Button>
+       <Button id="SecondaryAuthPasswordPanelRq" type="submit" name="SecondaryAuthPasswordPanelRq" styleclass="clsFMBContinueButton">
+         Submit</Button>
+     </Panel>
+   </Panel>
+  </Panel>
+</Viewcontainer>

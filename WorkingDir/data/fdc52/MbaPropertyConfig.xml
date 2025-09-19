@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<MBAPropertyConfig>
+	<Params id = "FileProperties">
+		<Param name = "mBanking" 	value = "mBanking.properties" />
+		<Param name = "hostResponse"	value = "HostResponse.properties" />
+		<Param name = "SecurityFilterRules"	value = "SecurityFilterRules.properties"/>
+		<Param name = "MBanking_HIF_Request_Properties"	value = "MBankingHIFRequestProperties.properties"/>	
+		<Param name = "Customization_Properties"	value = "Customization.properties"/>
+		<Param name = "RequestConfig"	value="RequestConfig.properties" />
+		<Param name = "agencyBanking"	value="agencyBanking.properties" />
+	</Params>	
+</MBAPropertyConfig>
+

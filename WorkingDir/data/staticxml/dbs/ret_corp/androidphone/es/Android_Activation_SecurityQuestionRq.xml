@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Security Credentials</pageName>
+        <Header>Security Credentials</Header>
+	<Record>	
+		<Question>What is Security Credentials_es</Question>
+		<Answer>This  is Security Credentials_es</Answer>		
+	</Record>
+        <Footer>this is help Activate</Footer>
+</Help>

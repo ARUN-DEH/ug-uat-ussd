@@ -1,0 +1,17 @@
+<Help>
+
+<pageName>Zipcode</pageName>
+
+<Header>Zipcode</Header>
+
+<Record> 
+
+<Question>What is Zipcode</Question>
+
+<Answer>Zipcode</Answer> 
+
+</Record>
+
+<Footer>this is help page</Footer>
+
+</Help>

@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>AddIMPSBeneficiaryPreview</pageName>
+        <Header>Registration</Header>
+	<Record>	
+		<Question>What is Register?</Question>
+		<Answer>The screen captures EB credentials to allow existing EB user to register for other channels</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

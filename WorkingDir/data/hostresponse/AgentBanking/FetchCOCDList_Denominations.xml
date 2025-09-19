@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Response>
+	<text>COCDLIST</text>
+	<errCode />
+	<scenarioCode>01</scenarioCode>
+	<sessionDestroyFlag>false</sessionDestroyFlag>
+	<serviceResponse>
+		<COCDLIST>
+			<codeDetail>
+				<codeValue>100</codeValue>
+				<codeDescription>Airtel</codeDescription>
+			</codeDetail>
+			<codeDetail>
+				<codeValue>200</codeValue>
+				<codeDescription>CellC</codeDescription>
+			</codeDetail>
+			<codeDetail>
+				<codeValue>300</codeValue>
+				<codeDescription>Idea</codeDescription>
+			</codeDetail>
+		</COCDLIST>
+	</serviceResponse>
+</Response>

@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>iPhone_OprBalance</pageName>
+        	<Header>Account Details</Header>
+	<Record>
+		<Question> _es</Question>
+		<Answer> _es</Answer>		
+	</Record>
+        <Footer/>
+</Help>

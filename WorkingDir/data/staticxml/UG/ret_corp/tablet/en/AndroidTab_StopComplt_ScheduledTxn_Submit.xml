@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>AndroidTab_StopComplt_ScheduledTxn_SubmitPage</pageName>
+        <Header>AndroidTab_StopComplt_ScheduledTxn_Submit</Header>
+	<Record>	
+		<Question>What is AndroidTab_StopComplt_ScheduledTxn_Submit</Question>
+		<Answer>AndroidTab_StopComplt_ScheduledTxn_Submit</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

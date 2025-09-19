@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_AddNewBillerSearchedListPage</pageName>
+        <Header>Panel_AddNewBillerSearchedList</Header>
+	<Record>	
+		<Question>What is Panel_AddNewBillerSearchedList</Question>
+		<Answer>Panel_AddNewBillerSearchedList</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

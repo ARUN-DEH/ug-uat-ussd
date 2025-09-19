@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RMANCPE>
+	<Header>
+		<ERRORS>
+			<ERROR_CODE>0000</ERROR_CODE>
+			<ERROR_DESC>Counterparty update successfully</ERROR_DESC>
+			<ERROR_TYPE>SU</ERROR_TYPE>
+		</ERRORS>
+	</Header>
+	<RESPONSE>
+		<CounterPartyMaintenanceEditServiceSFG.BNF_NAME>NAME1</CounterPartyMaintenanceEditServiceSFG.BNF_NAME>
+		<CounterPartyMaintenanceEditServiceSFG.BNF_PARTY_TYPE>NN</CounterPartyMaintenanceEditServiceSFG.BNF_PARTY_TYPE>
+		<CounterPartyMaintenanceEditServiceSFG.BNF_NICK_NAME>NAMENICK1</CounterPartyMaintenanceEditServiceSFG.BNF_NICK_NAME>
+		<CounterPartyMaintenanceEditServiceSFG.BNF_ENTITY_TYPE>RC</CounterPartyMaintenanceEditServiceSFG.BNF_ENTITY_TYPE>
+		<CounterPartyMaintenanceEditServiceSFG.ACCESS_TYPE>G</CounterPartyMaintenanceEditServiceSFG.ACCESS_TYPE>
+		<CounterPartyMaintenanceEditServiceSFG.BNF_ACCT_NUMBER>ACCOUNT1</CounterPartyMaintenanceEditServiceSFG.BNF_ACCT_NUMBER>
+		<CounterPartyMaintenanceEditServiceSFG.BNF_BANK_NAME>BANK1</CounterPartyMaintenanceEditServiceSFG.BNF_BANK_NAME>
+		<CounterPartyMaintenanceEditServiceSFG.BNF_OTHERBANK_BRANCH>BRANCH1</CounterPartyMaintenanceEditServiceSFG.BNF_OTHERBANK_BRANCH>
+		<CounterPartyMaintenanceEditServiceSFG.BNF_BANK_ADDRESS>ADDRESS1</CounterPartyMaintenanceEditServiceSFG.BNF_BANK_ADDRESS>
+		<CounterPartyMaintenanceEditServiceSFG.BNF_BANK_CITY>CITY1</CounterPartyMaintenanceEditServiceSFG.BNF_BANK_CITY>
+		<CounterPartyMaintenanceEditServiceSFG.BNF_BANK_ZIP>ZIP1</CounterPartyMaintenanceEditServiceSFG.BNF_BANK_ZIP>
+		<CounterPartyMaintenanceEditServiceSFG.BNF_BANK_CITYZIP>CITY1|ZIP1</CounterPartyMaintenanceEditServiceSFG.BNF_BANK_CITYZIP>
+		<CounterPartyMaintenanceEditServiceSFG.BNF_BANK_COUNTRY>COUNTRY1</CounterPartyMaintenanceEditServiceSFG.BNF_BANK_COUNTRY>
+		<CounterPartyMaintenanceEditServiceSFG.BNF_BANK_TYPE>ABK</CounterPartyMaintenanceEditServiceSFG.BNF_BANK_TYPE>
+		<CounterPartyMaintenanceEditServiceSFG.BNF_ACCT_CRN>INR</CounterPartyMaintenanceEditServiceSFG.BNF_ACCT_CRN>
+		<CounterPartyMaintenanceEditServiceSFG.BNF_ACCOUNT_TYPE>SBA</CounterPartyMaintenanceEditServiceSFG.BNF_ACCOUNT_TYPE>
+		<CounterPartyMaintenanceEditServiceSFG.BNF_ID>106</CounterPartyMaintenanceEditServiceSFG.BNF_ID>
+	</RESPONSE>
+</RMANCPE>

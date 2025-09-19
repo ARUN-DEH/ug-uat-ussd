@@ -1,0 +1,300 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<DetailsPmtReq>
+
+<Header>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<WelcomeNote>
+					<Type>Display</Type>
+					<Content>%CURRENT_PROFILE_LABEL%</Content>
+					<Style>userNameStyle</Style>
+				</WelcomeNote>
+			</List>
+
+			<List>
+				<Space1>
+					<Type>Space</Type>
+					<Value>&amp;#32;</Value>
+				</Space1>
+			</List>
+
+			<List>
+				<CurrentProfileDisp>%USER_ALIAS_NAME%</CurrentProfileDisp>
+			</List>
+		</ComboList>
+	</Header>
+
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+
+
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<BtnValue>%BACK%</BtnValue>
+					<Value>%BACK%</Value>
+					<Style>%btnBack%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__BACK__>
+			</List>
+
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Incoming Payment Approvals</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<Value>%LOGOUT%</Value>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnLogOut%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</LogOut>
+			</List>
+<List>
+				
+			   <Help>
+      <Type>Button</Type>
+      <Value>%HELP%</Value>
+      <BtnValue>%HELP%</BtnValue>
+      <Style>%btnhelp%</Style>
+      <ScaleFactor>.2</ScaleFactor>
+      <ValidationEnabled>False</ValidationEnabled>
+      <DisplayType>Submit</DisplayType>
+    </Help>
+</List>
+			<List>
+				%ButtonDisplay%
+			</List>
+
+		</ComboList>
+	</Combo1>
+
+	<line7>
+		<Type>LineBreak</Type>
+	</line7>
+	<Header>
+		<Type>Display</Type>
+		<Content>Payment Request Details</Content>
+	</Header>
+<line8>
+		<Type>LineBreak</Type>
+	</line8>
+	<DispAcc>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<Header>
+					<Type>Display</Type>
+					<Content>Request No. :</Content>
+					<Style>BodytextCol1</Style>
+				</Header>
+			</List>
+			<List>
+				<CP>
+					<Type>Display</Type>
+					<Content>%REQNO%</Content>
+					<Style>BodytextCol2</Style>
+				</CP>
+			</List>
+		</ComboList>
+	</DispAcc>
+
+
+	<line8>
+		<Type>LineBreak</Type>
+	</line8>
+	<DispAcc>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<Header>
+					<Type>Display</Type>
+					<Content>Payee Name :</Content>
+					<Style>BodytextCol1</Style>
+				</Header>
+			</List>
+			<List>
+				<CP>
+					<Type>Display</Type>
+					<Content>%PAYEENAME%</Content>
+					<Style>BodytextCol2</Style>
+				</CP>
+			</List>
+		</ComboList>
+	</DispAcc>
+
+
+	<line8>
+		<Type>LineBreak</Type>
+	</line8>
+	<DispAcc>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<Header>
+					<Type>Display</Type>
+					<Content>Date :</Content>
+					<Style>BodytextCol1</Style>
+				</Header>
+			</List>
+			<List>
+				<CP>
+					<Type>Display</Type>
+					<Content>%DATE%</Content>
+					<Style>BodytextCol2</Style>
+				</CP>
+			</List>
+		</ComboList>
+	</DispAcc>
+
+
+	<line8>
+		<Type>LineBreak</Type>
+	</line8>
+	<DispAcc>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<Header>
+					<Type>Display</Type>
+					<Content>Amount :</Content>
+					<Style>BodytextCol1</Style>
+				</Header>
+			</List>
+			<List>
+				<CP>
+					<Type>Display</Type>
+					<Content>%AMOUNT%</Content>
+					<Style>BodytextCol2</Style>
+				</CP>
+			</List>
+		</ComboList>
+	</DispAcc>
+
+
+	<line8>
+		<Type>LineBreak</Type>
+	</line8>
+	<DispAcc>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<Header>
+					<Type>Display</Type>
+					<Content>Currency :</Content>
+					<Style>BodytextCol1</Style>
+				</Header>
+			</List>
+			<List>
+				<CP>
+					<Type>Display</Type>
+					<Content>%CRN%</Content>
+					<Style>BodytextCol2</Style>
+				</CP>
+			</List>
+		</ComboList>
+	</DispAcc>
+
+
+	<line8>
+		<Type>LineBreak</Type>
+	</line8>
+	
+	
+	<DispAcc>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<Header>
+					<Type>Display</Type>
+					<Content>Debit Account :</Content>
+					<Style>BodytextCol1</Style>
+				</Header>
+			</List>
+			<List>
+				<CP>
+					<Type>Display</Type>
+					<Content>%DEBIT_ACC%</Content>
+					<Style>BodytextCol2</Style>
+				</CP>
+			</List>
+		</ComboList>
+	</DispAcc>
+
+
+	<line8>
+		<Type>LineBreak</Type>
+	</line8>
+	<DispAcc>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<Header>
+					<Type>Display</Type>
+					<Content>Expiry Date :</Content>
+					<Style>BodytextCol1</Style>
+				</Header>
+			</List>
+			<List>
+				<CP>
+					<Type>Display</Type>
+					<Content>%EXPIRY_DATE%</Content>
+					<Style>BodytextCol2</Style>
+				</CP>
+			</List>
+		</ComboList>
+	</DispAcc>
+
+
+	<line8>
+		<Type>LineBreak</Type>
+	</line8>
+	<Line30>
+		<Type>LineBreak</Type>
+	</Line30>
+	<Combo1>
+	<Type>Combo</Type>
+	<ComboList>
+		<List>
+			<AcceptRq>
+				<Type>Button</Type>
+				<DisplayType>Submit</DisplayType>
+				<BtnValue>Accept</BtnValue>
+					<Value>Accept</Value>
+				<Style>selectButton</Style>
+			</AcceptRq>
+		</List>	
+		<List>
+			<DeclineRq>
+				<Type>Button</Type>
+				<DisplayType>Submit</DisplayType>
+				<BtnValue>Decline</BtnValue>
+					<Value>Decline</Value>
+				<Style>selectButton</Style>
+			</DeclineRq>
+		</List>		
+	</ComboList>
+	</Combo1>
+	<SessKey>%SESSKEY%</SessKey>
+
+    <helpPage>
+      <Type>HiddenDisplay</Type>
+      <Content>PaymentApproval</Content>
+     </helpPage>
+</DetailsPmtReq>

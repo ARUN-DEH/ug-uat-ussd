@@ -1,0 +1,24 @@
+<Response>
+	<text>ACLIST</text>
+	<errCode />
+	<scenarioCode>01</scenarioCode>
+	<sessionDestroyFlag>false</sessionDestroyFlag>
+	<serviceResponse>
+		<ACLIST>
+			<accountInfo>
+				<acctNumber>030000000298</acctNumber>
+				<acctCurrCode>EUR</acctCurrCode>
+				<acctType>SBA</acctType>
+				<acctName>L FIRST NAME 1</acctName>
+				<branchId>00345</branchId>
+			</accountInfo>
+			<accountInfo>
+				<acctNumber>A030000000239</acctNumber>
+				<acctCurrCode>USD</acctCurrCode>
+				<acctType>SBA</acctType>
+				<acctName>L FIRST NAME 1</acctName>
+				<branchId>00345</branchId>
+			</accountInfo>
+		</ACLIST>
+	</serviceResponse>
+</Response>

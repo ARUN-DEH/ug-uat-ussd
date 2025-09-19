@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_LoanPage</pageName>
+        <Header>Panel_Loan</Header>
+	<Record>	
+		<Question>What is Panel_Loan</Question>
+		<Answer>Panel_Loan</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

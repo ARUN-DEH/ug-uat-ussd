@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>FD A/C renewal</pageName>
+        <Header>FD A/C renewal</Header>
+	<Record>	
+		<Question>What is FD A/C renewal_es</Question>
+		<Answer>FD A/C renewal_es</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

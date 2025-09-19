@@ -1,0 +1,69 @@
+<AB_MyProfileViewProfile_BreadCrumb_Step3>
+<CASH_BREADCRUMB_STEP3>
+<Combo1>
+	<Type>Combo</Type>
+	<Style>AB_breadcrumbBar</Style>
+	<ComboList>
+		
+				<List>
+					<Image1>
+						<Type>Image</Type>
+						<ImgSrc>green1.png</ImgSrc>
+						<Style>breadcrumbImage</Style>
+					</Image1>
+				</List>
+				<List>
+					<Image1>
+						<Type>Image</Type>
+						<ImgSrc>line.png</ImgSrc>
+						<Style>breadcrumbLine</Style>
+					</Image1>
+				</List>
+				<List>
+					<Image1>
+						<Type>Image</Type>
+						<ImgSrc>green2.png</ImgSrc>
+						<Style>breadcrumbImage</Style>
+					</Image1>
+				</List>
+				<List>
+					<Image1>
+						<Type>Image</Type>
+						<ImgSrc>line.png</ImgSrc>
+						<Style>breadcrumbLine</Style>
+					</Image1>
+				</List>
+				<List>
+					<Image1>
+						<Type>Image</Type>
+						<ImgSrc>selected_three.png</ImgSrc>
+						<Style>breadcrumbImage</Style>
+					</Image1>
+				</List>
+				
+				<List>
+					<Label>
+						<Type>Display</Type>
+						<Content><fmt:message key="MyProfile.BasicInfo"/></Content>
+						<Style>breadCrumbLabel</Style>
+					</Label>
+				</List>
+				<List>
+					<Label>
+						<Type>Display</Type>
+						<Content><fmt:message key="MyProfile.AllowedTransactions"/></Content>
+						<Style>breadCrumbLabel</Style>
+					</Label>
+				</List>
+				<List>
+					<Label>
+						<Type>Display</Type>
+						<Content><fmt:message key="MyProfile.EnablerDevices"/></Content>
+						<Style>breadCrumbLastLabelSelected</Style>
+					</Label>
+				</List>
+	</ComboList>
+	</Combo1>
+</CASH_BREADCRUMB_STEP3>
+
+</AB_MyProfileViewProfile_BreadCrumb_Step3>

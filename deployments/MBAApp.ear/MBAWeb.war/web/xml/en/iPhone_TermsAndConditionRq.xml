@@ -1,0 +1,84 @@
+<iPhone_LoginTabRq>
+    
+    <SuccessPage_NavigationHeader>
+        <Type>Navigation</Type>
+        <Title></Title>
+        <ImgSrc>Finacle_Logo.png</ImgSrc>
+        <Style>PageTypeNavigation</Style>
+    </SuccessPage_NavigationHeader>  
+    
+       
+    <DashBoard_MainHeader>
+        <Type>Image</Type>
+        <ImgSrc>tobbar_bg.png</ImgSrc>
+        <AltText></AltText>
+        <Style>FMB_10.2.1_LoginPage_Welcomeheader</Style>
+    </DashBoard_MainHeader>
+    
+    <DashBoard_MainHeaderDisplay>
+        <Type>Display</Type>
+        <Content>Welcome to Finacle Mobile Banking</Content>
+        <Style>FMB_10.2.1_LoginPage_WelcomeDisplay</Style>
+    </DashBoard_MainHeaderDisplay>
+    
+    
+
+    
+    
+    <TermsAndConditonsHeader>
+        <Type>Display</Type>
+        <Content>Accept Terms and Conditions</Content>
+        <Style>FMB_10.2.1_TermsAndConditionsHeaderDisplay</Style>
+    </TermsAndConditonsHeader>
+
+    
+    
+    <!--FMB_10.2.1_ChequeBookRequestSuccessHeaderGenericView -->
+    
+    <TermsAndConditions_GenericView border="0">
+        <Type>Table</Type>
+        <Style></Style>
+        <Mode View="GenericView" X="5" Y="60" Width="300" height="310"/>
+        <Canvas>
+            <Frame X="10" Y="60" Width="300" Height="310" 
+            Style="FMB_10.2.1_termsandconditions"/>
+            <Column1>
+                
+            
+                
+                <SuccessPage_ReferenceDisplay>
+                    <Type>Display</Type>
+                    <Content>Please read these Terms carefully : Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut nec ligula eros. Cras ut rhoncus purus. In hac habitasse platea dictumst. Aliquam faucibus dui at mauris interdum iaculis. Phasellus egestas iaculis odio, a pharetra justo accumsan vel. Ut non posuere tellus. Nullam id lectus non metus viverra tempor id id ipsum. Vivamus at erat ipsum, sed ullamcorper dui. In venenatis ligula a libero tempor vel vehicula felis egestas. In lacinia sapien porttitor libero venenatis viverra. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed vitae gravida nisl. Pellentesque malesuada, lectus vitae imperdiet placerat, velit neque vehicula leo, in consequat turpis nisl facilisis elit. Aliquam venenatis elit sed libero euismod vel lobortis metus pharetra. Vivamus eu elit vel mauris suscipit molestie. Aenean non enim mauris, condimentum rhoncus arcu.</Content>
+                    <Style>FMB_10.2.1_TermsAndConditonsDisplay</Style>
+                    <Frame X="15" Y="10" Width="280" Height="290"/>
+                </SuccessPage_ReferenceDisplay>
+                
+            </Column1>
+        </Canvas>
+    </TermsAndConditions_GenericView>
+    
+   
+    
+    
+    <TermsAndConditionsRejectButton>
+        <Type>Button</Type>
+        <DisplayType>Image</DisplayType>
+        <Value>Reject</Value>                      
+       
+        <Style>FMB_10.2.1_TermsAndConditionsIAcceptButton</Style>
+        <ImgSrc>cancel_normal.png</ImgSrc>
+        <!-- Fix for 683691. Changed Action from Back to New -->
+        <Target Action="New">iPhone_LoginSelect.xml</Target>
+    </TermsAndConditionsRejectButton>
+    
+     <TermsAndConditionsIAcceptButton>
+        <Type>Button</Type>
+        <DisplayType>Image</DisplayType>
+        <Value>I Accept</Value>                      
+         <Style>FMB_10.2.1_TermsAndConditionsRejectButton</Style>
+        <ImgSrc>go_normal.png</ImgSrc>
+        <Target Action="New">iPhone_LoginTabRq.xml</Target>
+    </TermsAndConditionsIAcceptButton>
+   
+    
+</iPhone_LoginTabRq>

@@ -1,0 +1,121 @@
+<ViewInCompTxnList>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<BtnValue>%BACK%</BtnValue>
+					<Style>%btnBack%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__BACK__>
+			</List>
+			
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>View Incomplete Requests</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnLogOut%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</LogOut>
+			</List>
+
+			<List>
+				<__HOME__>
+					<Type>Button</Type>
+					<BtnValue>%HOME%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnHome%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__HOME__>
+
+			</List>
+
+		</ComboList>
+	</Combo1>
+
+	<Line2>
+		<Type>LineBreak</Type>
+	</Line2>
+
+	<AccountsDisplayTable border="0">
+		<Type>Table</Type>
+		<AccountsHeader>
+			<Type>THeader</Type>
+			<Column1>
+			<Style>counterPartyColumn1</Style>
+				<acc1>
+					<Type>Display</Type>
+					<Content></Content>
+				</acc1>
+			</Column1>
+			<Column2>
+			<Style>counterPartyColumn2</Style>
+				<acc2>
+					<Type>Display</Type>
+					<Content></Content>
+				</acc2>
+			</Column2>
+
+		</AccountsHeader>
+		<REC_LIST>
+			<Accounts>
+				<Column1>
+				<Style>counterPartyColumn1</Style>
+					<REFR_ID>
+						<Type>RadioButton</Type>
+						<DisplayStyle>C</DisplayStyle>
+						<Options>
+							<Option>
+								<Value>%recDate%|%curr%|%amt%|%type%</Value>
+								<Checked>1</Checked>
+							</Option>
+						</Options>
+					</REFR_ID>
+				</Column1>
+				<Column2>
+				<Style>counterPartyColumn2</Style>
+					<acc2>
+						<Type>Display</Type>
+						<Content>%refId%|%recDate%|%freq%</Content>
+					</acc2>
+				</Column2>
+
+			</Accounts>
+		</REC_LIST>
+	</AccountsDisplayTable>
+
+
+	<Line5>
+		<Type>LineBreak</Type>
+	</Line5>
+
+
+	<OkRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>View Details</BtnValue>
+		<Style>SelectButton</Style>
+	</OkRq>
+
+
+	<SessKey>%SESSKEY%</SessKey>
+</ViewInCompTxnList>

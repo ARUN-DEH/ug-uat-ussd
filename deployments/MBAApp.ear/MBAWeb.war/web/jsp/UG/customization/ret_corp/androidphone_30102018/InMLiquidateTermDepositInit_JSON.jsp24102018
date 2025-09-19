@@ -1,0 +1,39 @@
+<%@ include file="CommonInclude.jsp" %>
+{
+
+<mba:set value="${requestScope['UI_CACHE_MANAGER'] }" var="cm" scope="request"></mba:set>
+<mba:set var="ACCIDX" value="${cm.cache['ACC_IDX']}"/>
+
+"depositAccountsList":[	
+										
+					<mba:forEach items="${ValueObject2}" var="accounts" varStatus="position">
+					  {
+					 	      "accountId":"<mba:out value="${accounts.accountNumber}" entity="ACCOUNTID"/>",
+					 	      "index":"<mba:out value="${position.index}"/>",
+						      "accountIdValue":"<mba:out value="${accounts.accountNumber}"/>",
+							  "balance": "<mba:out value="${accounts.accountBalance}"/>",
+							  "accountNickName": "<mba:out value="${accounts.accountNickName}"  />"
+					     }${position.last?'':',' }
+					</mba:forEach> 
+			    ],
+					
+
+
+
+
+
+
+"accountsList":[
+				<mba:forEach items="${VO_OPR_AC_LIST}" var="accounts" varStatus="position">
+				 {
+				       	    "accountNumber":"<mba:out value="${accounts.accountNumber}" entity="ACCOUNTID"/>",
+						
+							"index":"<mba:out value="${position.index}"/>"
+				 }${position.last?'':',' }
+				</mba:forEach>
+				],
+						
+			"sessKey":"<mba:out name="SESSION_KEY" object="cache"/>",
+	        "mbParam":"<mba:mbparam/>"
+
+}

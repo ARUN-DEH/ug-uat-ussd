@@ -1,0 +1,234 @@
+<RetrieveTxnDet>
+	<Header>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<WelcomeNote>
+					<Type>Display</Type>
+					<Content>%CURRENT_PROFILE_LABEL%</Content>
+					<Style>userNameStyle</Style>
+				</WelcomeNote>
+			</List>
+
+			<List>
+				<Space1>
+					<Type>Space</Type>
+					<Value>&amp;#32;</Value>
+				</Space1>
+			</List>
+
+			<List>
+				<CurrentProfileDisp>%USER_ALIAS_NAME%</CurrentProfileDisp>
+			</List>
+		</ComboList>
+	</Header>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<BtnValue>%BACK%</BtnValue>
+					<Value>%BACK%</Value>
+					<Style>%btnBack%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__BACK__>
+
+			</List>
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Approvals</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<Value>%LOGOUT%</Value>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnLogOut%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</LogOut>
+
+			</List>
+			<List>
+							
+			   <Help>
+      <Type>Button</Type>
+      <Value>%HELP%</Value>
+      <BtnValue>%HELP%</BtnValue>
+      <Style>%btnhelp%</Style>
+      <ScaleFactor>.2</ScaleFactor>
+      <ValidationEnabled>False</ValidationEnabled>
+      <DisplayType>Submit</DisplayType>
+    </Help>
+</List>
+			<List>
+				<__HOME__>
+					<Type>Button</Type>
+					<BtnValue>%HOME%</BtnValue>
+					<Value>%HOME%</Value>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnHome%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__HOME__>
+
+			</List>
+		</ComboList>
+	</Combo1>
+
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+	<Combo2>
+		<Type>Combo</Type>
+		<ComboList>
+			%TABS% </ComboList>
+	</Combo2>
+
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+	<ApprovalsDisplayTable border='0'>
+		<Type>Table</Type>
+		<Style>AccountsDisplayTableStyle</Style>
+		<ApprovalsHeader>
+			<Type>THeader</Type>
+			<Column1>
+				<app1>
+					<Type>Display</Type>
+					<Content>Entry ID</Content>
+					<Style>BodytextCol1</Style>
+				</app1>
+			</Column1>
+			<Column2>
+				<app2>
+					<Type>Display</Type>
+					<Content>Initiator Account</Content>
+					<Style>BodytextCol1</Style>
+				</app2>
+			</Column2>
+			<Column3>
+				<app3>
+					<Type>Display</Type>
+					<Content>%TOACCOUNT%</Content>
+					<Style>BodytextCol1</Style>
+				</app3>
+			</Column3>
+			<Column4>
+				<app4>
+					<Type>Display</Type>
+					<Content>Amt.</Content>
+					<Style>BodytextCol1</Style>
+				</app4>
+			</Column4>
+			<Column5>
+				<app4>
+					<Type>Display</Type>
+					<Content>Marked For Stop</Content>
+					<Style>BodytextCol1</Style>
+				</app4>
+			</Column5>
+
+		</ApprovalsHeader>
+
+		<TEST>
+
+			<APPROVALS>
+				<Column1>
+					<app1>
+						<Type>Display</Type>
+						<Content>%ENTRYID%</Content>
+						<Style>BodytextCol2</Style>
+					</app1>
+				</Column1>
+				<Column2>
+					<app2>
+						<Type>Display</Type>
+						<Content>%INITIATOR%</Content>
+						<Style>BodytextCol2</Style>
+					</app2>
+				</Column2>
+				<Column3>
+					<app3>
+						<Type>Display</Type>
+						<Content>%CPTY%</Content>
+						<Style>BodytextCol2</Style>
+					</app3>
+				</Column3>
+				<Column4>
+					<app4>
+						<Type>Display</Type>
+						<Content>%AMT%</Content>
+						<Style>BodytextCol2</Style>
+					</app4>
+				</Column4>
+				<Column5>
+					<app4>
+						<Type>Display</Type>
+						<Content>%MARKED_STOP_FLAG%</Content>
+						<Style>BodytextCol2</Style>
+					</app4>
+				</Column5>
+
+			</APPROVALS>
+
+		</TEST>
+
+	</ApprovalsDisplayTable>
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+	
+
+	<Combo4>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<Reject>
+					<Type>Button</Type>
+					<DisplayType>Submit</DisplayType>
+					<BtnValue>Reject</BtnValue>
+					<Value>Reject</Value>
+					<Style>selectButton</Style>
+				</Reject>
+			</List>
+			<List>
+				<Space>
+					<Type>Space</Type>
+					<Value>&#160;&#160;&#160;&#160;&#160;&#160;</Value>
+				</Space>
+			</List>
+			<List>
+
+				<ApproveBtnRq>
+					<Type>Button</Type>
+					<DisplayType>Submit</DisplayType>
+					<BtnValue>Approve</BtnValue>
+					<Value>Approve</Value>
+					<Style>selectButton</Style>
+				</ApproveBtnRq>
+			</List>
+		</ComboList>
+	</Combo4>
+
+	<SessKey>%SESSKEY%</SessKey>
+
+
+    <helpPage>
+      <Type>HiddenDisplay</Type>
+      <Content>RetrieveTxnDetails</Content>
+     </helpPage>
+</RetrieveTxnDet>

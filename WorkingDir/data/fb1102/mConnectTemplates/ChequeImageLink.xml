@@ -1,0 +1,6 @@
+<ChequeLink>
+		<Type>HyperlinkDisplay</Type>
+		<Content/>
+		<URL>ChequeImage&amp;CHQ=%CHQ_INDEX%&amp;CHEQUE_NUMBER=%CHEQUE_NUMBER%</URL>
+		<Style>chequeIcon</Style>
+	</ChequeLink>

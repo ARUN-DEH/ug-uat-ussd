@@ -1,0 +1,209 @@
+<ViewRecTxnList>
+<Header>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<WelcomeNote>
+					<Type>Display</Type>
+					<Content>%CURRENT_PROFILE_LABEL%</Content>
+					<Style>userNameStyle</Style>
+				</WelcomeNote>
+			</List>
+
+			<List>
+				<Space1>
+					<Type>Space</Type>
+					<Value>&amp;#32;</Value>
+				</Space1>
+			</List>
+
+			<List>
+				<CurrentProfileDisp>
+					%USER_ALIAS_NAME%
+				</CurrentProfileDisp>
+			</List>
+		</ComboList>
+	</Header>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<BtnValue>%BACK%</BtnValue>
+					<Value>%BACK%</Value>
+					<Style>%btnBack%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__BACK__>
+			</List>
+
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>View Recurring Txns</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<Value>%LOGOUT%</Value>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnLogOut%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</LogOut>
+
+			</List>
+
+<List>
+				
+			   <Help>
+      <Type>Button</Type>
+      <Value>%HELP%</Value>
+      <BtnValue>%HELP%</BtnValue>
+      <Style>%btnhelp%</Style>
+      <ScaleFactor>.2</ScaleFactor>
+      <ValidationEnabled>False</ValidationEnabled>
+      <DisplayType>Submit</DisplayType>
+    </Help>
+</List>
+			<List>
+				<__HOME__>
+					<Type>Button</Type>
+					<BtnValue>%HOME%</BtnValue>
+					<Value>%HOME%</Value>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnHome%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__HOME__>
+			</List>
+
+		</ComboList>
+	</Combo1>
+
+	<!-- recon : 1024SUP ; Ticket 685998 : Styling Issue Fixes -->
+
+	<Header>
+		<Type>Display</Type>
+		<Content>List of recurring transactions</Content>
+		<Style>clsBodyText</Style>
+	</Header>
+	<Line1>
+		<Type>LineBreak</Type>
+	</Line1>
+
+	<AccountsDisplayTable>
+		<Type>Table</Type>
+
+		<AccountsHeader>
+			<Type>THeader</Type>
+			<Column1>
+
+				<acc1>
+					<Type>Display</Type>
+					<Content>Select</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+				</acc1>
+			</Column1>
+			<Column2>
+
+				<acc2>
+					<Type>Display</Type>
+					<Content>TransactionDetails</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+				</acc2>
+			</Column2>
+
+		</AccountsHeader>
+		<REC_LIST>
+			<Accounts>
+				<Column1>
+
+
+					<REF_ID>
+						<Type>RadioButton</Type>
+						<Style>clsBodyText</Style>
+						<BlockStyle>SCBodytextCol1</BlockStyle>
+						<DisplayStyle>OBO</DisplayStyle>
+						<Options>
+							<Option>
+								<Value>%TXN_INDEX%</Value>
+								<Checked>%CHK%</Checked>
+							</Option>
+						</Options>
+					</REF_ID>
+				</Column1>
+				<Column2>
+
+					<acc2>
+						<Type>Display</Type>
+						<Style>clsBodyText</Style>
+						<BlockStyle>SCBodytextCol2</BlockStyle>
+						<Content>%refId% | %recDate% |%STATUS%</Content>
+					</acc2>
+				</Column2>
+			</Accounts>
+		</REC_LIST>
+	</AccountsDisplayTable>
+
+	<Line74>
+		<Type>LineBreak</Type>
+	</Line74>
+
+	<OkRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>View</BtnValue>
+		<Value>View</Value>
+		<Style>SelectButton</Style>
+	</OkRq>
+
+	<ModifyRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Modify</BtnValue>
+		<Value>Modify</Value>
+		<Style>SelectButton</Style>
+	</ModifyRq>
+	<StopCompleteRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Stop</BtnValue>
+		<Value>Stop</Value>
+		<Style>SelectButton</Style>
+	</StopCompleteRq>
+	<!-- <StopInstanceRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>StopInstanceRq</BtnValue>
+		<Value>StopInstanceRq</Value>
+		<Style>SelectButton</Style>
+	</StopInstanceRq> -->
+
+	<SessKey>%SESSKEY%</SessKey>
+
+	<TXN_TYPE>
+		<Type>HiddenDisplay</Type>
+		<Content>%TXNTYPE%</Content>
+	</TXN_TYPE>
+
+
+    <helpPage>
+      <Type>HiddenDisplay</Type>
+      <Content>ViewRecTxnList</Content>
+     </helpPage>
+</ViewRecTxnList>

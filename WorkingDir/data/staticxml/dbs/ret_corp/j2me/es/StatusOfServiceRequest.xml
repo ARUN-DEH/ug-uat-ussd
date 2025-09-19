@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Check status of requests</pageName>
+        <Header>DCheck status of requests</Header>
+	<Record>	
+		<Question>What is Check status of requests_es</Question>
+		<Answer>Check status of requests_es</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

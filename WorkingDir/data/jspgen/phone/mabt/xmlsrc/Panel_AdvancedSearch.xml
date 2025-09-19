@@ -1,0 +1,55 @@
+
+
+<Viewcontainer id="Panel_AdvancedSearch" styleclass="clsFMBViewcontainer" pagetype="New" left="0" top="0">
+  <Panel id="master_panel" styleclass="clsFMBmasterpanelstyle" showscrollbar="both" sepspacing="0">
+    <Panel id="header_panel" styleclass="clsFMBHeaderPanel" showscrollbar="both">
+      <IncludeJSP styleclass="sample" id="headerJSP"></IncludeJSP>
+     </Panel>
+    <Panel id="module_header_panel" styleclass="clsFMBModuleHeaderPanel" showscrollbar="both">
+    <Panel id="module_content_panel" styleclass="clsFMBModulecontentpnl" showscrollbar="both">
+     <Label id="module_label" styleclass="clsFMBModuleLabel" textalignment="left" fontcolor="#000000">
+         Location Search</Label>
+     </Panel>
+      <Panel id="help_panel" styleclass="clsFMBHelpPanel" showscrollbar="both">
+       <HELP styleclass="clsFMBHelpPanel" id="help"></HELP>
+       </Panel>
+    </Panel>
+    <Panel id="body_panel" styleclass="clsFMBBodyPanel" showscrollbar="both">
+   <Pivot detailsheight="90%" id="PivotId" selectedpivot="1"
+	styleclass="abc" summaryheight="10%" type="pivotsegment">
+<Pivotview id="Seg1" styleclass="abc">
+<Summary id="SummaryId1" styleclass="pivotpanel_LOCATEUS">
+<Label id="Seg1" name="Seg1"
+	styleclass="clsFMBPivotTransfersSummaryLabel">Zip code</Label>
+</Summary>
+<Details id="Seg1_Details" styleclass="abc">
+     <Panel id="Seg1_Panel" styleclass="clsFMBMainList" showscrollbar="both" >
+   <Input id="TextZip" name="TextZip" placeholder="Type Zip Code" type="text" styleclass="clsFMBAmountTextbox" height="45" width="300" fontsize="16" border="1"></Input>
+   <Panel id="button_panel1" styleclass="clsFMBButtonPanel" showscrollbar="none">
+     <Button id="ButtonZipSearch" styleclass="clsFMBSingleButton" type="submit" name="ButtonZipSearch" height="45" width="300">
+       Search</Button>
+   </Panel>
+ </Panel>
+ </Details>
+</Pivotview>
+<Pivotview id="Seg2" styleclass="abc">
+<Summary id="SummaryId2" styleclass="pivotpanel_LOCATEUS">
+<Label id="Seg2" name="Seg2"
+	styleclass="clsFMBPivotTransfersSummaryLabel">Region</Label>
+</Summary>
+<Details id="Seg2_Details" styleclass="abc">
+     <Panel id="Seg2_Panel" styleclass="clsFMBMainList" showscrollbar="both">
+       <Label id="country_label" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+           Country</Label> 
+    
+     <Panel id="button_panel" styleclass="clsFMBButtonPanel" showscrollbar="both" widget-id="FMBFormTwoButton_sivanagaraju_k">
+       <Button id="ButtonStateGo" styleclass="clsFMBSingleButton" type="submit" name="ButtonStateGo">
+       Go</Button>
+       </Panel>
+      </Panel> 
+      </Details>
+</Pivotview>
+</Pivot>
+   </Panel>
+  </Panel>
+</Viewcontainer>

@@ -1,0 +1,87 @@
+<LogOutRs>
+
+
+	<Header>
+		<Type>Display</Type>
+		<Content>You have successfully signed out</Content>
+	</Header>
+
+	<Header>
+		<Type>Display</Type>
+		<Content>Thank you for using Finacle Mobile Banking</Content>
+	</Header>
+
+	<line1>
+		<Type>LineBreak</Type>
+	</line1>
+
+	<Language>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<Link>
+					<Type>Display</Type>
+					<Content>English</Content>
+					<Style>Language_Selected</Style>
+				</Link>
+			</List>
+			<List>
+				<Space>
+					<Type>Space</Type>
+					<Value>&amp;#160;</Value>
+				</Space>
+			</List>
+			<List>
+				<Link>
+					<Type>HyperlinkDisplay</Type>
+					<Content>Spanish</Content>
+					<URL>HomePage.xml&amp;MBLocale=es</URL>
+					<Style>Language</Style>
+				</Link>
+			</List>
+
+		</ComboList>
+	</Language>
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<message>
+		<Type>Display</Type>
+		<Content>About the Bank</Content>
+		<Style>AboutBank_Head</Style>
+		<Rqd>True</Rqd>
+	</message>
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<message>
+		<Type>Display</Type>
+		<Content>This Bank offers a wide range of banking products and
+			financial
+			services to corporate and retail customers through a variety
+			of
+			delivery channels and through its specialised subsidiaries in the
+			areas of investment banking, life and non-life insurance, venture
+			capital and asset management. </Content>
+		<Style>Bodytext</Style>
+		<Rqd>True</Rqd>
+	</message>
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<RetailUser>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Login</Content>
+		<URL>Thin_SignOnRetRq&amp;isFirstRequest=True&amp;MBLocale=en&amp;__AUTHENTICATE__=Authenticate&amp;USER_TYPE=1&amp;AUTHENTICATION_REQUEST=True</URL>
+		<Style>MainMenuStyle</Style>
+	</RetailUser>
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<CorpUser>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Register</Content>
+		<URL>OtaSignOnRetRq&amp;isFirstRequest=True&amp;MBLocale=en&amp;__AUTHENTICATE__=Authenticate&amp;USER_TYPE=1&amp;AUTHENTICATION_REQUEST=True</URL>
+		<Style>MainMenuStyle</Style>
+	</CorpUser>
+</LogOutRs>

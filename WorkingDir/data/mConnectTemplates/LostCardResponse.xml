@@ -1,0 +1,65 @@
+<LoadRs>
+<CardNumber>
+<Type>Options</Type>
+<Title>Card Number:</Title>
+<Rqd>True</Rqd>
+ <Options>
+	<Option>
+		<Content>Select</Content>
+		<Value>-1</Value>
+	</Option>
+    <ACCOUNTIDLIST>
+	<Option>
+		<Content>%accId%</Content>
+		<Value>%accId%</Value>
+	</Option>
+	</ACCOUNTIDLIST>
+</Options>
+</CardNumber>	
+
+
+  
+<Remarks>
+	<Type>Text</Type>
+	<Title>Remarks :</Title>
+	<Size>25</Size>
+	<Rqd>False</Rqd>
+	<Style>TextInputBox</Style>
+</Remarks>
+
+<REQUESTID>
+		<Type>HiddenDisplay</Type>
+		<Content>LCR</Content>
+</REQUESTID>
+	 <LineBreak><Type>LineBreak</Type></LineBreak>
+		
+	<Combo2>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<SubmitOfflineRq>
+					<Type>Button</Type>
+					<DisplayType>Submit</DisplayType>
+					<BtnValue>Submit Offline</BtnValue>
+					<Style>SelectButton</Style>
+				</SubmitOfflineRq>
+			</List>
+			<List>
+				<Space>
+					<Type>Space</Type>
+					<Value>&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;</Value>
+				</Space>
+			</List>
+			<List>
+				<CancelRq>
+					<Type>Button</Type>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+					<BtnValue>Cancel</BtnValue>
+					<Style>CancelButton</Style>
+				</CancelRq>
+				<SessKey>%SESSKEY%</SessKey>
+			</List>
+		</ComboList>
+	</Combo2>
+</LoadRs>

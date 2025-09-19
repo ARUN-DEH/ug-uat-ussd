@@ -1,0 +1,16 @@
+
+<Viewcontainer id="Common_Error" styleclass="clsFMBErrorContainer" presentmodally="true">
+   <Panel id="body_panel" styleclass="clsFMBErrorMessagebodyPanel" showscrollbar="both">
+     <Panel id="message_panel" styleclass="clsFMBErrorPanel" showscrollbar="both">
+     <Label id="ERROR_MESSAGE" styleclass="clsFMBErrorMessage">
+         ERROR_MESSAGE</Label>
+     </Panel>
+     <Panel id="button_panel" styleclass="clsOkPanel" showscrollbar="both">
+       <Label id="OkSingle" styleclass="clsFMBOkLabel">
+         Ok</Label>
+       <Events>
+         <Event type="click" action="onbackkeypressed"></Event>
+       </Events>
+     </Panel>
+   </Panel>
+ </Viewcontainer>

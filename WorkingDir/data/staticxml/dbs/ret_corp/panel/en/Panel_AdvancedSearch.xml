@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_AdvancedSearchPage</pageName>
+        <Header>Panel_AdvancedSearch</Header>
+	<Record>	
+		<Question>What is Panel_AdvancedSearch</Question>
+		<Answer>Panel_AdvancedSearch</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

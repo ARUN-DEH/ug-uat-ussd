@@ -1,0 +1,56 @@
+<?xml version="1.0"?>
+<DynaCacheConfig>
+
+	<Params name = "DynaCacheConfig">
+		<!-- PRPM Table RefreshTime in minutes -->
+		<Param name = "PROPERTYMANAGERCACHE_DYNACACHE_REFRESH_TIMEINTERVAL" 				value = "300" />
+		<!-- BRPF Table RefreshTime in minutes -->
+		<Param name = "BRANCHCODECACHE_DYNACACHE_REFRESH_TIMEINTERVAL"						value = "300" />
+		<!-- CRHT Table RefreshTime in minutes -->
+		<Param name = "CURRENCYHOLIDAYCACHE_DYNACACHE_REFRESH_TIMEINTERVAL"					value = "300" />
+		<!-- CRDC Table RefreshTime in minutes -->
+		<Param name = "CURRENCYWORKINGDAYCACHE_DYNACACHE_REFRESH_TIMEINTERVAL"				value = "300" />
+		<!-- COCD Table RefreshTime in minutes -->
+		<Param name = "COMMONCODECACHE_DYNACACHE_REFRESH_TIMEINTERVAL"						value = "300" />
+		<!-- TRCD Table RefreshTime in minutes -->
+		<Param name = "TRANSACTIONRATECODECACHE_DYNACACHE_REFRESH_TIMEINTERVAL"				value = "300" />
+		<!-- HOLT Table RefreshTime in minutes -->
+		<Param name = "BANKHOLIDAYLISTCACHE_DYNACACHE_REFRESH_TIMEINTERVAL"					value = "300" />
+		<!-- STCD Table RefreshTime in minutes -->
+		<Param name = "STATECODECACHE_DYNACACHE_REFRESH_TIMEINTERVAL"						value = "300" />
+		<!-- TBPM Table RefreshTime in minutes -->
+		<Param name = "TABLEPROPERTYMANAGERCACHE_DYNACACHE_REFRESH_TIMEINTERVAL"			value = "300" />
+		<!-- CWTD Table RefreshTime in minutes -->	
+		<Param name = "CORPORATETRANSACTIONDAYCACHE_DYNACACHE_REFRESH_TIMEINTERVAL"			value = "300" />
+		<!-- ERAT Table RefreshTime in minutes -->
+		<Param name = "EXCHANGERATECACHE_DYNACACHE_REFRESH_TIMEINTERVAL"					value = "300" />
+		<!-- FCOT Table RefreshTime in minutes -->
+		<Param name = "FILTERCONFIGCACHE_DYNACACHE_REFRESH_TIMEINTERVAL"					value = "300" />
+		<!-- COEC and COEL Table RefreshTime in minutes -->
+		<Param name = "CONTROLLISTCACHE_DYNACACHE_REFRESH_TIMEINTERVAL"						value = "300" />
+		<!-- ACLT Table RefreshTime in minutes -->
+		<Param name = "NOACCESSACTIONLISTCACHE_DYNACACHE_REFRESH_TIMEINTERVAL"				value = "300" />
+		<!-- AAFC Table RefreshTime in minutes -->
+		<Param name = "AUDITFORMFIELDLINKCACHE_DYNACACHE_REFRESH_TIMEINTERVAL"				value = "300" />
+		<!-- ASLT Table RefreshTime in minutes -->
+		<Param name = "AUDITACTIVITYFIELDSCONFIGCACHE_DYNACACHE_REFRESH_TIMEINTERVAL"		value = "300" />
+		<!-- AFLT Table RefreshTime in minutes -->
+		<Param name = "AUDITFORMFIELDLISTCACHE_DYNACACHE_REFRESH_TIMEINTERVAL"				value = "300" />
+		<!-- AUSC Table RefreshTime in minutes -->
+		<Param name = "AUDITACTIVITYCONFIGCACHE_DYNACACHE_REFRESH_TIMEINTERVAL"				value = "300" />
+		<!-- LGFC Table RefreshTime in minutes -->	
+		<Param name = "LOGFILTERCONFIGCACHE_DYNACACHE_REFRESH_TIMEINTERVAL"					value = "300" />
+		<!-- BCMT Table RefreshTime in minutes -->	
+		<Param name = "BANNEDCHARMAINTAINANCECACHE_DYNACACHE_REFRESH_TIMEINTERVAL"			value = "300" />
+		<!-- LANG Table RefreshTime in minutes -->																				
+		<Param name = "LANGUAGECACHE_DYNACACHE_REFRESH_TIMEINTERVAL"						value = "300" />
+		<!-- ACLT Table RefreshTime in minutes -->																											
+		<Param name = "VALIDACTIONLISTCACHE_DYNACACHE_REFRESH_TIMEINTERVAL"					value = "300" />
+		<!-- VERT Table RefreshTime in minutes -->
+		<Param name = "ERRORDETAILSCACHE_DYNACACHE_REFRESH_TIMEINTERVAL"                   	value = "300" />
+		<!-- FDET Table RefreshTime in minutes -->           
+		<Param name = "FILTERDETAILSCACHE_DYNACACHE_REFRESH_TIMEINTERVAL"                   value = "300" />
+
+		</Params>
+	
+</DynaCacheConfig>

@@ -1,0 +1,13 @@
+<resource-ref>
+<res-ref-name>jdbc/mconnectDB</res-ref-name>
+<jndi-name>java:/jdbc/mconnectDB</jndi-name>
+</resource-ref>
+
+<resource-ref>
+  <res-ref-name>wm/WorkManager</res-ref-name> 
+  <res-type>commonj.work.WorkManager</res-type> 
+  <jndi-name>java:wm/WorkManager</jndi-name> 
+  </resource-ref>
+
+</jboss-web>
+

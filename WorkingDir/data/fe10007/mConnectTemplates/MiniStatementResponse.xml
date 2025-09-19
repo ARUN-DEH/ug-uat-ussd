@@ -1,0 +1,119 @@
+
+<GetMiniTxnRq>
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<Header>
+		<Type>Display</Type>
+		<Content>******Mini Statement******</Content>
+	</Header>
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<ACCOUNTNO>
+		<Type>Combo</Type>
+		<ComboList>
+			<Style>Combo</Style>
+			<List>
+				<ACCOUNTNO_VALUE>
+					<Type>Display</Type>
+					<Content>Account ID :</Content>
+					<Style>Bodytext</Style>
+				</ACCOUNTNO_VALUE>
+				<ACCOUNTNO_VALUE>
+					<Type>Display</Type>
+					<Content>%accId%</Content>
+					<Style>Bodytext</Style>
+				</ACCOUNTNO_VALUE>
+			</List>
+		</ComboList>
+	</ACCOUNTNO>
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<Header>
+		<Type>Display</Type>
+		<Content>************************</Content>
+	</Header>
+	<ACCOUNTIDLIST>
+	<MiniHeader>
+
+		<TXN_AMOUNT>
+			<Type>Combo</Type>
+			<ComboList>
+				<Style>Combo</Style>
+				<List>
+					<TXN_AMOUNT_VALUE>
+						<Type>Display</Type>
+						<Content>AMOUNT :</Content>
+						<Style>Bodytext</Style>
+					</TXN_AMOUNT_VALUE>
+					<TXN_AMOUNT_VALUE>
+						<Type>Display</Type>
+						<Content>%currencyCode% | %txnAmt%</Content>
+						<Style>Bodytext</Style>
+					</TXN_AMOUNT_VALUE>
+				</List>
+			</ComboList>
+		</TXN_AMOUNT>
+
+		<TXN_TYPE>
+			<Type>Combo</Type>
+			<ComboList>
+				<Style>Combo</Style>
+				<List>
+					<TXN_TYPE_VALUE>
+						<Type>Display</Type>
+						<Content>Amount Type :</Content>
+						<Style>Bodytext</Style>
+					</TXN_TYPE_VALUE>
+					<TXN_TYPE_VALUE>
+						<Type>Display</Type>
+						<Content>%amounttype%</Content>
+						<Style>Bodytext</Style>
+					</TXN_TYPE_VALUE>
+				</List>
+			</ComboList>
+		</TXN_TYPE>
+
+		<TXN_DATE>
+			<Type>Combo</Type>
+			<ComboList>
+				<Style>Combo</Style>
+				<List>
+					<TXN_DATE_VALUE>
+						<Type>Display</Type>
+						<Content>Transaction Date :</Content>
+						<Style>Bodytext</Style>
+					</TXN_DATE_VALUE>
+					<TXN_DATE_VALUE>
+						<Type>Display</Type>
+						<Content>%date%</Content>
+						<Style>Bodytext</Style>
+					</TXN_DATE_VALUE>
+				</List>
+			</ComboList>
+		</TXN_DATE>
+
+
+
+		<Header>
+			<Type>Display</Type>
+			<Content>**********************************</Content>
+		</Header>
+		</MiniHeader>
+	</ACCOUNTIDLIST>
+
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<CancelRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<ValidationEnabled>False</ValidationEnabled>
+		<BtnValue>Back</BtnValue>
+		<Style>CancelButton</Style>
+	</CancelRq>
+	<SessKey>%SESSKEY%</SessKey>
+
+</GetMiniTxnRq>

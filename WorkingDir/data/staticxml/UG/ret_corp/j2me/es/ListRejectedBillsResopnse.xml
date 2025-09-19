@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Rejected Bills</pageName>
+        <Header>Rejected Bills</Header>
+	<Record>	
+		<Question>What is Rejected Bills_es</Question>
+		<Answer>Rejected Bills_es</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

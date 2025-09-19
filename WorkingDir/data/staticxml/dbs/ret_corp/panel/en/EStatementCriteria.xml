@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>EStatementCriteriaPage</pageName>
+        <Header>EStatementCriteria</Header>
+	<Record>	
+		<Question>What is EStatementCriteria</Question>
+		<Answer>EStatementCriteria</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

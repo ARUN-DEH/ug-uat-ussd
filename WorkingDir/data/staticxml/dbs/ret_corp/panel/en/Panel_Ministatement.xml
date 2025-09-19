@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_MinistatementPage</pageName>
+        <Header>Panel_Ministatement</Header>
+	<Record>	
+		<Question>What is Panel_Ministatement</Question>
+		<Answer>Panel_Ministatement</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

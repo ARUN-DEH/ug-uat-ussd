@@ -1,0 +1,218 @@
+<PANEL_SELFENROLLMENTSETPWD>
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_SelfEnrollmentSetPwd.pnl_master.body_panel.buttonLabel</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION>Y</CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INPUT|#document.Panel_SelfEnrollmentSetPwd.pnl_master.body_panel.pnl_newloginpwd.pnl_newloginpwdvalue.LginNewPwd</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Input</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_SelfEnrollmentSetPwd.pnl_master.body_panel.pnl_confirmnewloginpwd.pnl_confirmnewloginpwdlabel.lbl_confirmNewloginpwdlabel</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>PWD.confirm.loginpwd</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>PWD_STRENGTH_RULES_CUSTOM|#document.Panel_SelfEnrollmentSetPwd.pnl_master.module_header.PWD_STRENGTH_RULES_CUSTOM</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>PWD_STRENGTH_RULES_CUSTOM</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INCLUDEJSP|#document.Panel_SelfEnrollmentSetPwd.pnl_master.header_panel.INC_HEADER</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Panel_Header.jsp</VALUE>
+	<TYPE>IncludeJSP</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>HELP|#document.Panel_SelfEnrollmentSetPwd.pnl_master.module_header.pnl_Help.Help</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>HELP</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INPUT|#document.Panel_SelfEnrollmentSetPwd.pnl_master.body_panel.pnl_txnconfirmpwd.pnl_confirm_txnpwdvalue.ConfrmTxnNewPwd</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Input</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_SelfEnrollmentSetPwd.pnl_master.body_panel.pnl_txnconfirmpwd.pnl_confirm_txnpwd.lbl_txn_pwdlabel</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>PWD.confirm.newtrans.PWD</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>PWDCUSTOMINDICATORLOGINPWD|#document.Panel_SelfEnrollmentSetPwd.pnl_master.body_panel.password_indicator.PwdCustomIndicator_loginPwd</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>PwdCustomIndicatorLoginPwd</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_SelfEnrollmentSetPwd.pnl_master.module_header.pnl_modulelable.module_label</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>PWD.set</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_SelfEnrollmentSetPwd.pnl_master.body_panel.pnl_loginpanel.pnl_loginlabel</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Online.pwd.login</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_SelfEnrollmentSetPwd.pnl_master.body_panel.pnl_txnpanel.pnl_txnlabel</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>PWD.transaction</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INPUT|#document.Panel_SelfEnrollmentSetPwd.pnl_master.body_panel.pnl_newtxnpwd.pnl_new_txnpwdvalue.TxnNewPwd</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Input</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_SelfEnrollmentSetPwd.pnl_master.body_panel.pnl_newloginpwd.pnl_newloginpwdlabel.lbl_newpin</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>PWD.pwdnew.login</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INPUT|#document.Panel_SelfEnrollmentSetPwd.pnl_master.body_panel.pnl_confirmnewloginpwd.pnl_confirmnewloginpwdvalue.ConfirmLginPwd</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Input</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>PWD_STRENGTH_INDICATOR|#document.Panel_SelfEnrollmentSetPwd.pnl_master.module_header.PWD_STRENGTH_INDICATOR</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>PWD_STRENGTH_INDICATOR</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>PWDCUSTOMINDICATORTRXNLOGINPWD|#document.Panel_SelfEnrollmentSetPwd.pnl_master.body_panel.password_indicator1.PwdCustomIndicator_loginPwd1</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>PwdCustomIndicatorTrxnLoginPwd</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_SelfEnrollmentSetPwd.pnl_master.body_panel.pnl_newtxnpwd.pnl_new_txnpwd.lbl_new_txnpwd</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>PWD.newtrans.PWDmsg</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+</PANEL_SELFENROLLMENTSETPWD>

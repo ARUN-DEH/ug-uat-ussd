@@ -1,0 +1,9 @@
+<Help>
+	<pageName>AndroidTab_ExistingEBChannelConfirmation</pageName>
+	<Header>Confirmation</Header>
+	<Record>
+		<Question>What is Confirmation?</Question>
+		<Answer>The screen where user can confirm the selected channels for Registration!</Answer>
+	</Record>
+	<Footer>This is help page</Footer>
+</Help>

@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_InitiateBeneficiaryTransferPage</pageName>
+        <Header>Panel_InitiateBeneficiaryTransfer</Header>
+	<Record>	
+		<Question>What is Panel_InitiateBeneficiaryTransfer</Question>
+		<Answer>Panel_InitiateBeneficiaryTransfer</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

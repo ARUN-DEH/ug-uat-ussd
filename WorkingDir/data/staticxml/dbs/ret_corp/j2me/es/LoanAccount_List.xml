@@ -1,0 +1,10 @@
+<Help>
+    	<pageName>LoanAccount_List</pageName>
+        <Header>Open Loan Account</Header>
+	<Record>	
+		<Question>What is Open Loan Account?_es</Question>
+		<Answer>Using this feature User will be able to open the Loan Account by sending a request to relationship manager in Offline mode._es</Answer>		
+	</Record>
+	
+        <Footer>This is help page</Footer>
+</Help>

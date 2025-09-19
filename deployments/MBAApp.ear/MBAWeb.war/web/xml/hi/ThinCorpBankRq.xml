@@ -1,0 +1,50 @@
+<CorpBankRq>
+	<Header>Welcome to Finacle Mobile Banking</Header>
+	<message>
+		<Type>Display</Type>
+		<Content>Welcome to Finacle Mobile Banking- hindi</Content>
+		<Style>WFMB</Style>
+		<Rqd>True</Rqd>
+	</message>
+	<LineBreak>
+      <Type>LineBreak</Type>
+    </LineBreak>
+	<LineBreak>
+      <Type>LineBreak</Type>
+    </LineBreak>
+	<Register>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Register</Content>
+		<URL>RegisterCorpRq&amp;MBLocale=hi</URL>
+		<Style>NormalBarStyle</Style>
+	</Register>
+	<LineBreak>
+      <Type>LineBreak</Type>
+    </LineBreak>
+	<Signin>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Login</Content>
+		<URL>Thin_SignOnCorpRq&amp;MBLocale=hi</URL>
+		<Style>NormalBarStyle</Style>
+	</Signin>
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<CancelRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Cancel</BtnValue>
+		<Style>CancelButton</Style>
+		<ValidationEnabled>False</ValidationEnabled>
+	</CancelRq>
+	
+	<UserType>
+		<Type>HiddenDisplay</Type>
+		<Content>2</Content>
+	</UserType>
+		<MBLocale>
+        <Type>HiddenDisplay</Type>
+        <Content>hi</Content>
+    </MBLocale>	
+	<MCon_Ads name = "ContextBasedAd_1" height="25" width="100"></MCon_Ads>
+</CorpBankRq>

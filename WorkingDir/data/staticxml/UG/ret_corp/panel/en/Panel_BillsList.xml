@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_BillsListPage</pageName>
+        <Header>Panel_BillsList</Header>
+	<Record>	
+		<Question>What is Panel_BillsList</Question>
+		<Answer>Panel_BillsList</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

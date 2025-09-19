@@ -1,0 +1,47 @@
+
+
+<Viewcontainer id="ChequeImageInquiry" styleclass="clsFMBViewcontainer" pagetype="New" bgcolor="#FFFFFF" bordercolor="#000000" sepspacing="0">
+   <Panel id="masterPanel" styleclass="clsFMBmasterpanelstyle" layout="vertical" showscrollbar="both" sepspacing="0">
+     <Panel id="headerPanel" styleclass="clsFMBHeaderPanel" showscrollbar="both" width="100%" height="15%" sepspacing="0">
+       <IncludeJSP styleclass="sample" id="customJSP"></IncludeJSP>
+       </Panel>
+     <Panel id="titlePanel" styleclass="clsFMBModuleHeaderPanel" showscrollbar="both" sepspacing="0">
+       <Panel id="moduleLabelPanel" styleclass="clsFMBModulecontentpnl" showscrollbar="both" height="20%" width="50%">
+        <Label id="module_label" styleclass="clsFMBModuleLabel" textalignment="left" fontcolor="#000000">
+          View Cheque Image</Label>
+      </Panel>
+      <Panel id="favPanel" styleclass="clsFMBFavPanel" showscrollbar="both" height="20%" width="50%">
+<FAVORITE styleclass="clsFMBFavPanel" id="favorite"></FAVORITE>
+</Panel>
+       <Panel id="helpPanel" styleclass="clsFMBHelpPanel" showscrollbar="both" height="20%" width="50%">
+         <HELP styleclass="clsFMBHelpPanel" id="help"></HELP>
+         </Panel>
+       
+       </Panel>
+     <Panel id="bodyPanel" styleclass="clsFMBBodyPanel" layout="vertical" showscrollbar="both" sepspacing="0" left="2" top="96">
+       <Panel id="acc_pnl" styleclass="clsFMBRowStyle" showscrollbar="both" height="20%" width="50%">
+         <Panel id="acc_lbl_pnl" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+           <Label id="acc_lbl" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+             Account No.</Label>
+         </Panel>
+         <Panel id="acc_val_pnl" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+          <Select id="ACCOUNT_ID" styleclass="clsFMBFromAcctDropDown" name="ACCOUNT_ID" viewmode="picker">
+          </Select>
+        </Panel>
+       </Panel>
+       <Panel id="chequeno_panel" styleclass="clsFMBRowStyle" showscrollbar="both" height="20%" width="50%">
+         <Panel id="cheqno_lbl_pnl" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+         <Label id="cheqno_lbl" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+             Cheque Number</Label>
+         </Panel>
+         <Panel id="chequeno_val_pnl" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+          <Input id="CHEQUE_NUMBER" styleclass="clsFMBTextbox" type="number" name="CHEQUE_NUMBER" fontsize="16"></Input>
+        </Panel>
+       </Panel>
+       <Panel id="btn_pnl" styleclass="clsFMBSingleButtonPanel" showscrollbar="both" height="20%" width="50%">
+        <Button id="BtnView" styleclass="clsFMBSingleButton" type="submit" name="BtnView">
+          View</Button>
+      </Panel>
+     </Panel>
+   </Panel>
+ </Viewcontainer>

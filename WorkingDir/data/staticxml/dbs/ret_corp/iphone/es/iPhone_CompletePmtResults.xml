@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>DashboardPagea</pageName>
+        <Header>View Payment Details</Header>
+	<Record>	
+		<Question>What is iPhone_CompletePmtResults_es</Question>
+		<Answer>iPhone_CompletePmtResults_es</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

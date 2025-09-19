@@ -1,0 +1,88 @@
+<SamplePage1>
+		<TableSim>
+		<Type>Table</Type>
+		<TableHeader>
+			<Type>THeader</Type>
+			<Column1>
+				<TH>
+					<Type>Display</Type>
+					<Content>Column1</Content>
+				</TH>
+			</Column1>
+			<Column2>
+				<TH>
+					<Type>Display</Type>
+					<Content>Column2</Content>
+				</TH>
+			</Column2>			
+		</TableHeader>
+		
+		<Records>
+			 
+			<Column1>
+				<disp>
+					<Type>Display</Type>
+					<Content>Row1 Column1 Content</Content>					
+				</disp>				
+			</Column1>
+			<Column2>
+				<disp>
+					<Type>Display</Type>
+					<Content>Row1 Column2 Content</Content>
+				</disp>
+			</Column2>
+		</Records>
+		
+		<Records>
+			 
+			<Column1>
+				<disp>
+					<Type>Display</Type>
+					<Content>Row2 Column1 Content</Content>					
+				</disp>				
+			</Column1>
+			<Column2>
+				<disp>
+					<Type>Display</Type>
+					<Content>Row2 Column2 Content</Content>
+				</disp>
+			</Column2>
+		</Records>
+		<Records>
+			 
+			<Column1>
+				<disp>
+					<Type>Display</Type>
+					<Content>Row3 Column1 Content</Content>					
+				</disp>				
+			</Column1>
+			<Column2>
+				<disp>
+					<Type>Display</Type>
+					<Content>Row3 Column2 Content</Content>
+				</disp>
+			</Column2>
+		</Records>
+		<Records>
+			 
+			<Column1>
+				<disp>
+					<Type>Display</Type>
+					<Content>Row4 Column1 Content</Content>					
+				</disp>				
+			</Column1>
+			<Column2>
+				<disp>
+					<Type>Display</Type>
+					<Content>Row4 Column2 Content</Content>
+				</disp>
+			</Column2>
+		</Records>		
+</TableSim>
+
+<BackLink>
+	<Type>HyperlinkDisplay</Type>
+	<URL>SampleHome</URL>
+	<Content>Back</Content>
+</BackLink>
+</SamplePage1>

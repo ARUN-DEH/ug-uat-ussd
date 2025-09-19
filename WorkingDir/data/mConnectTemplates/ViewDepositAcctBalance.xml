@@ -1,0 +1,427 @@
+<getBalInqRq>
+<Header>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<WelcomeNote>
+					<Type>Display</Type>
+					<Content>%CURRENT_PROFILE_LABEL%</Content>
+					<Style>userNameStyle</Style>
+				</WelcomeNote>
+			</List>
+
+			<List>
+				<Space1>
+					<Type>Space</Type>
+					<Value>&amp;#32;</Value>
+				</Space1>
+			</List>
+
+			<List>
+				<CurrentProfileDisp>%USER_ALIAS_NAME%</CurrentProfileDisp>
+			</List>
+		</ComboList>
+	</Header>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<BtnValue>%BACK%</BtnValue>
+					<Value>%BACK%</Value>
+					<Style>%btnBack%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__BACK__>
+			</List>
+
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Balance Inquiry</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<Value>%LOGOUT%</Value>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnLogOut%</Style>
+					<ValidationEnabled>False</ValidationEnabled>
+					<DisplayType>Submit</DisplayType>
+				</LogOut>
+			</List>
+			<List>
+							
+			   <Help>
+      <Type>Button</Type>
+      <Value>%HELP%</Value>
+      <BtnValue>%HELP%</BtnValue>
+      <Style>%btnhelp%</Style>
+      <ScaleFactor>.2</ScaleFactor>
+      <ValidationEnabled>False</ValidationEnabled>
+      <DisplayType>Submit</DisplayType>
+    </Help>
+</List>
+			<List>
+				<__HOME__>
+					<Type>Button</Type>
+					<BtnValue>%HOME%</BtnValue>
+					<Value>%HOME%</Value>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnHome%</Style>
+					<ValidationEnabled>False</ValidationEnabled>
+					<DisplayType>Submit</DisplayType>
+				</__HOME__>
+			</List>
+
+		</ComboList>
+
+	</Combo1>
+	<LineBreak8>
+		<Type>LineBreak</Type>
+	</LineBreak8>
+	<s1>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<Header>
+					<Type>Display</Type>
+					<Content>Account No.</Content>
+					<Style>BodytextCol1</Style>
+				</Header>
+			</List>
+			<List>
+				<H>
+					<Type>Display</Type>
+					<Content>%ACCID%</Content>
+					<Style>BodytextCol2</Style>
+				</H>
+			</List>
+		</ComboList>
+	</s1>
+
+	<s3>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<Header>
+					<Type>Display</Type>
+					<Content>Nick Name</Content>
+					<Style>BodytextCol1</Style>
+				</Header>
+			</List>
+			<List>
+				<H>
+					<Type>Display</Type>
+					<Content>%NICKNAME%</Content>
+					<Style>BodytextCol2</Style>
+				</H>
+			</List>
+		</ComboList>
+	</s3>
+	
+	<s3>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<Header>
+					<Type>Display</Type>
+					<Content>Status</Content>
+					<Style>BodytextCol1</Style>
+				</Header>
+			</List>
+			<List>
+				<H>
+					<Type>Display</Type>
+					<Content>%ACCT_STATUS%</Content>
+					<Style>BodytextCol2</Style>
+				</H>
+			</List>
+		</ComboList>
+	</s3>
+	
+	<s2>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<Header>
+					<Type>Display</Type>
+					<Content>Type</Content>
+					<Style>BodytextCol1</Style>
+				</Header>
+			</List>
+			<List>
+				<H>
+					<Type>Display</Type>
+					<Content>%ACCTYPE%</Content>
+					<Style>BodytextCol2</Style>
+				</H>
+			</List>
+		</ComboList>
+	</s2>
+	
+	<s2>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<Header>
+					<Type>Display</Type>
+					<Content>Ledger Balance</Content>
+					<Style>BodytextCol1</Style>
+				</Header>
+			</List>
+			<List>
+				<H>
+					<Type>Display</Type>
+					<Content>%LEDGER_BALANCE%</Content>
+					<Style>BodytextCol2</Style>
+				</H>
+			</List>
+		</ComboList>
+	</s2>
+	
+	<s6>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<Header>
+					<Type>Display</Type>
+					<Content>Amount Type</Content>
+					<Style>BodytextCol1</Style>
+				</Header>
+			</List>
+			<List>
+				<H1>
+					<Type>Display</Type>
+					<Content>%AMOUNTTYPE%</Content>
+					<Style>BodytextCol2</Style>
+				</H1>
+			</List>
+		</ComboList>
+	</s6>
+	
+	
+	<s4>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<Header>
+					<Type>Display</Type>
+					<Content>Deposit Amount</Content>
+					<Style>BodytextCol1</Style>
+				</Header>
+			</List>
+			<List>
+				<H>
+					<Type>Display</Type>
+					<Content>%DEPBALANCE%</Content>
+					<Style>BodytextCol2</Style>
+				</H>
+			</List>
+		</ComboList>
+	</s4>
+	
+	<s6>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<Header>
+					<Type>Display</Type>
+					<Content>Tenure</Content>
+					<Style>BodytextCol1</Style>
+				</Header>
+			</List>
+
+			<List>
+				<H>
+					<Type>Display</Type>
+					<Content>%DEPPERIOD%</Content>
+					<Style>BodytextCol2</Style>
+				</H>
+			</List>
+		</ComboList>
+	</s6>
+	
+	<s5>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<Header>
+					<Type>Display</Type>
+					<Content>Maturity Amount</Content>
+					<Style>BodytextCol1</Style>
+				</Header>
+			</List>
+			<List>
+				<H>
+					<Type>Display</Type>
+					<Content>%MATBALANCE%</Content>
+					<Style>BodytextCol2</Style>
+				</H>
+			</List>
+		</ComboList>
+	</s5>
+	
+	
+	
+	<s6>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<Header>
+					<Type>Display</Type>
+					<Content>Maturity Date</Content>
+					<Style>BodytextCol1</Style>
+				</Header>
+			</List>
+			<List>
+				<H>
+					<Type>Display</Type>
+					<Content>%MATDATE%</Content>
+					<Style>BodytextCol2</Style>
+				</H>
+			</List>
+		</ComboList>
+	</s6>
+	
+	<s6>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<Header>
+					<Type>Display</Type>
+					<Content>Interest Rate</Content>
+					<Style>BodytextCol1</Style>
+				</Header>
+			</List>
+			<List>
+				<H>
+					<Type>Display</Type>
+					<Content>%INTEREST_RATE%</Content>
+					<Style>BodytextCol2</Style>
+				</H>
+			</List>
+		</ComboList>
+	</s6>
+	
+	<s6>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<Header>
+					<Type>Display</Type>
+					<Content>Auto Renewal</Content>
+					<Style>BodytextCol1</Style>
+				</Header>
+			</List>
+			<List>
+				<H>
+					<Type>Display</Type>
+					<Content>%AUTO_RENEW%</Content>
+					<Style>BodytextCol2</Style>
+				</H>
+			</List>
+		</ComboList>
+	</s6>
+
+	<LineBreak8>
+		<Type>LineBreak</Type>
+	</LineBreak8>
+	<Combo7>
+		<Type>Combo</Type>
+		<ComboList>
+					<List>
+						%PREV_LINK%
+					</List>
+					<List>
+					%NEXT_LINK%
+					</List>
+				</ComboList>
+			</Combo7>
+	<LineBreak8>
+		<Type>LineBreak</Type>
+	</LineBreak8>
+	<LineBreak8>
+		<Type>LineBreak</Type>
+	</LineBreak8>
+	<LineBreak8>
+		<Type>LineBreak</Type>
+	</LineBreak8>
+	<LineBreak8>
+		<Type>LineBreak</Type>
+	</LineBreak8>
+
+	<SampleDivStart>
+		<Type>DIVStart</Type>
+		<Value>successLinkBar</Value>
+	</SampleDivStart>
+	<message>
+		<Type>Display</Type>
+		<Content>You may like to browse other related services</Content>
+	</message>
+	<SampleDivEnd>
+		<Type>DIVEnd</Type>
+	</SampleDivEnd>
+	<MENU_ID id='ROACT,COACT'>
+	<AccountMenuList>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Mini Statement</Content>
+		<URL>MiniStatementRq&amp;BBIDN=MM&amp;menuId=MINIST</URL> <!-- 1024 recon -->
+		<Style>TabStyle</Style>
+	</AccountMenuList>
+	</MENU_ID>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<MENU_ID id='ROACT,COACT,RDACT,CDACT,RLACT,CLACT'>
+	<AccountMenuList>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Transaction History</Content>
+		<URL>TranHistoryRq&amp;BBIDN=MM&amp;menuId=TRNHIS</URL> <!-- 1024 recon -->
+		<Style>TabStyle</Style>
+	</AccountMenuList>
+	</MENU_ID>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<MENU_ID id='RSREQ,CSREQ'>
+	<AccountMenuList>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Cheque Book Inquiry</Content>
+		<URL>ChequeInqRq&amp;BBIDN=MM&amp;menuId=CHQINQ</URL>
+		<Style>TabStyle</Style>
+	</AccountMenuList>
+	</MENU_ID>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<MENU_ID id='RCCARD,CCCARD'>
+	<AccountMenuList>
+		<Type>HyperlinkDisplay</Type>
+		<Content>View Credit Card Details</Content>
+		<URL>CCSummaryUrlRq&amp;BBIDN=MM&amp;menuId=ACCARD</URL>
+		<Style>TabStyle</Style>
+	</AccountMenuList>
+	</MENU_ID>
+
+	<SessKey>%SESSKEY%</SessKey>
+
+
+    <helpPage>
+      <Type>HiddenDisplay</Type>
+      <Content>ViewDepositAcctBalance</Content>
+     </helpPage>
+</getBalInqRq>

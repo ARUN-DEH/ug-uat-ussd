@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+<title>Untitled</title>
+<!--Srikanth_Dyapa_Using google maps--><script type="text/javascript" src="http://maps.google.com/maps/api/js?v=3&amp;sensor=false"></script>
+<script type="text/javascript" data-dojo-config="'parseOnLoad':true,'async':true,'packages':[{'name':'gridx','location':'../gridx'},{'name':'clipart','location':'../../clipart'},{'name':'maqettaSamples','location':'../../../samples'},{'name':'maqettaTemplates','location':'../../../templates'},{'name':'maqetta','location':'../../maqetta'},{'name':'shapes','location':'../../shapes'},{'name':'widgets','location':'../../custom'}],'themeMap':[['Android','',['themes/android/android.css']],['BlackBerry','',['themes/blackberry/blackberry.css']],['iPad','',['themes/ipad/ipad.css']],['iPhone','',['themes/iphone/iphone.css']],['.*','',['themes/iphone/iphone.css']]],'mblThemeFiles':[],'mblLoadCompatPattern':''" src="lib/dojo/dojo/dojo.js"></script>
+<script type="text/javascript">
+require([
+  "dijit/dijit",
+  "dojo/parser",
+  "maqetta/space",
+  "maqetta/AppStates",
+  "dojox/mobile",
+  "dojox/mobile/deviceTheme",
+  "dojox/mobile/compat",
+  "dojox/mobile/Viewcontainer",
+  "dojox/mobile/Panel"
+]);
+</script>
+<style>@import "themes/claro/claro.css";@import "app.css";
+</style>
+<script type="text/javascript" src="app.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no"></meta>
+</head>
+<body class="claro" data-maq-device="android_480x800" data-maq-flow-layout="true" data-maq-comptype="mobile" data-maq-ws="collapse" id="myapp" data-maq-appstates="{}">
+ <div data-dojo-type="dojox.mobile.Viewcontainer" id="Panel_Lon_Balance_Ministatement" style="border-color: #000000; background-color: #FFFFFF; overflow: auto; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box; position: absolute; z-index: 900; left: 0px; top: 0px;" pagetype="update" styleclass="clsFMBViewContainer">
+   <div data-dojo-type="dojox.mobile.Panel" id="master_panel" styleclass="clsFMBmasterpanelstyle" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both">
+     <div data-dojo-type="dojox.mobile.Panel" id="header_panel" styleclass="clsFMBHeaderPanel" layout="none" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box; width: 462px; height: 61px;" showscrollbar="both">
+       <Custom dvwidget="html.custom" id="include_header" datatypename="IncludeJSP" name-valuepair="styleclass=sample" style="outline-width: 1px; outline-style: dotted; outline-color: #808080; width: 322px; height: 34px; left: 9px; top: 10px;" widget-id="IncludeJSPWidget_prathamesh_r"></Custom>
+     </div>
+     <div data-dojo-type="dojox.mobile.Panel" id="Moduleheaderpanel" styleclass="clsFMBModuleHeaderPanel" layout="none" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box; left: 2px; top: 6px; width: 450.5px; height: 58.600006103515625px;" showscrollbar="both">
+       <div data-dojo-type="dojox.mobile.Panel" id="module_panel" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both" styleclass="clsFMBModulecontentpnl">
+         <Label dvwidget="html.label" id="moduleheaderlabel" styleclass="clsFMBModuleLabel" style="color:#000000; white-space:normal; word-wrap:break-word; text-align:left; overflow:hidden;">
+           Label</Label>
+       </div>
+       <div data-dojo-type="dojox.mobile.Panel" id="module_help_panel" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both" styleclass="clsFMBHelpPanel">
+    <Custom dvwidget="html.custom" id="help" datatypename="HELP" name-valuepair="styleclass=clsFMBHelpPanel" style="outline-width:1px;outline-style: dotted;outline-color: #808080;height:0px; width:0px;" widget-id="HelpWidget_prathamesh_r"></Custom>
+      </div>
+       <div data-dojo-type="dojox.mobile.Panel" id="module_fav_panel" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both" styleclass="clsFMBFavPanel">
+        <Custom dvwidget="html.custom" id="favorite" datatypename="FAVORITE" name-valuepair="styleclass=clsFMBFavPanel" style="outline-width:1px;outline-style: dotted;outline-color: #808080;height:0px; width:0px;" widget-id="FavoriteWidget_prathamesh_r"></Custom>
+      </div>
+     </div>
+     <div data-dojo-type="dojox.mobile.Panel" id="body_panel" styleclass="clsFMBBodyPanel" layout="none" vscrollable="true" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box; width: 461px; height: 719px;" showscrollbar="both">
+       <div data-dojo-type="dojox.mobile.Panel" id="Account_no_panel" styleclass="clsFMBRowStyle" layout="none" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box; width: 452.5px; height: 57.600006103515625px; left: 2px; top: 86px;" showscrollbar="both">
+         <div data-dojo-type="dojox.mobile.Panel" id="accountnolbl_panel" styleclass="clsFMBElementStyle1" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both">
+           <Label dvwidget="html.label" id="Account_label" styleclass="clsFMBLabel" style="color: #000000; white-space: normal; word-wrap: break-word; text-align: left; overflow: hidden; width: 125.56666564941406px; height: 24px;">
+             Account No.</Label>
+         </div>
+         <div data-dojo-type="dojox.mobile.Panel" id="accountnovalue_panel" styleclass="clsFMBElementStyle2" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both">
+           <Label dvwidget="html.label" id="Account_value" styleclass="clsFMBLabelMedium" style="color: #000000; white-space: normal; word-wrap: break-word; text-align: left; overflow: hidden; left: 2px; top: 34.30000305175781px;">
+             xxxxxxxxx02</Label>
+         </div>
+       </div>
+       <div data-dojo-type="dojox.mobile.Panel" id="accounttype_panel" styleclass="clsFMBRowStyle" layout="none" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box; width: 446.5px; height: 55.600006103515625px; left: 5px; top: 158px;" showscrollbar="both">
+         <div data-dojo-type="dojox.mobile.Panel" id="accounttypelbl_panel" styleclass="clsFMBElementStyle1" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both">
+           <Label dvwidget="html.label" id="accounttype_label" styleclass="clsFMBLabel" style="color: #000000; white-space: normal; word-wrap: break-word; text-align: left; overflow: hidden; width: 118.96665954589844px;">
+             Account Type</Label>
+         </div>
+         <div data-dojo-type="dojox.mobile.Panel" id="accounttypeval_panel" styleclass="clsFMBElementStyle2" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both">
+           <Label dvwidget="html.label" id="accounttype_value" styleclass="clsFMBLabelMedium" style="color: #000000; white-space: normal; word-wrap: break-word; text-align: left; overflow: hidden; left: 2px; top: 27.300003051757812px; width: 66.80000305175781px;">
+             Loan</Label>
+         </div>
+       </div>
+       <div data-dojo-type="dojox.mobile.Panel" id="Nick_name_panel" styleclass="clsFMBRowStyle" layout="none" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box; width: 441.5px; height: 51.600006103515625px; left: 7.5px; top: 229px;" showscrollbar="both">
+         <div data-dojo-type="dojox.mobile.Panel" id="nicknamelbl_panel" styleclass="clsFMBElementStyle1" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both">
+           <Label dvwidget="html.label" id="Nick_name_label" styleclass="clsFMBLabel" style="color: #000000; white-space: normal; word-wrap: break-word; text-align: left; overflow: hidden; width: 114.13334655761719px; height: 24px;">
+             Nick Name</Label>
+         </div>
+         <div data-dojo-type="dojox.mobile.Panel" id="nicknameval_panel" styleclass="clsFMBRowStyle" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both">
+           <Label dvwidget="html.label" id="Nick_name_value" styleclass="clsFMBLabelMedium" style="color: #000000; white-space: normal; word-wrap: break-word; text-align: left; overflow: hidden; width: 69.11665344238281px; height: 23px; left: 2.2916717529296875px; top: 25.800003051757812px;">
+             Tom</Label>
+         </div>
+       </div>
+       <div data-dojo-type="dojox.mobile.Panel" id="Avlbal_panel" styleclass="clsFMBRowStyle" layout="none" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box; width: 441.5px; height: 62.600006103515625px; left: 9.800003051757812px; top: 296.8999938964844px;" showscrollbar="both">
+         <div data-dojo-type="dojox.mobile.Panel" id="availablelbl_panel" styleclass="clsFMBElementStyle1" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both">
+           <Label dvwidget="html.label" id="Avlbal_label" styleclass="clsFMBLabel" style="color: #000000; white-space: normal; word-wrap: break-word; text-align: left; overflow: hidden; width: 142.81668090820312px; height: 27px;">
+             Available Balance</Label>
+         </div>
+         <div data-dojo-type="dojox.mobile.Panel" id="availableval_panel" styleclass="clsFMBElementStyle2" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both">
+           <Label dvwidget="html.label" id="Avlbal_value" styleclass="clsFMBLabelMedium" style="color: #000000; white-space: normal; word-wrap: break-word; text-align: left; overflow: hidden; left: 2px; top: 36.80000305175781px; width: 129.03334045410156px; height: 24px;">
+             INR 50,0000.00</Label>
+         </div>
+       </div>
+       <div data-dojo-type="dojox.mobile.Panel" id="loanperiod_panel" styleclass="clsFMBRowStyle" layout="none" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box; width: 446.5px; height: 64.80000305175781px; left: 9.800003051757812px; top: 371px;" showscrollbar="both">
+         <div data-dojo-type="dojox.mobile.Panel" id="loanperiodlbl_panel" styleclass="clsFMBElementStyle1" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both">
+           <Label dvwidget="html.label" id="loanperiod_label" styleclass="clsFMBLabel" style="color: #000000; white-space: normal; word-wrap: break-word; text-align: left; overflow: hidden; left: 2px; top: 9px;">
+             Loan Period(months)</Label>
+         </div>
+         <div data-dojo-type="dojox.mobile.Panel" id="loanperiodvalue_panel" styleclass="clsFMBElementStyle2" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both">
+           <Label dvwidget="html.label" id="loanperiod_value" styleclass="clsFMBLabelMedium" style="color: #000000; white-space: normal; word-wrap: break-word; text-align: left; overflow: hidden; width: 39.90000915527344px; height: 21px; left: 6.000040454101562px; top: 30px;">
+             20</Label>
+         </div>
+       </div>
+       <div data-dojo-type="dojox.mobile.Panel" id="nxtinstallmentdate_panel" styleclass="clsFMBRowStyle" layout="none" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box; left: 9.800003051757812px; top: 444px; width: 444.5px; height: 59.80000305175781px;" showscrollbar="both">
+         <div data-dojo-type="dojox.mobile.Panel" id="nxtinstallmentdatelbl_panel" styleclass="clsFMBElementStyle1" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both">
+           <Label dvwidget="html.label" id="nextinstallmentdate_label" styleclass="clsFMBLabel" style="color: #000000; white-space: normal; word-wrap: break-word; text-align: left; overflow: hidden; width: 170.4666748046875px;">
+             Next Installment Date</Label>
+         </div>
+         <div data-dojo-type="dojox.mobile.Panel" id="nxtinstallmentdateval_panel" styleclass="clsFMBElementStyle2" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both">
+           <Label dvwidget="html.label" id="nextinstallmentdate_value" styleclass="clsFMBLabelMedium" style="color: #000000; white-space: normal; word-wrap: break-word; text-align: left; overflow: hidden; left: 2px; top: 33.900001525878906px;">
+             11.08.2002 12:00:00 AM</Label>
+         </div>
+       </div>
+       <div data-dojo-type="dojox.mobile.Panel" id="installmentamount_panel" styleclass="clsFMBRowStyle" layout="none" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box; width: 448.5px; height: 65.80000305175781px; left: 7.8000030517578125px; top: 511.20000000000005px;" showscrollbar="both">
+         <div data-dojo-type="dojox.mobile.Panel" id="installmentamntlabl_panel" styleclass="clsFMBElementStyle1" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both">
+           <Label dvwidget="html.label" id="installmentamnt_label" styleclass="clsFMBLabel" style="color: #000000; white-space: normal; word-wrap: break-word; text-align: left; overflow: hidden; width: 153.4666748046875px; height: 23px;">
+             Installment Amount</Label>
+         </div>
+         <div data-dojo-type="dojox.mobile.Panel" id="installmentamntval_panel" styleclass="clsFMBElementStyle2" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both">
+           <Label dvwidget="html.label" id="installmentamnt_value" styleclass="clsFMBLabelMedium" style="color: #000000; white-space: normal; word-wrap: break-word; text-align: left; overflow: hidden; left: 5.75px; top: 32.900001525878906px; width: 122.20001220703125px; height: 19px;">
+             5 1768.44 USD</Label>
+         </div>
+       </div>
+       <div data-dojo-type="dojox.mobile.Panel" id="button_panel" styleclass="clsFMBButtonPanel" layout="none" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box; left: 13.550003051757812px; top: 605.7px; width: 438.5px; height: 73.80000305175781px;" showscrollbar="both">
+         <Button dvwidget="html.button" id="Display_MiniStatement" styleclass="clsFMBContinueButton" type="submit" name="Display_MiniStatement" anchor="Panel_Ministatement" style="background-size: 100% 100%; background-position: center; overflow: hidden; type: button; width: 164px; height: 30px; left: 6px; top: 21.39996337890625px;">
+           Mini Statement</Button>
+         <Button dvwidget="html.button" id="Search_Transactions" styleclass="clsFMBContinueButton" type="submit" name="Search_Transactions" anchor="Panel_TransactionHistory_Criteria" style="background-size: 100% 100%; background-position: center; overflow: hidden; type: button; width: 183px; height: 28px; left: 210px; top: 22.39996337890625px;">
+           Transaction History</Button>
+       </div>
+     </div>
+   </div>
+ </div>
+</body>
+</html>

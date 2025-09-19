@@ -1,0 +1,116 @@
+<RequestLinksRq>
+	<NEWRQST>
+		<RESPONSE>
+			<REQUESTSLIST>
+			<L1>
+				<Type>LineBreak</Type>
+			</L1>
+				<REQUEST>
+					<RequestType>
+						<Type>HyperlinkDisplay</Type>
+						<Content>Report Lost Card</Content>
+						<Style>MainMenuStyle</Style>
+						<URL>LCR</URL>
+					</RequestType>
+				</REQUEST>
+				<L2>
+				<Type>LineBreak</Type>
+			</L2>
+				<REQUEST>
+					<RequestType>
+						<Type>HyperlinkDisplay</Type>
+						<Content>Change Credit Limit</Content>
+						<Style>MainMenuStyle</Style>
+						<URL>CCL</URL>
+					</RequestType>
+				</REQUEST>
+				<L3>
+				<Type>LineBreak</Type>
+			</L3>
+				<REQUEST>
+					<RequestType>
+						<Type>HyperlinkDisplay</Type>
+						<Content>New Cheque Book</Content>
+						<Style>MainMenuStyle</Style>
+						<URL>CHK</URL>
+					</RequestType>
+				</REQUEST>
+				<L4>
+				<Type>LineBreak</Type>
+			</L4>
+				<REQUEST>
+					<RequestType>
+						<Type>HyperlinkDisplay</Type>
+						<Content>Loan Account Opening</Content>
+						<Style>MainMenuStyle</Style>
+						<URL>LORRequest</URL>
+					</RequestType>
+				</REQUEST>
+			<L5>
+				<Type>LineBreak</Type>
+			</L5>	
+				<REQUEST>
+					<RequestType>
+						<Type>HyperlinkDisplay</Type>
+						<Content>Operative Account Opening</Content>
+						<Style>MainMenuStyle</Style>
+						<URL>ACO</URL>
+					</RequestType>
+				</REQUEST>
+				<L6>
+				<Type>LineBreak</Type>
+			</L6>
+				<REQUEST>
+					<RequestType>
+						<Type>HyperlinkDisplay</Type>
+						<Content>Fixed Deposit Renewal</Content>
+						<Style>MainMenuStyle</Style>
+						<URL>FDR</URL>
+					</RequestType>
+				</REQUEST>
+				<L7>
+				<Type>LineBreak</Type>
+			</L7>
+				<REQUEST>
+					<RequestType>
+						<Type>HyperlinkDisplay</Type>
+						<Content>Fixed Deposit Opening</Content>
+						<Style>MainMenuStyle</Style>
+						<URL>FDO</URL>
+					</RequestType>
+				</REQUEST>
+				<L8>
+				<Type>LineBreak</Type>
+			</L8>
+				<REQUEST>
+					<RequestType>
+						<Type>HyperlinkDisplay</Type>
+						<Content>Stop Cheque</Content>
+						<Style>MainMenuStyle</Style>
+						<URL>SCR</URL>
+					</RequestType>
+				</REQUEST>
+				<L9>
+				<Type>LineBreak</Type>
+			</L9>
+				<REQUEST>
+					<RequestType>
+						<Type>HyperlinkDisplay</Type>
+						<Content>Status Of Service Request</Content>
+						<Style>MainMenuStyle</Style>
+						<URL>SRS</URL>
+					</RequestType>
+				</REQUEST>
+				<L10>
+				<Type>LineBreak</Type>
+			</L10>
+			</REQUESTSLIST>
+		</RESPONSE>
+	</NEWRQST>
+	<SessKey>%SESSKEY%</SessKey>
+	<CancelRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Cancel</BtnValue>
+	</CancelRq>
+</RequestLinksRq>

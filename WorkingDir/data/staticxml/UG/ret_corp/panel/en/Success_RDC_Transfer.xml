@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Success_RDC_TransferPage</pageName>
+        <Header>Success_RDC_Transfer</Header>
+	<Record>	
+		<Question>What is Success_RDC_Transfer</Question>
+		<Answer>Success_RDC_Transfer</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

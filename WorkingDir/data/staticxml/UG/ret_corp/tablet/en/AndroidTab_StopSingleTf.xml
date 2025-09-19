@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>AndroidTab_StopSingleTfPage</pageName>
+        <Header>AndroidTab_StopSingleTf</Header>
+	<Record>	
+		<Question>What is AndroidTab_StopSingleTf</Question>
+		<Answer>AndroidTab_StopSingleTf</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

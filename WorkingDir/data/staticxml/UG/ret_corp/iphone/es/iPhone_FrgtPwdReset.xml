@@ -1,0 +1,9 @@
+<iPhone_FrgtPwdReset>
+    	<pageName>DashboardPage</pageName>
+        <Header>Dash board</Header>
+	<Record>	
+		<Question>_es</Question>
+		<Answer>Please enter the login /transaction password and submit to set the password _es</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</iPhone_FrgtPwdReset>

@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_ChangePwdPage</pageName>
+        <Header>Panel_ChangePwd</Header>
+	<Record>	
+		<Question>What is Panel_ChangePwd</Question>
+		<Answer>Panel_ChangePwd</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

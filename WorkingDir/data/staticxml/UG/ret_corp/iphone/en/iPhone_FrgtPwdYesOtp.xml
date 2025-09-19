@@ -1,0 +1,9 @@
+<iPhone_FrgtPwdYesOtp>
+    	<pageName>DashboardPage</pageName>
+        <Header>Dash board</Header>
+	<Record>	
+		<Question></Question>
+		<Answer>Please enter the OTP recieved to proceed </Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</iPhone_FrgtPwdYesOtp>

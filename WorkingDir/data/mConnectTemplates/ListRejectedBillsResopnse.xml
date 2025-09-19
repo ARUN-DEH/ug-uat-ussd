@@ -1,0 +1,194 @@
+<RejectedBillsRq>
+<Header>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<WelcomeNote>
+					<Type>Display</Type>
+					<Content>%CURRENT_PROFILE_LABEL%</Content>
+					<Style>userNameStyle</Style>
+				</WelcomeNote>
+			</List>
+
+			<List>
+				<Space1>
+					<Type>Space</Type>
+					<Value>&amp;#32;</Value>
+				</Space1>
+			</List>
+
+			<List>
+				<CurrentProfileDisp>%USER_ALIAS_NAME%</CurrentProfileDisp>
+			</List>
+		</ComboList>
+	</Header>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<Value>%BACK%</Value>
+					<BtnValue>%BACK%</BtnValue>
+					<Style>%btnBack%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__BACK__>
+			</List>
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Rejected Bills</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<Value>%LOGOUT%</Value>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnLogOut%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</LogOut>
+
+			</List>
+			<List>
+			
+                           <Help>
+      <Type>Button</Type>
+      <Value>%HELP%</Value>
+      <BtnValue>%HELP%</BtnValue>
+      <Style>%btnhelp%</Style>
+      <ScaleFactor>.2</ScaleFactor>
+      <ValidationEnabled>False</ValidationEnabled>
+      <DisplayType>Submit</DisplayType>
+    </Help>
+</List>
+
+			<List>
+				<__HOME__>
+					<Type>Button</Type>
+					<Value>%HOME%</Value>
+					<BtnValue>%HOME%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnHome%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__HOME__>
+
+			</List>
+			<List>%FAVORITES%</List>
+		</ComboList>
+	</Combo1>
+
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+
+	<StdBillerDisplayTable>
+		<Type>Table</Type>
+		<Style>AccountsDisplayTableStyle</Style>
+
+		<BillerHeader>
+			<Type>THeader</Type>
+			<Column1>
+				<BILLER_NAME>
+					<Type>Display</Type>
+					<Content/>
+				</BILLER_NAME>
+			</Column1>
+			<Column2>
+				<BILLER_NAME>
+					<Type>Display</Type>
+					<Content/>
+				</BILLER_NAME>
+			</Column2>
+
+		</BillerHeader>
+
+		<TEST>
+			<STANDARDBILLERS>
+				<Column1>
+					<REQ_ID>
+						<Type>RadioButton</Type>
+						<Options>
+							<Option>
+								<Value>%BILL_ID%|%NICKNAME%|%PAYEE_LIST_ID%|%BILL_AMT%|%BILL_DUE_DATE%|%CURRENCY%</Value>
+								<Checked>%check%</Checked>
+							</Option>
+						</Options>
+					</REQ_ID>
+				</Column1>
+
+				<Column2>
+					<NickName>
+						<Type>Display</Type>
+						<Content>%NICKNAME%</Content>
+						<Style>DBTableRD</Style>
+					</NickName>
+				</Column2>
+
+			</STANDARDBILLERS>
+
+			<STANDARDBILLERS>
+				<Column1>
+					<AMOUNT>
+						<Type>Display</Type>
+						<Content>Amount:</Content>
+					</AMOUNT>
+				</Column1>
+
+				<Column2>
+					<AMOUNT>
+						<Type>Display</Type>
+						<Content>%BILL_AMT%</Content>
+						<Style>DBTableRD</Style>
+					</AMOUNT>
+				</Column2>
+			</STANDARDBILLERS>
+
+			<STANDARDBILLERS>
+				<Column1>
+					<DATE>
+						<Type>Display</Type>
+						<Content>Due Date:</Content>
+					</DATE>
+				</Column1>
+
+				<Column2>
+					<DATE>
+						<Type>Display</Type>
+						<Content> %BILL_DUE_DATE%</Content>
+						<Style>DBTableRD</Style>
+					</DATE>
+				</Column2>
+			</STANDARDBILLERS>
+
+		</TEST>
+	</StdBillerDisplayTable>
+
+
+	<Details>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<Value>Details</Value>
+		<BtnValue>Details</BtnValue>
+		<Style>selectButton</Style>
+	</Details>
+
+	<SessKey>%SESSKEY%</SessKey>
+
+
+    <helpPage>
+      <Type>HiddenDisplay</Type>
+      <Content>ListRejectedBillsResopnse</Content>
+     </helpPage>
+</RejectedBillsRq>

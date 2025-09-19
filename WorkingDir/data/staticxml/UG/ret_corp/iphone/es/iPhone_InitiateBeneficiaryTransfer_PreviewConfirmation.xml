@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Account Transfer</pageName>
+        <Header>Account Transfer</Header>
+	<Record>	
+		<Question>What is iPhone_InitiateBeneficiaryTransfer_PreviewConfirmation_es</Question>
+		<Answer>iPhone_InitiateBeneficiaryTransfer_PreviewConfirmation_es</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

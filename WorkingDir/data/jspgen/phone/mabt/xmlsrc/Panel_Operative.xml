@@ -1,0 +1,231 @@
+
+
+<Viewcontainer id="Panel_Operative" styleclass="clsFMBViewcontainer" pagetype="New">
+  <Panel id="master_panel" styleclass="clsFMBmasterpanelstyle" showscrollbar="both" sepspacing="0">
+    <Panel id="header_panel" styleclass="clsFMBHeaderPanel" showscrollbar="both">
+     <IncludeJSP styleclass="sample" id="header_jsp"></IncludeJSP>
+     </Panel>
+    <Panel id="module_header_panel" styleclass="clsFMBModuleHeaderPanel" showscrollbar="both">
+	<Panel id="module_panel" styleclass="clsFMBModulecontentpnl" >
+   <Label id="module_label" styleclass="clsFMBModuleLabel" textalignment="left" fontcolor="#000000">
+       Operative Accounts</Label>
+	    </Panel>
+  <Panel id="help_panel" styleclass="clsFMBHelpPanel" >
+       <HELP styleclass="clsFMBHelpPanel" id="help"></HELP>
+      </Panel>  
+   </Panel>
+    <Panel id="body_panel" styleclass="clsFMBBodyPanel" showscrollbar="both">
+      
+<Pivot detailsheight="90%" id="PivotId" selectedpivot="0" styleclass="abc" summaryheight="10%" type="pivotsegment">
+	<Pivotview id="Seg1" styleclass="abc">
+	<Summary id="SummaryId1" itemwidth="280px" styleclass="abc">
+	<Label id="Seg1" name="Seg1" styleclass="clsFMBPivotTransfersSummaryLabel">Open Operative Account</Label>
+	</Summary>
+	<Details id="Seg1_Details" styleclass="abc">
+      
+      
+      <Panel id="Seg1_Panel" styleclass="clsFMBMainList" layout="vertical" showscrollbar="both" widget-id="PUsername_prathamesh_r">
+     <Panel id="date_panel" styleclass="clsFMBRowStyle" showscrollbar="both" widget-id="FMBDATE_sumalatha_kotturu">
+         <Panel id="date_display" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+           <Label id="date_text" styleclass="clsFMBLabel">
+             Date</Label>
+         </Panel>
+         <Panel id="date_input" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+           <Date id="PROCESS_DATE" styleclass="clsFMBDatePicker" name="PROCESS_DATE" format="dd-mm-yyyy">Aug-23-2013</Date>
+         </Panel>
+       </Panel>
+       <Panel id="amount_panel" styleclass="clsFMBRowStyle" showscrollbar="both" widget-id="FMBAMOUNT_sumalatha_kotturu" width="270">
+         <Panel id="amount_display" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+           <Label id="amount_text" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+             amount</Label>
+         </Panel>
+         <Panel id="amount_input" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+           <Input id="USERENTEREDAMOUNT" styleclass="clsFMBAmountTextbox" name="USERENTEREDAMOUNT" type="number"></Input>
+         </Panel>
+       </Panel>
+       <Panel id="currdropdown_panel" styleclass="clsFMBRowStyle" showscrollbar="both" widget-id="FMBSELECTCURRENCYDROPDOWN_sumalatha_kotturu" height="20%" width="303">
+         <Panel id="currency_display" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+           <Label id="currency_text" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+             Currency</Label>
+         </Panel>
+         <Panel id="currency_input" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+          <Select id="USERCHOSENCURRENCY" styleclass="clsFMBSelectCurrFreqDropDown" name="USERCHOSENCURRENCY" viewmode="picker" height="45" width="181" left="116" top="2">
+            <Option dvwidget="html.option" id="curr1" value="Item 1">
+              Item 1</Option>
+            <Option dvwidget="html.option" id="curr2" value="Item 2">
+              Item 2</Option>
+            <Option dvwidget="html.option" id="curr3" value="Item 3">
+              Item 3</Option>
+          </Select>
+        </Panel>
+       </Panel>
+       <Panel id="account_panel" styleclass="clsFMBRowStyle" showscrollbar="both" widget-id="FMBACCOUNTNO_sumalatha_kotturu" width="303" height="321" left="17" top="12">
+         <Panel id="account_display" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+           <Label id="account_text" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+             Account No.</Label>
+         </Panel>
+         <Panel id="account_input" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+           <Select id="USERCHOSENACCID" styleclass="clsFMBFromAcctDropDown" name="USERCHOSENACCID" viewmode="picker" height="45" width="300">
+             <Option dvwidget="html.option" id="acc1" value="Item 1">
+               Item 1</Option>
+             <Option dvwidget="html.option" id="acc2" value="Item 2">
+               Item 2</Option>
+             <Option dvwidget="html.option" id="acc3" value="Item 3">
+               Item 3</Option>
+           </Select>
+         </Panel>
+       </Panel>
+       <Panel id="branch_panel" styleclass="clsFMBRowStyle" showscrollbar="both" widget-id="FMBSELECTCURRENCYDROPDOWN_sumalatha_kotturu" height="20%" width="303">
+         <Panel id="branch_display" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+           <Label id="Opr_branch" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+             Branch</Label>
+         </Panel>
+         <Panel id="branch_input" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+           <Select id="OPERATIVEBRANCH" styleclass="clsFMBSelectCurrFreqDropDown" name="OPERATIVEBRANCH" viewmode="picker" height="45" width="181" left="116" top="2">
+             <Option dvwidget="html.option" id="b1" value="Item 1">
+               
+                 Item 1</Option>
+             <Option dvwidget="html.option" id="b2" value="Item 2">
+               
+               Item 2</Option>
+             <Option dvwidget="html.option" id="b3" value="Item 3">
+               
+                 Item 3</Option>
+           </Select>
+         </Panel>
+       </Panel>
+       <Panel id="details_panel" showscrollbar="both" styleclass="clsFMBRowStyle" height="20%" width="50%">
+         <Label id="persoanl_label" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+           
+             Personal Details</Label>
+       </Panel>
+       <Panel id="name_panel" styleclass="clsFMBRowStyle" showscrollbar="both" widget-id="FMBUSERNAME_prathamesh_r">
+         <Panel id="name_display" styleclass="clsFMBElementStyle1" showscrollbar="both">
+           <Label id="name_text" styleclass="clsFMBLabel">
+             
+              Name</Label>
+         </Panel>
+         <Panel id="name_input" styleclass="clsFMBElementStyle2" showscrollbar="both">
+           <Input id="USERNAME" styleclass="clsFMBTextbox" name="USERNAME" type="text"></Input>
+         </Panel>
+       </Panel>
+       <Panel id="address_panel" styleclass="clsFMBRowStyle" showscrollbar="both" widget-id="FMBUSERNAME_prathamesh_r">
+         <Panel id="address_display" styleclass="clsFMBElementStyle1" showscrollbar="both">
+           <Label id="address_label" styleclass="clsFMBLabel">
+             
+               Address</Label>
+         </Panel>
+         <Panel id="address_input" styleclass="clsFMBElementStyle2" showscrollbar="both">
+           <Input id="ADDRESS" name="ADDRESS" styleclass="clsFMBTextbox" type="textarea" height="45" width="300" fontsize="16" border="1" value=""></Input>
+         </Panel>
+       </Panel>
+       <Panel id="city_panel" styleclass="clsFMBRowStyle" showscrollbar="both" widget-id="PPassword_prathamesh_r">
+         <Panel id="city_display" styleclass="clsFMBElementStyle1" showscrollbar="both">
+           <Label id="city_label" styleclass="clsFMBLabel">
+             
+               City</Label>
+         </Panel>
+         <Panel id="city_input" styleclass="clsFMBElementStyle2" showscrollbar="both">
+           <Input id="CITY" styleclass="clsFMBTextbox" name="CITY" type="text"></Input>
+         </Panel>
+       </Panel>
+       <Panel id="pincode_panel" styleclass="clsFMBRowStyle" showscrollbar="both" widget-id="PPassword_prathamesh_r">
+         <Panel id="pincode_display" styleclass="clsFMBElementStyle1" showscrollbar="both">
+           <Label id="pincode_text" styleclass="clsFMBLabel">
+             
+               Pincode</Label>
+         </Panel>
+         <Panel id="pincode_input" styleclass="clsFMBElementStyle2" showscrollbar="both">
+           <Input id="PINCODE" styleclass="clsFMBTextbox" name="PINCODE" type="text"></Input>
+         </Panel>
+       </Panel>
+       <Panel id="country_panel" styleclass="clsFMBRowStyle" showscrollbar="both" widget-id="PPassword_prathamesh_r">
+   <Panel id="country_display" styleclass="clsFMBElementStyle1" showscrollbar="both">
+           <Label id="country_text" styleclass="clsFMBLabel">
+             
+               Country</Label>
+         </Panel>
+         <Panel id="country_input" styleclass="clsFMBElementStyle2" showscrollbar="both">
+           <Input id="COUNTRY" styleclass="clsFMBTextbox" name="COUNTRY" type="text"></Input>
+         </Panel>
+       </Panel>
+       <Panel id="button_seg1_panel" styleclass="clsFMBButtonPanel" showscrollbar="both" widget-id="FMBFormTwoButton_sivanagaraju_k">
+         <Button id="Cancel" styleclass="clsFMBButtonCancel" type="button" name="Cancel" anchor="Panel_ServiceRqs">
+           Cancel</Button>
+         <Button id="Confirm" styleclass="clsFMBContinueButton" type="submit" name="Confirm">
+           Submit</Button>
+       </Panel>
+     </Panel>
+     
+      </Details></Pivotview>
+
+<Pivotview id="Seg2" styleclass="abc"> <Summary id="SummaryId2" itemwidth="340px" styleclass="abc">
+<Label id="Seg2" name="Seg2" styleclass="clsFMBPivotTransfersSummaryLabel">Request Demand Draft</Label>
+</Summary> <Details id="Seg2_Details" styleclass="abc">
+      
+      <Panel id="Seg2_Panel" styleclass="clsFMBMainList" layout="vertical" showscrollbar="both" widget-id="PUsername_prathamesh_r">
+        <Panel id="acc_panel" styleclass="clsFMBRowStyle" showscrollbar="both" widget-id="FMBACCOUNTNO_sumalatha_kotturu" width="303" height="321" left="17" top="12">
+          <Panel id="acc_label" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+            <Label id="accountnolabel" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+              Account No.</Label>
+          </Panel>
+          <Panel id="acc_value" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+<Select id="ACCOUNTNO" styleclass="clsFMBFromAcctDropDown" name="ACCOUNTNO" viewmode="picker" height="45" width="300">
+              <Option dvwidget="html.option" id="id1" value="Item 1">
+                Item 1</Option>
+              <Option dvwidget="html.option" id="id2" value="Item 2">
+              Item 2</Option>
+              <Option dvwidget="html.option" id="id3" value="Item 3">
+                Item 3</Option>
+            </Select>
+          </Panel>
+          </Panel>
+        <Panel id="benif_name_panel" styleclass="clsFMBRowStyle" showscrollbar="both" widget-id="FMBUSERNAME_prathamesh_r">
+          <Panel id="benif_name" styleclass="clsFMBElementStyle1" showscrollbar="both">
+            <Label id="benif_label" styleclass="clsFMBLabel">
+              Name</Label>
+          </Panel>
+          <Panel id="benif_value" styleclass="clsFMBElementStyle2" showscrollbar="both">
+            <Input id="BENIF_NAME" styleclass="clsFMBTextbox" name="BENIF_NAME" type="text"></Input>
+          </Panel>
+        </Panel>
+        <Panel id="rddcity_panel" styleclass="clsFMBRowStyle" showscrollbar="both" widget-id="PPassword_prathamesh_r">
+        <Panel id="city_label_panel" styleclass="clsFMBElementStyle1" showscrollbar="both">
+            <Label id="rdd_city_label" styleclass="clsFMBLabel">
+              City</Label>
+          </Panel>
+          <Panel id="city_value_panel" styleclass="clsFMBElementStyle2" showscrollbar="both">
+            <Input id="CITY_RDD" styleclass="clsFMBTextbox" name="CITY" type="text"></Input>
+          </Panel>
+        </Panel>
+        <Panel id="rddamount_panel" styleclass="clsFMBRowStyle" showscrollbar="both" widget-id="FMBAMOUNT_sumalatha_kotturu" width="270">
+        <Panel id="amount_label" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+         <Label id="label_amount" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+             amount</Label>
+         </Panel>
+          <Panel id="amount_value" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+           <Input id="AMOUNT" styleclass="clsFMBAmountTextbox" name="AMOUNT" type="number"></Input>
+         </Panel>
+        </Panel>
+        <Panel id="rddbranch_panel" styleclass="clsFMBRowStyle" showscrollbar="both" widget-id="PPassword_prathamesh_r">
+        <Panel id="branchlabel" styleclass="clsFMBElementStyle1" showscrollbar="both">
+       <Label id="branchtext" styleclass="clsFMBLabel">
+             Branch</Label>
+         </Panel>
+          <Panel id="branch_value" styleclass="clsFMBElementStyle7" showscrollbar="both">
+          <Input id="BRANCH" styleclass="clsFMBPasswordTextbox_OTP" name="BRANCH" type="text" value="${BRANCH_NAME}"></Input>
+          <Button id="lookup" styleclass="clsFMBContinueButton" type="submit" name="lookup" height="45" width="300">
+            Search</Button>
+        </Panel>
+          </Panel>
+        <Panel id="rdd_button_panel" styleclass="clsFMBButtonPanel" showscrollbar="both" widget-id="FMBFormTwoButton_sivanagaraju_k">
+          <Button id="Cancel_rdd" styleclass="clsFMBButtonCancel" type="button" name="Cancel_rdd" anchor="Panel_ServiceRqs">
+            Cancel</Button>
+          <Button id="Confirm_rdd" styleclass="clsFMBContinueButton" type="submit" name="Confirm_rdd">
+            Submit</Button>
+        </Panel>
+      </Panel>
+         </Details></Pivotview></Pivot>
+    </Panel>
+  </Panel>
+</Viewcontainer>

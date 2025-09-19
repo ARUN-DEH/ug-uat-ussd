@@ -1,0 +1,308 @@
+<DashBoardMenuRq>
+	<JavaScriptFile>Expand.js</JavaScriptFile>
+	<LoadScript>
+		<OnLoad>close('divindex1','divindex2','divindex4','','')</OnLoad>
+	</LoadScript>
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Accounts Dashboard</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue></BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>btnLogOut</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</LogOut>
+			</List>
+		</ComboList>
+	</Combo1>
+
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+	<Header>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<WelcomeNote>
+					<Type>Display</Type>
+					<Content>Welcome </Content>
+					<Style>userNameStyle</Style>
+				</WelcomeNote>
+			</List>
+
+			<List>
+				<Space1>
+					<Type>Space</Type>
+					<Value>&amp;#32;</Value>
+				</Space1>
+			</List>
+
+			<List>
+				<UserName>
+					<Type>Display</Type>
+					<Content>%USER_FIRST_NAME%</Content>
+					<Style>userNameStyle</Style>
+				</UserName>
+			</List>
+		</ComboList>
+	</Header>
+
+	<Header>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<LastLogin>
+					<Type>Display</Type>
+					<Content>Last Login Time :</Content>
+					<Style>LastLoginStyle</Style>
+				</LastLogin>
+			</List>
+
+			<List>
+				<LastLoginTime>
+					<Type>Display</Type>
+					<Content>%LAST_LOGIN_TIME%</Content>
+					<Style>LastLoginStyle</Style>
+				</LastLoginTime>
+			</List>
+		</ComboList>
+	</Header>
+
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+		<BlockStyle>clsBlockStyle</BlockStyle>
+	</LineBreak1>
+	<SampleDivStart>
+		<Type>DIVStart</Type>
+		<Value>page_style</Value>
+	</SampleDivStart>
+
+	<Combo1>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<DB_ACCOUNT_TYPE>
+					<Type>Button</Type>
+					<DisplayType>Submit</DisplayType>
+					<BtnValue>Operative</BtnValue>
+					<ValidationEnabled>False</ValidationEnabled>
+					<Style>%style1%</Style>
+				</DB_ACCOUNT_TYPE>
+			</List>
+			<List>
+				<DB_ACCOUNT_TYPE>
+					<Type>Button</Type>
+					<DisplayType>Submit</DisplayType>
+					<BtnValue>Deposit</BtnValue>
+					<ValidationEnabled>False</ValidationEnabled>
+					<Style>%style2%</Style>
+				</DB_ACCOUNT_TYPE>
+			</List>
+			<List>
+				<DB_ACCOUNT_TYPE>
+					<Type>Button</Type>
+					<DisplayType>Submit</DisplayType>
+					<BtnValue>Loan</BtnValue>
+					<ValidationEnabled>False</ValidationEnabled>
+					<Style>%style3%</Style>
+				</DB_ACCOUNT_TYPE>
+			</List>
+		</ComboList>
+	</Combo1>
+	<SampleDivStart>
+		<Type>DIVStart</Type>
+		<Value>TotalAmt</Value>
+	</SampleDivStart>
+	<message>
+		<Type>Display</Type>
+		<Content>Total Balance in %accountType% A/C: %totalAmount%
+		</Content>
+		<Style>TotalAmt</Style>
+	</message>
+	<SampleDivEnd>
+		<Type>DIVEnd</Type>
+	</SampleDivEnd>
+	<AccountsDisplayTable>
+		<Type>Table</Type>
+		<Style>AccountsDisplayTableStyle</Style>
+		<AccountsHeader>
+			<Type>THeader</Type>
+			<Column1>
+				<db_acc2>
+					<Type>Display</Type>
+					<Content>Account ID</Content>
+					<Style>userNameStyle</Style>
+				</db_acc2>
+			</Column1>
+
+			<Column2>
+				<db_acc3>
+					<Type>Display</Type>
+					<Content>Account Balance</Content>
+					<Style>userNameStyle</Style>
+				</db_acc3>
+			</Column2>
+			<Column3>
+				<db_acc3>
+					<Type>Display</Type>
+					<Content>Amount Type</Content>
+					<Style>userNameStyle</Style>
+				</db_acc3>
+			</Column3>
+			<Column4>
+				<db_acc3>
+					<Type>Display</Type>
+					<Content>NickName</Content>
+					<Style>userNameStyle</Style>
+				</db_acc3>
+			</Column4>
+		</AccountsHeader>
+		<ACCOUNT_DETAIL>
+
+			<ACCOUNTS>
+				<Column1>
+					<DB_ACCOUNT_ID>
+						<Type>Button</Type>
+						<DisplayType>Submit</DisplayType>
+						<BtnValue>%account%</BtnValue>
+						<ValidationEnabled>False</ValidationEnabled>
+						<Align>center</Align>
+						<Style>HyperButton</Style>
+					</DB_ACCOUNT_ID>
+				</Column1>
+
+				<Column2>
+					<amount>
+						<Type>Display</Type>
+						<Content>%Balance%</Content>
+					</amount>
+				</Column2>
+				<Column3>
+					<amount>
+						<Type>Display</Type>
+						<Content>%AmountType%</Content>
+					</amount>
+				</Column3>
+				<Column4>
+					<amount>
+						<Type>Display</Type>
+						<Content>%NickName%</Content>
+					</amount>
+				</Column4>
+			</ACCOUNTS>
+		</ACCOUNT_DETAIL>
+	</AccountsDisplayTable>
+
+	<SampleDivEnd>
+		<Type>DIVEnd</Type>
+	</SampleDivEnd>
+
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+	<TxfrButtonRq>
+		<Type>Hyperlink2Anchor</Type>
+		<Content>Payments/Transfers</Content>
+		<AccessKey>1</AccessKey>
+		<OnClick>openClose('divindex1')</OnClick>
+		<Style>MainMenuStyle</Style>
+	</TxfrButtonRq>
+	<SampleDivStart>
+		<Type>DIVStart</Type>
+		<Value>divindex1</Value>
+		<Style>clsDiv</Style>
+	</SampleDivStart>
+	<MBMenuList>
+		<Name>
+			<Type>HyperlinkDisplay</Type>
+			<Content>Self Fund Transfer</Content>
+			<URL>SelfTransferUrlRq</URL>
+			<Style>TabStyle</Style>
+		</Name>
+	</MBMenuList>
+	<MBMenuList>
+		<MortLoanAcct>
+			<Type>HyperlinkDisplay</Type>
+			<Content>Third Party Transfer</Content>
+			<URL>CounterPartyUrlRq</URL>
+			<Style>TabStyle</Style>
+		</MortLoanAcct>
+	</MBMenuList>
+	<SampleDivEnd>
+		<Type>DIVEnd</Type>
+	</SampleDivEnd>
+	
+	
+		<TxnHistoryRq>
+		<Type>Hyperlink2Anchor</Type>
+		<Content>Transaction History</Content>
+		<AccessKey>1</AccessKey>
+		<OnClick>openClose('divindex2')</OnClick>
+		<Style>MainMenuStyle</Style>
+	</TxnHistoryRq>
+	<SampleDivStart>
+		<Type>DIVStart</Type>
+		<Value>divindex2</Value>
+		<Style>clsDiv</Style>
+	</SampleDivStart>
+	<MBMenuList>
+		<Name>
+			<Type>HyperlinkDisplay</Type>
+			<Content>Mini Statement</Content>
+			<URL>MiniStatementRq</URL>
+			<Style>TabStyle</Style>
+		</Name>
+	</MBMenuList>
+	<MBMenuList>
+		<MortLoanAcct>
+			<Type>HyperlinkDisplay</Type>
+			<Content>Transaction Details</Content>
+			<URL>TranHistoryRq</URL>
+			<Style>TabStyle</Style>
+		</MortLoanAcct>
+	</MBMenuList>
+	<SampleDivEnd>
+		<Type>DIVEnd</Type>
+	</SampleDivEnd>
+	<OtherTaskRq>
+		<Type>Hyperlink2Anchor</Type>
+		<Content>Other Tasks</Content>
+		<AccessKey>1</AccessKey>
+		<Style>MainMenuStyle</Style>
+		<OnClick>openClose('divindex4')</OnClick>
+	</OtherTaskRq>
+	<SampleDivStart>
+		<Type>DIVStart</Type>
+		<Value>divindex4</Value>
+		<Style>clsDiv</Style>
+	</SampleDivStart>
+	<MBMenuList>
+		<Name>
+			<Type>HyperlinkDisplay</Type>
+			<Content>MainMenu</Content>
+			<URL>LoginRs&amp;DB_ACCOUNT_ID=%ACCOUNT_ID</URL>
+			<Style>TabStyle</Style>
+		</Name>
+	</MBMenuList>
+	<SampleDivEnd>
+		<Type>DIVEnd</Type>
+	</SampleDivEnd>
+	<LineBreak1>
+		<Type>LineBreak</Type>
+	</LineBreak1>
+	<SessKey>%SESSKEY%</SessKey>
+</DashBoardMenuRq>

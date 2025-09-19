@@ -1,0 +1,104 @@
+
+
+<Viewcontainer id="Panel_InitiateBeneficiaryTransfer_PreviewConfirmation" pagetype="New" styleclass="clsFMBViewcontainer" bgcolor="#FFFFFF" bordercolor="#000000"  sepspacing="0" left="2" top="2">
+  <Panel id="pnl_master" styleclass="clsFMBmasterpanelstyle" showscrollbar="both" left="7" top="2" width="329" height="475">
+    <Panel id="header_panel" styleclass="clsFMBHeaderPanel" showscrollbar="none" widget-id="LoggedInHeaderWidget_prathamesh_r" left="2" top="2" width="300">
+      <IncludeJSP styleclass="sample" id="INC_HEADER"></IncludeJSP>
+      </Panel>
+    <Panel id="module_header" styleclass="clsFMBModuleHeaderPanel" showscrollbar="both" width="327" left="2" top="2" height="56">
+      <Panel id="pnl_modulelabel" styleclass="clsFMBModulecontentpnl" showscrollbar="both" height="20%" left="70" top="2" width="250">
+        <Label id="module_label" styleclass="clsFMBModuleLabel" fontcolor="#000000">
+          Beneficiary Account Transfer</Label>
+      </Panel>
+      <Panel id="PNL_help" styleclass="clsFMBHelpPanel" showscrollbar="both" height="20%" left="2" top="2" width="300">
+       <HELP styleclass="clsFMBHelpPanel" id="help"></HELP>
+       </Panel>
+      </Panel>
+    <Panel id="body_panel" styleclass="clsFMBBodyPanel" layout="vertical" showscrollbar="both" sepspacing="0" width="331" height="423" left="9" top="49">
+      <Panel id="pbl_FromDetails" styleclass="clsFMBRowStyle" showscrollbar="both" left="2" top="12" height="44" width="292">
+        <Panel id="pnl_from" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" left="2" top="11" width="94">
+          <Label id="lbl_from" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000" height="18" left="26" top="12" width="103">
+            From</Label>
+        </Panel>
+        <Panel id="pnl_fromvalue" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="129" left="188" top="10">
+          <Label id="lbl_fromValue" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000" height="18" width="103" left="146" top="6"></Label>
+        </Panel>
+      </Panel>
+      <Panel id="pnl_To" styleclass="clsFMBRowStyle" showscrollbar="both" height="36" width="293">
+        <Panel id="pnl_lblto" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" left="2" top="14" width="86">
+          <Label id="lbl_To" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000" left="26" top="7" width="100">
+            To</Label>
+        </Panel>
+        <Panel id="pnl_tovalue" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" left="193" top="14" width="92">
+          <Label id="lbl_ToValue" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000" height="18" width="103" left="154" top="8"></Label>
+        </Panel>
+      </Panel>
+      <Panel id="pnl_Amount" styleclass="clsFMBRowStyle" showscrollbar="both" left="3" top="133" height="44" width="291">
+        <Panel id="pnl_lblamt" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" left="9" top="17" width="89">
+          <Label id="lbl_amount" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000" width="169" height="12" left="23" top="9">
+            Amount</Label>
+        </Panel>
+        <Panel id="pnl_amtval" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" left="165" top="15" width="116">
+          <Label id="lbl_amountValue" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000" height="18" width="103" left="131" top="15"></Label>
+        </Panel>
+      </Panel>
+      <Panel id="pnl_ExchangeRate" styleclass="clsFMBRowStyle" showscrollbar="both" height="20%" width="300" left="40" top="33">
+        <Panel id="pnl_ExchngeRate" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" left="52" top="5" width="265">
+          <Label id="lbl_ExchngeRate" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000" left="24" top="2">
+            Label</Label>
+        </Panel>
+        <Panel id="pnl_ExchngeRatevalue" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" left="2" top="1" width="263">
+      <Label id="lbl_ExchngeRatevalue" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000" left="132" top="2">
+            Label</Label>
+        </Panel>
+        </Panel>
+      <Panel id="pnl_NetworkId" styleclass="clsFMBRowStyle" showscrollbar="both" height="20%" width="300" left="40" top="72">
+        <Panel id="pnllbl_NetowrkId" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" left="52" top="5" width="265">
+          <Label id="lbl_networkId" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000" left="24" top="2">
+            Label</Label>
+        </Panel>
+        <Panel id="pnllbl_NetworkIdvalue" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" left="2" top="1" width="263">
+          <Label id="lbl_netowrkIdvalue" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000" left="132" top="2">
+            Label</Label>
+        </Panel>
+      </Panel>
+      <Panel id="pnl_NotificationDtls" styleclass="clsFMBRowStyle" showscrollbar="both" height="20%" left="2" top="41" width="300" list="ValueObject7">
+        <Panel id="pnllbl_NotificationDtls" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" left="52" top="5" width="265">
+          <Label id="lbl_notificationDtls" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000" left="24" top="2">
+            Label</Label>
+        </Panel>
+        <Panel id="pnllbl_NotificationDtlsvalue" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" left="2" top="1" width="263">
+          <Label id="lbl_notificationDtlsvalue" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000" left="132" top="2">
+            Label</Label>
+        </Panel>
+      </Panel>
+      <Panel id="pnl_Date" styleclass="clsFMBRowStyle" showscrollbar="both" left="4" top="268" height="59" width="290">
+        <Panel id="pnl_lbldate" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" left="2" top="23" width="76">
+          <Label id="lbl_date" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000" left="23" top="16" width="100">
+            Date</Label>
+        </Panel>
+        <Panel id="pnl_datevalue" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="121" left="155" top="26">
+          <Label id="lbl_dateVAlue" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000" width="103" height="23" left="147" top="17"></Label>
+        </Panel>
+      </Panel>
+      <Panel id="pnl_Remarks" styleclass="clsFMBRowStyle" showscrollbar="both" left="2" top="334" height="72" width="292">
+        <Panel id="pnl_remarks" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" left="10" top="23" width="131">
+          <Label id="lbl_remarks" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000" left="24" top="14" width="102">
+            Remarks</Label>
+        </Panel>
+        <Panel id="pnl_remvalue" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="118" left="164" top="23">
+          <Label id="lbl_remarksvalue" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000" width="103" height="23" left="147" top="17"></Label>
+        </Panel>
+      </Panel>
+      <Panel id=" module_auth_panel" styleclass="clsFMBAuthPanel" showscrollbar="both" height="20%" left="120" top="8" width="198">
+       <AUTHORIZATION styleclass="clsFMBAuthPanel" id="auth"></AUTHORIZATION>
+       </Panel>
+      <Panel id="pnl_btns" styleclass="clsFMBFormTwoButton" showscrollbar="both" widget-id="FMBFORMTWOBUTTONS_sumalatha_kotturu" height="54" width="302" left="2" top="252">
+        <Button id="Button" styleclass="clsFMBButtonCancel" type="button" name="Button" height="45" width="176" left="2" top="8" anchor="Panel_TransactionMenu">
+          Cancel</Button>
+        <Button id="TransRq" styleclass="clsFMBContinueButton" type="submit" name="TransRq" height="45" width="149" left="151" top="1">
+          Submit</Button>
+      </Panel>
+    </Panel>
+  </Panel>
+</Viewcontainer>

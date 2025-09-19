@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>DashboardPagea</pageName>
+        <Header>Status of Requests</Header>
+	<Record>	
+		<Question>What is iPhone_StatusOfRequest_Cnf</Question>
+		<Answer>iPhone_StatusOfRequest_Cnf</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

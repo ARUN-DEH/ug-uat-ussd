@@ -1,0 +1,11 @@
+<Help>
+    	<pageName>DemandDraftConfirm</pageName>
+        <Header>Request Demand Draft</Header>
+	<Record>	
+		<Question>What is Request Demand Draft Confirmation page?_es</Question>
+		<Answer>This is confirmation page displaying all the required details provided by user for requesting Demand Draft._es</Answer>		
+	</Record>
+	
+        <Footer>This is help page</Footer>
+</Help>
+

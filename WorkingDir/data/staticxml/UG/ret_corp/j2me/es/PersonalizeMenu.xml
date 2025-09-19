@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>PersonalizeMenu</pageName>
+        <Header>Personalize Menu</Header>
+	<Record>	
+		<Question>What is Personalize Menu_es</Question>
+		<Answer>Personalize Menu_es</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

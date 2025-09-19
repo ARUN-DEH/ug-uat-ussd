@@ -1,0 +1,104 @@
+
+<REGISTERBILLERRQ>
+
+<BILLER_NAME1>
+ <Type>Combo</Type>
+ <Style>BodyText</Style>
+    <ComboList>
+        <Style>Combo</Style>
+        <List>     
+<DEMO>		
+             <Type>Display</Type> 
+             <Content>Biller Name:</Content>                
+                      
+      </DEMO>	
+	  <DEMO>	
+             <Type>Display</Type>
+             <Content>%BNF_NAME%</Content> 
+            
+     </DEMO>	
+        </List>
+    </ComboList>
+</BILLER_NAME1>
+<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+<BILLER_NICK_NAME>
+	<Type>Text</Type> 
+	  <Title>NickName :</Title> 
+	  <Value>  </Value > 
+	  <Size>25</Size> 
+	  <TSize>10</TSize>
+	  <Rqd>True</Rqd>
+	  <Style>BodyText</Style>
+</BILLER_NICK_NAME>
+<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+<CONSUMER_CODE>
+	   <Type>Text</Type> 
+	  <Title>Consumer Code:</Title> 
+	  <Value>  </Value > 
+	  <Size>25</Size> 
+	  <TSize>10</TSize>
+	  <Rqd>True</Rqd>
+	  <Style>BodyText</Style>
+</CONSUMER_CODE>
+<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+<USER_ID>
+	    <Type>Text</Type> 
+	  <Title>User ID :</Title> 
+	  <Value>  </Value > 
+	  <Size>25</Size> 
+	  <TSize>10</TSize>
+	  <Rqd>True</Rqd>
+	  <Style>BodyText</Style>
+</USER_ID>
+<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+<TRANSACTION_PASSWORD>
+ <Type>Password</Type> 
+  <Title> Transaction Password :</Title> 
+  <Size>8</Size> 
+ <TSize>10</TSize> 
+ <Rqd>True</Rqd> 
+ <Style>BodyText</Style>
+</TRANSACTION_PASSWORD>
+ <linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+		
+<SessKey>%SESSKEY%</SessKey>
+	<Combo1>
+		<Type>Combo</Type> 
+		<ComboList>
+			<List>
+				<BillerDetailsSubmitRq>
+					<Type>Button</Type> 
+					<DisplayType>Submit</DisplayType> 
+					<BtnValue>Submit</BtnValue> 
+					<Style>CancelButton</Style>
+				</BillerDetailsSubmitRq>
+			</List>
+			<List>
+				<Space>
+					<Type>Space</Type> 
+					<Value>&#160;&#160;&#160;&#160;&#160;&#160;</Value> 
+				</Space>
+			</List>
+			<List>
+				<BillerDetailsCancelRq>
+					<Type>Button</Type> 
+					<DisplayType>Submit</DisplayType> 
+					<BtnValue>Back</BtnValue> 
+					<ValidationEnabled>False</ValidationEnabled> 
+					<Style>CancelButton</Style>
+				</BillerDetailsCancelRq>			
+			</List>
+		</ComboList>
+	</Combo1>
+</REGISTERBILLERRQ>

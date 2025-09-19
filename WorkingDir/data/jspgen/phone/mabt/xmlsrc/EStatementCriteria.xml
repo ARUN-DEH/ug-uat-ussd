@@ -1,0 +1,61 @@
+
+
+<Viewcontainer id="EStatementCriteria" styleclass="clsFMBViewcontainer" pagetype="New" bgcolor="#FFFFFF" bordercolor="#000000" sepspacing="0">
+   <Panel id="masterPanel" styleclass="clsFMBmasterpanelstyle" layout="vertical" showscrollbar="both" sepspacing="0">
+     <Panel id="headerPanel" styleclass="clsFMBHeaderPanel" showscrollbar="both" width="100%" height="15%" sepspacing="0">
+       <IncludeJSP styleclass="sample" id="customJSP"></IncludeJSP>
+       </Panel>
+     <Panel id="titlePanel" styleclass="clsFMBModuleHeaderPanel" showscrollbar="both" sepspacing="0">
+       <Panel id="moduleLabelPanel" styleclass="clsFMBModulecontentpnl" showscrollbar="both" height="20%" width="50%">
+         <Label id="module_label" styleclass="clsFMBModuleLabel" textalignment="left" fontcolor="#000000">
+           EStatements</Label>
+       </Panel>
+         <Panel id="favPanel" styleclass="clsFMBFavPanel" showscrollbar="both" height="20%" width="50%">
+         <FAVORITE styleclass="clsFMBFavPanel" id="favorite"></FAVORITE>
+         </Panel>
+       <Panel id="helpPanel" styleclass="clsFMBHelpPanel" showscrollbar="both" height="20%" width="50%">
+         <HELP styleclass="clsFMBHelpPanel" id="help"></HELP>
+         </Panel>
+     
+     </Panel>
+     <Panel id="bodyPanel" styleclass="clsFMBBodyPanel" layout="vertical" showscrollbar="both" sepspacing="0" left="2" top="96">
+       <Panel id="stat_type_pnl" styleclass="clsFMBRowStyle" showscrollbar="both" height="20%" width="50%">
+         <Panel id="stat_type_lbl_pnl" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+           <Label id="stat_type_lbl" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+             Stmt Type</Label>
+         </Panel>
+         <Panel id="stat_type_val_pnl" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" width="50%">
+          <Select id="STMT_TYPE" styleclass="clsFMBFromAcctDropDown" name="STMT_TYPE" viewmode="picker">
+         </Select>
+        </Panel>
+       </Panel>
+        <Label id="acctlbl" styleclass="abc" textalignment="left" fontcolor="#000000">
+         Label</Label>
+       
+       <Panel id="date_pnl" styleclass="clsFMBRowStyle" showscrollbar="both" height="20%" width="50%">
+         <Panel id="date_lbl_pnl" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" width="50%">
+        <Label id="from_lbl" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000" >Date</Label>
+        </Panel>
+         <Panel id="date_val_pnl" styleclass="clsFMBElementStyle3" showscrollbar="both" height="20%" width="50%">
+         <Panel id="datepickerleft_panel" showscrollbar="both" styleclass="clsFMBHalfHorizontalPanel" height="20%" width="50%">
+      <Date id="txnSrcFromDate" styleclass="clsFMBDatePicker" border="1" name="txnSrcFromDate" format="dd,mmm,yy">Aug-23-2013</Date>
+        </Panel>
+         <Panel id="datepickerright_panel" showscrollbar="both" styleclass="clsFMBHalfHorizontalPanel" height="20%" width="50%">
+          <Date id="txnSrcToDate" styleclass="clsFMBDatePicker" border="1" name="txnSrcToDate" format="dd,mmm,yy">Aug-23-2013</Date>
+        </Panel>
+       </Panel>
+         </Panel>
+       <Panel id="btn_pnl" styleclass="clsFMBButtonPanel" showscrollbar="both" height="20%" width="50%">
+         <Panel id="button_panel" styleclass="clsFMBBackEventPanel" showscrollbar="both" height="20%" width="50%">
+  <Label id="OkSingle" styleclass="clsFMBBackLabel" textalignment="left" fontcolor="#000000">
+    Label</Label>
+  <Events>
+    <Event type="click" action="onbackkeypressed"></Event>
+  </Events>
+</Panel>
+         <Button id="eStatementSubmitRq" styleclass="clsFMBContinueButton" type="submit" name="eStatementSubmitRq">
+           Go</Button>
+       </Panel>
+     </Panel>
+   </Panel>
+ </Viewcontainer>

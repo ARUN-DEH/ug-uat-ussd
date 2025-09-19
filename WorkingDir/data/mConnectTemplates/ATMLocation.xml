@@ -1,0 +1,97 @@
+<ATMLocator>
+	<HeaderDisplay>
+		<Type>Display</Type>
+		<Content>%SEARCH_FOR% Locator</Content>
+		<Style>headerText</Style>
+	</HeaderDisplay>
+<List>
+				
+			   <Help>
+      <Type>Button</Type>
+      <Value>%HELP%</Value>
+      <BtnValue>%HELP%</BtnValue>
+      <Style>%btnhelp%</Style>
+      <ScaleFactor>.2</ScaleFactor>
+      <ValidationEnabled>False</ValidationEnabled>
+      <DisplayType>Submit</DisplayType>
+    </Help>
+</List>
+	<NewLine>
+		<Type>LineBreak</Type>
+	</NewLine>
+
+	<HeaderDisplay>
+		<Type>Display</Type>
+		<Content>%NO_OF_ATM% found</Content>
+	</HeaderDisplay>
+
+	<NewLine>
+		<Type>LineBreak</Type>
+	</NewLine>
+
+	<ATMS>
+		<HeaderDisplay>
+			<Type>Combo</Type>
+			<ComboList>
+				<List>
+					<accountId>
+						<Type>Display</Type>
+						<Content>%SRL_NO%.%BANK_NAME%</Content>
+						<Style>BodytextCol1</Style>
+					</accountId>
+				</List>
+
+				<List>
+					<amount>
+						<Type>Display</Type>
+						<Content>%BANK_ADDRESS%</Content>
+						<Style>BodytextCol2</Style>
+					</amount>
+				</List>
+				
+<Space1>
+	  <Type>Space</Type> 
+	  <Value>&amp;#32;</Value> 
+   </Space1>
+
+			</ComboList>
+		</HeaderDisplay>
+	</ATMS>
+
+	<MapBtn>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Locate</BtnValue>
+		<Value>Locate</Value>
+	</MapBtn>
+
+	<ExitRq>
+		<Type>Button</Type>
+		<DisplayType>Button</DisplayType>
+		<BtnValue>Exit</BtnValue>
+		<Value>Exit</Value>
+		<OnClick>Menu</OnClick>
+	</ExitRq>
+
+	<__BACK__>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Back</BtnValue>
+		<Value>Back</Value>
+	</__BACK__>
+	
+	<HomeBtn>
+		<Type>Button</Type>
+		<DisplayType>Button</DisplayType>
+		<BtnValue>Home</BtnValue>
+		<Value>Home</Value>
+		<OnClick>Menu</OnClick>
+	</HomeBtn>
+
+	<SessKey>%SESSKEY%</SessKey>
+
+    <helpPage>
+      <Type>HiddenDisplay</Type>
+      <Content>ATMLocation</Content>
+     </helpPage>
+</ATMLocator>

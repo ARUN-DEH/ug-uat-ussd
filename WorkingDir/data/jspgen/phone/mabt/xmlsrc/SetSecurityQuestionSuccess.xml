@@ -1,0 +1,24 @@
+
+
+<Viewcontainer id="SetSecurityQuestionSuccess" styleclass="clsFMBViewcontainer" pagetype="New" bgcolor="#FFFFFF" left="0" top="0">
+  <Panel id="master_panel" styleclass="clsFMBmasterpanelstyle" showscrollbar="none">
+    <Panel id="header_panel" styleclass="clsFMBHeaderPanel" showscrollbar="both">
+     <IncludeJSP styleclass="sample" id="header_jsp"></IncludeJSP>
+     </Panel>
+    <Panel id="module_header_panel" styleclass="clsFMBModuleHeaderPanel" showscrollbar="both">
+   <Panel id="module_panel" showscrollbar="both" styleclass="clsFMBModulecontentpnl">
+      <Label id="module_label" styleclass="clsFMBModuleLabel" textalignment="left" fontcolor="#000000">
+        Forgot MPIN</Label>
+    </Panel>
+   </Panel>
+    <Panel id="body_panel" styleclass="clsFMBBodyPanel" showscrollbar="both">
+      <Panel id="success_message_panel" styleclass="clsFMBVerticalPanel" showscrollbar="both">
+     <Label id="success_label" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+         You will be receiving SMS containing OTP shortly.</Label>
+     </Panel>
+      <Panel id="button_panel" styleclass="clsFMBButtonPanel" showscrollbar="both">
+       <Label id="button_label" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000"></Label>
+     </Panel>
+    </Panel>
+  </Panel>
+</Viewcontainer>

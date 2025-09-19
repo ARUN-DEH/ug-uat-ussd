@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_CitySelectionPage</pageName>
+        <Header>Panel_CitySelection</Header>
+	<Record>	
+		<Question>What is Panel_CitySelection</Question>
+		<Answer>Panel_CitySelection</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

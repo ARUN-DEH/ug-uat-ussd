@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Pending Bills</pageName>
+        <Header>Pending Bills</Header>
+	<Record>	
+		<Question>What is Pending Bills</Question>
+		<Answer>Pending Bills</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

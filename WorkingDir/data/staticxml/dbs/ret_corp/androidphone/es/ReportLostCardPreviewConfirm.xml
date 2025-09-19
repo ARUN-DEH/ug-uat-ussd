@@ -1,0 +1,14 @@
+<Help>
+    	<pageName>ReportLostCardPreviewConfirm</pageName>
+        <Header>Report Lost Card</Header>
+	
+	<Record>	
+			<Question>What is online submit_es</Question>
+			<Answer>your request will be submitted to host directly_es</Answer>		
+	</Record>
+	<Record>	
+				<Question>What is RM submit_es</Question>
+				<Answer>your request will be submitted to Relationship manager.RM will process the request_es</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

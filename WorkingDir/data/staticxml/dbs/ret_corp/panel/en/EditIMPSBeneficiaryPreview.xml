@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>EditIMPSBeneficiaryPreviewPage</pageName>
+        <Header>EditIMPSBeneficiaryPreview</Header>
+	<Record>	
+		<Question>What is EditIMPSBeneficiaryPreview</Question>
+		<Answer>EditIMPSBeneficiaryPreview</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

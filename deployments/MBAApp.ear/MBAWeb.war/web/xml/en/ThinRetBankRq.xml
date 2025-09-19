@@ -1,0 +1,75 @@
+<RetBankRq>
+	<MCon_Ads name="ContextBasedAd_1" height="25" width="100"></MCon_Ads>
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Welcome to Finacle Mobile Banking</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+			<List>
+				<CancelRq>
+					<Type>Button</Type>
+					<BtnValue></BtnValue>
+					<Style>btnBack</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<ValidationEnabled>False</ValidationEnabled>
+				</CancelRq>
+			</List>
+		</ComboList>
+	</Combo1>
+
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+
+
+
+	<Signin>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Login</Content>
+		<URL>Thin_SignOnRetRq.xml&amp;MBLocale=en&amp;UserType=1</URL>
+		<Style>MainMenuStyle</Style>
+	</Signin>
+
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<Register>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Register</Content>
+		<URL>Ota_SignOnRetRq.xml&amp;MBLocale=en</URL>
+		<Style>MainMenuStyle</Style>
+	</Register>
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<CancelPage>
+		<Type>HiddenDisplay</Type>
+		<Content>HomePage.xml</Content>
+	</CancelPage>
+
+	<UserType>
+		<Type>HiddenDisplay</Type>
+		<Content>1</Content>
+	</UserType>
+
+	<MBLocale>
+		<Type>HiddenDisplay</Type>
+		<Content>en</Content>
+	</MBLocale>
+
+
+</RetBankRq>

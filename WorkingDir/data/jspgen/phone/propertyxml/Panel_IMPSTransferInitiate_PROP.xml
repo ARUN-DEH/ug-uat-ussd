@@ -1,0 +1,580 @@
+<PANEL_IMPSTRANSFERINITIATE>
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_IMPSTransferInitiate.masterPanel.body_panel.PivotId.Seg2.Seg2_Details.Seg2_Panel.mmidAmtPanel.mmidAmtLabelPanel.amtLabel1</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>imps.impstransfer.label.amount</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_IMPSTransferInitiate.masterPanel.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.nickNamePanel.nickNameLabelPanel.nickNameLabel</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>imps.impstransfer.label.nickname</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>BUTTON|#document.Panel_IMPSTransferInitiate.masterPanel.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.pnl_buttons.ButtonConfirm</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>imps.impstransfer.button.cancel</VALUE>
+	<TYPE>Button</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INPUT|#document.Panel_IMPSTransferInitiate.masterPanel.body_panel.PivotId.Seg2.Seg2_Details.Seg2_Panel.mmidAmtPanel.mmidAmtInputPanel.ENTRY_AMT1</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Input</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_IMPSTransferInitiate.masterPanel.body_panel.PivotId.Seg2.Seg2_Details.Seg2_Panel.pnl_accDetailsLabel1.accDetailsLabel1</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>imps.impstransfer.label.accountdetails</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INPUT|#document.Panel_IMPSTransferInitiate.masterPanel.body_panel.PivotId.Seg2.Seg2_Details.Seg2_Panel.nickNamePanel1.nickNameInputPanel1.NICK_NAME1</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Input</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_IMPSTransferInitiate.masterPanel.module_header.moduleLabelPanel.module_label</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>imps.impstransfer.label.impstransfer</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_IMPSTransferInitiate.masterPanel.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.datePanel.dateInputPanel.dateValueLabel</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION>Y</CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>SELECT|#document.Panel_IMPSTransferInitiate.masterPanel.body_panel.PivotId.Seg2.Seg2_Details.Seg2_Panel.pnl_accountNo1.acctInputPanel.account1</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>RegisteredAccountsForIMPS$#accountNumber|branchId|branchId|currencyCode$#accountNumber@MASK|accountBalance</VALUE>
+	<TYPE>Select</TYPE>
+	<LIST></LIST>
+	<MASK>ACCOUNTID</MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+	<EDIT_VAL>accountNumber$#PRIMARY_ACCOUNTID</EDIT_VAL>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INPUT|#document.Panel_IMPSTransferInitiate.masterPanel.body_panel.PivotId.Seg2.Seg2_Details.Seg2_Panel.chkbxPanel.ADD_IMPSBENEFICIARY1</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Input</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_IMPSTransferInitiate.masterPanel.body_panel.PivotId.Seg1.SummaryId1.Seg1</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>imps.impstransfer.segmentbutton.ifscaccount</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INPUT|#document.Panel_IMPSTransferInitiate.masterPanel.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.amountPanel.amountInputPanel.ENTRY_AMT</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Input</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>BUTTON|#document.Panel_IMPSTransferInitiate.masterPanel.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.pnl_buttons.continue</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>imps.impstransfer.button.continue</VALUE>
+	<TYPE>Button</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_IMPSTransferInitiate.masterPanel.body_panel.PivotId.Seg2.Seg2_Details.Seg2_Panel.pnl_accountNo1.acctViewPanel.lbl_accountLabel</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>imps.impstransfer.label.from</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_IMPSTransferInitiate.masterPanel.body_panel.PivotId.Seg2.Seg2_Details.Seg2_Panel.remarksPanel1.remarksLabelPanel1.remarksLabel1</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>imps.impstransfer.label.remarks</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INCLUDEJSP|#document.Panel_IMPSTransferInitiate.masterPanel.header_panel.headerJSP</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Panel_Header.jsp</VALUE>
+	<TYPE>IncludeJSP</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>BUTTON|#document.Panel_IMPSTransferInitiate.masterPanel.body_panel.PivotId.Seg2.Seg2_Details.Seg2_Panel.pnl_buttons1.CancelRqMMIDFT</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>imps.impstransfer.button.cancel</VALUE>
+	<TYPE>Button</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_IMPSTransferInitiate.masterPanel.body_panel.PivotId.Seg2.Seg2_Details.Seg2_Panel.mobilePanel.mobileLabelPanel.mobileLabel</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>imps.impstransfer.label.benfmobile</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INPUT|#document.Panel_IMPSTransferInitiate.masterPanel.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.ifscPanel.ifscInputPanel.IFSCCode</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>imps.impstransfer.label.benfmobile</VALUE>
+	<TYPE>Input</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_IMPSTransferInitiate.masterPanel.body_panel.PivotId.Seg3.SummaryId3.Seg3</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>imps.impstransfer.segmentbutton.benf</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_IMPSTransferInitiate.masterPanel.body_panel.PivotId.Seg2.Seg2_Details.Seg2_Panel.datePanel1.dateValuePanel1.dateValue</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION>Y</CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>HELP|#document.Panel_IMPSTransferInitiate.masterPanel.module_header.helpPanel.help</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>HELP</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_IMPSTransferInitiate.masterPanel.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.remarksPanel.remarksLabelPanel.remarksLabel</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>imps.impstransfer.label.remarks</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>BUTTON|#document.Panel_IMPSTransferInitiate.masterPanel.body_panel.PivotId.Seg2.Seg2_Details.Seg2_Panel.pnl_buttons1.ContiueRqMMIDFT</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>imps.impstransfer.button.continue</VALUE>
+	<TYPE>Button</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INPUT|#document.Panel_IMPSTransferInitiate.masterPanel.body_panel.PivotId.Seg2.Seg2_Details.Seg2_Panel.mmidPanel.mmidInputPanel.MMID</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Input</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INPUT|#document.Panel_IMPSTransferInitiate.masterPanel.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.nickNamePanel.nickNameInputPanel.NICK_NAME</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Input</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_IMPSTransferInitiate.masterPanel.body_panel.PivotId.Seg2.Seg2_Details.Seg2_Panel.mmidAmtPanel.mmidAmtInputPanel.inrLabel1</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>imps.impstransfer.label.inr</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_IMPSTransferInitiate.masterPanel.body_panel.PivotId.Seg2.Seg2_Details.Seg2_Panel.mmidPanel.mmidLabelPanel.benfMMidLabel</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>imps.impstransfer.label.benfmmid</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_IMPSTransferInitiate.masterPanel.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.addBenfChkBoxPanel.addBenfChkBoxLabel</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>imps.impstransfer.label.addimpsbenflist</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>SELECT|#document.Panel_IMPSTransferInitiate.masterPanel.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.acctPanel.accInputPanel.account</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>RegisteredAccountsForIMPS$#accountNumber|branchId|branchId|currencyCode$#accountNumber@MASK|accountBalance</VALUE>
+	<TYPE>Select</TYPE>
+	<LIST></LIST>
+	<MASK>ACCOUNTID</MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+	<EDIT_VAL>accountNumber$#PRIMARY_ACCOUNTID</EDIT_VAL>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INPUT|#document.Panel_IMPSTransferInitiate.masterPanel.body_panel.PivotId.Seg2.Seg2_Details.Seg2_Panel.mobilePanel.mobileInputPanel.MobileNumber</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Input</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INPUT|#document.Panel_IMPSTransferInitiate.masterPanel.body_panel.PivotId.Seg2.Seg2_Details.Seg2_Panel.remarksPanel1.remarksInputPanel1.Remarks1</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Input</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_IMPSTransferInitiate.masterPanel.body_panel.PivotId.Seg3.Seg3_Details.Seg3_Panel.benfSegmentDataLabel</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION>Y</CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_IMPSTransferInitiate.masterPanel.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.acctPanel.accLabelPanel.lbl_accLabel</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>imps.impstransfer.label.from</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_IMPSTransferInitiate.masterPanel.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.benfAccountPanel.benfAcctLabelPanel.benfAcctLabel</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>imps.impstransfer.label.benfaccount</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_IMPSTransferInitiate.masterPanel.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.datePanel.dateLabelPanel.dateLabel</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>imps.impstransfer.label.date</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>PANEL|#document.Panel_IMPSTransferInitiate.masterPanel.module_header.favPanel</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Panel</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_IMPSTransferInitiate.masterPanel.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.amountPanel.amountInputPanel.inrLabel</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>imps.impstransfer.label.inr</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_IMPSTransferInitiate.masterPanel.body_panel.PivotId.Seg2.Seg2_Details.Seg2_Panel.nickNamePanel1.nickNameLabelPanel1.nickNameLabel1</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>imps.impstransfer.label.nickname</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_IMPSTransferInitiate.masterPanel.body_panel.PivotId.Seg2.Seg2_Details.Seg2_Panel.chkbxPanel.addImpsBenfLabel</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>imps.impstransfer.label.addimpsbenflist</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INPUT|#document.Panel_IMPSTransferInitiate.masterPanel.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.remarksPanel.remarksInputPanel.Remarks</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Input</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INPUT|#document.Panel_IMPSTransferInitiate.masterPanel.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.addBenfChkBoxPanel.ADD_IMPSBENEFICIARY</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Input</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>INPUT|#document.Panel_IMPSTransferInitiate.masterPanel.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.benfAccountPanel.benfAcctInputPanel.BNF_ACCT_NUMBER</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>Input</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_IMPSTransferInitiate.masterPanel.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.pnl_accDetailsLabelPanel.accDetailsLabel</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>imps.impstransfer.label.accountdetails</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_IMPSTransferInitiate.masterPanel.body_panel.PivotId.Seg2.Seg2_Details.Seg2_Panel.datePanel1.dateLabelPanel1.dateLabel1</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>imps.impstransfer.label.date</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_IMPSTransferInitiate.masterPanel.body_panel.PivotId.Seg2.SummaryId2.Seg2</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>imps.impstransfer.segmentbutton.mmidmobile</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_IMPSTransferInitiate.masterPanel.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.ifscPanel.ifscLabelPanel.ifscLabel</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>imps.impstransfer.label.benfifsc</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_IMPSTransferInitiate.masterPanel.body_panel.PivotId.Seg1.Seg1_Details.Seg1_Panel.amountPanel.amountLabelPanel.amtLabel</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>imps.impstransfer.label.amount</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+</PANEL_IMPSTRANSFERINITIATE>

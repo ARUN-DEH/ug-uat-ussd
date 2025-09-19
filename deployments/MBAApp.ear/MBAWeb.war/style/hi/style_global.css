@@ -1,0 +1,109 @@
+	.clsPage
+	{
+	background : #FFF8C6;
+	}
+	
+	.clsMConError
+	{
+		color : red;
+	}
+
+	.TextInputBox 
+	{
+        font-size: 12px;
+        font-family: Arial, Helvetica, sans-serif;
+        padding-left: 2px;
+	}
+
+	.Header 
+	{	
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 12px;
+        font-weight: bold;
+        background-color:#D3EAF8;
+    }
+
+	.Footer 
+	{	
+        font-family: Arial, Helvetica, sans-serif;
+        margin-left: 0px;
+        background-color:#D3EAF8;
+    }	
+   
+	.mapColor
+	{
+		background-color:#D3EAF8;		
+	}
+
+	.clsLine
+	{	        
+        margin-left: 0px;
+        margin-right:0px;
+		background-color: #C2E2F8;    
+	}
+
+	.Bodytext 
+	{
+		font-size: 12px; 
+		font-family: Arial, Helvetica, sans-serif; 
+	}
+
+	.Footerlinks 
+	{
+		font-family: Arial, Helvetica, sans-serif;
+		font-size: 11px;
+	}
+
+    .ErrorTextBold {
+        font-size: 12px;
+        font-family: Arial, Helvetica, sans-serif;
+		font-weight: bold;
+        color: red;
+    }
+    
+    .ErrorText{
+        font-size: 12px;
+        font-family: Arial, Helvetica, sans-serif;
+        color: red;
+    }
+
+	.HeaderLink {                              
+        margin-left: 0px;
+		font-weight: bold;
+        background-color:#D3EAF8;
+	}
+	
+	.clsGreen {
+	color : green;
+	}
+	
+	.clsRed {
+	color : red;
+	}
+	
+	.clsBackground {
+        background-color:#D3EAF8;
+	}
+	.clsBackgroundRed{
+        background-color:red;
+		color:white;
+	}
+	.tableBackground{
+		background-color:black;
+		color:white;
+	}
+	
+	.clsYellowBg{
+		background-color:yellow;
+		color:blue;
+	}
+	.DetailsLinkStyle{
+	background-color:grey;
+		color:white;
+		}
+		
+	a:link {/*text-decoration: none;*/ color: #256AA9;}
+	a:visited {/*text-decoration: none;*/ color: #256AA9;}
+	a:active {/*text-decoration: none;*/ color: #256AA9;}
+	a:hover {/*text-decoration: none;*/ color: #000000;}
+	.TemplateLinks{color: #256AA9;}

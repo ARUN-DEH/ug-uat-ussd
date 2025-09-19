@@ -1,0 +1,56 @@
+<Thick_ForgotMPINRq>
+	<message>
+		<Type>Display</Type>
+		<Content>Forgot MPIN</Content>
+		<Style>WFMB</Style>
+		<Rqd>True</Rqd>
+	</message>
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<message>
+		<Type>Display</Type>
+		<Content>Please enter User ID to request for SMS OTP.</Content>
+	</message>
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<CorpId>
+		<Type>Text</Type>
+		<Title>User Id</Title>
+		<Value></Value>
+		<Size>25</Size>
+		<Rqd>True</Rqd>
+		<Style>TextInputBox</Style>
+	</CorpId>
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<__AUTHENTICATE__>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Get OTP</BtnValue>
+		<Value>Get OTP</Value>
+		
+	</__AUTHENTICATE__>
+	<CancelRq>
+		<Type>Button</Type> 
+		<DisplayType>Button</DisplayType>
+		<BtnValue>Back</BtnValue>
+		<Value>Back</Value>
+		<OnClick>SignOnRetRq_OTP</OnClick>
+	</CancelRq>
+	<USER_TYPE>
+		<Type>HiddenDisplay</Type>
+		<Content>1</Content>
+	</USER_TYPE>
+	<Language>
+		<Type>HiddenDisplay</Type>
+		<Content>en</Content>
+	</Language>
+	
+	<AUTHENTICATION_REQUEST>
+		<Type>HiddenDisplay</Type>
+		<Content>True</Content>
+	</AUTHENTICATION_REQUEST>
+</Thick_ForgotMPINRq>

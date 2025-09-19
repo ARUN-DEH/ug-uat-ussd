@@ -1,0 +1,11 @@
+<Help>
+    	<pageName>DeLinkCreditCardConfirm</pageName>
+        <Header>De-Link Credit Card</Header>
+	<Record>	
+		<Question>What is DeLink Credit Card Confirmation page?</Question>
+		<Answer>This is confirmation page displaying all the required details provided by user for delinking credit card.</Answer>		
+	</Record>
+	
+        <Footer>This is help page</Footer>
+</Help>
+

@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>AndroidTab_ServiceDemandDraftLookupPage</pageName>
+        <Header>AndroidTab_ServiceDemandDraftLookup</Header>
+	<Record>	
+		<Question>What is AndroidTab_ServiceDemandDraftLookup</Question>
+		<Answer>AndroidTab_ServiceDemandDraftLookup</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

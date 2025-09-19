@@ -1,0 +1,38 @@
+
+
+<Viewcontainer id="Panel_FilteredBeneficiaryList" styleclass="clsFMBViewcontainer" pagetype="New" bgcolor="#FFFFFF" bordercolor="#000000" sepspacing="0" left="2" top="2">
+   <Panel id="masterPanel" styleclass="clsFMBmasterpanelstyle" layout="vertical" vscrollable="true" showscrollbar="both">
+     <Panel id="header_panel" styleclass="clsFMBHeaderPanel" showscrollbar="both" sepspacing="0">
+       <IncludeJSP styleclass="sample" id="headerJSP"></IncludeJSP>
+       </Panel>
+     <Panel id="module_header" styleclass="clsFMBModuleHeaderPanel" showscrollbar="both">
+       <Panel id="moduleLabelPanel" styleclass="clsFMBModulecontentpnl" showscrollbar="both" height="20%" left="119" top="147" width="208">
+         <Label id="module_label" styleclass="clsFMBModuleLabel" fontcolor="#000000">
+           Manage Beneficiary</Label>
+       </Panel>
+       <Panel id="helpPanel" styleclass="clsFMBHelpPanel" showscrollbar="both" height="20%" left="52" top="28" width="156">
+        <HELP styleclass="clsFMBHelpPanel" id="help"></HELP>
+         </Panel>
+      
+     </Panel>
+     <Panel id="body_panel" styleclass="clsFMBBodyPanel" layout="vertical" showscrollbar="both" height="80%" sepspacing="0">
+       <Panel id="pnl_benfList" styleclass="clsFMBMainList_Lists" layout="vertical" showscrollbar="both" sepspacing="0">
+         <Panel id="pnl_benfItem" styleclass="clsFMBList" layout="horizontal" showscrollbar="both" sepspacing="0" list="benfList">
+           <Panel id="benfTxtPanel" styleclass="clsFMBListLabelPanel" layout="vertical" showscrollbar="both" width="85%" height="100%">
+             <Panel id="topPanel" styleclass="clsFMBElementStyle1" showscrollbar="both">
+               <Label id="nickName" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+                 nickName</Label>
+             </Panel>
+             <Panel id="bottomPanel" styleclass="clsFMBElementStyle2" showscrollbar="both">
+               <Label id="accountNumber" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000">
+                 xxxx1234 USD</Label>
+             </Panel>
+           </Panel>
+           <Events>
+     				<Event type="click" action="anchor" pageid="Panel_RegisteredBeneficiaryDetails&amp;menuId=MODRDT&amp;position=${position.index}"/>               
+    		</Events>
+         </Panel>
+       </Panel>
+     </Panel>
+   </Panel>
+ </Viewcontainer>

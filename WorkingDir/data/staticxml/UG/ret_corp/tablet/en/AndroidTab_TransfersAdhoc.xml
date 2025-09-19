@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>AndroidTab_TransfersAdhocPage</pageName>
+        <Header>AndroidTab_TransfersAdhoc</Header>
+	<Record>	
+		<Question>What is AndroidTab_TransfersAdhoc</Question>
+		<Answer>AndroidTab_TransfersAdhoc</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

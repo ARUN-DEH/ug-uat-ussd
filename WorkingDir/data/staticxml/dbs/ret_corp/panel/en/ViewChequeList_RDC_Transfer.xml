@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>ViewChequeList_RDC_TransferPage</pageName>
+        <Header>ViewChequeList_RDC_Transfer</Header>
+	<Record>	
+		<Question>What is ViewChequeList_RDC_Transfer</Question>
+		<Answer>ViewChequeList_RDC_Transfer</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

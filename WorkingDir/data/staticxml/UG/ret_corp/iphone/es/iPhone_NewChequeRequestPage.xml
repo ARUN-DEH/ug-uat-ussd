@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>DashboardPagea</pageName>
+        <Header>New Cheque Book Request</Header>
+	<Record>	
+		<Question>What is iPhone_NewChequeRequestPage_es</Question>
+		<Answer>iPhone_NewChequeRequestPage_es</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

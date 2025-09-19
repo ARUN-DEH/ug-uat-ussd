@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>iPhone_Activation_SequrityQuestionRq</pageName>
+        <Header>iPhone_Activation_SequrityQuestionRq</Header>
+	<Record>	
+		<Question>What is iPhone_Activation_SequrityQuestionRq_es</Question>
+		<Answer>iPhone_Activation_SequrityQuestionRq_es</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

@@ -1,0 +1,187 @@
+<GetCheqBooksRq>
+
+	<SelectCheque>
+
+		<Type>Display</Type>
+
+		<Content>Select a cheque book:</Content>
+
+		<ChequeBookDisplayTable>
+
+			<Type>Table</Type>
+
+			<ChequeBooksHeader>
+
+				<Type>THeader</Type>
+
+
+				<Column1>
+
+					<acc1>
+
+						<Type>Display</Type>
+
+						<Content>Select</Content>
+
+					</acc1>
+
+				</Column1>
+
+				<Column2>
+
+					<acc2>
+
+						<Type>Display</Type>
+
+						<Content>Cheque Book Number From.</Content>
+
+					</acc2>
+
+				</Column2>
+
+				<Column3>
+
+					<acc3>
+
+						<Type>Display</Type>
+
+						<Content>No.of cheques</Content>
+
+					</acc3>
+
+				</Column3>
+
+			</ChequeBooksHeader>
+
+			<CHEQUEDETAILS>
+
+				<ChequeBooks>
+
+					<Column1>
+
+						<acc1>
+
+							<Type>RadioButton</Type>
+
+							<Options>
+
+								<Option>
+
+									<Value>%CHEQUENO%</Value>
+
+									<Checked>1</Checked>
+
+								</Option>
+
+							</Options>
+
+						</acc1>
+
+					</Column1>
+
+					<Column2>
+
+						<acc2>
+
+							<Type>Display</Type>
+
+							<Content>%CHEQUENO%</Content>
+
+						</acc2>
+
+					</Column2>
+
+					<Column3>
+
+						<acc3>
+
+							<Type>Display</Type>
+
+							<Content>%NOOFCHEQUES%</Content>
+
+						</acc3>
+
+					</Column3>
+
+				</ChequeBooks>
+			</CHEQUEDETAILS>
+
+		</ChequeBookDisplayTable>
+
+	</SelectCheque>
+
+	<line5>
+
+		<Type>LineBreak</Type>
+
+	</line5>
+
+	<Combo1>
+
+		<Type>Combo</Type>
+
+		<ComboList>
+
+			<List>
+
+				<CheqStatusRq>
+
+					<Type>Button</Type>
+
+					<DisplayType>Submit</DisplayType>
+
+					<BtnValue>Cheque Status</BtnValue>
+
+					<Style>SelectButton</Style>
+
+				</CheqStatusRq>
+
+
+
+			</List>
+
+			<List>
+
+				<Space>
+
+					<Type>Space</Type>
+
+					<Value>
+						&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;
+					</Value>
+
+				</Space>
+
+			</List>
+
+			<List>
+
+				<CancelRq>
+
+					<Type>Button</Type>
+
+					<DisplayType>Submit</DisplayType>
+
+					<BtnValue>Back</BtnValue>
+
+					<Style>CancelButton</Style>
+
+				</CancelRq>
+
+			</List>
+
+		</ComboList>
+
+	</Combo1>
+
+	<SessKey>%SESSKEY%</SessKey>
+
+	<ACCOUNT_ID>
+		<Type>HiddenDisplay</Type>
+
+		<Content>%ACCOUNTID%</Content>
+
+	</ACCOUNT_ID>
+
+</GetCheqBooksRq>
+

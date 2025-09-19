@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Response>
+<text>ID_LIST</text>
+<errCode />
+<scenarioCode>01</scenarioCode>
+<sessiondestroyflag>True</sessiondestroyflag>
+<serviceResponse>
+	<ACCOUNTLIST>
+		<Account>
+			<AccountNo>Savings(xxxxxx0282)</AccountNo>
+			<AccountId>1</AccountId>
+			<AccountCategory>category1</AccountCategory>
+			<AccountDescription>test</AccountDescription>
+			<Selected>true</Selected>
+		</Account>
+		<Account>
+			<AccountNo>Savings(xxxxxx0382)</AccountNo>
+			<AccountId>1</AccountId>
+			<AccountCategory>category1</AccountCategory>
+			<AccountDescription>test</AccountDescription>
+			<Selected>true</Selected>
+		</Account>
+		<Account>
+			<AccountNo>Savings(xxxxxx0482)</AccountNo>
+			<AccountId>1</AccountId>
+			<AccountCategory>category1</AccountCategory>
+			<AccountDescription>test</AccountDescription>
+			<Selected>true</Selected>
+		</Account>
+	</ACCOUNTLIST>
+</serviceResponse>
+</Response>

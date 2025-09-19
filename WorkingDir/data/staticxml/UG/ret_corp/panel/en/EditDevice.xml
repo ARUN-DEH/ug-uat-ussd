@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>EditDevicePage</pageName>
+        <Header>EditDevice</Header>
+	<Record>	
+		<Question>What is EditDevice</Question>
+		<Answer>EditDevice</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

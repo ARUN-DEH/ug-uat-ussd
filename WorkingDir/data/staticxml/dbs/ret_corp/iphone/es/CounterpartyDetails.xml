@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>CounterpartyDetails</pageName>
+        <Header>CounterpartyDetails</Header>
+	<Record>	
+		<Question>What is CounterpartyDetails_es</Question>
+		<Answer>The  screen is CounterpartyDetails dude!!_es</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Android_ViewSingleTransferDetails</pageName>
+        <Header>View Transfer Details</Header>
+	<Record>	
+		<Question>What is View Single Transfer Details</Question>
+		<Answer>Gives the details of the single transfer</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

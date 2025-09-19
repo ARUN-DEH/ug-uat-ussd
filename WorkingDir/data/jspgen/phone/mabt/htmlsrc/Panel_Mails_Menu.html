@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+<title>Untitled</title>
+<!--Srikanth_Dyapa_Using google maps--><script type="text/javascript" src="http://maps.google.com/maps/api/js?v=3&amp;sensor=false"></script>
+<script type="text/javascript" data-dojo-config="'parseOnLoad':true,'async':true,'packages':[{'name':'gridx','location':'../gridx'},{'name':'clipart','location':'../../clipart'},{'name':'maqettaSamples','location':'../../../samples'},{'name':'maqettaTemplates','location':'../../../templates'},{'name':'maqetta','location':'../../maqetta'},{'name':'shapes','location':'../../shapes'},{'name':'widgets','location':'../../custom'}],'themeMap':[['Android','',['themes/android/android.css']],['BlackBerry','',['themes/blackberry/blackberry.css']],['iPad','',['themes/ipad/ipad.css']],['iPhone','',['themes/iphone/iphone.css']],['.*','',['themes/iphone/iphone.css']]],'mblThemeFiles':[],'mblLoadCompatPattern':''" src="lib/dojo/dojo/dojo.js"></script>
+<script type="text/javascript">
+require([
+  "dijit/dijit",
+  "dojo/parser",
+  "maqetta/space",
+  "maqetta/AppStates",
+  "dojox/mobile",
+  "dojox/mobile/deviceTheme",
+  "dojox/mobile/compat",
+  "dojox/mobile/Viewcontainer",
+  "dojox/mobile/Panel"
+]);
+</script>
+<style>@import "themes/claro/claro.css";@import "app.css";
+</style>
+<script type="text/javascript" src="app.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no"></meta>
+</head>
+<body class="claro" data-maq-device="android_480x800" data-maq-flow-layout="true" data-maq-comptype="mobile" data-maq-ws="collapse" id="myapp" data-maq-appstates="{}">
+ <div data-dojo-type="dojox.mobile.Viewcontainer" id="Panel_Mails_Menu" style="border-color: #000000; background-color: #FFFFFF; overflow: auto; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box; position: absolute; z-index: 900; left: 0px; top: 0px;" pagetype="New" styleclass="clsFMBViewcontainer">
+  <div data-dojo-type="dojox.mobile.Panel" id="master_panel" layout="none" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box; width: 319px; height: 479px;" showscrollbar="both" styleclass="clsFMBmasterpanelstyle">
+<div data-dojo-type="dojox.mobile.Panel" id="header_panel" layout="none" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box; width: 372.5px; height: 117.80000305175781px;" showscrollbar="both" styleclass="clsFMBHeaderPanel">
+<Custom dvwidget="html.custom" id="include_jsp" datatypename="IncludeJSP" name-valuepair="styleclass=sample" style="outline-width: 1px; outline-style: dotted; outline-color: #808080; width: 322px; height: 34px; left: 9px; top: 10px;" widget-id="IncludeJSPWidget_prathamesh_r"></Custom>
+  </div>
+   <div data-dojo-type="dojox.mobile.Panel" id="Moduleheaderpanel" layout="none" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box; left: 17px; top: 143.6999969482422px; width: 281.5px; height: 93.80000305175781px;" showscrollbar="both" styleclass="clsFMBModuleHeaderPanel">
+    <Label dvwidget="html.label" id="moduleheaderlabel" style="color:#000000; white-space:normal; word-wrap:break-word; text-align:left; overflow:hidden;" styleclass="clsFMBModuleLabel">
+      Label</Label>
+  </div>
+ </div>
+  <div data-dojo-type="dojox.mobile.Panel" id="body_panel" layout="none" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box; height: 263px; left: 10px; top: 396px; width: 388px;" showscrollbar="both" styleclass="clsFMBBodyPanel">
+   <div data-dojo-type="dojox.mobile.Panel" id="inbox_panel" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both" styleclass="clsFMBRowStyle">
+    <Button dvwidget="html.button" id="inbox_button" styleclass="clsFMBListButton" type="button" name="inbox_button" anchor="Panel_Mails_Inbox&amp;amp;menuId=MINBOX" style="background-size:100% 100%; height:45px; width:300px; background-position: center;overflow:hidden;">
+      Button</Button>
+  </div>
+   <div data-dojo-type="dojox.mobile.Panel" id="compose_panel" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both" styleclass="clsFMBRowStyle">
+    <Button dvwidget="html.button" id="compose_button" styleclass="clsFMBListButton" type="button" name="compose_button" anchor="Panel_Mails_Compose&amp;amp;menuId=MCOMP" style="background-size:100% 100%; height:45px; width:300px; background-position: center;overflow:hidden;">
+      Button</Button>
+  </div>
+   <div data-dojo-type="dojox.mobile.Panel" id="sent_panel" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both" styleclass="clsFMBRowStyle">
+    <Button dvwidget="html.button" id="sent_button" styleclass="clsFMBListButton" type="button" name="sent_button" anchor="Panel_Mails_Sent&amp;amp;menuId=MSENT" style="background-size:100% 100%; height:45px; width:300px; background-position: center;overflow:hidden;">
+      Button</Button>
+  </div>
+   <div data-dojo-type="dojox.mobile.Panel" id="trash_panel" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both" styleclass="clsFMBRowStyle">
+    <Button dvwidget="html.button" id="trash_button" styleclass="clsFMBListButton" type="button" name="trash_button" anchor="Panel_Mails_Trash&amp;amp;menuId=MTRASH" style="background-size:100% 100%; height:45px; width:300px; background-position: center;overflow:hidden;">
+      Button</Button>
+  </div>
+   <div data-dojo-type="dojox.mobile.Panel" id="broadcast_panel" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both" styleclass="clsFMBRowStyle">
+    <Button dvwidget="html.button" id="broadcast_button" styleclass="clsFMBListButton" type="button" name="broadcast_button" anchor="Panel_Mails_Broadcast&amp;amp;menuId=MBROM" style="background-size:100% 100%; height:45px; width:300px; background-position: center;overflow:hidden;">
+      Button</Button>
+  </div>
+ </div>
+</div>
+</body>
+</html>

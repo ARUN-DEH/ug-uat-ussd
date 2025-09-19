@@ -1,0 +1,166 @@
+<ATMArea>
+
+	<message>
+		<Type>Display</Type>
+		<Content>Search %SEARCH_FOR% By Location</Content>
+		<Style>WFMB</Style>
+	</message>
+
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+
+	<SearchByRadioBtn>
+		<Type>RadioButton</Type>
+		<Title>Select</Title>
+		<DisplayStyle>OBO</DisplayStyle>
+		<Rqd>True</Rqd>
+		<Options>
+			<Option>
+				<Content>Search By ZipCode</Content>
+				<Value>ZipCode</Value>
+				<Checked>IsZip</Checked>
+			</Option>
+			<Option>
+				<Content>Search By State</Content>
+				<Value>State</Value>
+				<Checked>IsState</Checked>
+			</Option>
+		</Options>
+	</SearchByRadioBtn>
+
+	<ProceedBtn>
+		<Type>Button</Type>
+		<DisplayType>Image</DisplayType>
+		<ImgSrc>ProceedBtn.png</ImgSrc>
+		<DisplayStyle>IMG</DisplayStyle>
+		<Style>ImageBtn</Style>
+	</ProceedBtn>
+
+	<StateButtonCombo>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<State>
+					<Type>Options</Type>
+					<Title>Select State</Title>
+					<Options>
+						<Option>
+							<Content>Select</Content>
+							<Value>-1</Value>
+						</Option>
+						<STATEBLOCK>
+							<Option>
+								<Content>%STATE%</Content>
+								<Value>%STATE%</Value>
+								<Selected>%SELECTED%</Selected>
+							</Option>
+						</STATEBLOCK>
+					</Options>
+				</State>
+			</List>
+			<List>
+				<StateGoBtn>
+					<Type>Button</Type>
+					<DisplayType>Image</DisplayType>
+					<ImgSrc>GoBtn.png</ImgSrc>
+					<DisplayStyle>IMG</DisplayStyle>
+					<Style>ImageBtn</Style>
+				</StateGoBtn>
+			</List>
+		</ComboList>
+	</StateButtonCombo>
+
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+
+	<CityButtonCombo>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<City>
+					<Type>Options</Type>
+					<Title>Select City</Title>
+					<Options>
+						<Option>
+							<Content>Select</Content>
+							<Value>-1</Value>
+						</Option>
+						<CITYBLOCK>
+							<Option>
+								<Content>%CITY%</Content>
+								<Value>%CITY%</Value>
+								<Selected>%SELECTED%</Selected>
+							</Option>
+						</CITYBLOCK>
+					</Options>
+				</City>
+			</List>
+			<List>
+				<CityGoBtn>
+					<Type>Button</Type>
+					<DisplayType>Image</DisplayType>
+					<ImgSrc>GoBtn.png</ImgSrc>
+					<DisplayStyle>IMG</DisplayStyle>
+					<Style>ImageBtn</Style>
+				</CityGoBtn>
+			</List>
+		</ComboList>
+	</CityButtonCombo>
+
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+
+	<Area>
+		<Type>Options</Type>
+		<Title>Select Area</Title>
+		<Options>
+			<Option>
+				<Content>Select</Content>
+				<Value>-1</Value>
+			</Option>
+			<AREABLOCK>
+				<Option>
+					<Content>%AREA%</Content>
+					<Value>%AREA%</Value>
+				</Option>
+			</AREABLOCK>
+		</Options>
+	</Area>
+
+	<SearchBtn>
+		<Type>Button</Type>
+		<DisplayType>Image</DisplayType>
+		<ImgSrc>SearchBtn.png</ImgSrc>
+		<DisplayStyle>IMG</DisplayStyle>
+		<Style>ImageBtn</Style>
+	</SearchBtn>
+
+	<CloseRq>
+		<Type>Button</Type>
+		<DisplayType>Button</DisplayType>
+		<Value>Exit</Value>
+		<BtnValue>Exit</BtnValue>
+		<OnClick>Menu</OnClick>
+	</CloseRq>
+
+	<BackBtn>
+		<Type>Button</Type>
+		<DisplayType>Button</DisplayType>
+		<Value>Back</Value>
+		<BtnValue>Back</BtnValue>
+		<OnClick>%SEARCH_FOR%LocatorMenu</OnClick>
+	</BackBtn>
+
+	<HomeBtn>
+		<Type>Button</Type>
+		<DisplayType>Button</DisplayType>
+		<Value>Home</Value>
+		<BtnValue>Home</BtnValue>
+		<OnClick>Menu</OnClick>
+	</HomeBtn>
+
+	<SessKey>%SESSKEY%</SessKey>
+</ATMArea>

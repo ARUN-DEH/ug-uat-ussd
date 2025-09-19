@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Detail Statement</pageName>
+        <Header>Detail Statement</Header>
+	<Record>	
+		<Question>What is Detail Statement_es</Question>
+		<Answer>Detail Statement_es</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

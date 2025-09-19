@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>View Holding</pageName>
+        <Header>View Holding</Header>
+	<Record>	
+		<Question>What is View Holding_es</Question>
+		<Answer>View Holding_es</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

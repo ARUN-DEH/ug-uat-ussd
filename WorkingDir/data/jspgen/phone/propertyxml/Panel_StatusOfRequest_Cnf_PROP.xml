@@ -1,0 +1,158 @@
+<PANEL_STATUSOFREQUEST_CNF>
+<PROPFILERECORD>
+	<KEY>INCLUDEJSP|#document.Panel_StatusOfRequest_Cnf.master_panel.header_panel.include_jsp</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Panel_Header.jsp</VALUE>
+	<TYPE>IncludeJSP</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_StatusOfRequest_Cnf.master_panel.body_panel.ministmnttbl.tRow.datarefidlblpnl.refidval|VALUEOBJECT1</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>ValueObject1|referenceId</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST>ValueObject1</LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_StatusOfRequest_Cnf.master_panel.body_panel.ministmnttbl.tRow.datadesclblpnl.descval|VALUEOBJECT1</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>ValueObject1|reqDesc</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST>ValueObject1</LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>BUTTON|#document.Panel_StatusOfRequest_Cnf.master_panel.body_panel.button_panel.ButtonConfirm</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Panel.Label.ServiceRequest.Confirm.Ok</VALUE>
+	<TYPE>Button</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>HELP|#document.Panel_StatusOfRequest_Cnf.master_panel.Moduleheaderpanel.module_help_panel.help</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>HELP</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_StatusOfRequest_Cnf.master_panel.body_panel.ministmnttbl.header.headerrefidlblpnl.refidlbl</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Panel.Label.ServiceRequest.RefIdlbl</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_StatusOfRequest_Cnf.master_panel.body_panel.ministmnttbl.tRow.datastatuslblpnl.statusval|VALUEOBJECT1</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>ValueObject1|requestStatus</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST>ValueObject1</LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_StatusOfRequest_Cnf.master_panel.Moduleheaderpanel.module_panel.moduleheaderlabel</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Panel.Label.ServiceRequestStatus</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_StatusOfRequest_Cnf.master_panel.body_panel.ministmnttbl.header.headerdatelblpnl.datelbl</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Panel.Label.ServiceRequest.Datelbl</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_StatusOfRequest_Cnf.master_panel.body_panel.ministmnttbl.header.headerdesclblpnl.desclbl</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Panel.Label.ServiceRequest.Desclbl</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_StatusOfRequest_Cnf.master_panel.body_panel.ministmnttbl.header.headerstatuslblpnl.statuslbl</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>Panel.Label.ServiceRequest.Statuslbl</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>LABEL|#document.Panel_StatusOfRequest_Cnf.master_panel.body_panel.ministmnttbl.tRow.datadatelblpnl.dateval|VALUEOBJECT1</KEY>
+	<SCOPE></SCOPE>
+	<VALUE>ValueObject1|requestDate</VALUE>
+	<TYPE>Label</TYPE>
+	<LIST>ValueObject1</LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+<PROPFILERECORD>
+	<KEY>FAVORITE|#document.Panel_StatusOfRequest_Cnf.master_panel.Moduleheaderpanel.module_fav_panel.favorite</KEY>
+	<SCOPE></SCOPE>
+	<VALUE></VALUE>
+	<TYPE>FAVORITE</TYPE>
+	<LIST></LIST>
+	<MASK></MASK>
+	<CONDITION></CONDITION>
+	<ENTRY_ID></ENTRY_ID>
+	<ATTRIB_VALUE></ATTRIB_VALUE>
+	<ATTRIB_ANCHOR></ATTRIB_ANCHOR>
+</PROPFILERECORD>		
+</PANEL_STATUSOFREQUEST_CNF>

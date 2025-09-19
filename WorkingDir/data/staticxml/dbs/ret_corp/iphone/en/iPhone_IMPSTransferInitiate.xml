@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>DashboardPagea</pageName>
+        <Header>IMPS Transfer</Header>
+	<Record>	
+		<Question>What is iPhone_IMPSTransferInitiate</Question>
+		<Answer>iPhone_IMPSTransferInitiate</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>AndroidTab_CptyRejectRemarksandTxnAuthDisplayPage</pageName>
+        <Header>AndroidTab_CptyRejectRemarksandTxnAuthDisplay</Header>
+	<Record>	
+		<Question>What is AndroidTab_CptyRejectRemarksandTxnAuthDisplay</Question>
+		<Answer>AndroidTab_CptyRejectRemarksandTxnAuthDisplay</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

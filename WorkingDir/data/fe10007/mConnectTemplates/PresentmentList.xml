@@ -1,0 +1,50 @@
+<BillsPresRq>
+  <linebreak>
+    <Type>LineBreak</Type>
+  </linebreak>
+  <BILL_ID>
+    <Type>Options</Type>
+    <Title>Bill Presentment List</Title>
+	<Style>BodyText</Style>
+    <Options>
+      <Option>
+        <Content>Select</Content>
+        <Value>-1</Value>
+      </Option>
+      <TEST><Option>
+        <Content>%PAYEE_NAME%</Content>
+        <Value>%REFERENCE_NO%</Value>
+      </Option></TEST>
+    </Options>
+  </BILL_ID>
+  <linebreak>
+    <Type>LineBreak</Type>
+  </linebreak>
+  <Type>Combo</Type>
+  <ComboList>
+    <List>
+      <ViewBillsDueRq>
+        <Type>Button</Type>
+        <DisplayType>Submit</DisplayType>
+        <BtnValue>View Bill</BtnValue>
+        <Style>SelectButton</Style>
+      </ViewBillsDueRq>
+    </List>
+    <List>
+      <Space>
+        <Type>Space</Type>
+        <Value>&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;</Value>
+      </Space>
+    </List>
+    <List>
+      <BillsDueCancelRq>
+        <Type>Button</Type>
+        <DisplayType>Submit</DisplayType>
+        <BtnValue>Back</BtnValue>
+        <Style>CancelButton</Style>
+      </BillsDueCancelRq>
+      <SessKey>%SESSKEY%</SessKey>
+    </List>
+  </ComboList>
+</BillsPresRq>
+

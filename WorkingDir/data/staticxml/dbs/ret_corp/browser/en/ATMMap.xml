@@ -1,0 +1,17 @@
+<Help>
+
+<pageName>ATMMap</pageName>
+
+<Header>ATM Map</Header>
+
+<Record> 
+
+<Question>What is ATM Map</Question>
+
+<Answer>ATM Map</Answer> 
+
+</Record>
+
+<Footer>this is help page</Footer>
+
+</Help>

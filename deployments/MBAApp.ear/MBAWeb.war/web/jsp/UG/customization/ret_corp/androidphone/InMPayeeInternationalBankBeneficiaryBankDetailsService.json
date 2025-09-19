@@ -1,0 +1,285 @@
+{
+    "workflow": [
+        {
+            "adapter": "MBAServletAdapter",
+            "procedure": "processRequest",
+            "parameters": [
+                {
+                    "paramType": "client",
+                    "paramName": "jsessionid"
+                },
+                {
+                    "paramType": "client",
+                    "paramName": "mbparam"
+                },
+                {
+                    "paramType": "client",
+                    "paramName": "Routing_Num"
+                },
+                {
+                    "paramType": "client",
+                    "paramName": "ACCESS_TYPE"
+                },
+				 {
+                    "paramType": "client",
+                    "paramName": "BANK_REF_NO"
+                },
+                {
+                    "paramType": "client",
+                    "paramName": "BNF_NAME"
+                },
+                {
+                    "paramType": "client",
+                    "paramName": "BNF_ACCT_CRN"
+                },
+                {
+                    "paramType": "client",
+                    "paramName": "BNF_NICK_NAME"
+                },
+                {
+                    "paramType": "client",
+                    "paramName": "BNF_NETWORK_TYPE"
+                },
+                {
+                    "paramType": "client",
+                    "paramName": "BNF_ACCT_NUMBER"
+                },
+                {
+                    "paramType": "client",
+                    "paramName": "SEARCHIFSC"
+                },
+                {
+                    "paramType": "client",
+                    "paramName": "BNF_ACCOUNT_TYPE"
+                },
+                {
+                    "paramType": "client",
+                    "paramName": "MOBILE_NO"
+                },
+                {
+                    "paramType": "client",
+                    "paramName": "IFSC_CODE"
+                },
+                 {
+                    "paramType": "client",
+                    "paramName": "IFSC_CODE"
+                },
+                 {
+                    "paramType": "client",
+                    "paramName": "IFSC_CODE"
+                },
+                 {
+                    "paramType": "client",
+                    "paramName": "IFSC_CODE"
+                },
+               
+                 {
+                    "paramType": "client",
+                    "paramName": "BSBNUMBER"
+                },
+                 {
+                    "paramType": "client",
+                    "paramName": "USCODE"
+                },
+                 {
+                    "paramType": "client",
+                    "paramName": "CNAPSCODE"
+                },
+                 {
+                    "paramType": "client",
+                    "paramName": "SORTCODE"
+                },
+                 {
+                    "paramType": "client",
+                    "paramName": "COUNTRY"
+                },
+                
+                {
+                    "paramType": "client",
+                    "paramName": "NOTIFICATION_CHANNEL1",
+                    "paramValue":"Email"
+                },
+                {
+                    "paramType": "client",
+                    "paramName": "NOTIFICATION_CHANNEL2",
+                    "paramValue":"SMS"
+                },
+                {
+                    "paramType": "string",
+                    "paramName": "NOTIFICATION_CHANNEL3",
+                    "paramValue":"Select"
+                },
+                {
+                    "paramType": "string",
+                    "paramName": "NOTIFICATION_CHANNEL4",
+                    "paramValue":"Select"
+                },
+                {
+                    "paramType": "string",
+                    "paramName": "NOTIFICATION_CHANNEL5",
+                    "paramValue":"Select"
+                },
+                {
+                    "paramType": "string",
+                    "paramName": "NOTIFICATION_CHANNEL6",
+                    "paramValue":"Select"
+                },
+                {
+                    "paramType": "client",
+                    "paramName": "NOTIFICATION_ADDRESS1"
+                },
+                {
+                    "paramType": "client",
+                    "paramName": "NOTIFICATION_ADDRESS2"
+                },
+                {
+                    "paramType": "string",
+                    "paramName": "NOTIFICATION_ADDRESS3",
+                    "paramValue":""
+                },
+                {
+                    "paramType": "string",
+                    "paramName": "NOTIFICATION_ADDRESS4",
+                    "paramValue":""
+                },
+                {
+                    "paramType": "string",
+                    "paramName": "NOTIFICATION_ADDRESS5",
+                    "paramValue":""
+                },
+                {
+                    "paramType": "string",
+                    "paramName": "NOTIFICATION_ADDRESS6",
+                    "paramValue":""
+                },
+                {
+                    "paramType": "client",
+                    "paramName": "BankName"
+                },
+                {
+                    "paramType": "client",
+                    "paramName": "IBAN"
+                },
+                 {
+                    "paramType": "client",
+                    "paramName": "TRANSIT_NUMBER"
+                },
+                 {
+                    "paramType": "client",
+                    "paramName": "BENF_TELEPHONE"
+                },
+                {
+                    "paramType": "string",
+                    "paramName": "BUILD_TYPE",
+                    "paramValue": "Pwd"
+                },
+                
+                
+                {
+                    "paramType": "string",
+                    "paramName": "IPADDRESS",
+                    "paramValue": "10.66.122.59"
+                },
+                {
+                    "paramType": "string",
+                    "paramName": "USER_REQUEST_ID",
+                    "paramValue": "1234567890"
+                },
+                {
+                    "paramType": "string",
+                    "paramName": "page_name",
+                    "paramValue": "InMInternational_BankDetails"
+                },
+                {
+                    "paramType": "string",
+                    "paramName": "CHANNEL_ID",
+                    "paramValue": "G"
+                },
+                {
+                    "paramType": "string",
+                    "paramName": "DEVICE_TYPE",
+                    "paramValue": "Android"
+                },
+                {
+                    "paramType": "string",
+                    "paramName": "eventExecuted",
+                    "paramValue": "ContinueRq"
+                },
+                {
+                    "paramType": "string",
+                    "paramName": "MB_DEVICECATEGORY",
+                    "paramValue": "PHONE"
+                },
+                
+                {
+                    "paramType": "string",
+                    "paramName": "User-Agent",
+                    "paramValue": "RICH_ANDROID"
+                },
+                {
+                    "paramType": "string",
+                    "paramName": "TXN_TYPE",
+                    "paramValue": "BNF"
+                },
+                {
+                    "paramType": "string",
+                    "paramName": "HIFRequestID",
+                    "paramValue": "INM_ANDROID_ADD_OTRBENF_PREVIEW"
+                },
+                {
+                    "paramType": "string",
+                    "paramName": "successPage",
+                    "paramValue": "Android_PreviewAddOtherBankBeneficiary_JSON.jsp"
+                },
+                {
+                    "paramType": "client",
+                    "paramName": "IS_IBAN"
+                },
+                {
+                    "paramType": "client",
+                    "paramName": "BNF_IBAN_ACCOUNT_NUMBER"
+                },
+                {
+                    "paramType": "client",
+                    "paramName": "BNF_BRANCH_CODE"
+                },
+                {
+                    "paramType": "client",
+                    "paramName": "BNF_ADDRESS_1"
+                },
+                {
+                    "paramType": "client",
+                    "paramName": "BNF_CORRESPOND_BANK"
+                },
+                {
+                    "paramType": "client",
+                    "paramName": "BNF_BANK_NAME"
+                },
+                {
+                    "paramType": "client",
+                    "paramName": "BNF_BANK_BRANCH"
+                },
+                {
+                    "paramType": "client",
+                    "paramName": "BNF_BANK_ADDRESS"
+                },
+                {
+                    "paramType": "client",
+                    "paramName": "BNF_BANK_CITY"
+                },
+                {
+                    "paramType": "client",
+                    "paramName": "BNF_BANK_ZIP"
+                },
+				{
+                    "paramType": "client",
+                    "paramName": "USER_ADDED_BANK"
+                },
+				{
+                    "paramType": "client",
+                    "paramName": "DUMMY_BANK_IDENTIFIER"
+                }
+            ]
+        }
+    ]
+}

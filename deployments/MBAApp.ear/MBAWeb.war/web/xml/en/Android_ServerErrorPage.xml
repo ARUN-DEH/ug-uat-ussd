@@ -1,0 +1,12 @@
+<Android_ServerError>
+	<abc>
+		<Type>Custom</Type>
+		<DataTypeName>EBErrorMessages</DataTypeName>
+		<Data>
+			<Messages>Sorry for the inconvenience.Please try again</Messages>
+			<Style></Style>
+			<Button>Ok</Button>
+			<Style></Style>
+		</Data>
+	</abc>
+</Android_ServerError>

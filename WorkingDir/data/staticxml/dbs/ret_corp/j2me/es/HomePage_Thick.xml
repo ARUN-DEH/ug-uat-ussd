@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>HomePage_Thick</pageName>
+        <Header>HomePage_Thick</Header>
+	<Record>	
+		<Question>What is HomePage_Thick_es</Question>
+		<Answer>HomePage_Thick_es</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

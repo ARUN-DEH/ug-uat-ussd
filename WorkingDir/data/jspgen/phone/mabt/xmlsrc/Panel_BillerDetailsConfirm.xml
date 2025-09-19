@@ -1,0 +1,106 @@
+
+
+<Viewcontainer id="Panel_AddNewBillerDetalsConfirm" styleclass="clsFMBViewcontainer" pagetype="New" bgcolor="#FFFFFF" bordercolor="#000000" sepspacing="0">
+   <Panel id="masterPanel" styleclass="clsFMBmasterpanelstyle" layout="vertical" showscrollbar="both" sepspacing="0">
+     <Panel id="headerPanel" styleclass="clsFMBHeaderPanel" showscrollbar="both" width="100%" height="15%" sepspacing="0">
+       <IncludeJSP styleclass="sample" id="customJSP"></IncludeJSP>
+       </Panel>
+     <Panel id="titlePanel" styleclass="clsFMBModuleHeaderPanel" showscrollbar="both" sepspacing="0">
+       <Panel id="moduleLabelPanel" showscrollbar="both" styleclass="clsFMBModulecontentpnl" height="20%" width="50%">
+         <Label id="module_label" styleclass="clsFMBModuleLabel" textalignment="left" fontcolor="#000000">
+           Add Biller</Label>
+       </Panel>
+       <Panel id="helpPanel" showscrollbar="both" styleclass="clsFMBHelpPanel" height="20%" width="50%">
+         <HELP styleclass="clsFMBHelpPanel" id="help"></HELP>
+         </Panel>
+       <Panel id="favPanel" showscrollbar="both" styleclass="clsFMBFavPanel" height="20%" width="50%"></Panel>
+       </Panel>
+     <Panel id="bodyPanel" styleclass="clsFMBBodyPanel" layout="vertical" showscrollbar="both" hidden="0" sepspacing="0" left="0" top="0">
+       <Panel id="firstRowPanel" styleclass="clsFMBRowStyle" layout="vertical" showscrollbar="both" sepspacing="0">
+         <Panel id="leftColumnPanel1" styleclass="clsFMBElementStyle1" showscrollbar="both">
+          <Label id="billerNameLabel" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+            Biller Name</Label>
+        </Panel>
+         <Panel id="rightColumnPanel1" styleclass="clsFMBElementStyle2" showscrollbar="both">
+          <Label id="billerNameValue" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000" object="cache">
+            name</Label>
+        </Panel>
+       </Panel>
+       <Panel id="secondRowPanel" styleclass="clsFMBRowStyle" layout="vertical" showscrollbar="both" width="100%" sepspacing="0">
+         <Panel id="leftColumnPanel2" styleclass="clsFMBElementStyle1" halign="right" showscrollbar="both">
+          <Label id="billerTypeLabel" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+            Biller Type</Label>
+        </Panel>
+         <Panel id="rightColumnPanel2" styleclass="clsFMBElementStyle2" halign="right" showscrollbar="both">
+          <Label id="billerTypeValue" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000">
+            payment type</Label>
+        </Panel>
+       </Panel>
+       <Panel id="thirdRowPanel" styleclass="clsFMBRowStyle" layout="vertical" showscrollbar="both" sepspacing="0">
+         <Panel id="leftColumnPanel3" styleclass="clsFMBElementStyle1" halign="right" showscrollbar="both">
+          <Label id="nickNameLabel" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+            Nick Name</Label>
+        </Panel>
+         <Panel id="rightColumnPanel3" styleclass="clsFMBElementStyle2" halign="right" showscrollbar="both">
+          <Label id="nickNameValue" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000">
+            nickname</Label>
+        </Panel>
+       </Panel>
+       <Panel id="fourthRowPanel" styleclass="clsFMBRowStyle" layout="vertical" showscrollbar="both" sepspacing="0">
+         <Panel id="leftColumnPanel4" styleclass="clsFMBElementStyle1" halign="right" showscrollbar="both" height="25%">
+          <Label id="subDateLabel" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+            Subscription Date</Label>
+        </Panel>
+         <Panel id="rightColumnPanel4" styleclass="clsFMBElementStyle2" halign="right" showscrollbar="both">
+          <Label id="subDateValue" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000">
+            2014.02.01</Label>
+        </Panel>
+       </Panel>
+        <Label id="consumerCodeLabel" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+          Consumer Code</Label>
+       <Panel id="sixthRowPanel" styleclass="clsFMBRowStyle" layout="vertical" showscrollbar="both" sepspacing="0">
+         <Panel id="leftColumnPanel6" styleclass="clsFMBElementStyle1" showscrollbar="both">
+          <Label id="autpRequiredLabel" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+            Auto Pay Required?</Label>
+        </Panel>
+         <Panel id="rightColumnPanel6" styleclass="clsFMBElementStyle2" showscrollbar="both">
+          <Label id="autpRequiredValue" styleclass="clsFMBLabelMedium" textalignment="left" fontcolor="#000000">
+            yes</Label>
+        </Panel>
+       </Panel>
+         <Label id="autoPayModeLabel" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+           
+            Auto Pay Mode</Label>
+         <Label id="limitAmtLabel" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+           
+            Limit Amount</Label>
+         <Label id="debitAcLabel" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+           
+            Debit Account</Label>
+       <Panel id="remarksPanel" styleclass="clsFMBRowStyle" showscrollbar="both" widget-id="FMBREMARKS_prathamesh_r">
+         <Panel id="remarksLabelPanel" styleclass="clsFMBElementStyle1" showscrollbar="both">
+           <Label id="remarksLabel" styleclass="clsFMBLabel"></Label>
+         </Panel>
+         <Panel id="remarksInputPanel" styleclass="clsFMBElementStyle2" showscrollbar="both">
+           <Input id="Remarks" styleclass="clsFMBRemarksTextbox" name="Remarks" type="text"></Input>
+         </Panel>
+       </Panel>
+       <Panel id="linePanel" showscrollbar="both" styleclass="clsFMBLinePanelStyle" height="20%" width="50%">
+         <Line id="horLine" styleclass="clsFMBLineStyle" width="20%"></Line>
+       </Panel>
+       <Panel id="authPanel" styleclass="clsFMBAuthPanel" layout="vertical" showscrollbar="both" sepspacing="0">
+        <AUTHORIZATION styleclass="clsFMBAuthPanel" id="auth"></AUTHORIZATION>
+        </Panel>
+       <Panel id="hiddenInputPanel" styleclass="clsFMBRowStyle" showscrollbar="both" height="20%" width="50%" hidden="1">
+         <Input id="BILLER_TYPE" styleclass="clsFMBTextbox" name="BILLER_TYPE" type="text" hidden="1" height="45" width="300" fontsize="16" border="1"></Input>
+         <Input id="BILLER_ID" styleclass="clsFMBTextbox" name="BILLER_ID" value="Enter text here..." type="text" hidden="1" height="45" width="300" fontsize="16" border="1"></Input>
+       </Panel>
+       <Panel id="buttonPanel" styleclass="clsFMBButtonPanel" layout="horizontal" showscrollbar="both">
+         <Button id="ButtonCancel" styleclass="clsFMBButtonCancel" name="ButtonCancel" anchor="Panel_PaymentMenu">
+         Cancel</Button>
+         <Button id="Submit" styleclass="clsFMBContinueButton" type="submit" name="Submit">
+           Submit</Button>
+       </Panel>
+     </Panel>
+   </Panel>
+ </Viewcontainer>

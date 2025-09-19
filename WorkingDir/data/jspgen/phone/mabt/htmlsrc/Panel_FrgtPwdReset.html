@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+<title>Untitled</title>
+<!--Srikanth_Dyapa_Using google maps--><script type="text/javascript" src="http://maps.google.com/maps/api/js?v=3&amp;sensor=false"></script>
+<script type="text/javascript" data-dojo-config="'parseOnLoad':true,'async':true,'packages':[{'name':'gridx','location':'../gridx'},{'name':'clipart','location':'../../clipart'},{'name':'maqettaSamples','location':'../../../samples'},{'name':'maqettaTemplates','location':'../../../templates'},{'name':'maqetta','location':'../../maqetta'},{'name':'shapes','location':'../../shapes'},{'name':'widgets','location':'../../custom'}],'themeMap':[['Android','',['themes/android/android.css']],['BlackBerry','',['themes/blackberry/blackberry.css']],['iPad','',['themes/ipad/ipad.css']],['iPhone','',['themes/iphone/iphone.css']],['.*','',['themes/iphone/iphone.css']]],'mblThemeFiles':[],'mblLoadCompatPattern':''" src="lib/dojo/dojo/dojo.js"></script>
+<script type="text/javascript">
+require([
+  "dijit/dijit",
+  "dojo/parser",
+  "maqetta/space",
+  "maqetta/AppStates",
+  "dojox/mobile",
+  "dojox/mobile/deviceTheme",
+  "dojox/mobile/compat",
+  "dojox/mobile/Viewcontainer",
+  "dojox/mobile/Panel"
+]);
+</script>
+<style>@import "themes/claro/claro.css";@import "app.css";
+</style>
+<script type="text/javascript" src="app.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no"></meta>
+</head>
+<body class="claro" data-maq-device="android_340x480" data-maq-flow-layout="true" data-maq-comptype="mobile" data-maq-ws="collapse" id="myapp" data-maq-appstates="{}">
+ <div data-dojo-type="dojox.mobile.Viewcontainer" id="Panel_FrgtPwdReset" styleclass="clsFMBViewcontainer" sepspacing="0" style="border-color: #000000; background-color: #FFFFFF; overflow: auto; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box; position: absolute; z-index: 900; left: 0px; top: 0px;" pagetype="New">
+  <div data-dojo-type="dojox.mobile.Panel" id="master_panel" styleclass="clsFMBmasterpanelstyle" layout="none" sepspacing="0" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box;" showscrollbar="both">
+    <div data-dojo-type="dojox.mobile.Panel" id="header_panel" styleclass="clsFMBHeaderPanel" layout="none" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box;" showscrollbar="both">
+      <Custom dvwidget="html.custom" id="includejsp" datatypename="IncludeJSP" name-valuepair="style=sample" style="outline-width: 1px; outline-style: dotted; outline-color: #808080; height: 31px; width: 301px; left: 10px; top: 194px;" widget-id="IncludeJSP_divey_chandra"></Custom>
+    </div>
+    <div data-dojo-type="dojox.mobile.Panel" id="module_header_panel" styleclass="clsFMBModuleHeaderPanel" layout="none" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box;" showscrollbar="both">
+     <div data-dojo-type="dojox.mobile.Panel" id="module_panel" layout="none" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box;" showscrollbar="both" styleclass="clsFMBModulecontentpnl">
+   <Label dvwidget="html.label" id="moduel_label" styleclass="clsFMBModuleLabel" style="color:#000000; white-space:normal; word-wrap:break-word; text-align:left; overflow:hidden;">
+         Reset Password</Label>
+     </div>
+     <div data-dojo-type="dojox.mobile.Panel" id="help_panel" layout="none" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box;" showscrollbar="both" styleclass="clsFMBHelpPanel">
+      <Custom dvwidget="html.custom" id="help" datatypename="HELP" name-valuepair="styleclass=clsFMBHelpPanel;isforpassword=true" style="outline-width:1px;outline-style: dotted;outline-color: #808080;height:0px; width:0px;" widget-id="HelpWidget_prathamesh_r"></Custom>
+    </div>
+   </div>
+    <div data-dojo-type="dojox.mobile.Panel" id="body_panel" styleclass="clsFMBBodyPanel" layout="none" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box;" showscrollbar="both">
+      <div data-dojo-type="dojox.mobile.Panel" id="checkboxpanel_passwd" styleclass="clsFMBCheckBoxPanel" layout="none" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box;" showscrollbar="both">
+        <Input dvwidget="html.checkbox" id="LginPwdChk" styleclass="clsFMBCheckbox" name="LginPwdChk" value="LginPwd" style="font-size:16px; height:45px; width:300px; " type="checkbox"></Input>
+        <Label dvwidget="html.label" id="login_check" styleclass="clsFMBLabel" style="color:#000000; white-space:normal; word-wrap:break-word; text-align:left; overflow:hidden;">
+          Login Password</Label>
+      </div>
+      <div data-dojo-type="dojox.mobile.Panel" id="new_passwd_panel" styleclass="clsFMBRowStyle" layout="none" style="white-space: nowrap; background-size: 100% 100%; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box;" showscrollbar="both" widget-id="PPassword_prathamesh_r">
+        <div data-dojo-type="dojox.mobile.Panel" id="panellabel1" styleclass="clsFMBElementStyle1" layout="none" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box;" showscrollbar="both">
+          <Label dvwidget="html.label" id="newpass" styleclass="clsFMBLabel" style="white-space: normal; word-wrap: break-word; overflow: hidden;">
+            Enter New Password</Label>
+        </div>
+        <div data-dojo-type="dojox.mobile.Panel" id="panelinput1" styleclass="clsFMBElementStyle2" layout="none" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box;" showscrollbar="both">
+          <Input dvwidget="html.password" id="LginNewPwd" styleclass="clsFMBPasswordTextbox" name="LginNewPwd" style="-moz-box-sizing: border-box; -webkit-box-sizing: border-box;" type="password"></Input>
+        </div>
+      </div>
+      <div data-dojo-type="dojox.mobile.Panel" id="password_indicator1" styleclass="clsFMBPasswrdStrngthStyle" layout="none" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box;" showscrollbar="both">
+       <Custom dvwidget="html.custom" id="PwdCustomIndicator_LoginPwd" datatypename="PwdCustomIndicatorLoginPwd" name-valuepair="value=1;styleclass=abc;name=PwdCustomIndicator_LoginPwd" style="outline-width:1px;outline-style: dotted;outline-color: #808080;height:0px; width:0px;"></Custom>
+     </div>
+      <div data-dojo-type="dojox.mobile.Panel" id="reenter_new_passwd_panel" styleclass="clsFMBRowStyle" layout="none" style="white-space: nowrap; background-size: 100% 100%; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box;" showscrollbar="both" widget-id="PPassword_prathamesh_r">
+        <div data-dojo-type="dojox.mobile.Panel" id="panellabel2" styleclass="clsFMBElementStyle1" layout="none" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box;" showscrollbar="both">
+          <Label dvwidget="html.label" id="reenter_pass" styleclass="clsFMBLabel" style="white-space: normal; word-wrap: break-word; overflow: hidden;">
+            Re-Enter New Password</Label>
+        </div>
+        <div data-dojo-type="dojox.mobile.Panel" id="panelinput2" styleclass="clsFMBElementStyle2" layout="none" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box;" showscrollbar="both">
+          <Input dvwidget="html.password" id="LginNewCnfPwd" styleclass="clsFMBPasswordTextbox" name="LginNewCnfPwd" style="-moz-box-sizing: border-box; -webkit-box-sizing: border-box;" type="password"></Input>
+        </div>
+      </div>
+      <div data-dojo-type="dojox.mobile.Panel" id="checkboxpanel_txnpasswd" styleclass="clsFMBCheckBoxPanel" layout="none" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box;" showscrollbar="both">
+        <Input dvwidget="html.checkbox" id="TxnPwdChk" styleclass="clsFMBCheckbox" name="TxnPwdChk" value="TxnPwd" style="font-size:16px; height:45px; width:300px; " type="checkbox"></Input>
+        <Label dvwidget="html.label" id="label_txn_passwd" styleclass="clsFMBLabel" style="color:#000000; white-space:normal; word-wrap:break-word; text-align:left; overflow:hidden;">
+          Transaction Password</Label>
+      </div>
+      <div data-dojo-type="dojox.mobile.Panel" id="new_txnpasswd_panel" styleclass="clsFMBRowStyle" layout="none" style="white-space: nowrap; background-size: 100% 100%; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box;" showscrollbar="both" widget-id="PPassword_prathamesh_r">
+        <div data-dojo-type="dojox.mobile.Panel" id="panellabel3" styleclass="clsFMBElementStyle1" layout="none" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box;" showscrollbar="both">
+          <Label dvwidget="html.label" id="newtxnpass" styleclass="clsFMBLabel" style="white-space: normal; word-wrap: break-word; overflow: hidden;">
+            Enter New Password</Label>
+        </div>
+        <div data-dojo-type="dojox.mobile.Panel" id="panelinput3" styleclass="clsFMBElementStyle2" layout="none" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box;" showscrollbar="both">
+          <Input dvwidget="html.password" id="TxnNewPwd" styleclass="clsFMBPasswordTextbox" name="TxnNewPwd" style="-moz-box-sizing: border-box; -webkit-box-sizing: border-box;" type="password"></Input>
+        </div>
+      </div>
+      <div data-dojo-type="dojox.mobile.Panel" id="password_indicator2" styleclass="clsFMBPasswrdStrngthStyle" layout="none" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box;" showscrollbar="both">
+       <Custom dvwidget="html.custom" id="PwdCustomIndicator_TxnPwd" datatypename="PwdCustomIndicatorTrxnPwd" name-valuepair="value=1;styleclass=abc;name=PwdCustomIndicator_TxnPwd" style="outline-width:1px;outline-style: dotted;outline-color: #808080;height:0px; width:0px;"></Custom>
+     </div>
+      <div data-dojo-type="dojox.mobile.Panel" id="reenter_new_txnpasswd_panel" styleclass="clsFMBRowStyle" layout="none" style="white-space: nowrap; background-size: 100% 100%; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box;" showscrollbar="both" widget-id="PPassword_prathamesh_r">
+        <div data-dojo-type="dojox.mobile.Panel" id="panellabel4" styleclass="clsFMBElementStyle1" layout="none" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box;" showscrollbar="both">
+          <Label dvwidget="html.label" id="reenter_txnpass" styleclass="clsFMBLabel" style="white-space: normal; word-wrap: break-word; overflow: hidden;">
+            Re-Enter New Password</Label>
+        </div>
+        <div data-dojo-type="dojox.mobile.Panel" id="panelinput4" styleclass="clsFMBElementStyle2" layout="none" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box;" showscrollbar="both">
+          <Input dvwidget="html.password" id="TxnNewCnfPwd" styleclass="clsFMBPasswordTextbox" name="TxnNewCnfPwd" style="-moz-box-sizing: border-box; -webkit-box-sizing: border-box;" type="password"></Input>
+        </div>
+      </div>
+      <div data-dojo-type="dojox.mobile.Panel" id="button_panel" styleclass="clsFMBButtonPanel" layout="none" style="white-space: nowrap; background-size: 100% 100%; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box;" showscrollbar="both" widget-id="FMBFormTwoButton_sivanagaraju_k">
+        <Button dvwidget="html.button" id="CancelFlow" styleclass="clsFMBButtonCancel" type="button" name="CancelFlow" anchor="Panel_LoginRq_UserPwd" style="background-size: 100% 100%; background-position: center; overflow: hidden; type: button;">
+          Cancel</Button>
+        <Button dvwidget="html.button" id="ContinueRq" styleclass="clsFMBContinueButton" type="submit" name="ContinueRq" style="background-size: 100% 100%; background-position: center; overflow: hidden; type: button;">
+Continue</Button>
+        </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

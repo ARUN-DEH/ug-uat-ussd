@@ -1,0 +1,236 @@
+
+
+<Viewcontainer id="Panel_AddBeneficiary" pagetype="New" styleclass="clsFMBViewcontainer" bgcolor="#FFFFFF" bordercolor="#000000" sepspacing="0" left="2" top="2">
+   <Panel id="masterPanel" styleclass="clsFMBmasterpanelstyle" layout="vertical" vscrollable="true" showscrollbar="both">
+     <Panel id="header_panel" styleclass="clsFMBHeaderPanel" showscrollbar="both" sepspacing="0">
+       <IncludeJSP styleclass="sample" id="headerJSP"></IncludeJSP>
+       </Panel>
+     <Panel id="module_header" styleclass="clsFMBModuleHeaderPanel" showscrollbar="both">
+       <Panel id="moduleLabelPanel" styleclass="clsFMBModulecontentpnl" showscrollbar="both" height="20%" left="92" top="97" width="244">
+         <Label id="module_label" styleclass="clsFMBModuleLabel" fontcolor="#000000">
+           Add Beneficiary</Label>
+       </Panel>
+       <Panel id="favPanel" styleclass="clsFMBFavPanel" showscrollbar="both" height="20%" width="50%"><FAVORITE styleclass="clsFMBFavPanel" id="favorite"></FAVORITE></Panel>
+    
+       <Panel id="helpPanel" styleclass="clsFMBHelpPanel" showscrollbar="both" height="20%" left="108" top="9" width="136">
+        <HELP styleclass="clsFMBHelpPanel" id="help"></HELP>
+         </Panel>
+      
+     </Panel>
+     <Panel id="body_panel" styleclass="clsFMBBodyPanel" layout="vertical" showscrollbar="both" height="80%" sepspacing="0">
+      
+         
+<Pivot detailsheight="90%" id="PivotId" selectedpivot="0" styleclass="abc" summaryheight="12%" type="pivotsegment">
+<Pivotview id="Seg1" styleclass="abc">
+<Summary id="SummaryId1"  styleclass="pivotpanel_IMPS">
+	<Label id="Seg1" name="Seg1" styleclass="clsFMBPivotSummaryLabel">Home Bank</Label>
+</Summary>
+<Details id="Seg1_Details" styleclass="abc">
+         
+         
+       <Panel id="Seg1_Panel" styleclass="clsFMBSegmentDataPanel" layout="vertical" showscrollbar="both" height="75%" sepspacing="0">
+         
+         <Panel id="pnl_benfName" styleclass="clsFMBRowStyle" layout="vertical" valign="top" showscrollbar="both" width="100%" height="30%">
+           <Panel id="benfNameLeftPanel" styleclass="clsFMBElementStyle1" showscrollbar="both">
+             <Label id="lbl_benfName" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+               Beneficiary Name</Label>
+           </Panel>
+           <Panel id="benfNameRightPanel" styleclass="clsFMBElementStyle2" showscrollbar="both">
+             <Input id="BNF_NAME" styleclass="clsFMBTextbox" name="BNF_NAME" type="text" fontsize="16" border="1"></Input>
+           </Panel>
+         </Panel>
+         <Panel id="pnl_nickName" styleclass="clsFMBRowStyle" layout="vertical" valign="middle" showscrollbar="both" width="100%" height="30%">
+           <Panel id="nickNameLeftPanel" styleclass="clsFMBElementStyle1" showscrollbar="both">
+             <Label id="lbl_nickName" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+               Nick Name</Label>
+           </Panel>
+           <Panel id="nickNameRightPanel" styleclass="clsFMBElementStyle2" showscrollbar="both">
+             <Input id="BNF_NICK_NAME" styleclass="clsFMBTextbox" name="BNF_NICK_NAME" type="text" fontsize="16" border="1"></Input>
+           </Panel>
+         </Panel>
+         <Panel id="pnl_accountNo" styleclass="clsFMBRowStyle" layout="vertical" valign="bottom" showscrollbar="both" width="100%" height="30%">
+           <Panel id="acctNoLeftPanel" styleclass="clsFMBElementStyle1" showscrollbar="both">
+             <Label id="lbl_accountNo" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+               Account No</Label>
+           </Panel>
+           <Panel id="acctNoRightPanel" styleclass="clsFMBElementStyle2" showscrollbar="both">
+             <Input id="BNF_ACCT_NUMBER" styleclass="clsFMBTextbox" name="BNF_ACCT_NUMBER" type="text" fontsize="16" border="1"></Input>
+           </Panel>
+         </Panel>
+        
+           <Label id="lbl_accesstype" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000" left="74" top="225">
+             Access Type</Label>
+        
+         <Panel id="pnl_buttons" styleclass="clsFMBButtonPanel" layout="horizontal" showscrollbar="none" width="100%" sepspacing="0">
+           <Button id="CancelRq" styleclass="clsFMBButtonCancel" name="CancelRq" type="button" anchor="Panel_TransactionMenu">
+           Cancel</Button>
+           <Button id="ContinueHmeRq" styleclass="clsFMBContinueButton" type="submit" name="ContinueHmeRq">
+             Continue</Button>
+         </Panel>
+       </Panel>
+       
+       </Details></Pivotview>
+<Pivotview id="Seg2" styleclass="abc">
+<Summary id="SummaryId2"  styleclass="pivotpanel_IMPS">
+	<Label id="Seg2" name="Seg2" styleclass="clsFMBPivotSummaryLabel">Other Bank</Label>
+</Summary>
+<Details id="Seg2_Details" styleclass="abc">
+       
+       
+       <Panel id="Seg2_Panel" styleclass="clsFMBSegmentDataPanel" layout="vertical" vscrollable="true" showscrollbar="both" height="100%" sepspacing="0">
+    
+         <Panel id="pnl_benfName1" styleclass="clsFMBRowStyle" layout="vertical" showscrollbar="both" width="100%">
+           <Panel id="benfNameLabelPanel" styleclass="clsFMBElementStyle1" showscrollbar="both">
+             <Label id="lbl_benfName1" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+               Beneficiary Name</Label>
+           </Panel>
+           <Panel id="benfNameInputPanel" styleclass="clsFMBElementStyle2" showscrollbar="both">
+             <Input id="BNF_NAME1" styleclass="clsFMBTextbox" halign="right" name="BNF_NAME" type="text" fontsize="16" border="1"></Input>
+           </Panel>
+         </Panel>
+         <Panel id="pnl_nickName1" styleclass="clsFMBRowStyle" layout="vertical" valign="top" showscrollbar="both">
+           <Panel id="nickNameLabelPanel" styleclass="clsFMBElementStyle1" showscrollbar="both">
+             <Label id="lbl_nickName1" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+               Nick Name</Label>
+           </Panel>
+           <Panel id="nickNameInputPanel" styleclass="clsFMBElementStyle2" showscrollbar="both">
+             <Input id="BNF_NICK_NAME1" styleclass="clsFMBTextbox" name="BNF_NICK_NAME" type="text" fontsize="16" border="1"></Input>
+           </Panel>
+         </Panel>
+         <Panel id="pnl_accountNo1" styleclass="clsFMBRowStyle" layout="vertical" showscrollbar="both" width="100%">
+           <Panel id="acctNoLabelPanel" styleclass="clsFMBElementStyle1" showscrollbar="both">
+             <Label id="lbl_accountNo1" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+               Account No</Label>
+           </Panel>
+           <Panel id="acctNoInputPanel" styleclass="clsFMBElementStyle2" showscrollbar="both">
+             <Input id="BNF_ACCT_NUMBER1" styleclass="clsFMBTextbox" name="BNF_ACCT_NUMBER" type="text" fontsize="16" border="1"></Input>
+           </Panel>
+         </Panel>
+         <Panel id="pnl_accountType" styleclass="clsFMBRowStyle" layout="vertical" showscrollbar="both" width="100%">
+           <Panel id="acctTypeLabelPanel" styleclass="clsFMBElementStyle1" showscrollbar="both">
+             <Label id="lbl_accountType" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+               Account Type</Label>
+           </Panel>
+           <Panel id="acctTypeInputPanel" styleclass="clsFMBElementStyle2" showscrollbar="both">
+             <Select id="BNF_ACCOUNT_TYPE" styleclass="clsFMBFromAcctDropDown" name="BNF_ACCOUNT_TYPE" viewmode="picker">
+               <Option dvwidget="html.option" id="select">
+                 Select</Option>
+             </Select>
+           </Panel>
+         </Panel>
+         <Panel id="pnl_currency" styleclass="clsFMBRowStyle" layout="vertical" showscrollbar="both" width="100%">
+           <Panel id="currencyLabelPanel" styleclass="clsFMBElementStyle1" showscrollbar="both">
+             <Label id="lbl_currency" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+               Currency</Label>
+           </Panel>
+           <Panel id="currencyInputPanel" styleclass="clsFMBElementStyle2" showscrollbar="both">
+             <Select id="BNF_ACCT_CRN" styleclass="clsFMBFromAcctDropDown" name="BNF_ACCT_CRN" viewmode="picker">
+               <Option dvwidget="html.option" id="select1">
+                 Select</Option>
+             </Select>
+           </Panel>
+         </Panel>
+         <Panel id="pnl_network" styleclass="clsFMBRowStyle" layout="vertical" showscrollbar="both">
+           <Panel id="networkLabelPanel" styleclass="clsFMBElementStyle1" showscrollbar="both">
+             <Label id="lbl_network" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000">
+               Network</Label>
+           </Panel>
+           <Panel id="networkInputPanel" styleclass="clsFMBElementStyle2" showscrollbar="both">
+             <Select id="BNF_NETWORK_TYPE" styleclass="clsFMBFromAcctDropDown" name="BNF_NETWORK_TYPE" viewmode="picker">
+               <Option dvwidget="html.option" id="select2">
+                 Select</Option>
+             </Select>
+           </Panel>
+         </Panel>
+       
+           <Label id="lbl_accessType1" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000" left="67" top="76">
+             Access Type</Label>
+        
+         <Panel id="pnl_buttons1" styleclass="clsFMBButtonPanel" layout="horizontal" showscrollbar="none">
+           <Button id="ButtonConfirm" styleclass="clsFMBButtonCancel" name="ButtonConfirm" type="button" anchor="Panel_TransactionMenu">
+             Cancel</Button>
+           <Button id="ContinueOthRq" styleclass="clsFMBContinueButton" type="submit" name="ContinueOthRq">
+             Continue</Button>
+         </Panel>
+       </Panel>
+       
+       
+       </Details>
+</Pivotview>
+
+<Pivotview id="Seg3" styleclass="abc">
+<Summary id="SummaryId3"  styleclass="pivotpanel_IMPS">
+	<Label id="Seg3" name="Seg3" styleclass="clsFMBPivotSummaryLabel">IMPS</Label>
+</Summary>
+<Details id="Seg3_Details" styleclass="abc">
+       
+       
+       <Panel id="Seg3_Panel" showscrollbar="both" styleclass="clsFMBSegmentDataPanel" height="20%" left="95" top="115" width="232">
+        
+         <Panel id="nickNamePanel" styleclass="clsFMBRowStyle" showscrollbar="both" height="20%" left="58" top="71" width="174">
+          <Panel id="nickNameLabelPanel1" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" left="90" top="235" width="237">
+        <Label id="nickNameLabel" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000" left="110" top="166">
+              Nick Name</Label>
+          </Panel>
+          <Panel id="nickNameInputPanel1" showscrollbar="both" styleclass="clsFMBElementStyle2" height="20%" left="90" top="281" width="237">
+           <Input id="NICK_NAME" styleclass="clsFMBTextbox" name="NICK_NAME" type="text" maxlength="25" height="45" width="300" left="39" top="117" fontsize="16" border="1"></Input>
+         </Panel>
+        </Panel>
+         <Panel id="mmidMobileLabelPanel" styleclass="clsFMBTwoLabelsPanel" showscrollbar="both" height="20%" left="9" top="30" width="222">
+          <Label id="mmidMobileLabel" styleclass="clsFMBLabelSectionHeader" textalignment="left" fontcolor="#000000" left="134" top="241">
+            Add using MMID and Mobile No.</Label>
+        </Panel>
+         <Panel id="mmidPanel" showscrollbar="both" styleclass="clsFMBRowStyle" height="20%" left="135" top="14" width="97">
+           <Panel id="mmidLabelPanel" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" left="135" top="294" width="191">
+             <Label id="mmidLabel" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000" left="133" top="145">
+               MMID</Label>
+           </Panel>
+           <Panel id="mmidInputPanel" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" left="158" top="264" width="169">
+             <Input id="MMID" styleclass="clsFMBTextbox" name="MMID" maxlength="7" type="number" height="45" width="300" left="39" top="154" fontsize="16" border="1"></Input>
+           </Panel>
+         </Panel>
+         <Panel id="mobileNoPanel" showscrollbar="both" styleclass="clsFMBRowStyle" height="20%" left="58" top="14" width="174">
+         <Panel id="mobileNoLabelPanel" showscrollbar="both" styleclass="clsFMBElementStyle1" height="20%" left="14" top="2" width="159">
+       <Label id="mobileNoLabel" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000" left="143" top="222">
+             Mobile No.</Label>
+         </Panel>
+         <Panel id="mobileNoInputPanel" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" left="2" top="2" width="147">
+          <Input id="MOBILE_NO" name="MOBILE_NO" maxlength="10" type="number" styleclass="clsFMBTextbox" height="45" width="300" left="39" top="130" fontsize="16" border="1"></Input>
+        </Panel>
+       </Panel>
+         <Panel id="accNoIFSCLabelPanel" showscrollbar="both" styleclass="clsFMBTwoLabelsPanel" height="20%" left="83" top="61" width="149">
+           <Label id="accNoIfscLabel" styleclass="clsFMBLabelSectionHeader" textalignment="left" fontcolor="#000000" left="81" top="130">
+             Add using Account No and IFSC</Label>
+         </Panel>
+         <Panel id="accNoPanel" showscrollbar="both" styleclass="clsFMBRowStyle" height="20%" left="90" top="268" width="237">
+       <Panel id="accNoLabelPanel" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" left="181" top="31" width="56">
+       <Label id="accNoLabel" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000" left="143" top="152">
+           Account No.</Label>
+       </Panel>
+       <Panel id="accNoInputPanel" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" left="95" top="45" width="142">
+        <Input id="CREDIT_ACCOUNT" styleclass="clsFMBTextbox" name="CREDIT_ACCOUNT" type="text" maxlength="15" height="45" width="300" left="39" top="192" fontsize="16" border="1"></Input>
+      </Panel>
+     </Panel>
+         <Panel id="ifscPanel" showscrollbar="both" styleclass="clsFMBRowStyle" height="20%" left="113" top="116" width="214">
+       <Panel id="ifscLabelPanel" styleclass="clsFMBElementStyle1" showscrollbar="both" height="20%" left="53" top="27" width="160">
+         <Label id="ifscLabel" styleclass="clsFMBLabel" textalignment="left" fontcolor="#000000" left="154" top="206">
+             IFSC</Label>
+         </Panel>
+         <Panel id="ifscInputPanel" styleclass="clsFMBElementStyle2" showscrollbar="both" height="20%" left="89" top="55" width="125">
+          <Input id="IFSC_CODE" name="IFSC_CODE" type="text" styleclass="clsFMBTextbox" height="45" width="300" left="39" top="286" fontsize="16" border="1"></Input>
+        </Panel>
+       </Panel>
+         <Panel id="buttonPanel" showscrollbar="both" styleclass="clsFMBButtonPanel" height="20%" left="46" top="235" width="281">
+           <Button id="ButtonConfirm1" styleclass="clsFMBButtonCancel" type="button" name="ButtonConfirm" height="45" width="300" left="39" top="227" anchor="Panel_TransactionMenu">
+             Cancel</Button>
+           <Button id="BtnAddIMPSBenf" styleclass="clsFMBContinueButton" type="submit" name="BtnAddIMPSBenf" height="45" width="300" left="31" top="345">
+             Continue</Button>
+         </Panel>
+       </Panel>
+       
+       
+</Details></Pivotview></Pivot>
+       
+     </Panel>
+   </Panel>
+ </Viewcontainer>

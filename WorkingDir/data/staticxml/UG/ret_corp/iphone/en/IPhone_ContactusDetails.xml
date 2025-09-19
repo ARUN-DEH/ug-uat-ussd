@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Contact Us</pageName>
+        <Header>Contact Us</Header>
+	<Record>	
+		<Question>What is Contact Us</Question>
+		<Answer>Contact Us</Answer>		
+	</Record>
+        <Footer>this is help page Change Transaction Password</Footer>
+</Help>

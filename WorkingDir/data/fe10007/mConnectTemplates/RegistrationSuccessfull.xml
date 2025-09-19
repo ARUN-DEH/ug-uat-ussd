@@ -1,0 +1,34 @@
+<REGISTERBILLERSUBMITRQ>
+<BILLER_VALUE>
+ <Type>Combo</Type>
+	<Style>BodyText</Style>
+    <ComboList>
+        <Style>Combo</Style>
+        <List>
+        <Return>         
+             <Type>Display</Type> 
+             <Content>       </Content>  
+        </Return>                 
+        <Return>
+             <Type>Display</Type>
+             <Content>%RESPONSE%</Content> 
+        </Return>
+        </List>
+    </ComboList>
+</BILLER_VALUE>
+	
+		
+	<SessKey>%SESSKEY%</SessKey>
+	<Combo1>
+		<Type>Combo</Type> 
+			<List>
+				<OkRq>
+					<Type>Button</Type> 
+					<DisplayType>Submit</DisplayType> 
+					<BtnValue>OK</BtnValue> 
+					<Style>CancelButton</Style>
+				</OkRq>
+			</List>
+	</Combo1>
+	
+</REGISTERBILLERSUBMITRQ>

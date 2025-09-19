@@ -1,0 +1,236 @@
+<LoadRs>
+
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<BtnValue>%BACK%</BtnValue>
+					<Style>%btnBack%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__BACK__>
+			</List>
+
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>FD A/C renewal</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+
+
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnLogOut%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</LogOut>
+
+			</List>
+
+			<List>
+				<__HOME__>
+					<Type>Button</Type>
+					<BtnValue>%HOME%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnHome%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__HOME__>
+			</List>
+
+		</ComboList>
+	</Combo1>
+	<line8>
+		<Type>LineBreak</Type>
+	</line8>
+<Page>
+		<Combo1>
+			<Type>Combo</Type>
+			<Style>breadcrumbBar</Style>
+			<ComboList>
+				<List>
+					<Step1>
+						<Type>HyperlinkDisplay</Type>
+						<Content>Step1</Content>
+						<URL>Step_1</URL>
+						<Style>breadcrumbTextLink</Style>
+					</Step1>
+				</List>
+				<List>
+					<Image1>
+						<Type>Image</Type>
+						<ImgSrc>default_iNav_INAVIcon.png</ImgSrc>
+						<AltText>>></AltText>
+						<Style>breadcrumbActiveText</Style>
+					</Image1>
+				</List>
+				<List>
+					<Step2>
+						<Type>Display</Type>
+						<Content>Step2</Content>
+						<Style>breadcrumbActiveText</Style>
+					</Step2>
+				</List>
+
+				<List>
+					<Image1>
+						<Type>Image</Type>
+						<ImgSrc>default_iNav_INAVIcon.png</ImgSrc>
+						<AltText>>></AltText>
+						<Style>breadcrumbActiveText</Style>
+					</Image1>
+				</List>
+
+				<List>
+					<Step3>
+						<Type>Display</Type>
+						<Content>Step3</Content>
+						<Style>breadcrumbText</Style>
+					</Step3>
+				</List>
+			</ComboList>
+		</Combo1>
+
+	</Page>
+
+	<Line>
+		<Type>LineBreak</Type>
+	</Line>
+
+	<fdRenewDate>
+		<Type>Display</Type>
+		<Content>Fixed Deposit Renewal Period*</Content>
+<Style>BodyText</Style>
+
+	</fdRenewDate>
+
+	<Combo>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<fDRenewMonths>
+					<Type>Number</Type>
+					<Title></Title>
+					<Size>5</Size>
+					<Rqd>True</Rqd>
+					<Style>BodyText</Style>
+				</fDRenewMonths>
+			</List>
+
+			<List>
+				<Space>
+					<Type>Space</Type>
+					<Value>&amp;#160&amp;#160&amp;#160&amp;#160&amp;#160&amp;#160&amp;#160
+					</Value>
+				</Space>
+			</List>
+
+			<List>
+				<fDRenewDays>
+					<Type>Number</Type>
+					<Title></Title>
+					<Size>5</Size>
+					<Rqd>True</Rqd>
+					<Style>BodyText</Style>
+				</fDRenewDays>
+			</List>
+		</ComboList>
+	</Combo>
+
+
+	<Combo>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<New_Header>
+					<Type>Display</Type>
+					<Content>(in months)</Content>
+					<Style>BodyText</Style>
+				</New_Header>
+			</List>
+			<List>
+				<Space>
+					<Type>Space</Type>
+					<Value>&amp;#160&amp;#160&amp;#160&amp;#160&amp;#160&amp;#160&amp;#160&amp;#160&amp;#160&amp;#160&amp;#160&amp;#160&amp;#160&amp;#160&amp;#160&amp;#160
+					</Value>
+				</Space>
+			</List>
+			<List>
+				<New_Header>
+					<Type>Display</Type>
+					<Content>(in days)</Content>
+					<Style>BodyText</Style>
+				</New_Header>
+			</List>
+		</ComboList>
+	</Combo>
+
+	<Line5>
+		<Type>LineBreak</Type>
+	</Line5>
+
+	<Remarks>
+		<Type>Text</Type>
+		<Title>Txn. Remarks</Title>
+		<Size>25</Size>
+		<Rqd>False</Rqd>
+		<Style>BodyText</Style>
+	</Remarks>
+
+	<Line6>
+		<Type>LineBreak</Type>
+	</Line6>
+
+	<DrChargeAcid>
+		<Type>Options</Type>
+		<Title>Debit Charge A/c. Id</Title>
+		<Rqd>True</Rqd>
+		<Style>BodyText</Style>
+		<Options>
+			<Option>
+				<Content>Select</Content>
+				<Value>-1</Value>
+			</Option>
+			%ACCIDS%
+		</Options>
+	</DrChargeAcid>
+
+	<REQUESTID>
+		<Type>HiddenDisplay</Type>
+		<Content>FDR</Content>
+	</REQUESTID>
+
+	<Line7>
+		<Type>LineBreak</Type>
+	</Line7>
+
+
+	<SubmitOfflineRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Proceed</BtnValue>
+		<Style>SelectButton</Style>
+	</SubmitOfflineRq>
+
+	<SessKey>%SESSKEY%</SessKey>
+
+	<HiddenHead>
+		<Type>HiddenDisplay</Type>
+		<Content>FD A/C renewal</Content>
+	</HiddenHead>
+
+</LoadRs>

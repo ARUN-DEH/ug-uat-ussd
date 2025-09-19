@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>IMPS Menu</pageName>
+        <Header>IMPS Menu</Header>
+	<Record>	
+		<Question>What is IMPS Menu</Question>
+		<Answer>IMPS Menu</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

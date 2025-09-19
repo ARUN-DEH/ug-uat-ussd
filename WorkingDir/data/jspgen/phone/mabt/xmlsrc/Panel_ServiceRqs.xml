@@ -1,0 +1,42 @@
+
+
+<Viewcontainer id="Panel_ServiceRqs" styleclass="clsFMBViewcontainer" pagetype="New" left="0" top="0">
+  <Panel id="master_panel" styleclass="clsFMBmasterpanelstyle" showscrollbar="both" sepspacing="0">
+    <Panel id="header_panel" styleclass="clsFMBHeaderPanel" showscrollbar="both">
+     <IncludeJSP styleclass="sample" id="header_jsp"></IncludeJSP>
+     </Panel>
+    <Panel id="module_header_panel" styleclass="clsFMBModuleHeaderPanel" showscrollbar="both">
+	 <Panel id="module_panel" styleclass="clsFMBModulecontentpnl" >
+   <Label id="module_label" styleclass="clsFMBModuleLabel" textalignment="left" fontcolor="#000000">
+       Service Request</Label>
+	    </Panel>
+  <Panel id="help_panel" styleclass="clsFMBHelpPanel" >
+       <HELP styleclass="clsFMBHelpPanel" id="help"></HELP>
+      </Panel>  
+
+   </Panel>
+    <Panel id="body_panel" styleclass="clsFMBBodyPanel" showscrollbar="both">
+      <Panel id="Account_panel" styleclass="clsFMBVerticalPanel_buttons" layout="vertical" showscrollbar="both" widget-id="PUsername_prathamesh_r">
+       <Button id="acc_button" styleclass="clsFMBListButtons" anchor="Panel_Operative" type="button" height="45" width="300">
+         Operative Accounts</Button>
+     </Panel>
+    
+      <Panel id="deposit_panel" styleclass="clsFMBVerticalPanel_buttons" layout="vertical" showscrollbar="both" widget-id="PUsername_prathamesh_r">
+       <Button id="dep_button" styleclass="clsFMBListButtons" anchor="Panel_Deposit" type="button" height="45" width="300">
+         Deposit Accounts</Button>
+     </Panel>
+      <Panel id="loan_accounts_panel" styleclass="clsFMBVerticalPanel_buttons" layout="vertical" showscrollbar="both" widget-id="PUsername_prathamesh_r">
+       <Button id="loan_accounts" styleclass="clsFMBListButtons" anchor="Panel_Loan" type="button" height="45" width="300">
+         Loan Accounts</Button>
+     </Panel>
+      <Panel id="credit_cards" styleclass="clsFMBVerticalPanel_buttons" layout="vertical" showscrollbar="both" widget-id="PUsername_prathamesh_r">
+       <Button id="credit_card_button" styleclass="clsFMBListButtons" anchor="Panel_Creditcard" type="button" height="45" width="300">
+         Credit Cards</Button>
+     </Panel>
+      <Panel id="Acc_stat_req_panel" styleclass="clsFMBVerticalPanel_buttons" layout="vertical" showscrollbar="both" widget-id="PUsername_prathamesh_r">
+       <Button id="acc_stat_req" styleclass="clsFMBListButtons" anchor="Panel_AccountStatement_main" type="button" height="45" width="300">
+         Account Statement Requests</Button>
+     </Panel>
+    </Panel>
+  </Panel>
+</Viewcontainer>

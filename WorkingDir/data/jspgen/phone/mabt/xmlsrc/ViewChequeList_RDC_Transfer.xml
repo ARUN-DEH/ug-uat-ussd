@@ -1,0 +1,64 @@
+
+
+<Viewcontainer id="ViewChequeList_RDC_Transfer" styleclass="clsFMBViewcontainer" pagetype="New" bgcolor="#FFFFFF" bordercolor="#000000" sepspacing="0">
+   <Panel id="masterPanel" styleclass="clsFMBmasterpanelstyle" layout="vertical" showscrollbar="both" sepspacing="0">
+     <Panel id="headerPanel" styleclass="clsFMBHeaderPanel" showscrollbar="both" width="100%" height="15%" sepspacing="0">
+       <IncludeJSP styleclass="sample" id="customJSP"></IncludeJSP>
+       </Panel>
+     <Panel id="titlePanel" styleclass="clsFMBModuleHeaderPanel" showscrollbar="both" sepspacing="0">
+       <Panel id="moduleLabelPanel" styleclass="clsFMBModulecontentpnl" showscrollbar="both" height="20%" width="50%">
+        <Label id="module_label" styleclass="clsFMBModuleLabel" textalignment="left" fontcolor="#000000">
+          View Deposit Cheques</Label>
+      </Panel>
+       <Panel id="helpPanel" styleclass="clsFMBHelpPanel" showscrollbar="both" height="20%" width="50%">
+         <HELP styleclass="clsFMBHelpPanel" id="help"></HELP>
+         </Panel>
+       <Panel id="favPanel" styleclass="clsFMBFavPanel" showscrollbar="both" height="20%" width="50%">
+         <FAVORITE styleclass="clsFMBFavPanel" id="favorite"></FAVORITE>
+         </Panel>
+     </Panel>
+     <Panel id="bodyPanel" styleclass="clsFMBBodyPanel" layout="vertical" showscrollbar="both" sepspacing="0" left="2" top="96">
+       <Panel id="chequeList" styleclass="clsFMBoverallTablepanel" showscrollbar="both" height="20%" width="50%">
+         <Panel id="tableheader_pnl" styleclass="clsFMBTable" showscrollbar="both" height="20%" width="50%">
+           <Panel id="date_pnl" styleclass="clsFMBTableHeader25pc" showscrollbar="both" height="20%" width="50%">
+             <Label id="date_lbl" styleclass="clsFMBTableHeaderLabel" textalignment="left" fontcolor="#000000">
+               Label</Label>
+           </Panel>
+           <Panel id="ref_no_pnl" styleclass="clsFMBTableHeader25pc" showscrollbar="both" height="20%" width="50%">
+             <Label id="ref_no_lbl" styleclass="clsFMBTableHeaderLabel" textalignment="left" fontcolor="#000000">
+               Label</Label>
+           </Panel>
+           <Panel id="amount_pnl" styleclass="clsFMBTableHeader25pc" showscrollbar="both" height="20%" width="50%">
+             <Label id="amt_lbl" styleclass="clsFMBTableHeaderLabel" textalignment="left" fontcolor="#000000">
+               Label</Label>
+           </Panel>
+           <Panel id="status_pnl" styleclass="clsFMBTableHeader25pc" showscrollbar="both" height="20%" width="50%">
+             <Label id="status_lbl" styleclass="clsFMBTableHeaderLabel" textalignment="left" fontcolor="#000000">
+               Label</Label>
+           </Panel>
+         </Panel>
+         <Panel id="tablerow_pnl" styleclass="clsFMBTable" showscrollbar="both" height="20%" width="50%" list="ChequeDetails">
+           <Panel id="date_val_pnl" styleclass="clsFMBTabledata25pc" showscrollbar="both" height="20%" width="50%">
+             <Label id="date_val_lbl" styleclass="clsFMBTabledataLabel" textalignment="left" fontcolor="#000000">
+               Label</Label>
+           </Panel>
+           <Panel id="ref_no_val_pnl" styleclass="clsFMBTabledata25pc" showscrollbar="both" height="20%" width="50%">
+             <Label id="ref_no_val_lbl" styleclass="clsFMBTabledataLabel" textalignment="left" fontcolor="#000000">
+               Label</Label>
+           </Panel>
+           <Panel id="amt_val_pnl" styleclass="clsFMBTabledata25pc" showscrollbar="both" height="20%" width="50%">
+             <Label id="amt_val_lbl" styleclass="clsFMBTabledataLabel" textalignment="left" fontcolor="#000000">
+               Label</Label>
+           </Panel>
+           <Panel id="status_val_pnl" styleclass="clsFMBTabledata25pc" showscrollbar="both" height="20%" width="50%">
+             <Label id="status_val_lbl" styleclass="clsFMBTabledataLabel" textalignment="left" fontcolor="#000000">
+               Label</Label>
+           </Panel>
+           <Events>
+             <Event type="click" pageid="RDC_Check_Details&amp;DEPOSITED_CHQ_INDEX=${position.index}" action="anchor"></Event>
+           </Events>
+         </Panel>
+       </Panel>
+     </Panel>
+   </Panel>
+ </Viewcontainer>

@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>DashboardPagea</pageName>
+        <Header>Bill Payments</Header>
+	<Record>	
+		<Question>What is iPhone_RecBillPmtPreview.</Question>
+		<Answer>iPhone_RecBillPmtPreview.</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

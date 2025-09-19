@@ -1,0 +1,9 @@
+<Help>
+	<pageName>SelfEnrollmentChannelSelection</pageName>
+	<Header>Channel Selection</Header>
+	<Record>
+		<Question>What is Channel Selection?</Question>
+		<Answer>The screen where user can choose channels for self-enrollment process!</Answer>
+	</Record>
+	<Footer>This is help page</Footer>
+</Help>

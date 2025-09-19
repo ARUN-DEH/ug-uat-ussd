@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TRANSFORMER id="PopulateBatchRejectTransformer" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:schemaLocation="http://www.infosys.org CommadClass.xsd" xmlns="http://www.infosys.org/CommadClass">
+  <PACKAGE>com.infosys.hif.host.fe10007.transformer</PACKAGE>
+  <DESCRIPTION>
+    *	Description: This  class is used to fetch the status of service requests
+    *	@author : Rao_Sudarshan
+    *	@since  : Feb 15, 2011
+  </DESCRIPTION>
+  <IMPORTS_LIST>
+    <import>java.util.Vector;</import>
+    <import>com.ibm.icu.text.SimpleDateFormat;</import>
+    <import>com.infosys.bankaway.common.BankAwayUserInfo;</import>
+    <import>com.infosys.bankaway.eipp.ejb.BillsPresentedForUserData;</import>
+    <import>com.infosys.bankaway.user.ejb.UserProfile;</import>
+    <import>com.infosys.bankaway.workflow.ejb.WfUserApprListData;</import>
+    <import>com.infosys.mba.framework.cachemanager.ICacheManager;</import>
+    <import>com.infosys.mba.framework.common.MBAErrorConstants;</import>
+    <import>com.infosys.mba.framework.common.exception.FatalException;</import>
+    <import>com.infosys.mba.framework.common.logging.LogManager;</import>
+    <import>com.infosys.radien6.subframework.integration.config.HostMessageConfig;</import>
+    <import>com.infosys.radien6.subframework.integration.core.MessageTransformer;</import>
+    <import>com.infosys.radien6.subframework.integration.model.HostMessage;</import>
+    <import>com.infosys.radien6.subframework.integration.model.Message;</import>
+    <import>com.infosys.radien6.subframework.integration.model.impl.HostMessageImpl;</import>
+    <import>com.infosys.radien6.subframework.integration.model.impl.MessageBodyImpl;</import>
+    <import>com.infosys.radien6.subframework.integration.model.impl.MessageImpl;</import>
+  </IMPORTS_LIST>
+  <DECLARATION>
+    <!-- the attributes name,dataType,instantiate, from,constants,isObjectArray-->
+    <Object name="wfData" dataType="WfUserApprListData" instantiate="YES" />
+    <Object name="billsPresentedForUserData" dataType="BillsPresentedForUserData" instantiate="YES" />
+    <Object name="wfUserApprList" dataType="Vector" instantiate="YES" />
+    <Object name="slno" dataType="int"/>
+    <Object name="bill" dataType="String"/>
+    <Object name="billId" dataType="long"/>
+  </DECLARATION>
+
+  <TOHOST>
+    <DESCRIPTION>
+      *	Description: The method fetches data from Vo and make a VO to be sent to the back end for service call.
+    </DESCRIPTION>
+    <TYPE id="VO">
+
+      <ACTION_FIELD_MAPPINGS id ="voInput" >
+
+        <ACTION_FIELD_MAPPING>
+          <DOC>This gives the TxnKey mapping</DOC>
+          <Mapping>
+            <TO type="VO" toVoName ="wfData">TxnKey</TO>
+            <FROM type="const" fromVoName="" isCache="">billsPresentedForUserData.getBtdtbatchId()</FROM>
+          </Mapping>
+        </ACTION_FIELD_MAPPING>
+
+        <ACTION_FIELD_MAPPING>
+          <DOC>This gives the FuncCode mapping</DOC>
+          <Mapping>
+            <TO type="VO" toVoName ="wfData">FuncCode</TO>
+            <FROM type="const" fromVoName="" isCache="">"I"</FROM>
+          </Mapping>
+        </ACTION_FIELD_MAPPING>
+
+
+        <ACTION_FIELD_MAPPING>
+          <DOC>This gives the DebitAcid mapping</DOC>
+          <Mapping>
+            <TO type="VO" toVoName ="wfData">DebitAcid</TO>
+            <FROM type="String" fromVoName="" isCache="">billsPresentedForUserData.getBtdtacid()</FROM>
+          </Mapping>
+        </ACTION_FIELD_MAPPING>
+
+        <ACTION_FIELD_MAPPING>
+          <DOC>This gives the BankId mapping</DOC>
+          <Mapping>
+            <TO type="VO" toVoName ="wfData">BankId</TO>
+            <FROM type="" fromVoName="" isCache="">userInfo.bankId()</FROM>
+          </Mapping>
+        </ACTION_FIELD_MAPPING>
+      </ACTION_FIELD_MAPPINGS>
+
+    </TYPE>
+    <STEPS>
+      <STEP_LIST>
+        <STEP>
+          <MAP name="userInfo" type="BankAwayUserInfo" from='cm.sessionData("BankAwayUserInfo")' fromType="String"/>
+        </STEP>
+        <STEP>
+          <MAP name="userProfile" type="UserProfile" from='cm.SessionData("UserProfile")' fromType="String"/>
+        </STEP>
+        <STEP><![CDATA[SimpleDateFormat dateFormat = new SimpleDateFormat("dd/MM/yyyy");]]></STEP>
+        <STEP><![CDATA[java.util.Date parsedDate = dateFormat.parse(MBankingUtility.getCurrentDate("dd/MM/yyyy"));]]></STEP>
+        <STEP><![CDATA[java.sql.Timestamp currentDate = new java.sql.Timestamp(parsedDate.getTime());]]></STEP>
+        <STEP>Assign(slno,0)</STEP>
+        <STEP>
+          <MAP name="bill" type="String" from='(String)cm.("BILL_ID")' fromType="String"/>
+        </STEP>
+        <STEP>Set(billId,Long.parseLong(bill))</STEP>
+        <STEP>
+          <MAP name="billsPresentedForUserList" type="Vector" from='cm.("BillPresentedForUserList")' fromType="String"/>
+        </STEP>
+       <STEP_LIST><![CDATA[for (int iCount = 0; iCount < billsPresentedForUserList.size(); iCount++)]]>
+      <STEP>
+        <MAP name="billsPresentedForUserData" type="BillsPresentedForUserData" from='billsPresentedForUserList.(iCount)' fromType="String"/>
+      </STEP>
+      <STEP_LIST><![CDATA[if(billsPresentedForUserData.getBtdtbatchId()== billId)]]>
+        <STEP>Assign(slno,iCount)</STEP>
+      </STEP_LIST>
+      </STEP_LIST>
+      <STEP>
+        <MAP name="billsPresentedForUserData" type="BillsPresentedForUserData" from='billsPresentedForUserList.(slno)' fromType="String"/>
+      </STEP>
+        <STEP>ExecuteMapping(voInput)</STEP>
+          <STEP><![CDATA[wfUserApprList.add(wfData);]]></STEP>
+           <STEP>AssignToMap(cm,"WfUserApprList",wfUserApprList)</STEP>
+        <STEP>Assign(strMessage,"IN POPULATE BATCH REJECT BILLS TRANSFORMER IN TO HOST")</STEP>
+      </STEP_LIST>
+    </STEPS>
+  </TOHOST>
+  <FROMHOST>
+    <DESCRIPTION>
+      *	Description: The VO response from backend is processed here.
+    </DESCRIPTION>
+
+    <TYPE id="VO">
+      <ACTION_FIELD_MAPPINGS  id="output">
+      </ACTION_FIELD_MAPPINGS>
+    </TYPE>
+
+    <STEPS>
+     
+    </STEPS>
+  </FROMHOST>
+
+</TRANSFORMER>

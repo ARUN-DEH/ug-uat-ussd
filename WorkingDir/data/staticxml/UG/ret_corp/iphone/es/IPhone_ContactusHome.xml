@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Contact Us</pageName>
+        <Header>Contact Us</Header>
+	<Record>	
+		<Question>What is Contact Us_es</Question>
+		<Answer>Contact Us_es</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

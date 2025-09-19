@@ -1,0 +1,427 @@
+<LoadRs>
+<Header>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<WelcomeNote>
+					<Type>Display</Type>
+					<Content>%CURRENT_PROFILE_LABEL%</Content>
+					<Style>userNameStyle</Style>
+				</WelcomeNote>
+			</List>
+
+			<List>
+				<Space1>
+					<Type>Space</Type>
+					<Value>&amp;#32;</Value>
+				</Space1>
+			</List>
+
+			<List>
+				<CurrentProfileDisp>%USER_ALIAS_NAME%</CurrentProfileDisp>
+			</List>
+		</ComboList>
+	</Header>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<BtnValue>%BACK%</BtnValue>
+					<Value>%BACK%</Value>
+					<Style>%btnBack%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__BACK__>
+			</List>
+
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>New Chequebook request</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+<List>%FAVORITES%</List>
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<Value>%LOGOUT%</Value>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnLogOut%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</LogOut>
+			</List>
+			<List>
+				
+			   <Help>
+      <Type>Button</Type>
+      <Value>%HELP%</Value>
+      <BtnValue>%HELP%</BtnValue>
+      <Style>%btnhelp%</Style>
+      <ScaleFactor>.2</ScaleFactor>
+      <ValidationEnabled>False</ValidationEnabled>
+      <DisplayType>Submit</DisplayType>
+    </Help>
+</List>
+
+			<List>
+				<HOMETAG>
+					<Type>Button</Type>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%HOMESTYLE%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+					<BtnValue>%HOME%</BtnValue>
+					<Value>%HOME%</Value>
+				</HOMETAG>
+			</List>
+
+		</ComboList>
+	</Combo1>
+
+	<Line>
+		<Type>LineBreak</Type>
+	</Line>
+
+	<!-- recon : 1024SUP ; Ticket 685998 : Styling Issue Fixes -->
+
+
+	<DR_ACC>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+				<Text>
+					<Type>Display</Type>
+					<Content>From A/c No.</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+				</Text>
+			</List>
+			<List>
+				<AccountID>
+					<Type>Options</Type>
+					<Rqd>True</Rqd>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+					<InputFieldStyle>dropdown_large</InputFieldStyle>
+					<Options>
+						<Option>
+							<Content>Select</Content>
+							<Value>-1</Value>
+						</Option>
+						%accountList%
+					</Options>
+				</AccountID>
+			</List>
+		</ComboList>
+	</DR_ACC>
+
+	<DR_ACC_DISP>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+				<Text>
+					<Type>Display</Type>
+					<Content>From A/c No.</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+				</Text>
+			</List>
+			<List>
+				<Text>
+					<Type>Display</Type>
+					<Content>%maskFromAccount%</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+				</Text>
+			</List>
+		</ComboList>
+	</DR_ACC_DISP>
+
+	<Line3>
+		<Type>LineBreak</Type>
+	</Line3>
+
+	<s1>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+				<Header>
+					<Type>Display</Type>
+					<Content>Addressee Name</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+				</Header>
+			</List>
+			<List>
+				<AddresseeName>
+					<Type>Text</Type>
+					<Size>30</Size>
+					<Value></Value>
+					<Rqd>True</Rqd>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+					<InputFieldStyle>txt_large</InputFieldStyle>
+				</AddresseeName>
+			</List>
+		</ComboList>
+	</s1>
+	<Line4>
+		<Type>LineBreak</Type>
+	</Line4>
+
+
+	<s2>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+				<Header>
+					<Type>Display</Type>
+					<Content>Address</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+				</Header>
+			</List>
+			<List>
+				<Address1>
+					<Type>Text</Type>
+					<Size>30</Size>
+					<Value></Value>
+					<Rqd>True</Rqd>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+					<InputFieldStyle>txt_large</InputFieldStyle>
+				</Address1>
+			</List>
+		</ComboList>
+	</s2>
+
+	<Line4>
+		<Type>LineBreak</Type>
+	</Line4>
+
+	<s3>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+				<Header>
+					<Type>Display</Type>
+					<Content>Area</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+				</Header>
+			</List>
+			<List>
+				<Addr2>
+					<Type>Text</Type>
+					<Size>30</Size>
+					<Value></Value>
+					<Rqd>False</Rqd>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+					<InputFieldStyle>txt_large</InputFieldStyle>
+				</Addr2>
+			</List>
+		</ComboList>
+	</s3>
+
+	<Line4>
+		<Type>LineBreak</Type>
+	</Line4>
+	<s4>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+				<Header>
+					<Type>Display</Type>
+					<Content>City</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+				</Header>
+			</List>
+			<List>
+				<Addr3>
+					<Type>Text</Type>
+					<Size>30</Size>
+					<Value></Value>
+					<Rqd>False</Rqd>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+					<InputFieldStyle>txt_large</InputFieldStyle>
+				</Addr3>
+			</List>
+		</ComboList>
+	</s4>
+
+	<Line4>
+		<Type>LineBreak</Type>
+	</Line4>
+	<s5>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+				<Header>
+					<Type>Display</Type>
+					<Content>Pincode</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+				</Header>
+			</List>
+			<List>
+				<Addr4>
+					<Type>Number</Type>
+					<Size>30</Size>
+					<Value></Value>
+					<Rqd>True</Rqd>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+					<InputFieldStyle>txt_large</InputFieldStyle>
+				</Addr4>
+			</List>
+		</ComboList>
+	</s5>
+	<Line5>
+		<Type>LineBreak</Type>
+	</Line5>
+
+
+	<Combo4>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+				<Text>
+					<Type>Display</Type>
+					<Content>No. of Cheques</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+				</Text>
+			</List>
+			<List>
+				<Leaves>
+					<Type>Options</Type>
+					<Rqd>True</Rqd>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+					<InputFieldStyle>dropdown_large</InputFieldStyle>
+					<Options>
+						<Option>
+							<Content>Select</Content>
+							<Value>-1</Value>
+						</Option>
+						%LIST%
+					</Options>
+				</Leaves>
+			</List>
+		</ComboList>
+	</Combo4>
+	<Line6>
+		<Type>LineBreak</Type>
+	</Line6>
+
+
+	<s6>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+				<Header>
+					<Type>Display</Type>
+					<Content>Txn. Remarks</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+				</Header>
+			</List>
+			<List>
+				<Remarks>
+					<Type>Text</Type>
+					<Size>25</Size>
+					<Value></Value>
+					<Rqd>False</Rqd>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+					<InputFieldStyle>txt_large</InputFieldStyle>
+				</Remarks>
+			</List>
+		</ComboList>
+	</s6>
+	<Line7>
+		<Type>LineBreak</Type>
+	</Line7>
+
+	<Combo4>
+		<Type>StructuredCombo</Type>
+		<ComboList>
+			<List>
+				<Text>
+					<Type>Display</Type>
+					<Content>Debit Service Charge A/c.</Content>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol1</BlockStyle>
+				</Text>
+			</List>
+			<List>
+				<ChargeAccountID>
+					<Type>Options</Type>
+					<Rqd>False</Rqd>
+					<Style>clsBodyText</Style>
+					<BlockStyle>SCBodytextCol2</BlockStyle>
+					<InputFieldStyle>dropdown_large</InputFieldStyle>
+					<Options>
+						<Option>
+							<Content>Select</Content>
+							<Value>-1</Value>
+						</Option>
+						%ACCIDS%
+					</Options>
+				</ChargeAccountID>
+			</List>
+		</ComboList>
+	</Combo4>
+	<Line8>
+		<Type>LineBreak</Type>
+	</Line8>
+
+	<REQUESTID>
+		<Type>HiddenDisplay</Type>
+		<Content>CHK</Content>
+	</REQUESTID>
+
+
+	<SubmitOfflineRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Proceed</BtnValue>
+		<Value>Proceed</Value>
+		<Style>SelectButton</Style>
+	</SubmitOfflineRq>
+
+
+
+	<Update>
+		<Type>HiddenDisplay</Type>
+		<Content>%acct%</Content>
+	</Update>
+
+	<HiddenHead>
+		<Type>HiddenDisplay</Type>
+		<Content>New Chequebook request</Content>
+	</HiddenHead>
+	
+	<SessKey>%SESSKEY%</SessKey>
+
+
+    <helpPage>
+      <Type>HiddenDisplay</Type>
+      <Content>CHKLoad</Content>
+     </helpPage>
+</LoadRs>

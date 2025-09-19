@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Modify Scheduled Txn</pageName>
+        <Header>Modify Scheduled Txn</Header>
+	<Record>	
+		<Question>What is Modify Scheduled Txn</Question>
+		<Answer>Modify Scheduled Txn</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

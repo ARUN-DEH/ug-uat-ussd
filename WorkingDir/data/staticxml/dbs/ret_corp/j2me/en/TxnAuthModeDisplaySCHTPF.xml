@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>TxnAuthModeDisplayScheduleThirdPartyFundTransfer</pageName>
+        <Header>Schedule Third Party Fund transfer adhoc</Header>
+	<Record>	
+		<Question>What is Schedule Third Party Fund Transfer</Question>
+		<Answer>Schedule Third Party Fund Transfer</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

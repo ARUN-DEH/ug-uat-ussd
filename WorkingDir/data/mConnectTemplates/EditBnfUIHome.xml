@@ -1,0 +1,114 @@
+<EditCounterpartyRq>
+
+	<BNF_ID>
+		<Type>HiddenDisplay</Type>
+		<Content>%BNF_ID%</Content>
+	</BNF_ID>
+
+
+
+	<BNF_NAME>
+		<Type>Text</Type>
+		<Title>Name :</Title>
+		<Size>25</Size>
+		<Value>%BNF_NAME%</Value>
+		<Rqd>True</Rqd>
+		<Style>TextInputBox</Style>
+	</BNF_NAME>				
+
+
+<BNF_NICK_NAME>
+	<Type>Text</Type>
+	<Title>NickName :</Title>
+	<Size>25</Size>
+	<Value>%BNF_NICKNAME%</Value>
+	<Rqd>True</Rqd>
+	<Style>TextInputBox</Style>
+</BNF_NICK_NAME>
+
+<BNF_ENTITYTYPE_DYNAMIC>
+	<Type>Combo</Type>
+    <ComboList>
+    <Style>Combo</Style>
+    <List>     
+	<BNF_NICK_NAME>
+		<Type>Display</Type>
+		<Content>EntityType :</Content>                
+	    <Style>Bodytext</Style>
+	</BNF_NICK_NAME>   
+	<BNF_NICK_NAME>
+		<Type>Display</Type>
+		<Content>%ENTITY_TYPE%</Content>                
+	    <Style>Bodytext</Style>
+	</BNF_NICK_NAME>
+	</List>
+    </ComboList>
+</BNF_ENTITYTYPE_DYNAMIC>
+
+<BNF_ACCT_NUMBER>
+	<Type>Text</Type>
+	<Title>AccountNumber :</Title>
+	<Size>25</Size>
+	<Value>%BNF_ACCT_NO%</Value>
+	<Rqd>True</Rqd>
+	<Style>TextInputBox</Style>
+</BNF_ACCT_NUMBER>
+
+<BNF_HOMEBANK_BRANCH>
+	<Type>Options</Type>
+	<Title>Branches :</Title>
+	<Options>
+		<Option>
+			<Content>%CURR_HOME%</Content>
+			<Value>%CURR_HOME_VALUE%</Value>
+		</Option>
+		<BNF_HOMEBANK_BRANCH_DYNAMIC>
+			<Option>
+				<Content>%BRANCH_INFO%</Content>
+				<Value>%VALUE%</Value>
+			</Option>
+		</BNF_HOMEBANK_BRANCH_DYNAMIC>
+	</Options>
+</BNF_HOMEBANK_BRANCH>					
+
+
+<SessKey>%SESSKEY%</SessKey>
+
+<USER_ID>
+	<Type>Text</Type>
+	<Title>UserID :</Title>
+	<Size>25</Size>
+	<Value></Value>
+	<Rqd>True</Rqd>
+	<Style>TextInputBox</Style>
+</USER_ID>
+
+<TRANSACTION_PASSWORD>
+	<Type>Password</Type>
+	<Title>Password :</Title>
+	<Size>25</Size>
+	<Value></Value>
+	<Rqd>True</Rqd>
+	<Style>TextInputBox</Style>
+</TRANSACTION_PASSWORD>
+
+<UpdateHomeCP>
+	<Type>Button</Type>
+	<DisplayType>Submit</DisplayType>
+	<BtnValue>Update</BtnValue>
+</UpdateHomeCP>
+
+<Main>
+	<Type>Button</Type>
+	<DisplayType>Submit</DisplayType>
+	<BtnValue>Home</BtnValue>
+	<ValidationEnabled>False</ValidationEnabled>
+</Main>
+
+<Back>
+	<Type>Button</Type>
+	<DisplayType>Submit</DisplayType>
+	<BtnValue>Back</BtnValue>
+	<ValidationEnabled>False</ValidationEnabled>
+</Back>
+</EditCounterpartyRq>

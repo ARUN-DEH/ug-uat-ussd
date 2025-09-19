@@ -1,0 +1,10 @@
+<Help>
+    	<pageName>DeLinkCreditCard</pageName>
+        <Header>De-Link Credit Card</Header>
+	<Record>	
+		<Question>What is Delink Credit Card?_es</Question>
+		<Answer>A user has to select one of his/her card number from dropdown to delink it from his/her account._es</Answer>		
+	</Record>
+	
+        <Footer>This is help page</Footer>
+</Help>

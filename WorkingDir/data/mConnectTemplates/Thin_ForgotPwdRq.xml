@@ -1,0 +1,86 @@
+<Thin_ForgotPwdRq>
+	<MCon_Ads name="ContextBasedAd_1" height="25" width="100"></MCon_Ads>
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Forgot Password</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+			<List>
+			<Help>
+      <Type>Button</Type>
+      <Value></Value>
+      <BtnValue></BtnValue>
+      <Style>btnhelp</Style>
+      <ScaleFactor>.2</ScaleFactor>
+      <ValidationEnabled>False</ValidationEnabled>
+      <DisplayType>Submit</DisplayType>
+    </Help>
+		</List>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<Value></Value>
+					<Style>btnBack</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<ValidationEnabled>False</ValidationEnabled>
+					<DisplayType>Submit</DisplayType>
+				</__BACK__>
+			</List>
+		</ComboList>
+	</Combo1>
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<CorpId>
+		<Type>Text</Type>
+		<Title>User Id</Title>
+		<Value></Value>
+		<Rqd>True</Rqd>
+		<Style>Bodytext</Style>
+	</CorpId>
+	
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+
+	<Type>Combo</Type>
+	<ComboList>
+
+	<Continue>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<Value>Continue</Value>
+		<Style>selectButton</Style>
+	</Continue>
+	</ComboList>
+
+	<HomePage>
+		<Type>HiddenDisplay</Type>
+		<Content>HomePage.xml</Content>
+	</HomePage>
+	<USER_TYPE>
+		<Type>HiddenDisplay</Type>
+		<Content>1</Content>
+	</USER_TYPE>
+	<helpPage>
+
+<Type>HiddenDisplay</Type>
+
+<Content>Thin_ForgotPwdRq</Content>
+
+</helpPage>
+	<!--<MBLocale>
+		<Type>HiddenDisplay</Type>
+		<Content>en</Content>
+	</MBLocale>
+	--><SessKey>%SESSKEY%</SessKey>
+</Thin_ForgotPwdRq>

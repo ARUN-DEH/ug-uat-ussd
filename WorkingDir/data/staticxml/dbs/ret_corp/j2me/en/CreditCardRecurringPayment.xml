@@ -1,0 +1,9 @@
+<Help>
+	<pageName>CreditCardRecurringPayment</pageName>
+	<Header>Credit Card Payment</Header>
+	<Record>
+		<Question>Credit Card Recurring Payment</Question>
+		<Answer></Answer>
+	</Record>
+	<Footer></Footer>
+</Help>

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+<title>Untitled</title>
+<!--Srikanth_Dyapa_Using google maps--><script type="text/javascript" src="http://maps.google.com/maps/api/js?v=3&amp;sensor=false"></script>
+<script type="text/javascript" data-dojo-config="'parseOnLoad':true,'async':true,'packages':[{'name':'gridx','location':'../gridx'},{'name':'clipart','location':'../../clipart'},{'name':'maqettaSamples','location':'../../../samples'},{'name':'maqettaTemplates','location':'../../../templates'},{'name':'maqetta','location':'../../maqetta'},{'name':'shapes','location':'../../shapes'},{'name':'widgets','location':'../../custom'}],'themeMap':[['Android','',['themes/android/android.css']],['BlackBerry','',['themes/blackberry/blackberry.css']],['iPad','',['themes/ipad/ipad.css']],['iPhone','',['themes/iphone/iphone.css']],['.*','',['themes/iphone/iphone.css']]],'mblThemeFiles':[],'mblLoadCompatPattern':''" src="lib/dojo/dojo/dojo.js"></script>
+<script type="text/javascript">
+require([
+  "dijit/dijit",
+  "dojo/parser",
+  "maqetta/space",
+  "maqetta/AppStates",
+  "dojox/mobile",
+  "dojox/mobile/deviceTheme",
+  "dojox/mobile/compat",
+  "dojox/mobile/Viewcontainer",
+  "dojox/mobile/Panel"
+]);
+</script>
+<style>@import "themes/claro/claro.css";@import "app.css";
+</style>
+<script type="text/javascript" src="app.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no"></meta>
+</head>
+<body class="claro" data-maq-device="android_480x800" data-maq-flow-layout="true" data-maq-comptype="mobile" data-maq-ws="collapse" id="myapp" data-maq-appstates="{}">
+ <div data-dojo-type="dojox.mobile.Viewcontainer" id="Panel_DematISINOutput" style="border-color: #000000; background-color: #FFFFFF; overflow: auto; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box; position: absolute; z-index: 900; left: 2px; top: 2px;" pagetype="New" styleclass="clsFMBViewContainer">
+   <div data-dojo-type="dojox.mobile.Panel" id="master_panel" styleclass="clsFMBmasterpanelstyle" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both">
+   <div data-dojo-type="dojox.mobile.Panel" id="header_panel" styleclass="clsFMBHeaderPanel" layout="none" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box; width: 452px; height: 163px;" showscrollbar="both">
+       <Custom dvwidget="html.custom" id="include_jsp" datatypename="IncludeJSP" name-valuepair="styleclass=sample" style="outline-width: 1px; outline-style: dotted; outline-color: #808080; width: 322px; height: 34px; left: 9px; top: 10px;" widget-id="IncludeJSPWidget_prathamesh_r"></Custom>
+     </div>
+     <div data-dojo-type="dojox.mobile.Panel" id="Moduleheaderpanel" styleclass="clsFMBModuleHeaderPanel" layout="none" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box; width: 377px; height: 191px;" showscrollbar="both">
+       <div data-dojo-type="dojox.mobile.Panel" id="module_panel" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both">
+         <Label dvwidget="html.label" id="moduleheaderlabel" styleclass="clsFMBModuleLabel" style="color:#000000; white-space:normal; word-wrap:break-word; text-align:left; overflow:hidden;">
+           Label</Label>
+       </div>
+       <div data-dojo-type="dojox.mobile.Panel" id="module_help_panel" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both" styleclass="clsFMBHelpPanel">
+    <Custom dvwidget="html.custom" id="help" datatypename="HELP" name-valuepair="styleclass=clsFMBHelpPanel" style="outline-width:1px;outline-style: dotted;outline-color: #808080;height:0px; width:0px;" widget-id="HelpWidget_prathamesh_r"></Custom>
+      </div>
+       <div data-dojo-type="dojox.mobile.Panel" id="module_fav_panel" layout="none" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box; width: 343px; height: 184.5500030517578px;" showscrollbar="both" styleclass="clsFMBFavPanel">
+        <Custom dvwidget="html.custom" id="favorite" datatypename="FAVORITE" name-valuepair="styleclass=clsFMBFavPanel" style="outline-width:1px;outline-style: dotted;outline-color: #808080;height:0px; width:0px;" widget-id="FavoriteWidget_prathamesh_r"></Custom>
+      </div>
+     </div>
+     <div data-dojo-type="dojox.mobile.Panel" id="body_panel" styleclass="clsFMBBodyPanel" layout="none" hscrollable="true" vscrollable="true" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box; width: 452px; height: 414px;" showscrollbar="both">
+       <div data-dojo-type="dojox.mobile.Panel" id="result_panel" styleclass="clsFMBList" layout="none" style="white-space: nowrap; box-sizing: border-box; -moz-box-sizing: border-box; -webkit-box-sizing: border-box; width: 315px; height: 219.8000030517578px;" showscrollbar="both" name-valuepair="list=isinoutputList">
+
+        <div data-dojo-type="dojox.mobile.Panel" id="isindetaillbl_panel" styleclass="clsFMBTwoLabelsPanel" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both">
+          <Label dvwidget="html.label" id="isindtllbl" styleclass="clsFMBLabelMedium" style="color: #000000; white-space: normal; word-wrap: break-word; text-align: left; overflow: hidden; left: 6px; top: 110px; width: 100.39999389648438px; height: 24px;">
+            ISIN Detail</Label>
+        </div>
+        <div data-dojo-type="dojox.mobile.Panel" id="isin_panel" styleclass="clsFMBRowStyle_AccountsBills" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both">
+          <div data-dojo-type="dojox.mobile.Panel" id="isinlbl_panel" styleclass="clsFMBElementStyle1_AccountsBills" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both">
+            <Label dvwidget="html.label" id="isinlbl" styleclass="clsFMBLabelLeft_demat" style="color: #000000; white-space: normal; word-wrap: break-word; text-align: left; overflow: hidden; width: 64.05000305175781px; height: 22px;">
+              ISIN</Label>
+            <Label dvwidget="html.label" id="isinval" styleclass="clsFMBLabelRight_bluesmall" style="color: #000000; white-space: normal; word-wrap: break-word; text-align: left; overflow: hidden; left: 2px; top: 32px; width: 124.01666259765625px; height: 22px;">
+              INE811K02022</Label>
+          </div>
+       <div data-dojo-type="dojox.mobile.Panel" id="companynamelbl_panel" styleclass="clsFMBElementStyle1_AccountsBills" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both">
+            <Label dvwidget="html.label" id="compnamelbl" styleclass="clsFMBLabelLeft_demat" style="color: #000000; white-space: normal; word-wrap: break-word; text-align: left; overflow: hidden; left: 2px; top: 69px; width: 132.81666564941406px;">
+              Company Name</Label>
+            <Label dvwidget="html.label" id="companynameval" styleclass="clsFMBLabelRight_bluesmall" style="color: #000000; white-space: normal; word-wrap: break-word; text-align: left; overflow: hidden; left: 2px; top: 105.69999694824219px; width: 110.61666870117188px; height: 20px;">
+              NIIT Limited</Label>
+          </div>
+         <div data-dojo-type="dojox.mobile.Panel" id="scripnamelbl_panel" styleclass="clsFMBElementStyle1_AccountsBills" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both">
+            <Label dvwidget="html.label" id="scripnamelbl" styleclass="clsFMBLabelLeft_demat" style="color: #000000; white-space: normal; word-wrap: break-word; text-align: left; overflow: hidden; left: 2px; top: 137px; width: 107.80000305175781px; height: 23px;">
+              Scrip Name</Label>
+            <Label dvwidget="html.label" id="scripval" styleclass="clsFMBLabelRight_bluesmall" style="color: #000000; white-space: normal; word-wrap: break-word; text-align: left; overflow: hidden; left: 2px; top: 160px; width: 70.96665954589844px;">
+              NIITLTD</Label>
+          </div>
+         <div data-dojo-type="dojox.mobile.Panel" id="facevaluelbl_panel" styleclass="clsFMBElementStyle1_AccountsBills" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both">
+            <Label dvwidget="html.label" id="facevallbl" styleclass="clsFMBLabelLeft_demat" style="color: #000000; white-space: normal; word-wrap: break-word; text-align: left; overflow: hidden; left: 2px; top: 192px; width: 100.71665954589844px; height: 23px;">
+              Face Value</Label>
+            <Label dvwidget="html.label" id="faceval" styleclass="clsFMBLabelRight_bluesmall" style="color: #000000; white-space: normal; word-wrap: break-word; text-align: left; overflow: hidden; left: 8.674995422363281px; top: 215px;">
+              INR 5.0</Label>
+          </div>
+       <div data-dojo-type="dojox.mobile.Panel" id="statuslbl_panel" styleclass="clsFMBElementStyle1_AccountsBills" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both">
+            <Label dvwidget="html.label" id="statuslbl" styleclass="clsFMBLabelLeft_demat" style="color: #000000; white-space: normal; word-wrap: break-word; text-align: left; overflow: hidden; width: 88px; height: 25px; left: 8.358329772949219px; top: 255px;">
+              Status</Label>
+            <Label dvwidget="html.label" id="statusval" styleclass="clsFMBLabelRight_bluesmall" style="color: #000000; white-space: normal; word-wrap: break-word; text-align: left; overflow: hidden; width: 77.28334045410156px; height: 30px; left: 13.716659545898438px; top: 280px;">
+              Active</Label>
+          </div>
+         <div data-dojo-type="dojox.mobile.Panel" id="dematstatuslbl_panel" styleclass="clsFMBElementStyle1_AccountsBills" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both">
+            <Label dvwidget="html.label" id="dematstatuslbl" styleclass="clsFMBLabelLeft_demat" style="color: #000000; white-space: normal; word-wrap: break-word; text-align: left; overflow: hidden; left: 8.350006103515625px; top: 310px; width: 109.94999694824219px; height: 26px;">
+              Demat Status</Label>
+            <Label dvwidget="html.label" id="dematstatusval" styleclass="clsFMBLabelRight_bluesmall" style="color: #000000; white-space: normal; word-wrap: break-word; text-align: left; overflow: hidden; width: 37.69999694824219px; height: 23px; left: 13.716659545898438px; top: 336px;">
+              AVD</Label>
+          </div>
+        </div>
+      </div>
+       <div data-dojo-type="dojox.mobile.Panel" id="button_panel" layout="none" style="height:20%;width:50%;white-space:nowrap;box-sizing: border-box;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;" showscrollbar="both" styleclass="clsFMBSingleButtonPanel">
+        <Button dvwidget="html.button" id="ButtonConfirm" styleclass="clsFMBSingleButton" type="button" name="clsFMBContinueButton" anchor="Panel_AccountHome" style="background-size:100% 100%; height:45px; width:300px; background-position: center;overflow:hidden;">
+          Ok</Button>
+      </div>
+     </div>
+   </div>
+   </div>
+</body>
+</html>

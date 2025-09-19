@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Activation_CapExceededPage</pageName>
+        <Header>Activation_CapExceeded</Header>
+	<Record>	
+		<Question>What is Activation_CapExceeded</Question>
+		<Answer>Activation_CapExceeded</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

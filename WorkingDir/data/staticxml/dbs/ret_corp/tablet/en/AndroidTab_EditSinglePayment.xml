@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>AndroidTab_EditSinglePaymentPage</pageName>
+        <Header>AndroidTab_EditSinglePayment</Header>
+	<Record>	
+		<Question>What is AndroidTab_EditSinglePayment</Question>
+		<Answer>AndroidTab_EditSinglePayment</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

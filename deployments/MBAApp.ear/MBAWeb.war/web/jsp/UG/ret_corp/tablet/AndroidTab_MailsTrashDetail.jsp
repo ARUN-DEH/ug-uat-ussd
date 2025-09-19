@@ -1,0 +1,67 @@
+<%@include file="CommonInclude.jsp" %>
+<mba:set value="${requestScope['UI_CACHE_MANAGER'] }" var="cm" scope="request"></mba:set>
+
+<Viewcontainer id="AndroidTab_MailsTrashDetail" layout="vertical" bgimagesrc="fb_login_bg.png" pagetype="update">
+	<Panel id="AcMails_PNL_Workflow" layout="vertical"  vscrollable="true" styleclass="RightMainPaneL_Style">		
+	<Panel id="help" styleclass="Transfers_Panel_Components_Help">
+		<mba:Help/>
+	</Panel>
+	<mba:choose>
+					<mba:when test="${cm.cache['NO_MAILS'] eq 'Y'}">
+						<Label id="HeaderLabel112" styleclass="mailPnlDtata_NomailLBL" >
+							<mba:out name="NO_MAILS_MSG" object="cache"/>
+						</Label>	
+					</mba:when>
+				<mba:otherwise>
+		<Table id="miniStatementTable" styleclass="AcopminiStmt_TBL_Main_New" sepspacing="0">
+			<tHeader styleclass="AcopminiStmt_TBL_tHeader">
+				
+					<Label id="HeaderLabel112" styleclass="LBL_tHeaderLblFirst_new">
+						
+					</Label>
+					
+					<Label id="HeaderLabel112" styleclass="LBL_tHeaderLblFirst_new">
+						<mba:message key="Mail.DeletedMails"/>
+					</Label>
+			</tHeader>
+			
+			<mba:forEach items="${cm.cache['TRASH_LIST']}" var="mail">
+						<mba:if test= '${classStr % 2 == 0 }'>
+							<mba:set var="styleclass1" value="Mails_Table_RowOne"/>		
+						</mba:if>
+						<mba:if test= '${classStr % 2 == 1}'>
+							<mba:set var="styleclass1" value="Mails_Table_Rowtwo"/>		
+						</mba:if>					
+			
+			<mba:set var="unread" value="U"></mba:set>	
+				<tRow styleclass="styleclass1" onclick="AndroidTab_MailsSentTrashOpenURLRq&amp;MBOX_ID=<mba:out value="${mail.mboxID}"/>">				
+					
+						<Input id="MBOX_ID" name="MBOX_ID" type="checkbox" value="${mail.mboxID}" styleclass="Mails_Chkbox_IMG"/>
+							<mba:choose>
+								<mba:when test="${mail.mailStatus eq unread}">
+									<Label id="HeaderLabel112" styleclass="Transfer_label_right_mailPnlDtata" >
+										<mba:out value="${mail.mailSubject}"/>
+									</Label>
+								</mba:when>
+								<mba:otherwise>
+									<Label id="HeaderLabel112" styleclass="label_right_tblPnlDtata" >
+										<mba:out value="${mail.mailSubject}"/>
+									</Label>
+								</mba:otherwise>
+							</mba:choose>	
+										
+				</tRow>
+			<mba:set var="classStr" value="${classStr+1}" />
+			</mba:forEach>			
+		</Table>
+		
+		<Panel id="ButtonPanel"  styleclass="TransfersButton_Panel" sepspacing="0" >
+			<Button id="MAIL_DELETE" name="MAIL_DELETE" value="MAIL_DELETE" bgimagesrc="secondary_action_grey.png" styleclass="AcopTrans_BTN_OKMiddle" type="submit"><mba:message key="Mail.Delete"/></Button>
+		</Panel>
+		</mba:otherwise>
+			</mba:choose>
+		<Input type="text" id="FMB_PAGE" name="FMB_PAGE"  value="AndroidTab_MailsTrashDetail" hidden="1" />					
+		<SessKey><mba:out name="SESSION_KEY" object="cache"/></SessKey>
+		<mba:mbparam/>			
+	</Panel>	
+</Viewcontainer>

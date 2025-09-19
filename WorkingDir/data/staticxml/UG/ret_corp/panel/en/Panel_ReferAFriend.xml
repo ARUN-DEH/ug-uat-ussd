@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_ReferAFriendPage</pageName>
+        <Header>Panel_ReferAFriend</Header>
+	<Record>	
+		<Question>What is Panel_ReferAFriend</Question>
+		<Answer>Panel_ReferAFriend</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

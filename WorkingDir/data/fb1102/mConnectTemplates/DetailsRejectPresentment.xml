@@ -1,0 +1,298 @@
+<BillPresRejectRq>
+<Header>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<WelcomeNote>
+					<Type>Display</Type>
+					<Content>%CURRENT_PROFILE_LABEL%</Content>
+					<Style>userNameStyle</Style>
+				</WelcomeNote>
+			</List>
+
+			<List>
+				<Space1>
+					<Type>Space</Type>
+					<Value>&amp;#32;</Value>
+				</Space1>
+			</List>
+
+			<List>
+				<CurrentProfileDisp>%USER_ALIAS_NAME%</CurrentProfileDisp>
+			</List>
+		</ComboList>
+	</Header>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<Value>%BACK%</Value>
+					<BtnValue>%BACK%</BtnValue>
+					<Style>%btnBack%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__BACK__>
+			</List>
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Pending Bills</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<Value>%LOGOUT%</Value>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnLogOut%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</LogOut>
+			</List>
+			<List>
+							
+			   <Help>
+      <Type>Button</Type>
+      <Value>%HELP%</Value>
+      <BtnValue>%HELP%</BtnValue>
+      <Style>%btnhelp%</Style>
+      <ScaleFactor>.2</ScaleFactor>
+      <ValidationEnabled>False</ValidationEnabled>
+      <DisplayType>Submit</DisplayType>
+    </Help>
+</List>
+			<List>
+				<__HOME__>
+					<Type>Button</Type>
+					<Value>%HOME%</Value>
+					<BtnValue>%HOME%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnHome%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__HOME__>
+			</List>
+		</ComboList>
+	</Combo1>
+	<SampleDivEnd>
+		<Type>DIVEnd</Type>
+	</SampleDivEnd>
+
+<line8>
+		<Type>LineBreak</Type>
+	</line8>
+<Page>
+		<Combo1>
+			<Type>Combo</Type>
+			<Style>breadcrumbBar</Style>
+			<ComboList>
+				<List>
+					<Step1>
+						<Type>HyperlinkDisplay</Type>
+						<Content>Step1</Content>
+						<URL>Step_2</URL>
+						<Style>breadcrumbTextLink</Style>
+					</Step1>
+				</List>
+				<List>
+					<Image1>
+						<Type>Image</Type>
+						<ImgSrc>default_iNav_INAVIcon.png</ImgSrc>
+						<AltText>>></AltText>
+						<Style>breadcrumbActiveText</Style>
+					</Image1>
+				</List>
+				<List>
+					<Step1>
+						<Type>HyperlinkDisplay</Type>
+						<Content>Step2</Content>
+						<URL>Step_1</URL>
+						<Style>breadcrumbTextLink</Style>
+					</Step1>
+				</List>
+				
+				<List>
+					<Image1>
+						<Type>Image</Type>
+						<ImgSrc>default_iNav_INAVIcon.png</ImgSrc>
+						<AltText>>></AltText>
+						<Style>breadcrumbActiveText</Style>
+					</Image1>
+				</List>
+
+				<List>
+					<Step1>
+						<Type>Display</Type>
+						<Content>Step3</Content>
+						<Style>breadcrumbActiveText</Style>
+					</Step1>
+				</List>
+
+				<List>
+					<Image1>
+						<Type>Image</Type>
+						<ImgSrc>default_iNav_INAVIcon.png</ImgSrc>
+						<AltText>>></AltText>
+						<Style>breadcrumbActiveText</Style>
+					</Image1>
+				</List>
+				<List>
+					<Step4>
+						<Type>Display</Type>
+						<Content>Step4</Content>
+						<Style>breadcrumbText</Style>
+					</Step4>
+				</List>
+			</ComboList>
+		</Combo1>
+
+	</Page>
+	
+	<linebreak>
+			<Type>LineBreak</Type>
+	</linebreak>
+	
+
+	<REF_NO_ARRAY>
+		<Type>Combo</Type>
+		<ComboList>
+			<Style>Combo</Style>
+			<List>
+				<REF_NO_VALUE>
+					<Type>Display</Type>
+					<Content>Bill Id </Content>
+					<Style>BodytextCol1</Style>
+				</REF_NO_VALUE>
+				<REF_NO_VALUE>
+					<Type>Display</Type>
+					<Content>%REFNO%</Content>
+					<Style>BodytextCol2</Style>
+				</REF_NO_VALUE>
+			</List>
+		</ComboList>
+	</REF_NO_ARRAY>
+
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+	<BNF_NAME_ARRAY>
+		<Type>Combo</Type>
+		<ComboList>
+			<Style>Combo</Style>
+			<List>
+				<BNF_NAME_VALUE>
+					<Type>Display</Type>
+					<Content>Nick Name </Content>
+					<Style>BodytextCol1</Style>
+				</BNF_NAME_VALUE>
+				<BNF_NAME_VALUE>
+					<Type>Display</Type>
+					<Content>%BNFNAME%</Content>
+					<Style>BodytextCol2</Style>
+				</BNF_NAME_VALUE>
+			</List>
+		</ComboList>
+	</BNF_NAME_ARRAY>
+
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+	<BIL_AMT_ARRAY>
+		<Type>Combo</Type>
+		<ComboList>
+			<Style>Combo</Style>
+			<List>
+				<BIL_AMT_VALUE>
+					<Type>Display</Type>
+					<Content>Bill Amt. </Content>
+					<Style>BodytextCol1</Style>
+				</BIL_AMT_VALUE>
+				<BIL_AMT_VALUE>
+					<Type>Display</Type>
+					<Content>%BILAMT%</Content>
+					<Style>BodytextCol2</Style>
+				</BIL_AMT_VALUE>
+			</List>
+		</ComboList>
+	</BIL_AMT_ARRAY>
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+	
+	<BILL_ENTRY_REMARKS>
+		<Type>Combo</Type>
+		<ComboList>
+			<Style>Combo</Style>
+			<List>
+				<BIL_ENTRY>
+					<Type>Display</Type>
+					<Content>Remarks</Content>
+					<Style>BodytextCol1</Style>
+				</BIL_ENTRY>
+				<ENTRY_REMARKS>
+					<Type>Text</Type>
+					<Content/>
+					<Size>25</Size>
+					<Style>BodytextCol2</Style>
+				</ENTRY_REMARKS>
+			</List>
+		</ComboList>
+	</BILL_ENTRY_REMARKS>
+
+	<BilRefNoRq>
+		<Type>HiddenDisplay</Type>
+		<Content>%BILREF%</Content>
+	</BilRefNoRq>
+
+	<BnfNameRq>
+		<Type>HiddenDisplay</Type>
+		<Content>%BNFNAME%</Content>
+	</BnfNameRq>
+
+	<BilAmtRq>
+		<Type>HiddenDisplay</Type>
+		<Content>%BILAMT%</Content>
+	</BilAmtRq>
+
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+
+
+	<RejBillTxnValRq>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<Value>Proceed</Value>
+		<BtnValue>Proceed</BtnValue>
+		<Style>selectButton</Style>
+	</RejBillTxnValRq>
+
+	<SessKey>%SESSKEY%</SessKey>
+
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+	<HiddenHead>
+		<Type>HiddenDisplay</Type>
+		<Content>Pending Bills</Content>
+	</HiddenHead>
+
+
+    <helpPage>
+      <Type>HiddenDisplay</Type>
+      <Content>DetailsRejectPresentment</Content>
+     </helpPage>
+</BillPresRejectRq>

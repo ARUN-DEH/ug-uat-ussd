@@ -1,0 +1,73 @@
+<Response>
+	<text>MINIST</text>
+	<errCode />
+	<scenarioCode>01</scenarioCode>
+	<sessionDestroyFlag>True</sessionDestroyFlag>
+	<serviceResponse>
+		<MINIST>
+			<accountTransactionSummary>
+				<txnDate>2012-03-07T00:00:00.000</txnDate>
+				<txnAmt>50.0</txnAmt>
+				<currencyCode>EUR</currencyCode>
+				<txnDesc />
+				<txnType>D</txnType>
+			</accountTransactionSummary>
+			<accountTransactionSummary>
+				<txnDate>2012-03-07T00:00:00.000</txnDate>
+				<txnAmt>8000.0</txnAmt>
+				<currencyCode>EUR</currencyCode>
+				<txnDesc>BY INST 307023 : OUTWARD CLG - EUR</txnDesc>
+				<txnType>C</txnType>
+			</accountTransactionSummary>
+			<accountTransactionSummary>
+				<txnDate>2012-03-07T00:00:00.000</txnDate>
+				<txnAmt>50.0</txnAmt>
+				<currencyCode>EUR</currencyCode>
+				<txnDesc />
+				<txnType>D</txnType>
+			</accountTransactionSummary>
+			<accountTransactionSummary>
+				<txnDate>2012-03-07T00:00:00.000</txnDate>
+				<txnAmt>50.0</txnAmt>
+				<currencyCode>EUR</currencyCode>
+				<txnDesc />
+				<txnType>D</txnType>
+			</accountTransactionSummary>
+			<accountTransactionSummary>
+				<txnDate>2012-03-07T00:00:00.000</txnDate>
+				<txnAmt>50.0</txnAmt>
+				<currencyCode>EUR</currencyCode>
+				<txnDesc />
+				<txnType>D</txnType>
+			</accountTransactionSummary>
+			<accountTransactionSummary>
+				<txnDate>2012-03-07T00:00:00.000</txnDate>
+				<txnAmt>50.0</txnAmt>
+				<currencyCode>EUR</currencyCode>
+				<txnDesc />
+				<txnType>D</txnType>
+			</accountTransactionSummary>
+			<accountTransactionSummary>
+				<txnDate>2012-03-07T00:00:00.000</txnDate>
+				<txnAmt>50.0</txnAmt>
+				<currencyCode>EUR</currencyCode>
+				<txnDesc />
+				<txnType>D</txnType>
+			</accountTransactionSummary>
+			<accountTransactionSummary>
+				<txnDate>2012-03-07T00:00:00.000</txnDate>
+				<txnAmt>50.0</txnAmt>
+				<currencyCode>EUR</currencyCode>
+				<txnDesc />
+				<txnType>D</txnType>
+			</accountTransactionSummary>
+			<accountTransactionSummary>
+				<txnDate>2012-03-07T00:00:00.000</txnDate>
+				<txnAmt>50.0</txnAmt>
+				<currencyCode>EUR</currencyCode>
+				<txnDesc />
+				<txnType>D</txnType>
+			</accountTransactionSummary>
+		</MINIST>
+	</serviceResponse>
+</Response>

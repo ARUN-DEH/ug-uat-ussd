@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_SelfEnrollActivationParamsCheck</pageName>
+        <Header>Panel_SelfEnrollActivationParamsCheck</Header>
+	<Record>	
+		<Question>What is Panel_SelfEnrollActivationParamsCheck</Question>
+		<Answer>this is  Panel_SelfEnrollActivationParamsCheck page. </Answer>		
+	</Record>
+        <Footer>this is help page Panel_SelfEnrollActivationParamsCheck</Footer>
+</Help>

@@ -1,0 +1,1871 @@
+<pages>
+	<!-- Sample tag for Button clicks - START ## Replace page_name and formfields 
+		of that particular page ## ## FormField includes buttons and input fields 
+		## ## NOTE: NO HYPERLINKS ## <page name="@page_name@"> <form_fields> <form_field>@FormField_1@</form_field> 
+		<form_field>@FormField_2@</form_field> <form_field>@FormField_3@</form_field> 
+		<form_field>@FormField_4@</form_field> <form_field>@FormField_5@</form_field> 
+		<form_field>@FormField_6@</form_field> <form_field>@FormField_7@</form_field> 
+		<form_field>@FormField_8@</form_field> </form_fields> <client_params> <client_param>User_Agent</client_param> 
+		</client_params> </page> END of sample tag -->
+		
+	<!-- Agent login starts -->
+	<!-- for tablet rich client starts -->
+	<page name="AB_AgentLogin">
+		<form_fields>
+			<form_field>AID</form_field>
+			<form_field>PIN</form_field>
+			<form_field>USER_TYPE</form_field>
+			<form_field>MBLocale</form_field>
+			<form_field>AUTHENTICATION_REQUEST</form_field>
+			<form_field>__AUTHENTICATE__</form_field>
+			<form_field type="button">__AUTHENTICATE__</form_field>
+			<form_field type="button">SignOnRetCancelRq</form_field>
+		</form_fields>
+	</page>
+	<!-- for tablet rich client starts -->
+	<!-- for tablet browser starts -->
+	<page name="AB_AgentLogin_TB">
+		<form_fields>
+			<form_field>AID</form_field>
+			<form_field>PIN</form_field>
+			<form_field>USER_TYPE</form_field>
+			<form_field>MBLocale</form_field>
+			<form_field>AUTHENTICATION_REQUEST</form_field>
+			<form_field>__AUTHENTICATE__</form_field>
+			<form_field type="button">__AUTHENTICATE__</form_field>
+			<form_field type="button">SignOnRetCancelRq</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_PasswordReset">
+		<form_fields>
+			<form_field>OldMPin</form_field>
+			<form_field>NewMPin</form_field>
+			<form_field>ReEnterNewMPin</form_field>
+			<form_field type="button">Ok</form_field>
+		</form_fields>
+	</page>
+	<!-- For tablet browser ends -->
+	<!-- Agent login ends -->
+	
+	 <!-- Home page starts -->
+	 <page name="AB_HomePage">
+	 </page>
+	 <!-- Home page ends -->
+	
+	<!-- Agent logout starts --> 
+	<page name="AB_LogOut">
+	</page>
+	<!-- Agent logout ends -->
+	
+	<!-- Customer Registration Starts -->
+	<page name="AB_CustomerRegistrationRq">
+	</page>
+	<page name="AB_CustomerRegistration_Auth">
+		<form_fields>
+			<form_field>UniqueIdentifierType</form_field>
+			<form_field>UniqueIdentifier</form_field>
+			<form_field type="button">Authenticate</form_field>
+			<form_field type="button">Cancel</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_CustomerRegistration_TnC">
+		<form_fields>
+			<form_field>OTP</form_field>
+			<form_field>EmailCheckBox</form_field>
+			<form_field>SmsCheckBox</form_field>
+			<form_field>Email</form_field>
+			<form_field type="button">Back</form_field>
+			<form_field type="button">Continue</form_field>
+			<form_field type="button">Cancel</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_CustomerRegistration_Cmpl">
+		<form_fields>
+			<form_field type="button">Ok</form_field>
+		</form_fields>
+	</page>
+	<!-- Customer Registration Ends -->
+	
+	<!-- Accounts Starts -->
+	<page name="AB_AccountsRq">
+	</page>
+	<!-- Balance enquiry starts -->
+	<page name="AB_AccountsBalanceEnquiry">
+	</page>
+	<page name="AB_AccountsBalanceEnquiry_Auth">
+		<form_fields>
+			<form_field>UniqueIdentifierType</form_field>
+			<form_field>UniqueIdentifier</form_field>
+			<form_field type="button">Authenticate</form_field>
+			<form_field type="button">Cancel</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_AccountsBalanceEnquiry_Txn">
+		<form_fields>
+			<form_field>FromAccount</form_field>
+			<form_field type="button">Back</form_field>
+		    <form_field type="button">Continue</form_field>
+		    <form_field type="button">Cancel</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_AccountsBalanceEnquiry_Cnfm">
+		<form_fields>
+			<form_field>OTP</form_field>
+			<form_field>EmailCheckBox</form_field>
+			<form_field>SmsCheckBox</form_field>
+			<form_field>Email</form_field>
+			<form_field type="button">Back</form_field>
+		    <form_field type="button">Continue</form_field>
+		    <form_field type="button">Cancel</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_AccountsBalanceEnquiry_Cmpl">
+		<form_fields>
+			<form_field type="button">Ok</form_field>
+		</form_fields>
+	</page>
+	<!--  Balance Enquiry Ends -->
+	<!--  Mini Statement Starts -->
+	<page name="AB_AccountsMiniStatement">
+	</page>
+	<page name="AB_AccountsMiniStatement_Auth">
+		<form_fields>
+			<form_field>UniqueIdentifierType</form_field>
+			<form_field>UniqueIdentifier</form_field>
+			<form_field type="button">Authenticate</form_field>
+			<form_field type="button">Cancel</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_AccountsMiniStatement_Txn">
+		<form_fields>
+			<form_field>FromAccount</form_field>
+			<form_field type="button">Back</form_field>
+		    <form_field type="button">Continue</form_field>
+		    <form_field type="button">Cancel</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_AccountsMiniStatement_Cnfm">
+		<form_fields>
+			<form_field>OTP</form_field>
+			<form_field>EmailCheckBox</form_field>
+			<form_field>SmsCheckBox</form_field>
+			<form_field>Email</form_field>
+			<form_field type="button">Back</form_field>
+		    <form_field type="button">Continue</form_field>
+		    <form_field type="button">Cancel</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_AccountsMiniStatement_Cmpl">
+		<form_fields>
+			<form_field type="button">Ok</form_field>
+		</form_fields>
+	</page>
+	<!-- Mini Statement Ends -->
+	<!-- 30 Day Statement Starts -->
+	<page name="AB_Accounts30DayStatement">
+	</page>
+	<page name="AB_Accounts30DayStatement_Auth">
+		<form_fields>
+			<form_field>UniqueIdentifierType</form_field>
+			<form_field>UniqueIdentifier</form_field>
+			<form_field type="button">Authenticate</form_field>
+			<form_field type="button">Cancel</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_Accounts30DayStatement_Txn">
+		<form_fields>
+			<form_field>FromAccount</form_field>
+			<form_field type="button">Back</form_field>
+		    <form_field type="button">Continue</form_field>
+		    <form_field type="button">Cancel</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_Accounts30DayStatement_Cnfm">
+		<form_fields>
+			<form_field>OTP</form_field>
+			<form_field>EmailCheckBox</form_field>
+			<form_field>SmsCheckBox</form_field>
+			<form_field>Email</form_field>
+			<form_field>FROMDATE</form_field>
+			<form_field>TODATE</form_field>
+			<form_field type="button">Back</form_field>
+		    <form_field type="button">Continue</form_field>
+		    <form_field type="button">Cancel</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_Accounts30DayStatement_Cmpl">
+		<form_fields>
+			<form_field type="button">Ok</form_field>
+		</form_fields>
+	</page>
+	<!-- 30 Day Statement Ends -->
+	<!-- Accounts ends -->
+	
+	<!-- Cash deposit starts  -->
+	<page name="AB_CashDeposit">
+	</page>
+	<page name="AB_CashDeposit_Txn">
+	<form_fields>
+		<form_field>UniqueIdentifier</form_field>
+		<form_field>UniqueIdentifierType</form_field>
+		<form_field>BeneficiaryReference</form_field>
+		<form_field>BeneficiaryMobileNo</form_field>
+		<form_field>DepositorName</form_field>
+		<form_field>DepositorMobileNo</form_field>
+		<form_field>Amount</form_field>
+		<form_field>AmountCC</form_field>
+		<form_field type="button">Continue</form_field>
+		<form_field type="button">Cancel</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_CashDeposit_Cnfm">
+	<form_fields>
+		<form_field>EmailCheckBox</form_field>
+		<form_field>SmsCheckBox</form_field>
+		<form_field>Email</form_field>
+		<form_field type="button">Back</form_field>
+		<form_field type="button">Continue</form_field>
+		<form_field type="button">Cancel</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_CashDeposit_Cmpl">
+		<form_field type="button">Ok</form_field>
+	</page>
+	<!-- Cash deposit ends -->
+	
+	<!-- Cash withdrawal Starts -->
+	<page name="AB_CashWithdrawal">
+	</page>
+	<page name="AB_CashWithdrawal_Auth">
+		<form_fields>
+			<form_field>UniqueIdentifierType</form_field>
+			<form_field>UniqueIdentifier</form_field>
+			<form_field type="button">Authenticate</form_field>
+			<form_field type="button">Cancel</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_CashWithdrawal_Txn">
+	    <form_fields>
+			<form_field>FromAccount</form_field>
+			<form_field>Amount</form_field>
+			<form_field>AmountCC</form_field>
+			<form_field type="button">Back</form_field>
+			<form_field type="button">Continue</form_field>
+			<form_field type="button">Cancel</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_CashWithdrawal_Cnfm">
+	    <form_fields>
+			<form_field>OTP</form_field>
+		    <form_field>EmailCheckBox</form_field>
+			<form_field>SmsCheckBox</form_field>
+		    <form_field>Email</form_field>
+		    <form_field type="button">Back</form_field>
+			<form_field type="button">Continue</form_field>
+			<form_field type="button">Cancel</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_CashWithdrawal_Cmpl">
+		<form_field type="button">Ok</form_field>
+	</page>
+	<!-- Cash withdrawal ends -->
+	
+	<!-- Transfers starts -->
+	<page name="AB_TransfersRq">
+	</page>
+	<!-- Self transfer starts -->
+	<page name="AB_SelfFundTransfer">
+	</page>
+	<page name="AB_SelfFundTransfer_Auth">
+		<form_fields>
+			<form_field>UniqueIdentifierType</form_field>
+			<form_field>UniqueIdentifier</form_field>
+			<form_field type="button">Authenticate</form_field>
+			<form_field type="button">Cancel</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_SelfFundTransfer_Txn">
+		<form_fields>
+			<form_field>FromAccount</form_field>
+			<form_field>TransferAmount</form_field>
+			<form_field>AmountCC</form_field>
+			<form_field>ToAccount</form_field>
+			<form_field>Reference</form_field>
+			<form_field type="button">Back</form_field>
+			<form_field type="button">Continue</form_field>
+			<form_field type="button">Cancel</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_SelfFundTransfer_Cnfm">
+		<form_fields>
+			<form_field>OTP</form_field>
+			<form_field>EmailCheckBox</form_field>
+			<form_field>SmsCheckBox</form_field>
+			<form_field>Email</form_field>
+			<form_field type="button">Back</form_field>
+			<form_field type="button">Confirm</form_field>
+			<form_field type="button">Cancel</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_SelfFundTransfer_Cmpl">
+		<form_field type="button">Ok</form_field>
+	</page>
+	<!-- Self transfer ends -->
+	<!-- Inter account transfer starts -->
+	<page name="AB_InterAccountTransfer">
+	</page>
+	<page name="AB_InterAccountTransfer_Auth">
+		<form_fields>
+			<form_field>UniqueIdentifierType</form_field>
+			<form_field>UniqueIdentifier</form_field>
+			<form_field type="button">Authenticate</form_field>
+			<form_field type="button">Cancel</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_InterAccountTransfer_Txn">
+		<form_fields>
+			<form_field>FromAccount</form_field>
+			<form_field>ToAccount</form_field>
+			<form_field>TransferAmount</form_field>
+			<form_field>AmountCC</form_field>
+			<form_field>FromAccountReference</form_field>
+			<form_field>ToAccountReference</form_field>
+			<form_field type="button">Back</form_field>
+			<form_field type="button">Continue</form_field>
+			<form_field type="button">Cancel</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_InterAccountTransfer_Cnfm">
+		<form_fields>
+			<form_field>OTP</form_field>
+			<form_field>EmailCheckBox</form_field>
+			<form_field>SmsCheckBox</form_field>
+			<form_field>Email</form_field>
+			<form_field type="button">Back</form_field>
+			<form_field type="button">Confirm</form_field>
+			<form_field type="button">Cancel</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_InterAccountTransfer_Cmpl">
+		<form_field type="button">Ok</form_field>
+	</page>
+	<!-- Inter account transfer ends -->
+	<!-- Inter bank transfer starts -->	
+	<page name="AB_InterBankTransfer">
+	</page>
+	<page name="AB_InterBankTransfer_Auth">
+		<form_fields>
+			<form_field>UniqueIdentifierType</form_field>
+			<form_field>UniqueIdentifier</form_field>
+			<form_field type="button">Authenticate</form_field>
+			<form_field type="button">Cancel</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_InterBankTransfer_Txn">
+		<form_fields>
+			<form_field>FromAccount</form_field>
+			<form_field>Bank</form_field>
+			<form_field>BankBr</form_field>
+			<form_field>ToAccount</form_field>
+			<form_field>BenificiaryName</form_field>
+			<form_field>AmountCC</form_field>
+			<form_field>Reference</form_field>
+			<form_field>TransferAmount</form_field>
+			<form_field>DepositorReference</form_field>
+			<form_field type="button">ListBranches</form_field>
+			<form_field type="button">Back</form_field>
+			<form_field type="button">Continue</form_field>
+			<form_field type="button">Cancel</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_InterBankTransfer_Cnfm">
+		<form_fields>
+			<form_field>OTP</form_field>
+			<form_field>EmailCheckBox</form_field>
+			<form_field>SmsCheckBox</form_field>
+			<form_field>Email</form_field>
+			<form_field type="button">Back</form_field>
+			<form_field type="button">Confirm</form_field>
+			<form_field type="button">Cancel</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_InterBankTransfer_Cmpl">
+		<form_field type="button">Ok</form_field>
+	</page>
+	<!-- Inter bank transfer ends -->
+	<!--Transfers ends -->
+	
+	<!-- Bluecash/vouchers starts -->
+	<page name="AB_BlueCashRq">
+	</page>
+	<!-- Cash to voucher starts -->
+	<page name="AB_BlueCash_CashToVoucher">
+	</page>
+	<page name="AB_BlueCash_CashToVoucher_Txn">
+		<form_fields>
+			<form_field>IssuerName</form_field>
+			<form_field>IdentificationType</form_field>
+			<form_field>IssuerId</form_field>
+			<form_field>CUST_MSISDN</form_field>
+			<form_field>BeneficiaryMobileNo</form_field>
+			<form_field>Amount</form_field>
+			<form_field>AmountCC</form_field>
+			<form_field>IDProof</form_field>
+			<form_field>Charges</form_field>	
+			<form_field type="button">Continue</form_field>
+			<form_field type="button">Cancel</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_BlueCash_CashToVoucher_Cnfm">
+		<form_fields>
+			<form_field>EmailCheckBox</form_field>
+			<form_field>SmsCheckBox</form_field>				
+			<form_field>Email</form_field>
+			<form_field>IssuerEmail</form_field>
+		    <form_field type="button">Back</form_field>
+			<form_field type="button">Continue</form_field>
+			<form_field type="button">Cancel</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_BlueCash_CashToVoucher_Cmpl">
+		<form_field type="button">Ok</form_field>
+	</page>
+	<!-- cash to voucher ends -->
+	<!-- Account to voucher starts -->
+	<page name="AB_BlueCash_Account2Voucher">
+	</page>
+	<page name="AB_BlueCash_AccountToVoucher_Auth">
+		<form_fields>
+			<form_field>UniqueIdentifierType</form_field>
+			<form_field>UniqueIdentifier</form_field>
+			<form_field type="button">Authenticate</form_field>
+			<form_field type="button">Cancel</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_BlueCash_AccountToVoucher_Txn">
+		<form_fields>
+			<form_field>FromAccount</form_field>
+			<form_field>BeneficiaryMobileNo</form_field>
+			<form_field>Amount</form_field>
+			<form_field>AmountCC</form_field>
+			<form_field>Charges</form_field>		
+			<form_field type="button">Back</form_field>
+			<form_field type="button">Continue</form_field>
+			<form_field type="button">Cancel</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_BlueCash_AccountToVoucher_Cnfm">
+		<form_fields>
+	   		<form_field>OTP</form_field>
+	   		<form_field>EmailCheckBox</form_field>
+			<form_field>SmsCheckBox</form_field>				
+			<form_field>Email</form_field>
+			<form_field>IssuerEmail</form_field>
+		    <form_field type="button">Back</form_field>
+			<form_field type="button">Continue</form_field>
+			<form_field type="button">Cancel</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_BlueCash_AccountToVoucher_Cmpl">
+		<form_fields>
+			<form_field type="button">Ok</form_field>
+		</form_fields>
+	</page>
+	<!-- Account to voucher ends -->
+	<!-- Voucher to cash starts -->
+	<page name="AB_BlueCash_VoucherToCash">
+	</page>
+	<page name="AB_BlueCash_VoucherToCash_Txn">
+		<form_fields>
+			<form_field>BeneficiaryName</form_field>
+			<form_field>BIDType</form_field>
+			<form_field>BeneficiaryID</form_field>
+			<form_field>BeneficiaryMobileNo</form_field>
+			<form_field>VoucherCode</form_field>
+			<form_field>IDProof</form_field>			
+			<form_field>AmountCC</form_field>			
+			<form_field type="button">Continue</form_field>
+			<form_field type="button">Cancel</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_BlueCash_VoucherToCash_Cnfm">
+		<form_fields>
+			<form_field>VoucherPin</form_field>
+			<form_field>EmailCheckBox</form_field>
+			<form_field>SmsCheckBox</form_field>				
+			<form_field>Email</form_field>
+			<form_field>IssuerEmail</form_field>
+			<form_field type="button">Continue</form_field>
+			<form_field type="button">Cancel</form_field>
+			<form_field type="button">Back</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_BlueCash_VoucherToCash_Cmpl">
+		<form_field type="button">Ok</form_field>
+	</page>
+	<!-- Voucher To Cash Ends -->
+	<!-- Voucher To Account Starts -->
+	<page name="AB_BlueCash_VoucherToAccount">
+	</page>
+	<page name="AB_BlueCash_VoucherToAccount_Txn">
+		<form_fields>
+			<form_field>BIDType</form_field>
+			<form_field>BeneficiaryID</form_field>
+			<form_field>UniqueIdentifier</form_field>
+			<form_field>BeneficiaryMobileNo</form_field>
+			<form_field>UniqueIdentifierType</form_field>
+			<form_field>VoucherCode</form_field>
+			<form_field>IDProof</form_field>		
+			<form_field>AmountCC</form_field>			
+			<form_field type="button">Continue</form_field>
+			<form_field type="button">Cancel</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_BlueCash_VoucherToAccount_Cnfm">
+		<form_fields>
+		    <form_field>BeneficiaryName</form_field>
+			<form_field>VoucherPin</form_field>
+			<form_field>EmailCheckBox</form_field>
+			<form_field>SmsCheckBox</form_field>				
+			<form_field>Email</form_field>
+			<form_field>IssuerEmail</form_field>
+			<form_field type="button">Continue</form_field>
+			<form_field type="button">Cancel</form_field>
+			<form_field type="button">Back</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_BlueCash_VoucherToAccount_Cmpl">
+		<form_field type="button">Ok</form_field>
+	</page>
+	<!-- Voucher To Account Ends -->
+	<!-- Bluecash/vouchers ends -->
+	
+	<!-- PayBiller Starts -->
+	<page name="AB_PayBillerRq">
+	</page>
+	<!-- Account to account starts -->
+	<page name="AB_PayBillerAcc2Acc">
+	</page>
+	<page name="AB_PayBillerAcc2Acc_Auth">
+		<form_fields>
+			<form_field>UniqueIdentifierType</form_field>
+			<form_field>UniqueIdentifier</form_field>
+			<form_field type="button">Authenticate</form_field>
+			<form_field type="button">Cancel</form_field>
+		</form_fields>	
+	</page>
+	<page name="AB_PayBillerAcc2Acc_Txn">
+		<form_fields>
+			<form_field>FromAccount</form_field>
+			<form_field>Billers</form_field>
+			<form_field>BID</form_field>
+			<form_field>CustID</form_field>
+			<form_field>Amount</form_field>
+			<form_field>AmountCC</form_field>
+			<form_field type="button">Back</form_field>
+			<form_field type="button">Continue</form_field>
+			<form_field type="button">Cancel</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_PayBillerAcc2Acc_Cnfm">
+		<form_fields>
+			<form_field>OTP</form_field>
+			<form_field>EmailCheckBox</form_field>
+			<form_field>SmsCheckBox</form_field>
+			<form_field>Email</form_field>
+		    <form_field type="button">Back</form_field>
+			<form_field type="button">Continue</form_field>
+			<form_field type="button">Cancel</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_PayBillerAcc2Acc_Cmpl">
+		<form_field type="button">Ok</form_field>
+	</page>
+	<!-- Account to account ends -->
+	<!-- Cash to account starts -->
+	<page name="AB_PayBillerCash2Acc">
+	</page>
+	<page name="AB_PayBillerCash2Acc_Txn"> 
+		<form_fields>
+			<form_field>BID</form_field>
+			<form_field>CONID</form_field>
+			<form_field>DepositorMobileNo</form_field>
+			<form_field>CustRef_txt</form_field>
+			<form_field>Amount</form_field>
+			<form_field>AmountCC</form_field>
+			<form_field type="button">Back</form_field>
+			<form_field type="button">Continue</form_field>
+			<form_field type="button">Cancel</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_PayBillerCash2Acc_Cnfm">
+		<form_fields>
+			<form_field>EmailCheckBox</form_field>
+			<form_field>SmsCheckBox</form_field>
+			<form_field>Email</form_field>
+		    <form_field type="button">Back</form_field>
+			<form_field type="button">Continue</form_field>
+			<form_field type="button">Cancel</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_PayBillerCash2Acc_Cmpl">
+		<form_field type="button">Ok</form_field>
+	</page>
+	<!-- Cash to account ends -->
+	<!-- PayBiller Ends -->
+	
+	<!-- Airtime TopUp Starts -->
+	<page name="AB_AirtimeTopUpRq">
+	</page>
+	<!-- Account to mobile direct topup starts -->
+	<page name="AB_AirtimeAcc2MobDirectTopUp">
+	</page>
+	<page name="AB_AirtimeAcc2MobDirectTopUp_Auth">
+		<form_fields>
+			<form_field>UniqueIdentifierType</form_field>
+			<form_field>UniqueIdentifier</form_field>
+			<form_field type="button">Authenticate</form_field>
+			<form_field type="button">Cancel</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_AirtimeAcc2MobDirectTopUp_Txn">
+		<form_fields>
+			<form_field>FromAccount</form_field>
+			<form_field>MNO</form_field>
+			<form_field>BeneficiaryMobileNo</form_field>
+			<form_field>Amount</form_field>
+			<form_field>AmountCC</form_field>
+			<form_field type="button">Back</form_field>
+			<form_field type="button">Continue</form_field>
+			<form_field type="button">Cancel</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_AirtimeAcc2MobDirectTopUp_Cnfm">
+		<form_fields>
+			<form_field>OTP</form_field>
+			<form_field>EmailCheckBox</form_field>
+			<form_field>SmsCheckBox</form_field>				
+			<form_field>Email</form_field>
+			<form_field type="button">Back</form_field>
+			<form_field type="button">Continue</form_field>
+			<form_field type="button">Cancel</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_AirtimeAcc2MobDirectTopUp_Cmpl">
+		<form_field type="button">Ok</form_field>
+	</page>
+	<!-- Account to mobile direct topup ends -->
+	<!-- Cash to mobile direct topup starts -->	
+	<page name="AB_AirtimeCash2MobDirectTopUp">
+	</page>
+	<page name="AB_AirtimeCash2MobDirectTopUp_Txn">
+		<form_fields>
+			<form_field>MNO</form_field>
+			<form_field>BeneficiaryMobileNo</form_field>
+			<form_field>AirtimeValue</form_field>
+			<form_field>Amount</form_field>
+			<form_field>AmountCC</form_field>
+			<form_field type="button">Continue</form_field>
+			<form_field type="button">Cancel</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_AirtimeCash2MobDirectTopUp_Cnfm">
+		<form_fields>
+			<form_field>EmailCheckBox</form_field>
+			<form_field>SmsCheckBox</form_field>				
+			<form_field>Email</form_field>
+			<form_field type="button">Back</form_field>
+			<form_field type="button">Continue</form_field>
+			<form_field type="button">Cancel</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_AirtimeCash2MobDirectTopUp_Cmpl">
+		<form_field type="button">Ok</form_field>
+	</page>
+	<!-- Cash to mobile direct topup ends -->
+	<!-- Account to mobile voucher starts -->
+	<page name="AB_AirtimeAcc2MobVoucherTopUp">
+	</page>
+	<page name="AB_AirtimeAcc2MobVoucherTopUp_Auth">
+		<form_fields>
+		   <form_field>UniqueIdentifierType</form_field>
+			<form_field>UniqueIdentifier</form_field>
+			<form_field type="button">Authenticate</form_field>
+			<form_field type="button">Cancel</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_AirtimeAcc2MobVoucherTopUp_Txn">
+		<form_fields>
+			<form_field>FromAccount</form_field>
+			<form_field>MNO</form_field>
+			<form_field>BeneficiaryMobileNo</form_field>
+			<form_field>Amount</form_field>
+			<form_field>AmountCC</form_field>
+			<form_field type="button">Back</form_field>
+			<form_field type="button">Continue</form_field>
+			<form_field type="button">Cancel</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_AirtimeAcc2MobVoucherTopUp_Cnfm">
+		<form_fields>
+			<form_field>OTP</form_field>
+			<form_field>EmailCheckBox</form_field>
+			<form_field>SmsCheckBox</form_field>				
+			<form_field>Email</form_field>
+			<form_field type="button">Back</form_field>
+			<form_field type="button">Continue</form_field>
+			<form_field type="button">Cancel</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_AirtimeAcc2MobVoucherTopUp_Cmpl">
+		<form_field type="button">Ok</form_field>
+	</page>
+	<!-- Account to mobile voucher ends -->
+	<!-- Cash to mobile voucher starts -->	
+	<page name="AB_AirtimeCash2MobVoucherTopUp">
+	</page>
+	<page name="AB_AirtimeCash2MobVoucherTopUp_Txn">
+		<form_fields>
+			<form_field>MNO</form_field>
+			<form_field>BeneficiaryMobileNo</form_field>
+			<form_field>Amount</form_field>
+			<form_field>AmountCC</form_field>
+			<form_field type="button">Continue</form_field>
+			<form_field type="button">Cancel</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_AirtimeCash2MobVoucherTopUp_Cnfm">
+		<form_fields>
+			<form_field>EmailCheckBox</form_field>
+			<form_field>SmsCheckBox</form_field>				
+			<form_field>Email</form_field>
+			<form_field type="button">Back</form_field>
+			<form_field type="button">Continue</form_field>
+			<form_field type="button">Cancel</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_AirtimeCash2MobVoucherTopUp_Cmpl">
+		<form_field type="button">Ok</form_field>
+	</page>
+	<!-- Cash to voucher topup ends-->
+	<!-- Airtime TopUp Ends -->
+	
+	<!-- Loan Lead Starts -->
+	<page name="AB_LoanLeadRq">
+	</page>
+	<page name="AB_LoanLead_Txn">
+		<form_fields>
+			<form_field>FirstName</form_field>
+			<form_field>LastName</form_field>
+			<form_field>CUST_MSISDN</form_field>
+			<form_field>IdentificationType</form_field>
+			<form_field>IdentificationNo</form_field>
+			<form_field>AccountType</form_field>
+            <form_field type="button">Continue</form_field>
+			<form_field type="button">Cancel</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_LoanLead_Cnfm">
+		<form_fields>
+            <form_field>Email</form_field>
+		  	<form_field>EmailCheckBox</form_field>
+	        <form_field>SmsCheckBox</form_field>
+			<form_field type="button">Back</form_field>
+			<form_field type="button">Continue</form_field>
+			<form_field type="button">Cancel</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_LoanLead_Cmpl">
+		<form_field type="button">Ok</form_field>
+	</page>
+	<!-- Loan Lead Ends -->
+	
+	<!-- user management starts-->
+	<page name="AB_UserMgmtRq">
+	</page>
+	<!-- Register starts -->
+	<page name="AB_UserManagement_Register">
+	</page>
+	<page name="AB_UserMgmtRegister_BasicInfo">
+		<form_fields>
+			<form_field>FirstName</form_field>
+			<form_field>LastName</form_field>
+			<form_field>RoleOfUser</form_field>
+			<form_field>IdentityType</form_field>
+			<form_field>IdentityNumber</form_field>
+			<form_field>EmailId</form_field>
+			<form_field>MobileNo</form_field>
+			<form_field>IsSignatory</form_field>
+			<form_field>AllowBrowser</form_field>
+			<form_field type="button">Continue</form_field>
+			<form_field type="button">Cancel</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_UserMgmtRegister_AllowedTrans">
+		<form_fields>
+		    <form_field>AllowedTransactions</form_field>
+		    <form_field type="button">Back</form_field>
+		    <form_field type="button">DeviceDisabled</form_field>
+			<form_field type="button">Continue</form_field>
+			<form_field type="button">Cancel</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_UserMgmtRegister_AgentDevices">
+		<form_fields>
+		    <form_field>EnablerDetails</form_field>
+			<form_field type="button">Back</form_field>
+			<form_field type="button">Continue</form_field>
+			<form_field type="button">Cancel</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_UserMgmtRegister_Cnfm">
+		<form_fields>
+		     <form_field>parentId</form_field>
+			<form_field type="button">Back</form_field>
+			<form_field type="button">DeviceDisabled</form_field>
+			<form_field type="button">Continue</form_field>
+			<form_field type="button">Cancel</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_UserMgmtRegister_Cmpl">
+		<form_fields>
+			<form_field type="button">Ok</form_field>
+		</form_fields>
+	</page>
+	<!-- Register ends -->
+	<!-- View User starts -->
+	<page name="AB_UserMgmtViewUser">
+	</page>
+	<page name="AB_UserMgmtViewUser_Srch">
+	    <form_fields>
+	      	
+	      	<form_field>UserId_Search</form_field>
+	      	<form_field>FirstName_Search</form_field>
+	      	<form_field>MobileNo_Search</form_field>
+	      	<form_field>LastName_Search</form_field>
+	      	<form_field>Status</form_field>
+	      	<form_field type="button">Continue</form_field>
+			<form_field type="button">Cancel</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_ViewUser_Name">
+		<url_params>
+			<url_param>UserId</url_param>
+		</url_params>
+	</page>
+	<page name="AB_UserMgmtView_BasicInfo">
+		<form_fields>
+			<form_field>FirstName</form_field>
+			<form_field>LastName</form_field>
+			<form_field>RoleOfUser</form_field>
+			<form_field>IdentityType</form_field>
+			<form_field>IdentityNumber</form_field>
+			<form_field>EmailId</form_field>
+			<form_field>MobileNo</form_field>
+			<form_field type="button">Back</form_field>
+			<form_field type="button">Continue</form_field>
+			<form_field type="button">Cancel</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_UserMgmtView_AllowedTrans">
+		<form_fields>
+		    <form_field type="button">Back</form_field>
+			<form_field type="button">Continue</form_field>
+			<form_field type="button">Cancel</form_field>
+			<form_field type="button">Ok</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_UserMgmtView_AgentDevices">
+		<form_fields>
+		   <form_field type="button">Ok</form_field>
+		</form_fields>
+	</page>
+	<!-- View user ends -->
+	<!-- Modify starts -->
+	<page name="AB_UserManagement_Modify">
+	</page>
+	<page name="AB_UserMgmtModify_Search">
+		 <form_fields>
+	      	<form_field>UserId_Search</form_field>
+	      	<form_field>FirstName_Search</form_field>
+	      	<form_field>MobileNo_Search</form_field>
+	      	<form_field>LastName_Search</form_field>
+	      	<form_field>Status</form_field>
+	        <form_field type="button">Continue</form_field>
+			<form_field type="button">Cancel</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_UserMgmtModify_SearchResult">
+	   	<url_params>
+			<url_param>UserId</url_param>
+		</url_params>
+	</page>
+	<page name="AB_UserMgmtModify_BasicInfo">
+		<form_fields>
+		    <form_field>FirstName</form_field>
+			<form_field>LastName</form_field>
+			<form_field>RoleOfUser</form_field>
+			<form_field>IdentityType</form_field>
+			<form_field>IdentityNumber</form_field>
+			<form_field>EmailId</form_field>
+			<form_field>MobileNo</form_field>
+			<form_field type="button">Back</form_field>
+			<form_field type="button">Continue</form_field>
+			<form_field type="button">Cancel</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_UserMgmtModify_AllowedTrans">
+		<form_fields>
+		    <form_field>AllowedTransactions</form_field>
+			<form_field type="button">Back</form_field>
+			<form_field type="button">DeviceDisabled</form_field>
+			<form_field type="button">Continue</form_field>
+			<form_field type="button">Cancel</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_UserMgmtModify_AgentDevices">
+		<form_fields>
+		    <form_field>EnablerDetails</form_field>
+			<form_field type="button">Back</form_field>
+			<form_field type="button">Continue</form_field>
+			<form_field type="button">Cancel</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_UserMgmtModify_Cnfm">
+		<form_fields>
+			<form_field type="button">Back</form_field>
+			<form_field type="button">DeviceDisabled</form_field>
+			<form_field type="button">Continue</form_field>
+			<form_field type="button">Cancel</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_UserMgmtModify_Cmpl">
+		<form_fields>
+			<form_field type="button">Ok</form_field>
+		</form_fields>
+	</page>
+	<!-- Modify ends -->
+	<!-- Suspend Starts -->
+	<page name="AB_UserManagement_Suspend">
+	</page>
+	<page name="AB_UserMgmtSuspend_Search">
+		<form_fields>
+			<form_field>UserId_Search</form_field>
+	      	<form_field>FirstName_Search</form_field>
+	      	<form_field>MobileNo_Search</form_field>
+	      	<form_field>LastName_Search</form_field>
+	      	<form_field>Status</form_field>
+			<form_field type="button">Continue</form_field>
+			<form_field type="button">Cancel</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_Suspend_Name">
+		<url_params>
+			<url_param>UserId</url_param>
+		</url_params>
+	</page>
+	<page name="AB_UserMgmtSuspend_Details">
+		<form_fields>
+			<form_field>TYPE</form_field>
+			<form_field type="button">Back</form_field>
+			<form_field type="button">Continue</form_field>
+			<form_field type="button">Cancel</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_UserMgmtSuspend_Reason">
+		<form_fields>
+		    <form_field>MobileNo</form_field>
+			<form_field>Reasons</form_field>
+			<form_field>Remarks</form_field>
+			<form_field type="button">Back</form_field>
+			<form_field type="button">Continue</form_field>
+			<form_field type="button">Cancel</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_UserMgmtSuspend_Cmpl">
+		<form_fields>
+			<form_field type="button">Ok</form_field>
+		</form_fields>
+	</page>
+	<!-- Suspend ends -->
+    <!-- Unlock starts -->
+    <page name="AB_UserManagement_Unlock"></page>
+     <page name="AB_UserMgmtUnlock_Srch">
+      		<form_fields>
+				<form_field>UserId_Search</form_field>
+		      	<form_field>FirstName_Search</form_field>
+		      	<form_field>MobileNo_Search</form_field>
+		      	<form_field>LastName_Search</form_field>
+		      	<form_field>Status</form_field>
+				<form_field type="button">Continue</form_field>
+				<form_field type="button">Cancel</form_field>
+			</form_fields>
+       </page>
+       <page name="AB_UnLock_Name">
+        	<url_params>
+                  <url_param>UserId</url_param>
+            </url_params>
+       </page>      
+       <page name="AB_UserMgmtUnlock_Dtls">
+            <form_fields>
+            		 <form_field>TYPE</form_field>
+            		 <form_field type="button">Back</form_field>
+                     <form_field type="button">Continue</form_field>
+                     <form_field type="button">Cancel</form_field>
+              </form_fields>
+       </page>
+       <page name="AB_UserMgmtUnlock_Resn">
+           <form_fields>
+           			<form_field>MobileNo</form_field>
+           			<form_field>Reasons</form_field>
+					<form_field>Remarks</form_field>
+            		<form_field type="button">Back</form_field>
+                     <form_field type="button">Continue</form_field>
+                     <form_field type="button">Cancel</form_field>
+              </form_fields>
+       </page>
+       <page name="AB_UserMgmtUnlock_Cmpl">
+              <form_field type="button">Ok</form_field>
+       </page>
+	    <!-- Unlock ends -->
+	    <!-- unsuspend starts -->
+       <page name="AB_UnSuspend"></page>
+       <page name="AB_UserMgmtUnSusp_Srch">
+         	<form_fields>
+				<form_field>UserId_Search</form_field>
+		      	<form_field>FirstName_Search</form_field>
+		      	<form_field>MobileNo_Search</form_field>
+		      	<form_field>LastName_Search</form_field>
+		      	<form_field>Status</form_field>
+				<form_field type="button">Continue</form_field>
+				<form_field type="button">Cancel</form_field>
+			</form_fields>
+       </page>
+       <page name="AB_UnSuspend_Name">
+       	<url_params>
+                  <url_param>UserId</url_param>
+            </url_params>
+       </page>
+       <page name="AB_UserMgmtUnSusp_Dtls">
+            <form_fields>
+            		 <form_field>TYPE</form_field>
+            		 <form_field type="button">Back</form_field>
+                     <form_field type="button">Continue</form_field>
+                     <form_field type="button">Cancel</form_field>
+              </form_fields>
+       </page>
+       <page name="AB_UserMgmtUnSusp_Resn">
+            <form_fields>
+                    <form_field>MobileNo</form_field>
+            		<form_field>Reasons</form_field>
+					<form_field>Remarks</form_field>
+            		<form_field type="button">Back</form_field>
+                     <form_field type="button">Continue</form_field>
+                     <form_field type="button">Cancel</form_field>
+              </form_fields>
+       </page>
+       <page name="AB_UserMgmtUnSusp_Cmpl">
+              <form_field type="button">Ok</form_field>
+       </page>
+       <!-- unsuspend ends -->
+	<!-- Deregister starts -->
+	<page name="AB_UserManagement_DeRegister">
+	</page>
+	<page name="AB_UserMgmtDeRegister_Search">
+			<form_fields>
+				<form_field>UserId_Search</form_field>
+		      	<form_field>FirstName_Search</form_field>
+		      	<form_field>MobileNo_Search</form_field>
+		      	<form_field>LastName_Search</form_field>
+		      	<form_field>Status</form_field>
+				<form_field type="button">Continue</form_field>
+				<form_field type="button">Cancel</form_field>
+			</form_fields>
+	</page>
+	<page name="AB_Deregister_Name">
+		<url_params>
+                  <url_param>UserId</url_param>
+            </url_params>
+	</page>
+	<page name="AB_UserMgmtDeRegister_Details">
+		  <form_fields>
+		   			 <form_field>TYPE</form_field>
+            		 <form_field type="button">Back</form_field>
+                     <form_field type="button">Continue</form_field>
+                     <form_field type="button">Cancel</form_field>
+              </form_fields>
+	</page>
+	<page name="AB_UserMgmtDeRegister_Reason">
+		  <form_fields>
+		  			<form_field>MobileNo</form_field>
+		    		<form_field>Reasons</form_field>
+					<form_field>Remarks</form_field>
+            		<form_field type="button">Back</form_field>
+                     <form_field type="button">Continue</form_field>
+                     <form_field type="button">Cancel</form_field>
+              </form_fields>
+	</page>
+	<page name="AB_UserMgmtDeRegister_Cmpl">
+		<form_fields>
+			<form_field type="button">Ok</form_field>
+		</form_fields>
+	</page>
+	<!-- Deregister ends -->
+	<!-- reset pin starts -->
+	<page name="AB_UserManagement_ResetPin">
+	</page>
+    <page name="AB_UserMgmtReset_Srch">
+		<form_fields>
+				<form_field>UserId_Search</form_field>
+		      	<form_field>FirstName_Search</form_field>
+		      	<form_field>MobileNo_Search</form_field>
+		      	<form_field>LastName_Search</form_field>
+		      	<form_field>Status</form_field>
+				<form_field type="button">Continue</form_field>
+				<form_field type="button">Cancel</form_field>
+			</form_fields>
+	</page>
+	<page name="AB_Reset_Name">
+			<url_params>
+				<url_param>UserId</url_param>
+			</url_params>
+	</page>
+	<page name="AB_UserMgmtReset_Dtls">
+		<form_fields>
+			<form_field type="button">Continue</form_field>
+            <form_field type="button">Cancel</form_field>
+             <form_field type="button">Back</form_field>
+        </form_fields>
+	</page>
+	<page name="AB_UserMgmtReset_Cmpl">
+		<form_field type="button">Ok</form_field>
+	</page>
+	<!-- reset pin ends -->
+	<!-- User Management Ends -->
+	
+	<!-- My Profile Starts -->
+	<page name="AB_MyProfileRq">
+	</page>
+	<!-- Change my pin starts -->
+	<page name="AB_MyProfileChangeMPin">
+	</page>
+	<page name="AB_MyProfileChangeMPin_Start">
+		<form_fields>
+		    <form_field>OldMPin</form_field>
+			<form_field>NewMPin</form_field>
+			<form_field>ReEnterNewMPin</form_field>
+			<form_field type="button">Change</form_field>
+			<form_field type="button">Cancel</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_MyProfileChangeMPin_Cmpl">
+		<form_field type="button">Ok</form_field>
+	</page>
+	<!-- Change my pin ends -->
+	<!-- Edit my profile starts -->
+	<page name="AB_MyProfileEditMyProfile">
+	</page>
+	<page name="AB_MyProfileEditMyProfile_BasicInfo">
+		<form_fields>
+		   	<form_field>FirstName</form_field>
+			<form_field>LastName</form_field>
+			<form_field>RoleOfUser</form_field>
+			<form_field>IdentityType</form_field>
+			<form_field>IdentityNumber</form_field>
+			<form_field>EmailId</form_field>
+			<form_field>MobileNo</form_field>
+			<form_field type="button">Continue</form_field>
+			<form_field type="button">Cancel</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_MyProfileEditMyProfile_TxnAllowed">
+		<form_fields>
+		    <form_field>AllowedTransactions</form_field>
+		    <form_field type="button">Back</form_field>
+		    <form_field type="button">DeviceDisabled</form_field>
+		   	<form_field type="button">Continue</form_field>
+			<form_field type="button">Cancel</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_MyProfileEditMyProfile_AgentDevices">
+		<form_fields>
+			<form_field type="button">Continue</form_field>
+			<form_field type="button">Cancel</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_MyProfileEditMyProfile_Cnfm">
+		<form_fields>
+			<form_field type="button">Back</form_field>
+			<form_field type="button">DeviceDisabled</form_field>
+		    <form_field type="button">Continue</form_field>
+			<form_field type="button">Cancel</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_MyProfileEditMyProfile_Cmpl">
+		<form_field type="button">Ok</form_field>
+	</page>
+	<!-- Edit my profile ends -->
+	<!-- View my Profile starts -->
+	<page name="AB_MyProfile_ViewMyProfile">
+		</page>
+	<page name="AB_MyProfileViewProfile_BasicInfo">
+		<form_fields>
+		    <form_field type="button">Continue</form_field>
+			<form_field type="button">Cancel</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_MyProfileViewProfile_AllowedTxn">
+		<form_fields>
+		 <form_field type="button">DeviceDisabled</form_field>
+		 <form_field type="button">Back</form_field>
+		    <form_field type="button">Continue</form_field>
+			<form_field type="button">Cancel</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_MyProfileViewProfile_EnablerDevices">
+		<form_fields>
+		 <form_field type="button">Back</form_field>
+		    <form_field type="button">Continue</form_field>
+			<form_field type="button">Cancel</form_field>
+		</form_fields>
+	</page>
+	<!-- View my Profile ends -->
+	<!-- My Profile Ends -->
+	
+	<!-- Wallet management starts -->
+		<page name="AB_WalletManagement">
+		</page>
+		<!-- Wallet To Wallet Starts -->
+		<page name="AB_WalletToWallet">
+		</page>
+		<page name="AB_WalletToWallet_Txn">
+			<form_field>FromWallet</form_field>
+			<form_field>WalletRemarks</form_field>
+			<form_field>ToWallet</form_field>
+			<form_field>AmountToTransfer</form_field>
+			<form_field>AmountCC</form_field>
+			<form_field>AgentRegMobile</form_field>
+			<form_field type="button">Continue</form_field>
+			<form_field type="button">Cancel</form_field>
+		</page>
+		<page name="AB_WalletToWallet_Cnfm">
+			<form_field>Email</form_field>
+			<form_field>EmailOne</form_field>
+			<form_field>SMS</form_field>
+			<form_field>SMSOne</form_field>
+		    <form_field>EmailCheckBox</form_field>
+	        <form_field>SmsCheckBox</form_field>
+			<form_field>OTP</form_field>
+			<form_field type="button">Back</form_field>
+			<form_field type="button">Continue</form_field>
+			<form_field type="button">Cancel</form_field>
+		</page>
+		<page name="AB_WalletToWallet_Cmpl">
+			<form_field type="button">Ok</form_field>
+		</page>
+		<!-- Wallet To Wallet Ends -->
+		<!-- Wallet To Account Starts -->
+		<page name="AB_WalletToAccount">
+		</page>
+		<page name="AB_WalletToAccount_Txn">
+			<form_field>FromWallet</form_field>
+			<form_field>WalletBalance</form_field>
+			<form_field>ToAccount</form_field>
+			<form_field>AmountToTransfer</form_field>
+			<form_field>WalletRemarks</form_field>
+			<form_field>AmountCC</form_field>
+			<form_field>AgentRegMobile</form_field>
+			<form_field type="button">Continue</form_field>
+			<form_field type="button">Cancel</form_field>
+		</page>
+		<page name="AB_WalletToAccount_Cnfm">
+			<form_field>OTP</form_field>
+			<form_field>Email</form_field>
+			<form_field>SMS</form_field>
+		    <form_field>EmailCheckBox</form_field>
+	        <form_field>SmsCheckBox</form_field>
+			<form_field type="button">Back</form_field>
+			<form_field type="button">Continue</form_field>
+			<form_field type="button">Cancel</form_field>
+		</page>
+		<page name="AB_WalletToAccount_Cmpl">
+			<form_field type="button">Ok</form_field>
+		</page>
+		<!-- Wallet To Account Ends -->
+		<!-- Wallet Balance Starts -->
+		<page name="AB_WalletBalance">
+		</page>
+		<page name="AB_WalletManagement_WalBal">
+			<form_field type="button">Ok</form_field>
+		</page>
+		<!-- Wallet Balance Ends -->
+		<!-- Account to wallet Starts -->
+		<page name="AB_AccountToWallet">
+		</page>
+		<page name="AB_AccountToWallet_Trans">
+			<form_fields>
+			   <form_field>FromAccount</form_field>
+				<form_field>MyRemarks</form_field>
+				<form_field>ToWallet</form_field>
+				<form_field>WalletRemarks</form_field>
+				<form_field>AmountToTransfer</form_field>
+				<form_field>AmountCC</form_field>
+				<form_field>AgentRegMobile</form_field>
+				<form_field type="button">Continue</form_field>
+				<form_field type="button">Cancel</form_field>
+			</form_fields>
+		</page>
+		<page name="AB_AccountToWallet_Cnfm">
+			<form_fields>
+			  <form_field>OTP</form_field>
+				<form_field>Email</form_field>
+				<form_field>SMS</form_field>
+		        <form_field>EmailCheckBox</form_field>
+	          	<form_field>SmsCheckBox</form_field>
+				<form_field type="button">Back</form_field>
+				<form_field type="button">Continue</form_field>
+				<form_field type="button">Cancel</form_field>
+			</form_fields>
+		</page>
+		<page name="AB_AccountToWallet_Cmpl">
+			<form_fields>
+				<form_field type="button">Ok</form_field>
+			</form_fields>
+		</page>
+	<!-- account to wallet Ends -->
+	
+	<!-- Contact Us Starts -->
+		<page name="AB_ContactUsRq">
+		</page>
+		<page name="AB_ContactUs">
+			<form_field type="button">Ok</form_field>
+		</page>	
+	<!-- Contact Us Ends -->
+	
+	<!-- Help Page Starts -->
+		<page name="AB_HelpPageRq">
+		</page>
+		<page name="AB_HelpPage">
+			<form_fields>
+				<form_field type="button">CashDeposit</form_field>
+				<form_field type="button">CashWithdrawal</form_field>
+				<form_field type="button">Accounts</form_field>
+				<form_field type="button">Transfers</form_field>
+				<form_field type="button">Vouchers</form_field>
+				<form_field type="button">AirtimeTopUp</form_field>
+				<form_field type="button">BillPayment</form_field>
+				<form_field type="button">UserManagement</form_field>
+				<form_field type="button">MyProfile</form_field>
+				<form_field type="button">Reports</form_field>
+				<form_field type="button">WalletManagement</form_field>
+				<form_field type="button">ContactUs</form_field>
+				<form_field type="button">CustomerRegistration</form_field>
+                <form_field type="button">LeadOrigination</form_field> 
+				
+			</form_fields>
+		</page>
+		<page name="AB_Help_CashDeposit">
+		<form_field type="button">Ok</form_field>
+		</page>
+		<page name="AB_Help_CashWithdrawal">
+		<form_field type="button">Ok</form_field>
+		</page>
+		<page name="AB_Help_Accounts">
+		<form_field type="button">Ok</form_field>
+		</page>
+		<page name="AB_Help_Transfers">
+		<form_field type="button">Ok</form_field>
+		</page>
+		<page name="AB_Help_Vouchers">
+		<form_field type="button">Ok</form_field>
+		</page>
+		<page name="AB_Help_AirtimeTopUp">
+		<form_field type="button">Ok</form_field>
+		</page>
+		<page name="AB_Help_BillPayment">
+		<form_field type="button">Ok</form_field>
+		</page>
+		<page name="AB_Help_UserManagement">
+		<form_field type="button">Ok</form_field>
+		</page>
+		<page name="AB_Help_MyProfile">
+		<form_field type="button">Ok</form_field>
+		</page>
+		<page name="AB_Help_Reports">
+		<form_field type="button">Ok</form_field>
+		</page>
+		<page name="AB_Help_WalletManagement">
+		<form_field type="button">Ok</form_field>
+		</page>
+		<page name="AB_Help_ContactUs">
+		<form_field type="button">Ok</form_field>
+		</page>
+		<page name="AB_Help_CustomerRegistration">
+
+<form_field type="button">Ok</form_field>
+
+</page>
+
+<page name="AB_Help_LeadOrigination">
+
+<form_field type="button">Ok</form_field>
+
+</page>
+
+		
+	<!-- Help Page Ends -->	
+	
+	
+	
+	<!--################################ Customization starts ################################## -->
+	<!-- Shift Management Starts -->
+		<page name="AB_CloseShiftRq">
+		</page>
+		<page name="AB_OpenShift">
+			<form_field type="button">Ok</form_field>
+		</page>
+		<page name="AB_OpenShiftRq">
+		</page>
+		<page name="AB_CloseShift">
+			<form_field type="button">Ok</form_field>
+		</page>
+	<!-- Shift Management Ends -->
+	
+	<!--Reports HomePage  -->
+		<page name="AB_ReportsHomePage">
+		</page>
+		<page name="AB_ReportsDashBoard">
+			<form_fields>
+		            <form_field>reportTypeList</form_field>
+		            <form_field type="button">GenReportRq</form_field>
+		    </form_fields>
+		</page>
+		<!-- Voucher activity report -->
+		<page name="AB_VoucherActivity_genReport">
+		</page>
+		<page name="AB_VoucherActivity_Table">
+			<form_fields>
+		 		<form_field type="button">SendMail</form_field>
+		  		<form_field type="button">FilterBy</form_field> 
+		  </form_fields>
+		</page>
+		<page name="AB_Filter">
+		</page>
+		<page name="AB_Dialogue">
+			<form_fields>
+				<form_field>VoucherUser</form_field>
+			    <form_field>VoucherActy</form_field>
+			 	<form_field type="button">Ok</form_field>
+			  	<form_field type="button">Cancel</form_field> 
+			</form_fields>
+		  </page>
+		<page name="AB_VoucherActivity_Table2">
+			<form_fields>
+		 		<form_field type="button">SendMail</form_field>
+		  		<form_field type="button">FilterBy</form_field> 
+		  </form_fields>
+		</page>
+		<page name="AB_ShiftReportRq">
+	    </page>
+		<page name="AB_ReportRq">
+	    </page>
+        <page name="AB_LiquidityReport">
+			<form_field type="button">Continue</form_field>
+		</page>
+		<page name="AB_LiquidityReport_Table">
+			<form_field type="button">FilterBy</form_field>
+		</page>
+		<!-- Reports -->
+		<page name="AB_TxnSuccessReportRq">
+	    </page>
+		<page name="AB_TxnSuccessReport">
+		</page>
+		<page name="AB_TxnSuccessReportTableRq">
+		</page>
+		<page name="AB_TxnSuccessReport_Table">
+		<form_fields>
+		<form_field type="button">BacktoHome</form_field>
+		<form_field type="button">ChartView</form_field>
+		<form_field type="button">SendMail</form_field>
+		<form_field type="button">FilterBy</form_field>
+		</form_fields>
+		</page>
+		<page name="TxnSuccessFilterBy">
+	    </page>
+		<page name="AB_TxnSuccessReport_Table2">
+			<form_field type="button">FilterBy</form_field>
+		</page>
+		<page name="AB_DialogueTxnSuccess">
+				<form_fields>
+				<form_field>Shift</form_field>
+				<form_field>transType</form_field>
+	            <form_field type="button">Ok</form_field>
+	            <form_field type="button">Cancel</form_field>
+	            </form_fields>
+	      </page>
+		<page name="AB_Reports_DashboardRq">
+	    </page>
+		<page name="AB_Reports_Dashboard">
+		<form_fields>
+			<form_field>ReportType</form_field>
+			<form_field type="button">Continue</form_field>
+			</form_fields>
+	    </page>
+	    <page name="AB_Reports_Dashboard_Panel">
+	    	<form_field type="button">Continue</form_field>
+	    </page>
+		<!-- Transaction Failure -->
+      	<page name="AB_TansactionFailureReportRq">
+      	</page>
+      	<page name="AB_TransactionFailureReport1">
+            <form_fields>
+	            <form_field>reportTypeList</form_field>
+	            <form_field type="button">GenReportRq</form_field>
+	        </form_fields>
+      	</page>
+      	<page name="AB_TransactionFailureReport_Table">
+            <form_fields>
+	            <form_field type="button">TranFailureFilterByRq</form_field>
+            </form_fields>
+      	</page>
+      	<page name="AB_TransactionFailureReport_Table2">
+            <form_field type="button">TranFailureFilterByRq</form_field>
+      	</page>
+      	<page name="AB_DialogueTransFailure">
+        	<form_fields>
+            	<form_field>UserSelect</form_field>
+	            <form_field>TxnTypeSelect</form_field>
+	            <form_field>FailureReasonSelect</form_field>
+	            <form_field type="button">Ok</form_field>
+	            <form_field type="button">Cancel</form_field>
+          </form_fields>
+      </page>
+	<!-- Shift Report Starts -->
+		<page name="AB_ShiftReport">
+			<form_field type="button">Continue</form_field>
+		</page>
+		<page name="AB_ShiftReport_Table">
+		   <form_field type="button">FilterBy</form_field>
+		</page>
+		<page name="AB_DialogueShift">
+			<form_field>shift</form_field>
+			<form_field>user</form_field>
+			<form_field>txnType</form_field>
+			<form_field type="button">Ok</form_field>
+			<form_field type="button">Cancel</form_field>
+		</page>
+		<page name="AB_ShiftReport_Table2">
+			 <form_field type="button">FilterBy</form_field>
+		</page>
+		<!-- back to dreport dashboard -->
+		<page name="BacktoHome">
+		</page>
+		<page name="AB_Header">
+		</page>
+	<!--################################ Customization ends ################################## -->
+	
+	<!-- ##################### descoped starts ################################ -->	
+	<!-- Open Remote Account Starts -->
+	<page name="AB_OpenAccountRq">
+	</page>
+	<page name="AB_OpenAccount_Txn">
+		<form_field>FirstName</form_field>
+		<form_field>LastName</form_field>
+		<form_field>Address1</form_field>
+		<form_field>Address2</form_field>
+		<form_field>City</form_field>
+		<form_field>State</form_field>
+		<form_field>Country</form_field>
+		<form_field>AccountType</form_field>
+		<form_field>IdentificationNumber</form_field>	
+		<form_field>MobileNumber</form_field>	
+		<form_field type="button">Continue</form_field>
+		<form_field type="button">Cancel</form_field>
+	</page>
+	<page name="AB_OpenAccount_Cnfm">
+		<form_fields>
+			<form_field type="button">Continue</form_field>
+			<form_field type="button">Cancel</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_OpenAccount_Cmpl">
+		<form_field type="button">Ok</form_field>
+	</page>
+	<!-- Open Remote Account Ends -->
+	
+	<!-- Vouchers descoped starts  -->
+	<page name="AB_VouchersRq">
+	</page>
+	<page name="AB_VoucherToAirtimeDirectTopUp">
+	</page>
+	<page name="AB_VoucherToAirtimeDirectTopUp_Txn">
+	<form_fields>
+			<form_field>ReceiverName</form_field>
+			<form_field>ReceiverID</form_field>
+			<form_field>ReceiverMobileNumber</form_field>
+			<form_field>VoucherCode</form_field>
+			<form_field>MNOType</form_field>
+			<form_field>MobileNumber</form_field>
+			<form_field>Amount</form_field>
+			<form_field type="button">Continue</form_field>
+			<form_field type="button">Cancel</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_VoucherToAirtimeDirectTopUp_Cnfm">
+	<form_fields>
+	    <form_field>VoucherPin</form_field>
+		<form_field type="button">Continue</form_field>
+		<form_field type="button">CancelRq</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_VoucherToAirtimeDirectTopUp_Cmpl">
+		<form_field type="button">Ok</form_field>
+	</page>
+	<!--Prepaid VASVouchers Starts -->
+	<page name="AB_PrepaidServicesRq">
+	</page>
+	<page name="AB_PrepaidServicesAcc2Voucher">
+	</page>
+	<page name="AB_PrepaidServicesCash2Voucher">
+	</page>
+	<page name="AB_PrepaidServicesAcc2Voucher_Auth">
+		<form_fields>
+			<form_field>ATYPE</form_field>
+			<form_field>AID</form_field>
+			<form_field>AUTYPE</form_field>
+			<form_field>PIN</form_field>
+			<form_field type="button">Authenticate</form_field>
+			<form_field type="button">Cancel</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_PrepaidServicesAcc2Voucher_Txn">
+		<form_fields>
+			<form_field>FromAccount</form_field>
+			<form_field>UNO</form_field>
+			<form_field>AMT</form_field>
+			<form_field type="button">Continue</form_field>
+			<form_field type="button">Cancel</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_PrepaidServicesAcc2Voucher_Cnfm">
+		<form_fields>
+			<form_field type="button">Continue</form_field>
+			<form_field type="button">Cancel</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_PrepaidServicesAcc2Voucher_Cmpl">
+		<form_field type="button">Ok</form_field>
+	</page>
+	<page name="AB_PrepaidServicesCash2Voucher_Txn">
+		<form_fields>
+			<form_field>MobileNo</form_field>
+			<form_field>UNO</form_field>
+			<form_field>AMT</form_field>
+			<form_field type="button">Continue</form_field>
+			<form_field type="button">Cancel</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_PrepaidServicesCash2Voucher_Cnfm">
+		<form_fields>
+			<form_field type="button">Continue</form_field>
+			<form_field type="button">Cancel</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_PrepaidServicesCash2Voucher_Cmpl">
+		<form_field type="button">Ok</form_field>
+	</page>
+	<!--Prepaid VASVouchers Ends -->
+	<!-- Mobile Money Starts -->
+	<page name="AB_MobileMoney">
+	</page>
+	<page name="AB_MobileMoneyCW">
+	</page>
+	<page name="AB_MobileMoney_CashToWallet_Txn">
+		<form_fields>
+			<form_field>WalletName</form_field>
+			<form_field>WalletNumber</form_field>
+			<form_field>AmountCC</form_field>
+			<form_field>Amount</form_field>
+			<form_field>DepositorName</form_field>
+			<form_field>DepositorMobileNo</form_field>
+			<form_field type="button">Continue</form_field>
+			<form_field type="button">CancelRq</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_MobileMoney_CashToWallet_Cnfm">
+		<form_field type="button">Confirm</form_field>
+		<form_field type="button">CancelRq</form_field>
+	</page>
+	<page name="AB_MobileMoney_CashToWallet_Cmpl">
+		<form_field type="button">Ok</form_field>
+	</page>
+
+	<page name="AB_MobileMoneyAW">
+	</page>
+	<page name="AB_MobileMoney_AccountToWallet_Auth">
+		<form_fields>
+			<form_field>UID</form_field>
+			<form_field>ATYPE</form_field>
+			<form_field>AUTYPE</form_field>
+			<form_field>PIN</form_field>
+			<form_field type="button">Authenticate</form_field>
+			<form_field type="button">CancelRq</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_MobileMoney_AccountToWallet_Txn">
+		<form_fields>
+			<form_field>SelectAccount</form_field>
+			<form_field>AmountCC</form_field>
+			<form_field>Amount</form_field>
+			<form_field>WalletName</form_field>
+			<form_field>WalletNumber</form_field>
+			<form_field type="button">Continue</form_field>
+			<form_field type="button">CancelRq</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_MobileMoney_AccountToWallet_Cnfm">
+		<form_field type="button">Confirm</form_field>
+		<form_field type="button">CancelRq</form_field>
+	</page>
+	<page name="AB_MobileMoney_AccountToWallet_Cmpl">
+		<form_field type="button">Ok</form_field>
+	</page>
+	<page name="AB_MobileMoneyWC">
+	</page>
+	<page name="AB_MobileMoney_WalletToCash_Txn">
+		<form_fields>
+			<form_field>WalletName</form_field>
+			<form_field>WalletNumber</form_field>
+			<form_field>AmountCC</form_field>
+			<form_field>Amount</form_field>
+			<form_field type="button">Continue</form_field>
+			<form_field type="button">CancelRq</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_MobileMoney_WalletToCash_Cnfm">
+		<form_field type="button">ConfirmationCode</form_field>
+		<form_field type="button">Confirm</form_field>
+		<form_field type="button">CancelRq</form_field>
+	</page>
+	<page name="AB_MobileMoney_WalletToCash_Cmpl">
+		<form_field type="button">Ok</form_field>
+	</page>
+	<page name="AB_MobileMoneyWA">
+	</page>
+	<page name="AB_MobileMoney_WalletToAccount_Txn">
+		<form_fields>
+			<form_field>WalletName</form_field>
+			<form_field>WalletNumber</form_field>
+			<form_field>AmountCC</form_field>
+			<form_field>Amount</form_field>
+			<form_field>AccountNumber</form_field>
+			<form_field type="button">Continue</form_field>
+			<form_field type="button">CancelRq</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_MobileMoney_WalletToAccount_Cnfm">
+		<form_field type="button">ConfirmationCode</form_field>
+		<form_field type="button">Confirm</form_field>
+		<form_field type="button">CancelRq</form_field>
+	</page>
+	<page name="AB_MobileMoney_WalletToAccount_Cmpl">
+		<form_field type="button">Ok</form_field>
+	</page>
+	<!-- Mobile Money Ends -->
+	<!-- Blue Cash/ voucher descoped starts-->
+	<page name="AB_BlueCash_VoucherToPrepaidVASVoucher">
+	</page>
+	<page name="AB_BlueCash_VoucherToPrepaidVASVoucher_Txn">
+		<form_fields>
+			<form_field>BeneficiaryName</form_field>
+			<form_field>BeneficiaryID</form_field>
+			<form_field>BeneficiaryMobile</form_field>
+			<form_field>Service</form_field>
+			<form_field>VoucherAmount</form_field>
+			<form_field>VoucherCode</form_field>
+			<form_field type="button">Continue</form_field>
+			<form_field type="button">Cancel</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_BlueCash_VoucherToPrepaidVASVoucher_Cnfm">
+	    <form_field>VoucherPin</form_field>
+		<form_field type="button">Confirm</form_field>
+	</page>
+	<page name="AB_BlueCash_VoucherToPrepaidVASVoucher_Cmpl">
+		<form_field type="button">Ok</form_field>
+	</page>
+	<!-- Blue Cash/vouchers descoped ends -->
+	<!-- voucher to MCG -->
+	<page name="AB_BlueCash_VoucherToMCG">
+	</page>
+	<page name="AB_BlueCash_VoucherToMCG_Txn">
+		<form_fields>
+			<form_field>BeneficiaryName</form_field>
+			<form_field>BeneficiaryAccount</form_field>
+			<form_field>BeneficiaryID</form_field>
+			<form_field>BeneficiaryMobile</form_field>
+			<form_field>VoucherCode</form_field>
+			<form_field>Amount</form_field>
+			<form_field type="button">Continue</form_field>
+			<form_field type="button">Cancel</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_BlueCash_VoucherToMCG_Cnfm">
+	    <form_field>VoucherPin</form_field>
+		<form_field type="button">Continue</form_field>
+		<form_field type="button">Cancel</form_field>
+	</page>
+	<page name="AB_BlueCash_VoucherToMCG_Cmpl">
+		<form_field type="button">Ok</form_field>
+	</page>
+	<page name="AB_VoucherToAirtimeVoucherTopUp">
+	</page>
+	<page name="AB_VoucherToAirtimeVoucherTopUp_Txn">
+	<form_fields>
+			<form_field>ReceiverName</form_field>
+			<form_field>ReceiverID</form_field>
+			<form_field>ReceiverMobileNumber</form_field>
+			<form_field>VoucherCode</form_field>
+			<form_field>MNOType</form_field>
+			<form_field>MobileNumber</form_field>
+			<form_field>AirtimeValue</form_field>
+			<form_field type="button">Continue</form_field>
+			<form_field type="button">Cancel</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_VoucherToAirtimeVoucherTopUp_Cnfm">
+	<form_fields>
+	    <form_field>VoucherPin</form_field>
+		<form_field type="button">Continue</form_field>
+		<form_field type="button">CancelRq</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_VoucherToAirtimeVoucherTopUp_Cmpl">
+		<form_field type="button">Ok</form_field>
+	</page>
+	<page name="AB_VoucherToMNOWallet">
+	</page>	
+	<page name="AB_VoucherToMNOWallet_Txn">
+	<form_fields>
+			<form_field>ReceiverName</form_field>
+			<form_field>ReceiverID</form_field>
+			<form_field>ReceiverMobileNumber</form_field>
+			<form_field>VoucherCode</form_field>
+			<form_field>WalletName</form_field>
+			<form_field>WalletNumber</form_field>
+			<form_field type="button">Continue</form_field>
+			<form_field type="button">Cancel</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_VoucherToMNOWallet_Cnfm">
+	<form_fields>
+	    <form_field>VoucherPin</form_field>
+		<form_field type="button">Continue</form_field>
+		<form_field type="button">CancelRq</form_field>
+		</form_fields>
+	</page>
+	<page name="AB_VoucherToMNOWallet_Cmpl">
+		<form_field type="button">Ok</form_field>
+	</page>
+	<!-- ################################ descoped ends ######################################### -->
+</pages>

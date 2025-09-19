@@ -1,0 +1,335 @@
+
+<LoadRs>
+
+	<depositAmount>
+
+		<Type>Text</Type>
+
+		<Title>Deposit Amount:</Title>
+
+		<Size>10</Size>
+
+		<Rqd>True</Rqd>
+
+	</depositAmount>
+
+	<Line1>
+
+		<Type>LineBreak</Type>
+
+	</Line1>
+
+	<depositDurationYears>
+
+		<Type>Text</Type>
+
+		<Title>Deposit Duration:</Title>
+
+		<Size>2</Size>
+
+		<Rqd>True</Rqd>
+
+		<New_Header>
+
+			<Type>Display</Type>
+
+			<Content>(Years)</Content>
+
+			<Style>BodyText</Style>
+
+		</New_Header>
+
+	</depositDurationYears>
+
+	<depositDurationMonths>
+
+		<Type>Text</Type>
+
+		<Title></Title>
+
+		<Size>5</Size>
+
+		<Rqd>True</Rqd>
+
+		<Style>TextInputBox</Style>
+
+		<New_Header>
+
+			<Type>Display</Type>
+
+			<Content>(Months)</Content>
+
+			<Style>BodyText</Style>
+
+		</New_Header>
+
+	</depositDurationMonths>
+
+	<depositDurationDays>
+
+		<Type>Text</Type>
+
+		<Title></Title>
+
+		<Size>5</Size>
+
+		<Rqd>True</Rqd>
+
+		<Style>TextInputBox</Style>
+
+		<New_Header>
+
+			<Type>Display</Type>
+
+			<Content>(Days)</Content>
+
+			<Style>BodyText</Style>
+
+		</New_Header>
+
+	</depositDurationDays>
+
+	<Line2>
+
+		<Type>LineBreak</Type>
+
+	</Line2>
+
+	<accountOpenDate>
+
+		<Type>Text</Type>
+
+		<Title>Account Opening Date:</Title>
+
+		<Value>%PROCESSDATE%</Value>
+
+		<Size>25</Size>
+
+		<Rqd>True</Rqd>
+
+		<New_Header>
+            <Type>Display</Type>          
+            <Content>%ACT_USER_DATE_FORMAT%</Content> 
+            <Style>BodyText</Style>
+      </New_Header>
+
+	</accountOpenDate>
+
+	<Line3>
+
+		<Type>LineBreak</Type>
+
+	</Line3>
+
+	<debitAccount>
+
+		<Type>Options</Type>
+
+		<Title>Debit Account :</Title>
+
+		<Rqd>True</Rqd>
+
+		<Options>
+
+			<Option>
+
+				<Content>Select</Content>
+
+				<Value>0</Value>
+
+			</Option>
+
+			<Option>
+
+				<Content>My Account</Content>
+
+				<Value>M</Value>
+
+			</Option>
+
+			<Option>
+
+				<Content>Linked Account</Content>
+
+				<Value>L</Value>
+
+			</Option>
+
+		</Options>
+
+	</debitAccount>
+
+	<Line11>
+
+		<Type>LineBreak</Type>
+
+	</Line11>
+
+	<debitAccountMyAccount>
+
+		<Type>Options</Type>
+
+		<Rqd>True</Rqd>
+
+		<Title>Account Id :</Title>
+
+		<Options>
+
+			<Option>
+
+				<Content>Select</Content>
+
+				<Value>-1</Value>
+
+			</Option>
+
+			<ACCOUNTLIST>
+
+				<Option>
+
+					<Content>%ACCOUNTID%</Content>
+
+					<Value>%ACCOUNTID%</Value>
+
+				</Option>
+
+			</ACCOUNTLIST>
+
+		</Options>
+
+	</debitAccountMyAccount>
+
+	<Line4>
+
+		<Type>LineBreak</Type>
+
+	</Line4>
+
+	<fixedDepositBranch>
+
+		<Type>Text</Type>
+
+		<Title>Fixed Deposit Branch:</Title>
+
+		<Size>11</Size>
+
+	</fixedDepositBranch>
+
+	<Line5>
+
+		<Type>LineBreak</Type>
+
+	</Line5>
+
+	<taxOperative>
+
+		<Type>RadioButton</Type>
+
+		<Title>Tax Operative :</Title>
+
+		<DisplayStyle>C</DisplayStyle>
+
+		<Options>
+
+			<Option>
+
+				<Content>Yes</Content>
+
+				<Value>Y</Value>
+
+				<Checked>1</Checked>
+
+			</Option>
+
+			<Option>
+
+				<Content>No</Content>
+
+				<Value>N</Value>
+
+			</Option>
+
+		</Options>
+
+	</taxOperative>
+
+	<REQUESTID>
+
+		<Type>HiddenDisplay</Type>
+
+		<Content>FDOPEN</Content>
+
+	</REQUESTID>
+
+	<SessKey>%SESSKEY%</SessKey>
+
+	<Line6>
+
+		<Type>LineBreak</Type>
+
+	</Line6>
+
+	<Combo1>
+
+		<Type>Combo</Type>
+
+		<ComboList>
+
+			<List>
+
+				<CancelRq>
+
+					<Type>Button</Type>
+
+					<DisplayType>Submit</DisplayType>
+
+					<BtnValue>Back</BtnValue>
+
+					<ValidationEnabled>False</ValidationEnabled>
+
+					<Style>CancelButton</Style>
+
+				</CancelRq>
+
+
+			</List>
+
+			<List>
+
+				<Space>
+
+					<Type>Space</Type>
+
+					<Value>
+
+
+						&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;
+
+					</Value>
+
+				</Space>
+
+			</List>
+
+			<List>
+
+				<NextRq>
+
+					<Type>Button</Type>
+
+					<DisplayType>Submit</DisplayType>
+
+					<BtnValue>Next</BtnValue>
+
+					<Style>CancelButton</Style>
+
+				</NextRq>
+
+			</List>
+
+		</ComboList>
+
+	</Combo1>
+
+</LoadRs>
+

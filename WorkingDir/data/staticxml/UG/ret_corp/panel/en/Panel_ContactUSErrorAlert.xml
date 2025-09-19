@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_ContactUSErrorAlertPage</pageName>
+        <Header>Panel_ContactUSErrorAlert</Header>
+	<Record>	
+		<Question>What is Panel_ContactUSErrorAlert</Question>
+		<Answer>Panel_ContactUSErrorAlert</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

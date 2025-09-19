@@ -1,0 +1,153 @@
+<EditCounterpartyRq>
+
+	<BNF_ID>
+		<Type>HiddenDisplay</Type>
+		<Content>%BNF_ID%</Content>
+	</BNF_ID>
+
+
+
+	<BNF_NAME>
+		<Type>Text</Type>
+		<Title>Name :</Title>
+		<Size>25</Size>
+		<Value>%BNF_NAME%</Value>
+		<Rqd>True</Rqd>
+		<Style>BodyText</Style>
+	</BNF_NAME>				
+	<Line1>
+    	<Type>LineBreak</Type>
+   </Line1>
+
+<BNF_NICK_NAME>
+	<Type>Text</Type>
+	<Title>NickName :</Title>
+	<Size>25</Size>
+	<Value>%BNF_NICKNAME%</Value>
+	<Rqd>True</Rqd>
+	<Style>BodyText</Style>
+</BNF_NICK_NAME>
+	<Line2>
+    	<Type>LineBreak</Type>
+   </Line2>
+
+<BNF_ENTITYTYPE_DYNAMIC>
+	<Type>Combo</Type>
+    <ComboList>
+    <Style>Combo</Style>
+    <List>     
+	<BNF_NICK_NAME>
+		<Type>Display</Type>
+		<Content>EntityType :</Content>                
+	    <Style>BodyText</Style>
+	</BNF_NICK_NAME>   
+	<BNF_NICK_NAME>
+		<Type>Display</Type>
+		<Content>%ENTITY_TYPE%</Content>                
+	    <Style>BodyText</Style>
+	</BNF_NICK_NAME>
+	</List>
+    </ComboList>
+</BNF_ENTITYTYPE_DYNAMIC>
+	<Line3>
+    	<Type>LineBreak</Type>
+   </Line3>
+
+<BNF_ACCT_NUMBER>
+	<Type>Text</Type>
+	<Title>AccountNumber :</Title>
+	<Size>25</Size>
+	<Value>%BNF_ACCT_NO%</Value>
+	<Rqd>True</Rqd>
+	<Style>BodyText</Style>
+</BNF_ACCT_NUMBER>
+	<Line4>
+    	<Type>LineBreak</Type>
+   </Line4>
+
+<BNF_HOMEBANK_BRANCH>
+	<Type>Options</Type>
+	<Style>BodyText</Style>
+	<Title>Branches :</Title>
+	<Options>
+		<Option>
+			<Content>%CURR_HOME%</Content>
+			<Value>%CURR_HOME_VALUE%</Value>
+		</Option>
+		<BNF_HOMEBANK_BRANCH_DYNAMIC>
+			<Option>
+				<Content>%BRANCH_INFO%</Content>
+				<Value>%VALUE%</Value>
+			</Option>
+		</BNF_HOMEBANK_BRANCH_DYNAMIC>
+	</Options>
+</BNF_HOMEBANK_BRANCH>					
+	<Line5>
+    	<Type>LineBreak</Type>
+   </Line5>
+
+<SessKey>%SESSKEY%</SessKey>
+
+<USER_ID>
+	<Type>Text</Type>
+	<Title>UserID :</Title>
+	<Size>25</Size>
+	<Value></Value>
+	<Rqd>True</Rqd>
+	<Style>BodyText</Style>
+</USER_ID>
+	<Line6>
+    	<Type>LineBreak</Type>
+   </Line6>
+
+<TRANSACTION_PASSWORD>
+	<Type>Password</Type>
+	<Title>Transaction Password :</Title>
+	<Size>25</Size>
+	<Value></Value>
+	<Rqd>True</Rqd>
+	<Style>BodyText</Style>
+</TRANSACTION_PASSWORD>
+	<Line7>
+    	<Type>LineBreak</Type>
+   </Line7>
+
+	<Combo1>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<Main>
+					<Type>Button</Type>
+					<DisplayType>Submit</DisplayType>
+					<BtnValue>Home</BtnValue>
+					<ValidationEnabled>False</ValidationEnabled>
+					<Style>CancelButton</Style>
+				</Main>
+			</List>
+			<List>
+				<Space>
+					<Type>Space</Type>
+					<Value>&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;</Value>
+				</Space>
+	  		</List>
+			<List>
+				<Back>
+					<Type>Button</Type>
+					<DisplayType>Submit</DisplayType>
+					<BtnValue>Back</BtnValue>
+					<ValidationEnabled>False</ValidationEnabled>
+					<Style>CancelButton</Style>
+				</Back>
+			</List>
+		</ComboList>
+	</Combo1>
+	<Line>
+    	<Type>LineBreak</Type>
+   </Line>	
+	<UpdateHomeCP>
+		<Type>Button</Type>
+		<DisplayType>Submit</DisplayType>
+		<BtnValue>Update</BtnValue>
+		<Style>SelectButton</Style>
+	</UpdateHomeCP>
+</EditCounterpartyRq>

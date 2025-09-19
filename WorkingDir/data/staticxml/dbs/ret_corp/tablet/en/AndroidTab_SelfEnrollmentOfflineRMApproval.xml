@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>AndroidTab_SelfEnrollmentOfflineRMApproval</pageName>
+        <Header>AndroidTab_SelfEnrollmentOfflineRMApproval</Header>
+	<Record>	
+		<Question>What is AndroidTab_SelfEnrollmentOfflineRMApproval</Question>
+		<Answer>AndroidTab_SelfEnrollmentOfflineRMApproval</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

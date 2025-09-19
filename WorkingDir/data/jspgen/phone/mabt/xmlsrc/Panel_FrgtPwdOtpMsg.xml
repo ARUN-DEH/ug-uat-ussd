@@ -1,0 +1,31 @@
+
+
+<Viewcontainer id="Panel_FrgtPwdOtpMsg" styleclass="clsFMBViewcontainer" pagetype="New" stylesheet_portrait="subheader_label" bgcolor="#FFFFFF" bordercolor="#000000" left="0" top="0">
+   <Panel id="master_panel" styleclass="clsFMBmasterpanelstyle" showscrollbar="both">
+     <Panel id="header_panel" styleclass="clsFMBHeaderPanel" showscrollbar="both" height="20%" width="50%">
+       <IncludeJSP id="jspheader"></IncludeJSP>
+       </Panel>
+     <Panel id="module_header_panel" styleclass="clsFMBModuleHeaderPanel" showscrollbar="both">
+	 <Panel id="module_panel" styleclass="clsFMBModulecontentpnl" >
+       <Label id="module_label" styleclass="clsFMBModuleLabel" textalignment="left" fontcolor="#000000">
+         Forgot Password</Label>
+		  </Panel>
+  <Panel id="help_panel" styleclass="clsFMBHelpPanel" >
+       <HELP styleclass="clsFMBHelpPanel" id="help"></HELP>
+      </Panel>  
+
+     </Panel>
+     <Panel id="body_panel" styleclass="clsFMBBodyPanel" showscrollbar="both" height="20%" width="50%">
+     <Panel id="subheader_panel" styleclass="clsFMBVerticalPanel" layout="vertical" showscrollbar="both" widget-id="PUsername_prathamesh_r">
+      <Label id="subheader_label" styleclass="clsFMBLabel">
+          Have You Received OTP?</Label>
+      </Panel>
+       <Panel id="button_panel" styleclass="clsFMBButtonPanel" showscrollbar="both" widget-id="FMBFormTwoButton_sivanagaraju_k">
+         <Button id="NoRq" styleclass="clsFMBButtonCancel" type="submit" name="NoRq">
+           NO</Button>
+         <Button id="YesRq" styleclass="clsFMBContinueButton" name="YesRq" type="submit">
+           YES</Button>
+       </Panel>
+     </Panel>
+     </Panel>
+ </Viewcontainer>

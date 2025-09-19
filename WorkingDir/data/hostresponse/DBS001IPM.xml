@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8" ?> 
+<XService xmlns="http://www.infosys.org/xservice" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.infosys.org/xservice GETAPPResponse.xsd">
+	<response>
+		<header>
+			<ERRORS>
+				<ERROR>
+					<ERROR_CODE>0000</ERROR_CODE> 
+					<ERROR_DESC>SUCCESS</ERROR_DESC>  
+					<ERROR_TYPE>SU</ERROR_TYPE>
+			 	</ERROR>
+			</ERRORS>
+	  	</header>
+		<body>
+			<ApplicationDataSFG.REFRESH_TIME>31-10-2110 20:26:59</ApplicationDataSFG.REFRESH_TIME> 
+			<PRPMCODE /> 
+			<LANGCODE /> 
+			<COMMONCODE>
+				<COMMONCODE_REC>
+					<ApplicationDataSFG.CM_CODE_ARRAY>Renew</ApplicationDataSFG.CM_CODE_ARRAY> 
+					<ApplicationDataSFG.CD_DESC_ARRAY>Renew Principal</ApplicationDataSFG.CD_DESC_ARRAY> 
+				</COMMONCODE_REC>
+				<COMMONCODE_REC>
+					<ApplicationDataSFG.CM_CODE_ARRAY>RedeemMyAcc</ApplicationDataSFG.CM_CODE_ARRAY> 
+					<ApplicationDataSFG.CD_DESC_ARRAY>Redeem Principal My Account</ApplicationDataSFG.CD_DESC_ARRAY> 
+				</COMMONCODE_REC>
+				<COMMONCODE_REC>
+					<ApplicationDataSFG.CM_CODE_ARRAY>RedeemLinkAcc</ApplicationDataSFG.CM_CODE_ARRAY> 
+					<ApplicationDataSFG.CD_DESC_ARRAY>Redeem Principal Linked Account</ApplicationDataSFG.CD_DESC_ARRAY> 
+				</COMMONCODE_REC>
+				<COMMONCODE_REC>
+					<ApplicationDataSFG.CM_CODE_ARRAY>RedeemCheque</ApplicationDataSFG.CM_CODE_ARRAY> 
+					<ApplicationDataSFG.CD_DESC_ARRAY>Redeem through Cheque</ApplicationDataSFG.CD_DESC_ARRAY> 
+				</COMMONCODE_REC>
+				
+				
+			</COMMONCODE>
+		</body>
+		<footer>
+			<CODEDESCRIPTION /> 
+		</footer>
+	</response>
+</XService>

@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_ATMBranchListPage</pageName>
+        <Header>Panel_ATMBranchList</Header>
+	<Record>	
+		<Question>What is Panel_ATMBranchList</Question>
+		<Answer>Panel_ATMBranchList</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>FrgtPwdYesOtp</pageName>
+        <Header>Forgot Password</Header>
+	<Record>	
+		<Question>What is Forgot Password_es</Question>
+		<Answer>Forgot Password_es</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

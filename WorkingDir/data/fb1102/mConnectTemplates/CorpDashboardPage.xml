@@ -1,0 +1,300 @@
+<TransactionListRq>
+
+	<Header>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<WelcomeNote>
+					<Type>Display</Type>
+					<Content>%CURRENT_PROFILE_LABEL%</Content>
+					<Style>userNameStyle</Style>
+				</WelcomeNote>
+			</List>
+
+			<List>
+				<Space1>
+					<Type>Space</Type>
+					<Value>&amp;#32;</Value>
+				</Space1>
+			</List>
+			<List>
+				<CurrentProfileDisp>%USER_ALIAS_NAME%</CurrentProfileDisp>
+			</List>
+		</ComboList>
+	</Header>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<BtnValue>%BACK%</BtnValue>
+					<Value>%BACK%</Value>
+					<Style>%btnBack%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__BACK__>
+
+			</List>
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Approvals</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<Value>%LOGOUT%</Value>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnLogOut%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</LogOut>
+
+			</List>
+			<List>
+							
+			   <Help>
+      <Type>Button</Type>
+      <Value>%HELP%</Value>
+      <BtnValue>%HELP%</BtnValue>
+      <Style>%btnhelp%</Style>
+      <ScaleFactor>.2</ScaleFactor>
+      <ValidationEnabled>False</ValidationEnabled>
+      <DisplayType>Submit</DisplayType>
+    </Help>
+</List>
+			<List>
+				<__HOME__>
+					<Type>Button</Type>
+					<BtnValue>%HOME%</BtnValue>
+					<Value>%HOME%</Value>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnHome%</Style>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__HOME__>
+
+			</List>
+		</ComboList>
+	</Combo1>
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+	<!--changed the combo1 for tab view purpose -->
+	<Combo1>
+		<Type>Combo</Type>
+		<ComboList>%TABS%</ComboList>
+	</Combo1>
+
+	<linebreak>
+		<Type>LineBreak</Type>
+	</linebreak>
+
+	<ApprovalsDisplayTable>
+		<Type>Table</Type>
+		<Style>AccountsDisplayTableStyle</Style>
+		<ApprovalsHeader>
+			<Type>THeader</Type>
+			<Column1>
+				<Selected_REFID>
+					<Type>Display</Type>
+					<Content/>
+				</Selected_REFID>
+			</Column1>
+			<Column2>
+				<app2>
+					<Type>Display</Type>
+					<Content>Txn. Date</Content>
+					<Style>BodytextCol1</Style>
+				</app2>
+			</Column2>
+			<Column3>
+				<app3>
+					<Type>Display</Type>
+					<Content>Amt.</Content>
+					<Style>BodytextCol1</Style>
+				</app3>
+			</Column3>
+			<Column4>
+				<PayName>
+					<Type>Display</Type>
+					<Content>Ref. ID</Content>
+					<Style>BodytextCol1</Style>
+				</PayName>
+			</Column4>
+			<Column5>
+					<app5>
+						<Type>Display</Type>
+						<Content>No. of entries</Content>
+						<Style>BodytextCol1</Style>
+					</app5>
+				</Column5>
+
+		</ApprovalsHeader>
+
+		<APPROVAL_DATA>
+			<APPROVALS>
+				<Column1>
+					<Selected_REFID>
+						<Type>RadioButton</Type>
+						<Options>
+							<Option>
+								<Value>%REFID%|%TOTAL_ENTRIES%|%TXN_DATE%|%TOT_AMT%|%APRVL_REASON%</Value>
+							</Option>
+						</Options>
+						<Rqd>True</Rqd>
+					</Selected_REFID>
+				</Column1>
+				<Column2>
+					<app2>
+						<Type>Display</Type>
+						<Content>%TXN_DATE%</Content>
+						<Style>BodytextCol2</Style>
+					</app2>
+				</Column2>
+				<Column3>
+					<app3>
+						<Type>Display</Type>
+						<Content>%TOT_AMT%</Content>
+						<Style>BodytextCol2</Style>
+					</app3>
+				</Column3>
+				<Column4>
+						<PayName>
+							<Type>HyperlinkDisplay</Type>
+							<Content>%REFID%</Content>
+							<URL>TransactionNameLink&amp;Selected_REFID=%REFID%|%TOTAL_ENTRIES%|%TXN_DATE%|%TOT_AMT%|%APRVL_REASON%</URL>
+							<Style>BodytextCol2</Style>
+						</PayName>
+				</Column4>
+				<Column5>
+					<app5>
+						<Type>Display</Type>
+						<Content>%TOTAL_ENTRIES%</Content>
+						<Style>BodytextCol2</Style>
+					</app5>
+				</Column5>
+				
+			</APPROVALS>
+		</APPROVAL_DATA>
+	</ApprovalsDisplayTable>
+
+
+	<!--<APPROVAL_DATA>
+		<Combo2>
+			<Type>Combo</Type>
+			<ComboList>
+				<List>
+					<Selected_REFID>
+						<Type>RadioButton</Type>
+						<Options>
+							<Option>
+								<Value>%REFID%|%TOTAL_ENTRIES%|%TXN_DATE%|%TOT_AMT%|</Value>
+							</Option>
+						</Options>
+						<Rqd>True</Rqd>
+					</Selected_REFID>
+				</List>
+				<List>
+					<Display1>
+						<Type>Display</Type>
+						<Content>%TXN_DATE%</Content>
+						<Style>TransCorpDispL</Style>
+					</Display1>
+				</List>
+				<List>
+					<Display2>
+						<Type>Display</Type>
+						<Content>%TOT_AMT%</Content>
+						<Style>TransCorpDispR</Style>
+					</Display2>
+				</List>
+			</ComboList>
+		</Combo2>
+		
+			<Combo3> <Type>Combo</Type> <ComboList> <List>
+		
+		<MENU_ID id="CAPPQ">
+			<PayName>
+				<Type>HyperlinkDisplay</Type>
+				<Content>%REFID%</Content>
+				<URL>TransactionNameLink&amp;REFID=%REFID%</URL>
+				<Style>TabStyle</Style>
+			</PayName>
+		</MENU_ID>
+		</List>
+				<List>
+					
+		<Display2>
+			<Type>Display</Type>
+			<Content>No of Entries:%TOTAL_ENTRIES%</Content>
+			<Style>TransCorpDispR</Style>
+		</Display2>
+		</List>
+			</ComboList>
+		</Combo3>
+		
+		<LineBreak1>
+			<Type>Line</Type>
+			<Style>DBLine</Style>
+		</LineBreak1>
+
+	</APPROVAL_DATA>
+
+	--><HiddenHead>
+		<Type>HiddenDisplay</Type>
+		<Content>Approvals</Content>
+	</HiddenHead>
+	<REFRID>
+		<Type>HiddenDisplay</Type>
+		<Content>%REFID%</Content>
+	</REFRID>
+	<SessKey>%SESSKEY%</SessKey>
+
+	<Combo4>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<Reject>
+					<Type>Button</Type>
+					<DisplayType>Submit</DisplayType>
+					<BtnValue>Reject</BtnValue>
+					<Value>Reject</Value>
+					<Style>selectButton</Style>
+				</Reject>
+			</List>
+			<List>
+				<Space>
+					<Type>Space</Type>
+					<Value>&#160;&#160;&#160;&#160;&#160;&#160;</Value>
+				</Space>
+			</List>
+			<List>
+
+				<ApproveBtnRq>
+					<Type>Button</Type>
+					<DisplayType>Submit</DisplayType>
+					<BtnValue>Approve</BtnValue>
+					<Value>Approve</Value>
+					<Style>selectButton</Style>
+				</ApproveBtnRq>
+			</List>
+		</ComboList>
+	</Combo4>
+
+
+    <helpPage>
+      <Type>HiddenDisplay</Type>
+      <Content>CorpDashboardPage</Content>
+     </helpPage>
+</TransactionListRq>

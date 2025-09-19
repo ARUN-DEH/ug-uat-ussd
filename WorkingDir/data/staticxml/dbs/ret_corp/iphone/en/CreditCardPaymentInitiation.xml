@@ -1,0 +1,9 @@
+<Help>
+	<pageName>CreditCardPaymentInitiation</pageName>
+	<Header>Account Transfer</Header>
+	<Record>
+		<Question>Credit Card Payment Initiation</Question>
+		<Answer>Account Transfer</Answer>
+	</Record>
+	<Footer></Footer>
+</Help>

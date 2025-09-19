@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>View Scheduled Txns</pageName>
+        <Header>View Scheduled Txns</Header>
+	<Record>	
+		<Question>What is View Scheduled Txns_es</Question>
+		<Answer>View Scheduled Txns_es</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

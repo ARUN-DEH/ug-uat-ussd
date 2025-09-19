@@ -1,0 +1,91 @@
+<?xml version="1.0"?>
+<AppConfig>
+	<Params name = "ApplicationSetup">
+		<!-- Path from where the FG will loaded from. It is relative to FEBA_SYS_PATH env variable-->
+		<Param name = "DB_PATH"							value = "/directbanking" />
+		<Param name = "FORMSGROUP_PATH"					value = "//fg" />
+		<Param name = "FG_COMMON_CUST_PATH"				value = "//fg_commoncustom" />
+		<Param name = "SERVICEREQUEST_PATH"				value = "//servicerequest/meta" />
+		<Param name = "CRPADMIN_PATH"					value = "//crpadmin/meta" />
+		<Param name = "JSP_BASE_PATH"					value = "/L001/jsp" />
+		<Param name = "FEBA_CONVERTER_MAPPING_FILE"		value = "DataAdaptorMapping.properties" />
+		<Param name = "VIEW_ID_MAP"						value = "ViewIdMap.properties" />
+		<Param name = "APPLICATION_DATA_LOADER"			value = "com.infosys.ebanking.common.formsgroup.ApplicationDataLoader" />
+		<Param name = "ReservedFieldManagerImpl"		value = "com.infosys.ebanking.common.formsgroup.EBReservedFGFieldManager" />
+		<Param name = "PRODUCT_FGI_LOADER"				value = "com.infosys.ebanking.common.formsgroup.fgi.EBFGILoader" />
+		<Param name = "CUSTOMIZATION_FGI_LOADER"		value = "com.infosys.feba.framework.formsgroup.interpretor.fgi.DummyFGILoader" />
+		<Param name = "COMMON_EVENT_UTIL"				value = "com.infosys.ebanking.common.formsgroup.commonevent.CommonEventUtil" />
+		<Param name = "UI_CONTROL_UTIL"					value = "com.infosys.ebanking.common.formsgroup.uicontrol.UIControlUtil" />
+		<Param name = "CACHE_REFRESH_UTIL"				value = "com.infosys.mbanking.core.cache.CacheRefreshUtil" />
+       	<Param name = "AUTHENTICATION_HANDLER"     		value = "com.infosys.ebanking.user.EBAuthenticationHandler"></Param>
+		<Param name = "FORM_FIELD_HANDLER_LOADER"		value = "com.infosys.ebanking.core.formsgroup.EBankingFormFieldHandlerLoader" />
+		<Param name = "VIEW_RESOLVER"					value = "com.infosys.feba.framework.controller.ViewResolver" />
+		<Param name = "RESPONSE_TIME_MANAGER_IMPL"		value = "com.infosys.feba.framework.controller.PerformanceInfoManagerImpl" />
+		<Param name = "OPERATING_MODE"					value = "DEVELOPER_MODE" />
+		<Param name = "FILTER_MANAGER_IMPL"				value = "com.infosys.ebanking.filter.EBFilterManager" />
+        <Param name = "FILTER_HELPER_LOADER_IMPL"		value ="com.infosys.ebanking.filter.EBFilterHelperLoader"></Param>
+       	<Param name = "TRANSACTION_CONTEXT_ADAPTOR"		value ="com.infosys.ebanking.common.EBTransactionContextAdaptor"></Param>
+		<Param name = "WORKFLOW_ENGINE_IMPL"     		value ="com.infosys.ebanking.workflow.service.EBWorkflowManager"></Param>
+		<Param name = "CUSTOM_FILE_NAME"      			value ="Custom.xml" />		
+		<Param name = "IS_ACCESS_CONTROL_REQUIRED" 		value = "N" />
+		<Param name = "IMAGE_CAPTCHA_IMPL" 				value = "com.infosys.ebanking.core.util.ImageCaptchaImpl" />
+		<Param name = "SOUND_CAPTCHA_IMPL" 				value = "com.infosys.ebanking.core.util.SoundCaptchaImpl" />
+		<Param name = "EVENT_PROPERTY_HANDLER_LOADER"	value = "com.infosys.ebanking.core.handler.loader.FGEventPropertyHandlerLoader" />
+		<Param name = "CONTEXT_FILTER" 					value = "com.infosys.ebanking.common.logging.ContextLogFilter" />
+		<Param name = "USER_TYPE_FILTER"			 	value = "com.infosys.ebanking.common.logging.UserTypeLogFilter" />
+		<Param name = "USER_ID_FILTER" 					value = "com.infosys.ebanking.common.logging.UserIdLogFilter" />
+		<Param name = "USER_ACTION_FILTER" 				value = "com.infosys.ebanking.common.logging.UserActionLogFilter" />
+		<Param name = "OP_CONTEXT_POPULATOR"			value = "com.infosys.ebanking.common.EBopContextPopulator" />
+		<Param name = "LOG_FILTER_CONFIG_MANAGER_IMPL"	value = "com.infosys.mbanking.common.logging.MBLogFilterConfigManager" />
+		<Param name = "FORM_SECURITY_HELPER" 			value = "com.infosys.ebanking.common.formsgroup.EBFormSecurityHelper" />
+	    <Param name = "DEBUG_MODE" 						value = "Y" />
+	    <Param name = "LOG_MODE" 						value = "Y" />
+		<Param name = "LIMITS_ENGINE_IMPL"     			value ="com.infosys.ebanking.limits.service.EBLimitsManager"></Param>
+		<Param name = "TRANSACTION_MANAGEMENT_FACTORY_IMPL"				value ="com.infosys.ebanking.transaction.common.FEBATranRequestFactory"></Param>
+		<Param name = "FINANCIAL_WORKFLOW_SERVICE_PROVIDER"				value ="com.infosys.ebanking.workflow.engine.FinRuleServiceProvider"></Param>
+		<Param name = "NON_FINANCIAL_WORKFLOW_SERVICE_PROVIDER"			value ="com.infosys.ebanking.workflow.engine.NonFinRuleServiceProvider"></Param>
+		<Param name = "WORKFLOW_HANDLER"      			value ="com.infosys.ebanking.workflow.handler.WorkflowHandler" />
+		<Param name = "EB_AUTHENTICATION_HELPER"    	value = "com.infosys.mbanking.common.MBAuthenticationHelper" />
+		<Param name = "CONFIGURE_ALERTSERVER_TRUSTED_IMPL"				value = "com.infosys.ebanking.alerts.AlertServiceImpl" />
+	</Params>
+		
+	<Params name = "DBConfig">
+		<Param name = "DATA_SOURCE" 					value = "MB101DB" />
+		<Param name = "DATA_SOURCE_TYPE" 				value = "V5" />
+		<Param name = "DB_USER_ID" 						value = "ececuser" />
+		<Param name = "DB_PWD_SEED" 					value = "vkgadm" />
+		<Param name = "CONNECTION_STACK_TRACE" 			value = "N" />
+		<Param name = "INITIAL_CONTEXT_FACTORY"			value = "com.ibm.websphere.naming.WsnInitialContextFactory" />
+		<Param name = "CONNECTION_TIMEOUT" 				value = "180"/>
+		<Param name = "POOLSIZE" 						value = "20"/>
+	    <Param name = "DRIVER_CLASS"                    value = "oracle.jdbc.driver.OracleDriver" />
+		<Param name = "CONNECTION_URL"                  value = "jdbc:oracle:thin:@BLRKEC315SVR01:1521:MB101DB" />
+        <Param name = "LIC_ENTITY"                      value = "01" />
+        <Param name="LIC_CHECK" value="Y" />
+		
+		<!-- Added by Performance Team : START-->        
+		<Param name = "ADMIN_USER_DATA"					value = "com.infosys.ebanking.core.AdminUserData" />
+		<Param name = "CORPORATE_USER_DATA"				value = "com.infosys.ebanking.core.CorporateUserData" />
+		<Param name = "RETAIL_USER_DATA"				value = "com.infosys.ebanking.core.RetailUserData" />
+		<Param name = "RM_USER_DATA"					value = "com.infosys.ebanking.core.RMUserData" />
+		<Param name = "BATCH_OPERATOR_DATA"				value = "com.infosys.ebanking.core.BatchOperatorData" />
+		<Param name = "RESPONSE_BC_VALIDATOR"			value = "com.infosys.ebanking.hif.validators.ResponseBCValidator" />
+		<Param name = "ACCESS_CONTROL_LIST_MANAGER"		value = "com.infosys.ebanking.core.cache.AccessControlListManager" />
+		<Param name = "UI_DATA_MANAGER"					value = "com.infosys.ebanking.ui.common.UIDataManager" />
+		<!--Added for Direct Banking -->
+		<Param name = "DB_USER_DATA"					value = "com.infosys.ebanking.core.DBUserData" />
+		<!-- Added by Performance Team : END-->
+	</Params>
+	<Params name="FinacleAgentConfig">
+		<!-- Param to configure whether logging to console is requried or not -->
+		<Param name="LOG_CONSOLE"          				value="Y" />
+		<!-- Param to configure whether to log finacle agent client log -->
+		<Param name="FINACLE_AGENT_CLIENT_LOG_PATH" 	value="" />
+		<!-- Param to configure FINACLE_AGENT_PORT udp port to listen -->
+		<Param name="FINACLE_AGENT_PORT"     			value="11001" />
+		<!-- Param to configure severity for logging into console -->
+		<Param name="SEVERITY"      					value="ERROR" />
+		<!-- Param to load ebanking specific impl class -->
+		<Param name="CLASSNAME"   						value="com.infosys.feba.framework.common.logging.FinacleAgentLogging" />		
+	</Params>	
+</AppConfig>

@@ -1,0 +1,1028 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE formfield-validation SYSTEM "validator.dtd"> 
+<validation-config>
+<validation>
+	<action-set language="en" country="US" variant="-" default="true">
+
+		<action name="DO_LOGIN" validateall="N" commandName="com.infosys.mbanking.user.command.ProcessCorporateSignOnCmd">
+			<property name="USER_PRINCIPAL" depends="required">
+				<arg name ="errors.required" key="login.userid" position="0"/>
+			</property>
+			<property name="ACCESS_CODE" depends="required">
+				<arg name ="errors.required" key="login.pwd" position="0"/>
+			</property>
+			<!--  <property name="ACCESS_CODE" depends="ampersand">
+				<arg name ="errors.ampersand" key="login.pwd" position="0"/>
+			</property>-->	
+			  <property name="USER_PRINCIPAL" depends="ampersand">
+				<arg name ="errors.ampersand" key="login.userid" position="0"/>
+			</property>
+			<property name="CORPORATE_PRINCIPAL" depends="ampersand">
+				<arg name ="errors.ampersand" key="login.corporate" position="0"/>
+			</property>	
+		</action>
+		
+		<action name="SUBMIT_TXN" validateall="N" commandName="com.infosys.mbanking.payments.command.SubmitFundsTransferCmd">
+			                                                <property name="INITOR_ID" depends="required">
+                                                                <arg name ="errors.required" key="sft.fromActid" position="0"/>
+                                                </property>
+                                                <property name="TRAN_CP_ENTITY_ID" depends="required">
+                                                                <arg name ="errors.required" key="sft.toActid" position="0"/>
+                                                </property>
+                                                <property name="TXN_CRN" depends="required">
+                                                                <arg name ="errors.required" key="sft.currency" position="0"/>
+                                                </property>
+                                                <property name="ENTRY_AMT" depends="amountFormat,currencyDecimalValidator">
+                                                                <arg name ="errors.amountFormat" key="sft1.amount" position="0"/>
+                                                                <arg name ="errors.currencyDecimal" />
+                                                </property>
+
+		</action>
+		<action name="GET_EXCHANGE_RATE" validateall="N" commandName="com.infosys.mbanking.payments.command.GetExchangeRateCmd">
+					                                                <property name="INITOR_ID" depends="required">
+		                                                                <arg name ="errors.required" key="sft.fromActid" position="0"/>
+		                                                </property>
+		                                               
+		                                                <property name="TXN_CRN" depends="required">
+		                                                                <arg name ="errors.required" key="sft.currency" position="0"/>
+		                                                </property>
+		                                                
+		
+		</action>
+		
+		<action name="LOAD_ACCOUNT_ID" validateall="N" commandName="com.infosys.mbanking.bills.command.BillPayCMD">
+							                                                <property name="BNF_NICKNAME_ARRAY" depends="required">
+				                                                                <arg name ="errors.required" key="bill.Billerslist" position="0"/>
+				                                                </property>
+				                                                
+				</action>
+				
+				
+				
+				<action name="VIEW_TRAN_DETAILS" validateall="N" commandName="com.infosys.mbanking.bills.command.ViewRejectedBillsCMD">
+													<property name="REQUEST_ID" depends="required">
+												<arg name ="errors.required" key="bill.Viewrejected" position="0"/>
+										</property>
+										
+								                                                
+				</action>
+		
+		
+		
+		
+		<action name="Select" validateall="N" commandName="com.infosys.mbanking.accounts.command.OperativeAccountsDisplayCommand">
+			<property name="MAIN_ACCOUNT_TYPE" depends="required">
+				<arg name ="errors.required" key="nameForm.acct.AccountsType" position="0"/>
+			</property>
+		</action>
+
+		
+		<action name="SUBMIT_TXN" validateall="N" commandName="com.infosys.mbanking.payments.command.SubmitThirdPartyFundsTransferCmd">
+			                                                <property name="INITOR_ID" depends="required">
+                                                                <arg name ="errors.required" key="sft.fromActid" position="0"/>
+                                                </property>
+                                                <property name="TXN_CRN" depends="required">
+                                                                <arg name ="errors.required" key="sft.currency" position="0"/>
+                                                </property>
+                                                <property name="ENTRY_AMT" depends="amountFormat,currencyDecimalValidator">
+                                                                <arg name ="errors.amountFormat" key="sft1.amount" position="0"/>
+                                                                <arg name ="errors.currencyDecimal" />
+                                                </property>
+
+		</action>
+		
+		<action name="LOAD_INITIATE_TXN" validateall="N" commandName="com.infosys.mbanking.payments.command.InitiateThirdPartyFundsTransferCmd">
+			<property name="BNF_ID_ARRAY" depends="required">
+				<arg name ="errors.required" key="tpft.beneficiaryId" position="0"/>
+			</property>
+		
+		</action>
+		
+		<action name="EditBenf" validateall="N" commandName="com.infosys.mbanking.counterparty.command.EditBeneficiaryCmd">
+			<property name="BNF_ID_ARRAY" depends="required">
+				<arg name ="errors.required" key="tpft.beneficiaryId" position="0"/>
+			</property>
+		</action>
+		
+		<action name="SUBMIT" validateall="N" commandName="com.infosys.mbanking.bills.command.RegisterBillerCmd">
+			<property name="BILLER_NAME" depends="required">
+				<arg name ="errors.required" key="bill.Nickname" position="0"/>
+			</property>
+		</action>
+		
+		
+		<action name="SUBMIT_CCS" validateall="N" commandName="com.infosys.mbanking.accounts.command.CCSummaryCmd">
+			<property name="MORE_ACTIONS" depends="required">
+				<arg name ="errors.required" key="nameForm.acct.MoreActions" position="0"/>
+			</property>
+		</action>
+		
+		<action name="REGISTER" validateall="N" commandName="com.infosys.mbanking.bills.command.RegisterBillerCmd">
+			<property name="BILLER_NICK_NAME" depends="name">
+				<arg name ="errors.name" key="nameForm.biller.nickname" position="0"/>
+			</property>
+		</action>
+		
+		<action name="CONFIRMADDHOMEBANKBNF" validateall="N" commandName="com.infosys.mbanking.counterparty.command.ConfirmAddHomeBeneficiaryCmd">
+			<property name="BNF_NAME" depends="name">
+				<arg name ="errors.name" key="cnprty.beneficiaryName" position="0"/>
+			</property>
+			
+			<property name="BNF_NICK_NAME" depends="name">
+				<arg name ="errors.name" key="cnprty.beneficiaryNickName" position="0"/>
+			</property>
+			
+			<property name="BNF_ENTITY_TYPE" depends="required">
+				<arg name ="errors.required" key="cnprty.beneficiaryEntityType" position="0"/>
+			</property>	
+			
+			<property name="BNF_ACCT_NUMBER" depends="alphanumeric">
+				<arg name ="errors.alphanumeric" key="nameForm.AccountNumber.displayName" position="0"/>
+			</property>
+			<property name="BANK_IDENTIFIER" depends="alphanumeric">
+				<arg name ="errors.alphanumeric" key="nameForm.BankIdentifier.displayName" position="0"/>
+			</property>
+		</action>
+		
+		<action name="UpdateHome" validateall="N" commandName="com.infosys.mbanking.counterparty.command.UpdateHomeBankCounterPartyCmd">
+			<property name="BNF_NAME" depends="name">
+				<arg name ="errors.name" key="cnprty.beneficiaryName" position="0"/>
+			</property>
+			
+			<property name="BNF_NICK_NAME" depends="name">
+				<arg name ="errors.name" key="cnprty.beneficiaryNickName" position="0"/>
+			</property>
+						
+			<property name="BNF_ACCT_NUMBER" depends="alphanumeric">
+				<arg name ="errors.alphanumeric" key="nameForm.AccountNumber.displayName" position="0"/>
+			</property>
+			<property name="BNF_HOMEBANK_BRANCH" depends="alphanumeric">
+				<arg name ="errors.alphanumeric" key="nameForm.HomeBankBranch.displayName" position="0"/>
+			</property>
+		</action>
+		
+		<action name="UpdateOther" validateall="N" commandName="com.infosys.mbanking.counterparty.command.UpdateOtherBankCounterPartyCmd">
+			<property name="BNF_NAME" depends="name">
+				<arg name ="errors.name" key="cnprty.beneficiaryName" position="0"/>
+			</property>
+			
+			<property name="BNF_NICK_NAME" depends="name">
+				<arg name ="errors.name" key="cnprty.beneficiaryNickName" position="0"/>
+			</property>
+			<property name="BNF_ACCT_NUMBER" depends="alphanumeric">
+				<arg name ="errors.alphanumeric" key="nameForm.AccountNumber.displayName" position="0"/>
+			</property>
+			<property name="BNF_BANK_NAME" depends="alphanumeric">
+				<arg name ="errors.alphanumeric" key="nameForm.BankName.displayName" position="0"/>
+			</property>
+			<property name="BNF_OTHERBANK_BRANCH" depends="alphanumeric">
+				<arg name ="errors.alphanumeric" key="nameForm.OtherBankBranch.displayName" position="0"/>
+			</property>
+			<property name="BNF_BANK_ADDRESS" depends="alphanumeric">
+				<arg name ="errors.alphanumeric" key="nameForm.BankAddress.displayName" position="0"/>
+			</property>
+			
+			<property name="BNF_BANK_CITY" depends="alphanumeric">
+				<arg name ="errors.alphanumeric" key="nameForm.BankCity.displayName" position="0"/>
+			</property>
+			<property name="BNF_BANK_ZIP" depends="alphanumeric">
+				<arg name ="errors.alphanumeric" key="nameForm.BankZip.displayName" position="0"/>
+			</property>
+			<property name="BNF_BANK_COUNTRY" depends="alphanumeric">
+				<arg name ="errors.alphanumeric" key="nameForm.BankCountry.displayName" position="0"/>
+			</property>
+
+		</action>
+	
+		
+		<action name="CONFIRMADDOTHERHOMEBANKBNF" validateall="N" commandName="com.infosys.mbanking.counterparty.command.ConfirmAddOtherBeneficiaryCmd">
+			<property name="BNF_NAME" depends="name">
+				<arg name ="errors.name" key="cnprty.beneficiaryName" position="0"/>
+			</property>
+			
+			<property name="BNF_NICK_NAME" depends="name">
+				<arg name ="errors.name" key="cnprty.beneficiaryNickName" position="0"/>
+			</property>
+
+			<property name="BNF_ENTITY_TYPE" depends="required">
+				<arg name ="errors.required" key="cnprty.beneficiaryEntityType" position="0"/>
+			</property>
+			
+			<property name="BNF_ACCT_NUMBER" depends="alphanumeric">
+				<arg name ="errors.alphanumeric" key="nameForm.AccountNumber.displayName" position="0"/>
+			</property>
+
+			<property name="BNF_ACCT_CRN" depends="required">
+				<arg name ="errors.required" key="cnprty.Currency" position="0"/>
+			</property>
+
+			<property name="BNF_ACCOUNT_TYPE" depends="required">
+				<arg name ="errors.required" key="cnprty.beneficiaryAccountType" position="0"/>
+			</property>
+			
+			<property name="BNF_BANK_NAME" depends="name">
+				<arg name ="errors.name" key="nameForm.BankName.displayName" position="0"/>
+			</property>
+			<property name="BNF_OTHERBANK_BRANCH" depends="alphanumeric">
+				<arg name ="errors.alphanumeric" key="nameForm.OtherBankBranch.displayName" position="0"/>
+			</property>
+			<property name="BNF_BANK_ADDRESS" depends="address">
+				<arg name ="errors.address" key="nameForm.BankAddress.displayName" position="0"/>
+			</property>
+			
+			<property name="BNF_BANK_CITY" depends="name">
+				<arg name ="errors.name" key="nameForm.BankCity.displayName" position="0"/>
+			</property>
+			<property name="BNF_BANK_ZIP" depends="int">
+				<arg name ="errors.int" key="nameForm.BankZip.displayName" position="0"/>
+			</property>
+			<property name="BNF_BANK_COUNTRY" depends="required">
+				<arg name ="errors.required" key="nameForm.BankCountry.displayName" position="0"/>
+			</property>
+
+		</action>
+		
+		
+		
+		<action name="LOAD_PAID_BILLS" validateall="N" commandName="com.infosys.mbanking.bills.command.BillPaidCMD">
+		
+		<property name="TXN_CRN" depends="required">
+				<arg name ="errors.required" key="bill.Currency" position="0"/>
+				</property>
+				
+								<property name="TRANSACTION_FROM_DATE" depends="dateFormat">
+			                        <arg name ="errors.dateFormat" key="nameForm.TransactionFromDate.displayName" position="0"/>
+			                  </property>
+			                  
+			                  <property name="TRANSACTION_TO_DATE" depends="dateFormat">
+			                        <arg name ="errors.dateFormat" key="nameForm.TransactionToDate.displayName" position="0"/>
+			                  </property>
+			                              
+			                  <property name="TRANSACTION_FROM_DATE,TRANSACTION_TO_DATE" depends="dependencyFieldValidator,dateRange">
+			                        <arg name ="errors.dateRange" key="nameForm.TransactionFromDate.displayName" position="0"/>
+			                        <arg name ="errors.dateRange" key="nameForm.TransactionToDate.displayName" position="1"/>
+			                        <arg name ="errors.dependencyFieldValidator" key="nameForm.TransactionFromDate.displayName" position="0"/>
+			                        <arg name ="errors.dependencyFieldValidator" key="nameForm.TransactionToDate.displayName" position="1"/>
+			                  </property>
+			                  
+			                  <property name="TOTAL_FROM_AMOUNT" depends="amountFormat,currencyDecimalValidator">
+					  <arg name ="errors.amountFormat" key="nameForm.TotalFromAmt.displayName" position="0"/>
+					  <arg name ="errors.currencyDecimal" />
+					  </property>
+					  <property name="TOTAL_TO_AMOUNT" depends="amountFormat,currencyDecimalValidator">
+					  <arg name ="errors.amountFormat" key="nameForm.TotalToAmt.displayName" position="0"/>
+					  <arg name ="errors.currencyDecimal" />
+					  </property>
+			                 
+			                  
+			                   <property name="TOTAL_FROM_AMOUNT,TOTAL_TO_AMOUNT" depends="dependencyFieldValidator,amountRange">
+			                        <arg name ="errors.amountRange" key="nameForm.TotalFromAmt.displayName" position="0"/>
+			                        <arg name ="errors.amountRange" key="nameForm.TotalToAmt.displayName" position="1"/>
+			                        <arg name ="errors.dependencyFieldValidator" key="nameForm.TotalFromAmt.displayName" position="0"/>
+			                        <arg name ="errors.dependencyFieldValidator" key="nameForm.TotalToAmt.displayName" position="1"/>
+			                  </property>
+			                        
+			                  
+
+	
+		</action>
+		
+		<action name="VIEW_TRANSACTION_DETAIL" validateall="N" commandName="com.infosys.mbanking.bills.command.BillPaidCMD">
+			
+			<property name="BILL_REFERNCE_ID" depends="required">
+				<arg name ="errors.required" key="bill.RefId" position="0"/>
+				  <arg name ="errors.currencyDecimal" />
+			</property>
+			</action>
+		
+		<action name="LOAD_PAYMENT" validateall="N" commandName="com.infosys.mbanking.bills.command.BillPayCMD">
+					
+					
+					<property name="TXN_CRN" depends="required">
+										<arg name ="errors.required" key="bill.Currency" position="0"/>
+								</property>
+					<property name="ENTRY_AMT" depends="amountFormat,currencyDecimalValidator">
+						<arg name ="errors.amountFormat" key="sft1.amount" position="0"/>
+						  <arg name ="errors.currencyDecimal" />
+					</property>
+					
+								<property name="INITOR_ACCOUNT" depends="required">
+									<arg name ="errors.required" key="bill.Account" position="0"/>
+								</property>
+					<property name="ENT_REMARKS" depends="alphanumeric">
+						<arg name ="errors.alphanumeric" key="nameForm.EntryRemarks.displayname" position="0"/>
+					</property>
+		</action>
+		
+		<action name="VIEW_BILL_DETAILS" validateall="N" commandName="com.infosys.mbanking.bills.command.BillPresentmentViewCMD">
+			<property name="BILL_ID" depends="required">
+				<arg name ="errors.required" key="bill.billId" position="0"/>
+			</property>
+		</action>
+		
+		<action name="PAY_BILL" validateall="N" commandName="com.infosys.mbanking.bills.command.BillPresentmentAcceptCMD">
+		<property name="TXN_CRN" depends="required">
+				<arg name ="errors.required" key="bill.Currency" position="0"/>
+			</property>
+			
+			<property name="INITOR_ACCOUNT" depends="required">
+				<arg name ="errors.required" key="bill.AccountId" position="0"/>
+			</property>
+		</action>
+			<property name="ENT_REMARKS" depends="alphanumeric">
+				<arg name ="errors.alphanumeric" key="nameForm.EntryRemarks.displayname" position="0"/>
+			</property>
+			
+			
+		
+		<action name="REJECT_CONFM" validateall="N" commandName="com.infosys.mbanking.bills.command.BillPresentmentRejectCMD">
+			<property name="ENT_REMARKS" depends="alphanumeric">
+				<arg name ="errors.alphanumeric" key="nameForm.EntryRemarks.displayname" position="0"/>
+			</property>
+		</action>
+		
+	    <action name="ChequeBookInq" validateall="N" commandName="com.infosys.mbanking.accounts.command.ChequeBookCommand">
+	      <property name="FROM_DATE" depends="required,dateFormat,currentDateRange">
+	        <arg name ="errors.required" key="chequeBookInq.fromdate" position="0"/>
+	        <arg name ="errors.dateFormat" key="chequeBookInq.fromdate" position="0"/>
+	        <arg name ="errors.currentDateRange" key="chequeBookInq.fromdate" position="0"/>
+	      </property>
+	      <property name="TO_DATE" depends="required,dateFormat,currentDateRange">
+	        <arg name ="errors.required" key="chequeBookInq.todate" position="0"/>
+	        <arg name ="errors.dateFormat" key="chequeBookInq.todate" position="0"/>
+	        <arg name ="errors.currentDateRange" key="chequeBookInq.todate" position="0"/>
+	      </property>
+		<property name="FROM_DATE,TO_DATE" depends="dateRange,dateDifference" differenceinYears="10">
+			    <arg name ="errors.dateRange" key="chequeBookInq.fromdate" position="0"/>
+			    <arg name ="errors.dateRange" key="chequeBookInq.todate" position="1"/>
+			    <arg name ="errors.dateDifference" key="chequeBookInq.fromdate" position="0"/>
+			<arg name ="errors.dateDifference" key="chequeBookInq.todate" position="1"/>
+		  </property>
+	    </action>
+
+	    <action name="SubmitUserDetailedActivityCommand" validateall="N" commandName="com.infosys.mbanking.user.command.SubmitUserDetailedActivityCommand">
+                     
+            
+            <property name="DATE_FROM" depends="required,dateFormat,currentDateRange">
+              <arg name ="errors.required" key="submitUserDetails.fromdate" position="0"/>              
+              <arg name ="errors.dateFormat" key="submitUserDetails.fromdate" position="0"/>              
+              <arg name ="errors.currentDateRange" key="submitUserDetails.fromdate" position="0"/>
+            </property>
+	      <property name="DATE_TO" depends="required,dateFormat,currentDateRange">
+              <arg name ="errors.required" key="submitUserDetails.todate" position="0"/>              
+              <arg name ="errors.dateFormat" key="submitUserDetails.todate" position="0"/>              
+              <arg name ="errors.currentDateRange" key="submitUserDetails.todate" position="0"/>
+            </property>
+            <property name="DATE_FROM,DATE_TO" depends="dateRange">
+                  <arg name ="errors.dateRange" key="submitUserDetails.fromdate" position="0"/>
+              <arg name ="errors.dateRange" key="submitUserDetails.todate" position="1"/>
+            </property>     
+                 
+          </action>
+
+          <action name="DownloadMbClientCommand" validateall="N" commandName="com.infosys.mbanking.user.command.DownloadMbClientCommand">
+            <property name="DATE_OF_BIRTH" depends="required,dateFormat,currentDateRange">
+              <arg name ="errors.required" key="DownloadMbClient.dateofbirth" position="0"/>
+              <arg name ="errors.dateFormat" key="DownloadMbClient.dateofbirth" position="0"/>
+              <arg name ="errors.currentDateRange" key="DownloadMbClient.dateofbirth" position="0"/>
+            </property>
+            <property name="ZIP_CODE" depends="required,int">
+              <arg name ="errors.required" key="DownloadMbClient.zipcode" position="0"/>
+              <arg name ="errors.int" key="DownloadMbClient.zipcode" position="0"/>
+            </property>
+            <property name="PERSONAL_ID" depends="required,int">
+              <arg name ="errors.required" key="DownloadMbClient.personalId" position="0"/>
+              <arg name ="errors.int" key="DownloadMbClient.personalId" position="0"/>
+            </property>
+            <property name="MPIN" depends="required,fixedInt">
+              <arg name ="errors.required" key="DownloadMbClient.mpin" position="0"/>
+              <arg name ="errors.fixedInt" key="DownloadMbClient.mpin" position="0"/>
+            </property>       
+          </action>
+
+
+
+	    <action name="TxnHistory" validateall="N" commandName="com.infosys.mbanking.accounts.command.TransactionHistoryCommand">
+	      <property name="txnSrcLatestNoOfTxns" depends="int,maxNumber">
+	        <arg name ="errors.int" key="TxnCrit.NoOfTxns" position="0"/>
+	        <arg name ="errors.maxNumber" key="TxnCrit.NoOfTxns" position="0"/>
+	      </property>
+	      <property name="txnSrcFromDate" depends="dateFormat">
+	        <arg name ="errors.dateFormat" key="TxnCrit.fromdate" position="0"/>
+	      </property>
+	      <property name="txnSrcToDate" depends="dateFormat">
+	        <arg name ="errors.dateFormat" key="TxnCrit.todate" position="0"/>
+	      </property>
+	      <property name="txnSrcFromDate,txnSrcToDate" depends="dateRange,dateDifference" differenceinDays="10">
+			    <arg name ="errors.dateRange" key="TxnCrit.fromdate" position="0"/>
+			    <arg name ="errors.dateRange" key="TxnCrit.todate" position="1"/>
+			    <arg name ="errors.dateDifference" key="TxnCrit.fromdate" position="0"/>
+			<arg name ="errors.dateDifference" key="TxnCrit.todate" position="1"/>
+	      </property>
+	      <property name="txnSrcMinAmt" depends="amountFormat">
+	        <arg name ="errors.amountFormat" key="TxnCrit.minAmt" position="0"/>
+	        <arg name ="errors.currencyDecimal" />
+	      </property>
+	      <property name="txnSrcMaxAmt" depends="amountFormat">
+	        <arg name ="errors.amountFormat" key="TxnCrit.maxAmt" position="0"/>
+	        <arg name ="errors.currencyDecimal" />
+	      </property>
+	      <property name="txnSrchBeginChkNo" depends="int">
+	        <arg name ="errors.int" key="TxnCrit.beginChkNo" position="0"/>
+	      </property>
+	      <property name="txnSrchEndChkNo" depends="int">
+	        <arg name ="errors.int" key="TxnCrit.endChkNo" position="0"/>
+	      </property>
+	      <property name="txnSrcNoOfTxns" depends="int">
+	        <arg name ="errors.int" key="TxnCrit.noOfTxns" position="0"/>
+	      </property>
+	      
+	    </action>
+	    
+	    <action name="SUBMIT_LCR" validateall="N" commandName="com.infosys.mbanking.servicerequest.command.RequestsCmd">
+			<property name="USERCHOSENACCID" depends="required">
+				<arg name ="errors.required" key="nameForm.lcr.cardNumber" position="0"/>
+			</property>
+		</action>
+
+		
+		<action name="SUBMIT_CCL" validateall="N" commandName="com.infosys.mbanking.servicerequest.command.RequestsCmd">
+			<property name="USERCHOSENACCID" depends="required">
+				<arg name ="errors.required" key="nameForm.ccl.cardNumber" position="0"/>
+			</property>
+			<property name="USERENTEREDAMOUNT" depends="amountFormat,currencyDecimalValidator">
+				<arg name ="errors.amountFormat" key="nameForm.ccl.amountLimit" position="0"/>
+				<arg name ="errors.currencyDecimal" />
+			</property>
+		</action>
+
+		
+		<action name="SUBMIT_CHK" validateall="N" commandName="com.infosys.mbanking.servicerequest.command.RequestsCmd">
+			<property name="USERCHOSENACCID" depends="required">
+				<arg name ="errors.required" key="nameForm.chk.AccountID" position="0"/>
+			</property>
+			<property name="NO_OF_LEAVES" depends="required">
+				<arg name ="errors.required" key="nameForm.chk.Leaves" position="0"/>
+			</property>
+		</action>
+		
+			<action name="SUBMIT_NXT_LOR" validateall="N" commandName="com.infosys.mbanking.servicerequest.command.RequestsCmd">
+			<property name="LOAN_START_DATE" depends="dateFormat,pastDateRange">
+				<arg name ="errors.dateFormat" key="nameForm.lor.LoanStartDate" position="0"/>
+				<arg name ="errors.pastDateRange" key="nameForm.lor.LoanStartDate" position="0"/>
+			</property>
+			<property name="USERENTEREDAMOUNT" depends="required,amountFormat,currencyDecimalValidator">
+				<arg name ="errors.amountFormat" key="nameForm.lor.LoanAmount" position="0"/>
+				<arg name ="errors.currencyDecimal" />
+			</property>
+			<property name="USERCHOSENACCID" depends="required" if="DISBURSEMENT_MODE=Credit to Account">
+				<arg name ="errors.required" key="nameForm.lor.AccountId" position="0"/>
+			</property>
+			<property name="TXN_CRN" depends="required">
+				<arg name ="errors.required" key="nameForm.lor.LoanCurrency" position="0"/>
+			</property>
+			<property name="DISBURSEMENT_MODE" depends="required">
+				<arg name ="errors.required" key="nameForm.lor.DisbursementMode" position="0"/>
+			</property>
+			<property name="INTEREST_RATE_VALUE" depends="required">
+				<arg name ="errors.required" key="nameForm.lor.InterestRate" position="0"/>
+			</property>
+			<property name="INTEREST_RATEPREF" depends="required,int" if="INTEREST_RATE_VALUE=Preferencial interest rate">
+				<arg name ="errors.required" key="nameForm.lor.PrefRate" position="0"/>
+				<arg name ="errors.int" key="nameForm.lor.PrefRate" position="0"/>
+			</property>
+			<property name="INTEREST_RATEPLRPREF" depends="required,int" if="INTEREST_RATE_VALUE=Prime lending rate With PLR">
+				<arg name ="errors.required" key="nameForm.lor.PlrPrefRate" position="0"/>
+				<arg name ="errors.int" key="nameForm.lor.PlrPrefRate" position="0"/>
+			</property>
+		</action>	
+		
+		<action name="SUBMIT_LOR" validateall="N" commandName="com.infosys.mbanking.servicerequest.command.RequestsCmd">
+			
+			<property name="INTEREST_PAY_MODE" depends="required">
+				<arg name ="errors.required" key="nameForm.lor.IntPaymentMode" position="0"/>
+			</property>
+			<property name="PRINCIPAL_PAY_MODE" depends="required">
+				<arg name ="errors.required" key="nameForm.lor.PrinPaymentMode" position="0"/>
+			</property>
+			<property name="INT_PAY_ACC" depends="required" if="INTEREST_PAY_MODE=Debit to Account">
+				<arg name ="errors.required" key="nameForm.lor.IntAccountId" position="0"/>
+			</property>
+			
+			<property name="PRIN_PAY_ACC" depends="required" if="PRINCIPAL_PAY_MODE=Debit to Account">
+				<arg name ="errors.required" key="nameForm.lor.PrinAccountId" position="0"/>
+			</property>
+		
+		</action>
+		
+		<action name="SUBMIT_ACO" validateall="N" commandName="com.infosys.mbanking.servicerequest.command.RequestsCmd">
+			<property name="PROCESS_DATE" depends="dateFormat,pastDateRange">
+				<arg name ="errors.dateFormat" key="nameForm.aco.ProcessingDate" position="0"/>
+				<arg name ="errors.pastDateRange" key="nameForm.aco.ProcessingDate" position="0"/>
+			</property>
+			
+			<property name="USERENTEREDAMOUNT" depends="amountFormat,currencyDecimalValidator">
+				<arg name ="errors.amountFormat" key="nameForm.aco.MinAmount" position="0"/>
+				<arg name ="errors.currencyDecimal" />
+			</property>
+
+			<property name="TXN_CRN" depends="required">
+				<arg name ="errors.required" key="nameForm.aco.SelectCurrency" position="0"/>
+			</property>
+
+			<property name="USERCHOSENACCID" depends="required">
+				<arg name ="errors.required" key="nameForm.aco.SelectAccount" position="0"/>
+			</property>		
+			
+		</action>
+
+		
+		<action name="SUBMIT_FDR" validateall="N" commandName="com.infosys.mbanking.servicerequest.command.RequestsCmd">
+			<property name="USERCHOSENACCID" depends="required">
+				<arg name ="errors.required" key="nameForm.fdr.accid" position="0"/>
+			</property>
+			<property name="RENEW_INSTRUCTION" depends="required">
+				<arg name ="errors.required" key="nameForm.fdr.renewalInstructions" position="0"/>
+			</property>
+			<property name="INT_INSTRUCTION_TYPE" depends="required">
+				<arg name ="errors.required" key="nameForm.fdr.intInstructType" position="0"/>
+			</property>
+			<property name="FD_RENEW_MONTHS" depends="int">
+				<arg name ="errors.int" key="nameForm.fdr.fDRenewMonths" position="0"/>
+			</property>		
+			<property name="FD_RENEW_DAYS" depends="int">
+				<arg name ="errors.int" key="nameForm.fdr.fDRenewDays" position="0"/>
+			</property>			
+			<property name="INTCALC_PERIOD_INFLOW" depends="required" if="INT_INSTRUCTION_TYPE=1">
+				<arg name ="errors.required" key="nameForm.fdr.intCalPeriodInflow" position="0"/>
+			</property>		
+			<property name="INTCALC_PERIOD_OUTFLOW" depends="required" if="INT_INSTRUCTION_TYPE=2">
+				<arg name ="errors.required" key="nameForm.fdr.intCalPeriodOutflow" position="0"/>
+			</property>			
+		</action>
+
+		
+		<action name="SUBMIT_SCR" validateall="N" commandName="com.infosys.mbanking.servicerequest.command.RequestsCmd">
+			<property name="SELECT_ID" depends="required">
+				<arg name ="errors.required" key="nameForm.scr.SELECT_ID" position="0"/>
+			</property>
+			<property name="CHEQUE_NUMBER" depends="int">
+				<arg name ="errors.int" key="nameForm.scr.chequenumber" position="0"/>
+			</property>
+			<property name="REASON_CODE" depends="required">
+				<arg name ="errors.required" key="nameForm.scr.REASON_CODE" position="0"/>
+			</property>
+			
+		</action>
+		
+		<action name="SUBMIT_NXT_FDO" validateall="N" commandName="com.infosys.mbanking.servicerequest.command.RequestsCmd">
+			<property name="USERENTEREDAMOUNT" depends="amountFormat">
+				<arg name ="errors.amountFormat" key="nameForm.fdo.depositAmount" position="0"/>
+				<arg name ="errors.currencyDecimal" />
+			</property>
+			<property name="FD_DURATION_YEARS" depends="numberWithZero">
+				<arg name ="errors.numberWithZero" key="nameForm.fdo.depositDurationYears" position="0"/>
+			</property>
+			<property name="FD_DURATION_MONTHS" depends="numberWithZero">
+				<arg name ="errors.numberWithZero" key="nameForm.fdo.depositDurationMonths" position="0"/>
+			</property>
+			<property name="FD_DURATION_DAYS" depends="numberWithZero">
+				<arg name ="errors.numberWithZero" key="nameForm.fdo.depositDurationDays" position="0"/>
+			</property>
+			<property name="ACC_DATE" depends="dateFormat,pastDateRange">
+				<arg name ="errors.dateFormat" key="nameForm.fdo.accountOpenDate" position="0"/>
+				<arg name ="errors.pastDateRange" key="nameForm.fdo.accountOpenDate" position="0"/>
+			</property>
+			<property name="DEBIT_ACCOUNT" depends="required">
+				<arg name ="errors.required" key="nameForm.fdo.debitAccount" position="0"/>
+			</property>
+			<property name="FD_BRANCH" depends="required">
+				<arg name ="errors.required" key="nameForm.fdo.fdBranch" position="0"/>
+			</property>
+			<property name="TAX_OPERATIVE" depends="required">
+				<arg name ="errors.required" key="nameForm.fdo.taxOperative" position="0"/>
+			</property>	
+		</action>	
+		
+		<action name="SUBMIT_FDO" validateall="N" commandName="com.infosys.mbanking.servicerequest.command.RequestsCmd">
+			
+			<property name="PRINCIPAL_MATURITY_FLAG" depends="required">
+				<arg name ="errors.required" key="nameForm.fdo.principalMaturityFlag" position="0"/>
+			</property>
+			<property name="PRINCIPAL_MATURITY_FLAG" depends="dependText">
+				<arg name ="errors.dependText" key="nameForm.fdo.principalMaturityFlag" position="0"/>
+			</property>
+			<property name="INTEREST_PAYMENT_FLAG" depends="required">
+				<arg name ="errors.required" key="nameForm.fdo.interstPaymentFlag" position="0"/>
+			</property>
+			<property name="INTEREST_PAYMENT_FLAG" depends="dependText">
+				<arg name ="errors.dependText" key="nameForm.fdo.interstPaymentFlag" position="0"/>
+			</property>			
+			<!-- <property name="REDEEM_INTEREST_DROP_DOWN" depends="required">
+				<arg name ="errors.required" key="nameForm.fdo.interestSelect" position="0"/>
+			</property>
+				<property name="ALTUSERCHOSENACCID" depends="required" if="DEBIT_ACCOUNT=2">
+				<arg name ="errors.required" key="nameForm.fdo.debitAccountLinkedAccount" position="0"/>
+			</property>	
+			<property name="USERCHOSENACCID1" depends="required" if="REDEEM_PRINCIPAL_FLAG=1">
+				<arg name ="errors.required" key="nameForm.fdo.principalMyAccount" position="0"/>
+			</property>	
+			<property name="ALTUSERCHOSENACCID1" depends="required" if="REDEEM_PRINCIPAL_FLAG=2">
+				<arg name ="errors.required" key="nameForm.fdo.principalLinkAccount" position="0"/>
+			</property>		
+			<property name="RENEW_INTEREST_DROP_DOWN" depends="required" if="INTEREST_PAYMENT_FLAG=1">
+				<arg name ="errors.required" key="nameForm.fdo.renewInterstSelect" position="0"/>
+			</property>	
+			<property name="REDEEM_INTEREST_DROP_DOWN" depends="required" if="INTEREST_PAYMENT_FLAG=2">
+				<arg name ="errors.required" key="nameForm.fdo.redeemInterstSelect" position="0"/>
+			</property>		
+			<property name="USERCHOSENACCID2" depends="required" if="REDEEM_INTEREST_FLAG=1">
+				<arg name ="errors.required" key="nameForm.fdo.redeemMyAccount" position="0"/>
+			</property>	
+			<property name="ALTUSERCHOSENACCID2" depends="required" if="REDEEM_INTEREST_FLAG=2">
+				<arg name ="errors.required" key="nameForm.fdo.redeemLinkAccount" position="0"/>
+			</property>-->					
+		</action>
+		
+		<action name="SEARCH_CCTXNHistory" validateall="N" commandName="com.infosys.mbanking.accounts.command.CCTXNHistoryCmd">
+		      <property name="TXN_FROM_DATE" depends="required,dateFormat">
+		        <arg name ="errors.required" key="CCTXNHistorySearch.fromdate.displayName" position="0"/>
+		        <arg name ="errors.dateFormat" key="CCTXNHistorySearch.fromdate.displayName" position="0"/>
+		      </property>
+		      <property name="TXN_TO_DATE" depends="required,dateFormat">
+		        <arg name ="errors.required" key="CCTXNHistorySearch.todate.displayName" position="0"/>
+		        <arg name ="errors.dateFormat" key="CCTXNHistorySearch.todate.displayName" position="0"/>
+		      </property>
+			  <property name="TXN_FROM_DATE,TXN_TO_DATE" depends="dateRange">
+					<arg name ="errors.dateRange" key="CCTXNHistorySearch.fromdate.displayName" position="0"/>
+					<arg name ="errors.dateRange" key="CCTXNHistorySearch.todate.displayName" position="1"/>
+			 </property>
+		</action>
+	    <action name="SUBMIT_NAP" validateall="N" commandName="com.infosys.mbanking.servicerequest.command.RequestsCmd">
+				<property name="USERCHOSENACCID" depends="required">
+					<arg name ="errors.required" key="napRequest.creditCardNumber.displayName" position="0"/>
+				</property>	
+				<property name="REMARKS" depends="alphanumeric">
+					<arg name ="errors.alphanumeric" key="napRequest.Remarks.displayname" position="0"/>
+				</property>
+		</action>
+			    <action name="SUBMIT_SRS" validateall="N" commandName="com.infosys.mbanking.servicerequest.command.RequestsCmd">
+				<property name="BACKEND_REF_ID" depends="alphanumeric">
+					<arg name ="errors.alphanumeric" key="srsRequest.Backendrefid" position="0"/>
+				</property>
+			    <property name="FROM_DATE" depends="dateFormat">
+	       			 <arg name ="errors.dateFormat" key="SRSDate.fromdate" position="0"/>
+	      		</property>
+			      <property name="TO_DATE" depends="dateFormat">
+			        <arg name ="errors.dateFormat" key="SRSDate.todate" position="0"/>
+			      </property>
+			      <property name="FROM_DATE,TO_DATE" depends="dateRange,dateDifference" differenceinDays="10">
+					    <arg name ="errors.dateRange" key="SRSDate.fromdate" position="0"/>
+					    <arg name ="errors.dateRange" key="SRSDate.todate" position="1"/>
+					    <arg name ="errors.dateDifference" key="SRSDate.fromdate" position="0"/>
+					<arg name ="errors.dateDifference" key="SRSDate.todate" position="1"/>
+				  </property>
+		</action>
+		<action name="SMS_EVENT" validateall="N" commandName="com.infosys.mbanking.sms.payments.command.FundsTransferCmd">
+			<property name="smsparam1" depends="required">
+			<arg name ="errors.required" key="nameForm.chk.InitorAccountID" position="0"/>
+			</property>
+			<property name="smsparam2" depends="required">
+			<arg name ="errors.required" key="nameForm.chk.ToAccountID" position="0"/>
+			</property>
+			<property name="smsparam3" depends="required,amountFormat">
+			<arg name ="errors.required" key="nameForm.amount" position="0"/>
+			<arg name ="errors.amountFormat" key="nameForm.amount" position="0"/>
+			</property>
+		</action>
+		<action name="SMS_EVENT" validateall="N" commandName="com.infosys.mbanking.sms.servicerequest.command.ChequebookSubmitRequestCmd">
+			<property name="smsparam1" depends="required">
+			<arg name ="errors.required" key="nameForm.chk.AccountID" position="0"/>
+			</property>
+			<property name="smsparam2" depends="required,int">
+				<arg name ="errors.required" key="nameForm.chk.Leaves" position="0"/>
+				<arg name ="errors.int" key="nameForm.chk.Leaves" position="0"/>
+			</property>
+		</action>	
+		<action name="SMS_EVENT" validateall="N" commandName="com.infosys.mbanking.sms.servicerequest.command.StopChequeRequestCmd">
+			<property name="smsparam1" depends="required">
+			<arg name ="errors.required" key="nameForm.chk.AccountID" position="0"/>
+		</property>
+			<property name="smsparam2" depends="required,int">
+				<arg name ="errors.required" key="nameForm.scr.chequenumber" position="0"/>
+				<arg name ="errors.int" key="nameForm.scr.chequenumber" position="0"/>
+			</property>
+		</action>	
+		<action name="SMS_EVENT" validateall="N" commandName="com.infosys.mbanking.sms.accounts.command.GetChequeStatusCmd">
+		<property name="smsparam1" depends="required">
+			<arg name ="errors.required" key="nameForm.chk.AccountID" position="0"/>
+		</property>
+		<property name="smsparam2" depends="required,int">
+			<arg name ="errors.required" key="nameForm.scr.chequenumber" position="0"/>
+				<arg name ="errors.int" key="nameForm.scr.chequenumber" position="0"/>
+			</property>
+		</action>	
+		<action name="SMS_EVENT" validateall="N" commandName="com.infosys.mbanking.sms.accounts.command.GetAcctBalanceCmd">
+			<property name="smsparam1" depends="required">
+			<arg name ="errors.required" key="nameForm.chk.AccountID" position="0"/>
+			</property>
+		</action>
+		<action name="SMS_EVENT" validateall="N" commandName="com.infosys.mbanking.sms.accounts.command.GetMiniAccountStatementCmd">
+			<property name="smsparam1" depends="required">
+			<arg name ="errors.required" key="nameForm.chk.AccountID" position="0"/>
+			</property>
+		</action>
+		<action name="SearchList" validateall="N" commandName="com.infosys.mbanking.approvals.command.GetFundsTransferApprovalQueueCommand">
+		
+			<property name="TXN_TYPE" depends="required">
+			<arg name ="errors.required" key="txntype.reqd" position="0"/>
+			</property>
+			<property name="TXN_STATUS" depends="required">
+			<arg name ="errors.required" key="txnstatus.reqd" position="0"/>
+			</property>
+							
+			<property name="MY_ROLE" depends="required">
+			<arg name ="errors.required" key="myrole.reqd" position="0"/>
+			</property>
+			
+			<property name="CRN" depends="required">
+			<arg name ="errors.required" key="crn.reqd" position="0"/>
+			</property>
+		</action>
+		
+		<action name="Approve" validateall="N" commandName="com.infosys.mbanking.approvals.command.FundsTransferApproveCommand">
+		
+			<property name="__INDEX__" depends="required">
+			<arg name ="errors.required" key="index.reqd" position="0"/>
+			</property>
+		</action>
+
+		<!--  Sand Start -->
+
+		<action hif_requestId ="REQ_SLF" validateall="N">
+			<property name="ENTRY_AMT" depends="amountFormat">
+				<arg name ="errors.amountFormat" key="amount" position="0"/>
+			</property>
+
+			<property name="INITOR_ID,TRAN_CP_ENTITY_ID" depends="sameAccounts">
+				<arg name ="errors.sameAccounts" key="fromAcct" position="0"/>
+				<arg name ="errors.sameAccounts" key="toAcct" position="1"/>
+			</property>
+		</action>
+
+
+
+		<action hif_requestId ="REQ_SCH_SLF" validateall="N">
+			<property name="ENTRY_AMT" depends="amountFormat">
+				<arg name ="errors.amountFormat" key="amount" position="0"/>
+			</property>
+
+			<property name="INITOR_ID,TRAN_CP_ENTITY_ID" depends="sameAccounts">
+				<arg name ="errors.sameAccounts" key="fromAcct" position="0"/>
+				<arg name ="errors.sameAccounts" key="toAcct" position="1"/>
+			</property>
+
+
+			<property name="TXN_DATE" depends="dateFormat,pastDateRange">
+				<arg name ="errors.dateFormat" key="dateValidate" position="0"/>
+				<arg name ="errors.pastDateRange" key="dateValidate" position="0"/>
+			</property>
+		</action>
+
+
+
+		<action hif_requestId ="REC_TXN" validateall="N">
+			<property name="ENTRY_AMT" depends="amountFormat">
+				<arg name ="errors.amountFormat" key="amount" position="0"/>
+			</property>
+
+			<property name="INITOR_ID,TRAN_CP_ENTITY_ID" depends="sameAccounts">
+				<arg name ="errors.sameAccounts" key="fromAcct" position="0"/>
+				<arg name ="errors.sameAccounts" key="toAcct" position="1"/>
+			</property>
+
+			<property name="TXN_DATE" depends="dateFormat,pastDateRange">
+				<arg name ="errors.dateFormat" key="dateValidate" position="0"/>
+				<arg name ="errors.pastDateRange" key="dateValidate" position="0"/>
+			</property>
+		</action>
+
+
+		<action hif_requestId="REQ_SCHR_SLF" validateall="N">
+			<property name="REC_INSTLMNT" depends="amountFormat">
+				<arg name ="errors.amountFormat" key="noOfInstallments" position="0"/>
+			</property>
+
+			<property name="REC_NDAYS" depends="required" if="REC_FREQ=N">
+				<arg name ="errors.required" key="nameForm.sft.RecNDays" position="0"/>
+			</property>
+		</action>
+
+		<action hif_requestId ="REQ_TPF" validateall="N">
+			<property name="ENTRY_AMT" depends="amountFormat">
+				<arg name ="errors.amountFormat" key="amount" position="0"/>
+			</property>
+		</action>
+
+		<action hif_requestId ="REQ_SCH_TPF" validateall="N">
+			<property name="ENTRY_AMT" depends="amountFormat">
+				<arg name ="errors.amountFormat" key="amount" position="0"/>
+			</property>
+
+			<property name="TXN_DATE" depends="dateFormat,pastDateRange">
+				<arg name ="errors.dateFormat" key="dateValidate" position="0"/>
+				<arg name ="errors.pastDateRange" key="dateValidate" position="0"/>
+			</property>
+		</action>
+
+
+		<action hif_requestId ="TP_REC_TXN" validateall="N">
+			<property name="ENTRY_AMT" depends="amountFormat">
+				<arg name ="errors.amountFormat" key="amount" position="0"/>
+			</property>
+
+			<property name="TXN_DATE" depends="dateFormat,pastDateRange">
+				<arg name ="errors.dateFormat" key="dateValidate" position="0"/>
+				<arg name ="errors.pastDateRange" key="dateValidate" position="0"/>
+			</property>
+		</action>
+
+
+		<action hif_requestId="REQ_SCHR_TPF" validateall="N">
+			<property name="REC_INSTLMNT" depends="amountFormat">
+				<arg name ="errors.amountFormat" key="noOfInstallments" position="0"/>
+			</property>
+
+			<property name="REC_NDAYS" depends="required" if="REC_FREQ=N">
+				<arg name ="errors.required" key="nameForm.sft.RecNDays" position="0"/>
+			</property>
+
+		</action>
+
+		<action hif_requestId="DO_IMPSTransfer" validateall="N">
+			<property name="amount" depends="amountFormat">
+				<arg name ="errors.amountFormat" key="IMPS.amount" position="0"/>
+			</property>
+			<property name="mobno" depends="mobileNo">
+				<arg name ="errors.mobileNo" key="IMPS.mobileNo" position="0"/>
+			</property>
+			<property name="mmid" depends="MMID">
+				<arg name ="errors.mmid" key="IMPS.mmid" position="0"/>
+			</property>
+		</action>
+
+		<!--  Sand End -->
+
+		<action hif_requestId="TXN_HISTORY" validateall="N">
+			<property name="txnSrcFromDate" depends="dateFormat">
+				<arg name="errors.dateFormat" key="TxnCrit.fromdate" position="0" />
+			</property>
+
+			<property name="txnSrcToDate" depends="dateFormat">
+				<arg name="errors.dateFormat" key="TxnCrit.todate" position="0" />
+			</property>
+
+			<property name="txnSrcFromDate,txnSrcToDate" depends="dateRange">
+				<arg name="errors.dateRange" key="TxnCrit.fromdate" position="0" />
+				<arg name="errors.dateRange" key="TxnCrit.todate" position="1" />
+			</property>
+
+			<property name="txnSrcMinAmt" depends="amountFormat">
+				<arg name="errors.amountFormat" key="TxnCrit.minAmt" position="0" />
+			</property>
+			<property name="txnSrcMaxAmt" depends="amountFormat">
+				<arg name="errors.amountFormat" key="TxnCrit.maxAmt" position="0" />
+			</property>
+
+			<property name="txnSrcMinAmt,txnSrcMaxAmt" depends="amountRange">
+				<arg name="errors.amountRange" key="TxnCrit.minAmt" position="0" />
+				<arg name="errors.amountRange" key="TxnCrit.maxAmt" position="1" />
+			</property>
+
+			<property name="txnSrchBeginChkNo" depends="int">
+				<arg name="errors.int" key="TxnCrit.beginChkNo" position="0" />
+			</property>
+			<property name="txnSrchEndChkNo" depends="int">
+				<arg name="errors.int" key="TxnCrit.endChkNo" position="0" />
+			</property>
+
+			<property name="txnSrchBeginChkNo,txnSrchEndChkNo" depends="chequeNoRange">
+				<arg name="errors.chequeNoRange" key="TxnCrit.endChkNo" position="0" />
+				<arg name="errors.chequeNoRange" key="TxnCrit.beginChkNo" position="1" />
+			</property>
+
+		</action>
+
+		<action hif_requestId="DEP_TXN_HISTORY" validateall="N">
+			<property name="txnSrcFromDate" depends="dateFormat">
+				<arg name="errors.dateFormat" key="TxnCrit.fromdate" position="0" />
+			</property>
+
+			<property name="txnSrcToDate" depends="dateFormat">
+				<arg name="errors.dateFormat" key="TxnCrit.todate" position="0" />
+			</property>
+
+			<property name="txnSrcFromDate,txnSrcToDate" depends="dateRange">
+				<arg name="errors.dateRange" key="TxnCrit.fromdate" position="0" />
+				<arg name="errors.dateRange" key="TxnCrit.todate" position="1" />
+			</property>
+			<property name="txnSrcMinAmt" depends="amountFormat">
+				<arg name="errors.amountFormat" key="TxnCrit.minAmt" position="0" />
+			</property>
+			<property name="txnSrcMaxAmt" depends="amountFormat">
+				<arg name="errors.amountFormat" key="TxnCrit.maxAmt" position="0" />
+			</property>
+
+			<property name="txnSrcMinAmt,txnSrcMaxAmt" depends="amountRange">
+				<arg name="errors.amountRange" key="TxnCrit.minAmt" position="0" />
+				<arg name="errors.amountRange" key="TxnCrit.maxAmt" position="1" />
+			</property>
+
+			<property name="txnSrchBeginChkNo" depends="int">
+				<arg name="errors.int" key="TxnCrit.beginChkNo" position="0" />
+			</property>
+			<property name="txnSrchEndChkNo" depends="int">
+				<arg name="errors.int" key="TxnCrit.endChkNo" position="0" />
+			</property>
+			<property name="txnSrchBeginChkNo,txnSrchEndChkNo" depends="chequeNoRange">
+				<arg name="errors.chequeNoRange" key="TxnCrit.endChkNo" position="0" />
+				<arg name="errors.chequeNoRange" key="TxnCrit.beginChkNo" position="1" />
+			</property>
+		</action>
+
+		<action hif_requestId="LON_TXN_HISTORY" validateall="N">
+			<property name="txnSrcFromDate" depends="dateFormat">
+				<arg name="errors.dateFormat" key="TxnCrit.fromdate" position="0" />
+			</property>
+
+			<property name="txnSrcToDate" depends="dateFormat">
+				<arg name="errors.dateFormat" key="TxnCrit.todate" position="0" />
+			</property>
+
+			<property name="txnSrcFromDate,txnSrcToDate" depends="dateRange">
+				<arg name="errors.dateRange" key="TxnCrit.fromdate" position="0" />
+				<arg name="errors.dateRange" key="TxnCrit.todate" position="1" />
+			</property>
+			<property name="txnSrcMinAmt" depends="amountFormat">
+				<arg name="errors.amountFormat" key="TxnCrit.minAmt" position="0" />
+			</property>
+			<property name="txnSrcMaxAmt" depends="amountFormat">
+				<arg name="errors.amountFormat" key="TxnCrit.maxAmt" position="0" />
+			</property>
+
+			<property name="txnSrcMinAmt,txnSrcMaxAmt" depends="amountRange">
+				<arg name="errors.amountRange" key="TxnCrit.minAmt" position="0" />
+				<arg name="errors.amountRange" key="TxnCrit.maxAmt" position="1" />
+			</property>
+
+			<property name="txnSrchBeginChkNo" depends="int">
+				<arg name="errors.int" key="TxnCrit.beginChkNo" position="0" />
+			</property>
+			<property name="txnSrchEndChkNo" depends="int">
+				<arg name="errors.int" key="TxnCrit.endChkNo" position="0" />
+			</property>
+			<property name="txnSrchBeginChkNo,txnSrchEndChkNo" depends="chequeNoRange">
+				<arg name="errors.chequeNoRange" key="TxnCrit.endChkNo" position="0" />
+				<arg name="errors.chequeNoRange" key="TxnCrit.beginChkNo" position="1" />
+			</property>
+		</action>
+
+		<action hif_requestId="TXNHISTORY_DETAILS" validateall="N">
+			<property name="TXN_FROM_DATE" depends="dateFormat">
+				<arg name="errors.dateFormat" key="fromDate" position="0" />
+			</property>
+
+			<property name="TXN_TO_DATE" depends="dateFormat">
+				<arg name="errors.dateFormat" key="toDate" position="0" />
+			</property>
+
+			<property name="TXN_FROM_DATE,TXN_TO_DATE" depends="dateRange">
+				<arg name="errors.dateRange" key="nameForm.TransactionFromDate.displayName"
+					position="0" />
+				<arg name="errors.dateRange" key="nameForm.TransactionToDate.displayName"
+					position="1" />
+			</property>
+		</action>
+
+		<action hif_requestId="CHK_INQUIRE" validateall="N">
+			<property name="FROM_DATE" depends="dateFormat">
+				<arg name="errors.dateFormat" key="chequeBookInq.fromdate"
+					position="0" />
+			</property>
+
+			<property name="TO_DATE" depends="dateFormat">
+				<arg name="errors.dateFormat" key="chequeBookInq.todate"
+					position="0" />
+			</property>
+
+			<property name="FROM_DATE,TO_DATE" depends="dateRange">
+				<arg name="errors.dateRange" key="chequeBookInq.fromdate"
+					position="0" />
+				<arg name="errors.dateRange" key="chequeBookInq.todate"
+					position="1" />
+			</property>
+		</action>
+    
+	</action-set>
+</validation>
+</validation-config>

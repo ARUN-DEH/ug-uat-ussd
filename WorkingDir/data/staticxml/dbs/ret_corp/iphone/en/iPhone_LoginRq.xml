@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>iPhone_LoginRq</pageName>
+        <Header>iPhone_LoginRq</Header>
+	<Record>	
+		<Question>What is iPhone_LoginRq</Question>
+		<Answer>iPhone_LoginRq</Answer>		
+	</Record>
+        <Footer>this is help page Change Transaction Password</Footer>
+</Help>

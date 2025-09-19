@@ -1,0 +1,215 @@
+<getBalInqRq>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+
+	<Combo1>
+		<Type>Combo</Type>
+		<Style>headerBarText</Style>
+		<ComboList>
+			<List>
+				<__BACK__>
+					<Type>Button</Type>
+					<BtnValue>%BACK%</BtnValue>
+					<Style>%btnBack%</Style>
+					<ScaleFactor>.2</ScaleFactor>
+					<DisplayType>Submit</DisplayType>
+					<ValidationEnabled>False</ValidationEnabled>
+				</__BACK__>
+			</List>
+
+			<List>
+				<Step1>
+					<Type>Display</Type>
+					<Content>Balance Inquiry</Content>
+					<Style>headerText</Style>
+				</Step1>
+			</List>
+			<List>
+				<LogOut>
+					<Type>Button</Type>
+					<BtnValue>%LOGOUT%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnLogOut%</Style>
+					<ValidationEnabled>False</ValidationEnabled>
+					<DisplayType>Submit</DisplayType>
+				</LogOut>
+			</List>
+			<List>
+				<__HOME__>
+					<Type>Button</Type>
+					<BtnValue>%HOME%</BtnValue>
+					<ScaleFactor>.2</ScaleFactor>
+					<Style>%btnHome%</Style>
+					<ValidationEnabled>False</ValidationEnabled>
+					<DisplayType>Submit</DisplayType>
+				</__HOME__>
+			</List>
+
+		</ComboList>
+
+	</Combo1>
+	<s1>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<Header>
+					<Type>Display</Type>
+					<Content>A/c. ID</Content>
+					<Style>BodytextCol1</Style>
+				</Header>
+			</List>
+			<List>
+				<H>
+					<Type>Display</Type>
+					<Content>%ACCID%</Content>
+					<Style>BodytextCol2</Style>
+				</H>
+			</List>
+		</ComboList>
+	</s1>
+
+	<s2>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<Header>
+					<Type>Display</Type>
+					<Content>A/c. TYPE</Content>
+					<Style>BodytextCol1</Style>
+				</Header>
+			</List>
+			<List>
+				<H>
+					<Type>Display</Type>
+					<Content>%ACCTYPE%</Content>
+					<Style>BodytextCol2</Style>
+				</H>
+			</List>
+		</ComboList>
+	</s2>
+	
+	<s3>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<Header>
+					<Type>Display</Type>
+					<Content>Nick Name</Content>
+					<Style>BodytextCol1</Style>
+				</Header>
+			</List>
+			<List>
+				<H>
+					<Type>Display</Type>
+					<Content>%NICKNAME%</Content>
+					<Style>BodytextCol2</Style>
+				</H>
+			</List>
+		</ComboList>
+	</s3>
+
+	<s4>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<Header>
+					<Type>Display</Type>
+					<Content>Available Balance</Content>
+					<Style>BodytextCol1</Style>
+				</Header>
+			</List>
+			<List>
+				<H>
+					<Type>Display</Type>
+					<Content>%BALANCE%</Content>
+					<Style>BodytextCol2</Style>
+				</H>
+			</List>
+		</ComboList>
+	</s4>
+	<s5>
+		<Type>Combo</Type>
+		<ComboList>
+			<List>
+				<Header>
+					<Type>Display</Type>
+					<Content>Amount TYPE</Content>
+					<Style>BodytextCol1</Style>
+				</Header>
+			</List>
+			<List>
+				<H>
+					<Type>Display</Type>
+					<Content>%AmountType%</Content>
+					<Style>BodytextCol2</Style>
+				</H>
+			</List>
+		</ComboList>
+	</s5>
+	<LineBreak8>
+		<Type>LineBreak</Type>
+	</LineBreak8>
+	<LineBreak8>
+		<Type>LineBreak</Type>
+	</LineBreak8>
+	<LineBreak8>
+		<Type>LineBreak</Type>
+	</LineBreak8>
+	<LineBreak8>
+		<Type>LineBreak</Type>
+	</LineBreak8>
+
+	<SampleDivStart>
+		<Type>DIVStart</Type>
+		<Value>successLinkBar</Value>
+	</SampleDivStart>
+	<message>
+		<Type>Display</Type>
+		<Content>You may like to browse other related services</Content>
+	</message>
+	<SampleDivEnd>
+		<Type>DIVEnd</Type>
+	</SampleDivEnd>
+	<AccountMenuList>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Mini Statement</Content>
+		<URL>MiniStatementRq</URL>
+		<Style>TabStyle</Style>
+	</AccountMenuList>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<AccountMenuList>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Transaction History</Content>
+		<URL>TranHistoryRq</URL>
+		<Style>TabStyle</Style>
+	</AccountMenuList>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<AccountMenuList>
+		<Type>HyperlinkDisplay</Type>
+		<Content>Cheque Book Inquiry</Content>
+		<URL>ChequeInqRq</URL>
+		<Style>TabStyle</Style>
+	</AccountMenuList>
+	<LineBreak1>
+		<Type>Line</Type>
+		<Style>clsLine</Style>
+	</LineBreak1>
+	<AccountMenuList>
+		<Type>HyperlinkDisplay</Type>
+		<Content>View Credit Card Details</Content>
+		<URL>CCSummaryUrlRq</URL>
+		<Style>TabStyle</Style>
+	</AccountMenuList>
+
+	<SessKey>%SESSKEY%</SessKey>
+
+</getBalInqRq>
+

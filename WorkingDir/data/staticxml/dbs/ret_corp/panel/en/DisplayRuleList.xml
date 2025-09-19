@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>DisplayRuleListPage</pageName>
+        <Header>DisplayRuleList</Header>
+	<Record>	
+		<Question>What is DisplayRuleList</Question>
+		<Answer>DisplayRuleList</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

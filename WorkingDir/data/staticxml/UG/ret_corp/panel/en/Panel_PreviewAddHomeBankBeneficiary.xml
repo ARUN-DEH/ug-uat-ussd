@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_PreviewAddHomeBankBeneficiaryPage</pageName>
+        <Header>Panel_PreviewAddHomeBankBeneficiary</Header>
+	<Record>	
+		<Question>What is Panel_PreviewAddHomeBankBeneficiary</Question>
+		<Answer>Panel_PreviewAddHomeBankBeneficiary</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

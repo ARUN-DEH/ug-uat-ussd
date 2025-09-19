@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>SearchPresentmentBillers</pageName>
+        <Header>Search Biller</Header>
+	<Record>	
+		<Question>What does this page do</Question>
+		<Answer>You can search a biller by the name or biller type or both</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>

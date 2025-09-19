@@ -1,0 +1,32 @@
+<Thick_ForgotMPINSuccess>
+	<message>
+		<Type>Display</Type>
+		<Content>Forgot MPIN</Content>
+		<Style>WFMB</Style>
+		<Rqd>True</Rqd>
+	</message>
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<message>
+		<Type>Display</Type>
+		<Content>You will be receiving SMS containing OTP shortly.</Content>
+		<Style>Bodytext</Style>
+	</message>
+	<LineBreak>
+		<Type>LineBreak</Type>
+	</LineBreak>
+	<ok_button>
+		<Type>Button</Type> 
+		<DisplayType>Button</DisplayType>
+		<BtnValue>Ok</BtnValue>
+		<Value>Ok</Value>
+		<OnClick>SignOnRetRq_OTP</OnClick>
+	</ok_button>
+	<Exit>
+		<Type>Button</Type> 
+    	<DisplayType>Button</DisplayType> 
+    	<BtnValue>Exit</BtnValue> 
+   	 	<Value>Exit</Value>
+	</Exit>
+</Thick_ForgotMPINSuccess>

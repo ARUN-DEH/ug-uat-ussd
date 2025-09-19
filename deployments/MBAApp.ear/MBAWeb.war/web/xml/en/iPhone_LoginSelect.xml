@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<iPhone_LoginSelectRq>
+
+            
+            
+    <Request1_NavigationHeader>
+        <Type>Navigation</Type>
+        <Title></Title>
+        <ImgSrc>Finacle_Logo.png</ImgSrc>
+        <Style>PageTypeNavigation</Style>
+    </Request1_NavigationHeader> 
+    
+      <DashBoard_MainHeader>
+        <Type>Image</Type>
+        <ImgSrc>tobbar_bg.png</ImgSrc>
+        <AltText></AltText>
+        <Style>FMB_10.2.1_LoginPage_Welcomeheader</Style>
+    </DashBoard_MainHeader>
+    
+    <DashBoard_MainHeaderDisplay>
+        <Type>Display</Type>
+        <Content>Welcome to Finacle Mobile Banking</Content>
+        <Style>FMB_10.2.1_LoginPage_WelcomeDisplay</Style>
+    </DashBoard_MainHeaderDisplay>
+    
+          <HelpButton>
+                <Type>Button</Type>
+                <DisplayType>Image</DisplayType>
+                <Style>FMB_10.2.1_LoginPage_SwitchUserButton_two</Style>
+                <ImgSrc>faq_btn.png</ImgSrc>
+                <Target Action="New">NonLoggedInnContextHelp_Android_Iphone&amp;helpPage=iPhone_LoginSelectRq&amp;__AUTHENTICATE__=true&amp;USER_TYPE=1&amp;AUTHENTICATION_REQUEST=True</Target>
+    </HelpButton>
+    <ViewHolding>
+        <Type>Button</Type>
+        <DisplayType>Image</DisplayType>
+        <Value></Value>
+        <Style>FMB_10.2.1_MobiTokenButton</Style>
+        <ImgSrc>grey.png</ImgSrc>
+         <Target Action="Submit"></Target>
+    </ViewHolding>
+    
+    <DisplayList>
+        <Type>Display</Type>
+        <Content>Mobitoken</Content>
+        <Style>FMB_10.2.1_VAS_RechargeMobileImageLinkDisplay</Style>
+    </DisplayList>
+     
+     <MobileBankingButton>
+       <Type>Button</Type>
+        <DisplayType>Image</DisplayType>
+        <Value></Value>
+        <Style>FMB_10.2.1_DematAccountButton</Style>
+        <ImgSrc>grey.png</ImgSrc>
+         <Target Action="Submit"></Target>
+    </MobileBankingButton>
+    
+    <DisplayList>
+        <Type>Display</Type>
+        <Content>Mobile Banking</Content>
+        <Style>FMB_10.2.1_VAS_RechargeMobileImageLinkDisplay</Style>
+    </DisplayList>
+    
+     <!--   
+  
+    <Request1_StatusOfRequests>
+        <Type>ImageLink</Type>
+        <URL>FMB_OperativeAccountOpeningForm</URL>
+        <ImgSrc>grey.png</ImgSrc>
+        <Style>FMB_10.2.1_ServiceRequest_FirstImageLink</Style>
+    </Request1_StatusOfRequests>
+    
+    <Request1_Display>
+        <Type>Display</Type>
+        <Content>Mobitoken</Content>
+        <Style>FMB_10.2.1_Request_ImageLinkDisplay</Style>
+    </Request1_Display>
+
+    
+    <Request1_ReportLostCard>
+        <Type>ImageLink</Type>
+        <ImgSrc>grey.png</ImgSrc>
+        <URL>FMB_Requests_reportlostCard</URL>
+        <Style>FMB_10.2.1_Request_SubsequentImageLink</Style>
+    </Request1_ReportLostCard>
+    
+    
+    <Request1_Display>
+        <Type>Display</Type>
+        <Content>Mobile Banking</Content>
+        <Style>FMB_10.2.1_Request_ImageLinkDisplay</Style>
+    </Request1_Display>  
+ 
+    -->
+    
+   </iPhone_LoginSelectRq>

@@ -1,0 +1,25 @@
+<Viewcontainer id="Panel_ContactUSErrorAlert" styleclass="clsFMBViewcontainer" pagetype="New" bgcolor="#FFFFFF" bordercolor="#000000" sepspacing="0" left="0" top="0">
+  <Panel id="master_panel" styleclass="clsmasterpanelstyle" showscrollbar="both" sepspacing="0">
+    <Panel id="header_panel" styleclass="clsFMBHeaderPanel" showscrollbar="both">
+     <IncludeJSP style="sample" id="header_jsp"></IncludeJSP>
+     </Panel>
+    <Panel id="module_header_panel" styleclass="clsFMBModuleHeaderPanel" showscrollbar="both">
+   <Panel id="module_panel" styleclass="clsFMBModulecontentpnl" showscrollbar="both" height="20%" width="50%">
+      <Label id="module_label" styleclass="clsFMBModuleLabel" textalignment="left" fontcolor="#000000">
+        ModuleLabel</Label>
+    </Panel>
+  <Panel id="help_panel" styleclass="clsFMBHelpPanel" >
+       <HELP styleclass="clsFMBHelpPanel" id="help"></HELP>
+      </Panel>  
+   </Panel>
+    <Panel id="body_panel" styleclass="clsFMBBodyPanel" showscrollbar="both">
+      <Panel id="error_mesg" styleclass="clsFMBVerticalPanel" showscrollbar="both">
+        <Label id="error" styleclass="clsFMBLabel"></Label>
+      </Panel>
+      <Panel id="button_panel" styleclass="clsFMBButtonPanel" showscrollbar="both" height="20%" width="50%">
+       <Button id="ok_button" styleclass="clsFMBContinueButton" type="button" height="45" width="300" anchor="Panel_ContactUsHome&amp;__AUTHENTICATE__=__AUTHENTICATE__&amp;USER_TYPE=1&amp;AUTHENTICATION_REQUEST=True">
+         Ok</Button>
+     </Panel>
+    </Panel>
+  </Panel>
+</Viewcontainer>

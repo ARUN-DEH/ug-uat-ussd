@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RMANCPE>
+	<Header>
+		<ERRORS>
+			<ERROR_CODE>0000</ERROR_CODE>
+			<ERROR_DESC>Counterparty update successfully</ERROR_DESC>
+			<ERROR_TYPE>SU</ERROR_TYPE>
+		</ERRORS>
+	</Header>
+	<RESPONSE>
+		<CounterPartyMaintenanceEditServiceSFG.BNF_NAME>NAME1</CounterPartyMaintenanceEditServiceSFG.BNF_NAME>
+		<CounterPartyMaintenanceEditServiceSFG.BNF_PARTY_TYPE>NN</CounterPartyMaintenanceEditServiceSFG.BNF_PARTY_TYPE>
+		<CounterPartyMaintenanceEditServiceSFG.BNF_NICK_NAME>NAMENICK1</CounterPartyMaintenanceEditServiceSFG.BNF_NICK_NAME>
+		<CounterPartyMaintenanceEditServiceSFG.BNF_ENTITY_TYPE>RC</CounterPartyMaintenanceEditServiceSFG.BNF_ENTITY_TYPE>
+		<CounterPartyMaintenanceEditServiceSFG.ACCESS_TYPE>G</CounterPartyMaintenanceEditServiceSFG.ACCESS_TYPE>
+		<CounterPartyMaintenanceEditServiceSFG.BNF_ACCT_NUMBER>ACCOUNT1</CounterPartyMaintenanceEditServiceSFG.BNF_ACCT_NUMBER>
+		<CounterPartyMaintenanceEditServiceSFG.BNF_HOMEBANK_BRANCH>102</CounterPartyMaintenanceEditServiceSFG.BNF_HOMEBANK_BRANCH>
+		<CounterPartyMaintenanceEditServiceSFG.BNF_BANK_SELECTED>HBK</CounterPartyMaintenanceEditServiceSFG.BNF_BANK_SELECTED>
+		<CounterPartyMaintenanceEditServiceSFG.BNF_ID>106</CounterPartyMaintenanceEditServiceSFG.BNF_ID>
+	</RESPONSE>
+</RMANCPE>

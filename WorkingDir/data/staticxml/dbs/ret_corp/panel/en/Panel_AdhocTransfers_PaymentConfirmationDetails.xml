@@ -1,0 +1,9 @@
+<Help>
+    	<pageName>Panel_AdhocTransfers_PaymentConfirmationDetailsPage</pageName>
+        <Header>Panel_AdhocTransfers_PaymentConfirmationDetails</Header>
+	<Record>	
+		<Question>What is Panel_AdhocTransfers_PaymentConfirmationDetails</Question>
+		<Answer>Panel_AdhocTransfers_PaymentConfirmationDetails</Answer>		
+	</Record>
+        <Footer>this is help page</Footer>
+</Help>
